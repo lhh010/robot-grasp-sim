@@ -15,22 +15,26 @@ def elastic_spec(ballast=False):
     spec = mj.MjSpec.from_file(str(SCENE))
     core = spec.geom("cube_geom")
     core.size[1] = .011
+    add_faces(spec.body("cube"), "", ballast)
+    return spec
+
+
+def add_faces(body, prefix, ballast=True):
     if ballast:
-        slider = spec.body("cube").add_body(name="ballast")
-        slider.add_joint(name="shift", type=mj.mjtJoint.mjJNT_SLIDE, axis=[1, 0, 0],
+        slider = body.add_body(name=prefix+"ballast")
+        slider.add_joint(name=prefix+"shift", type=mj.mjtJoint.mjJNT_SLIDE, axis=[1, 0, 0],
                          stiffness=[180], damping=[4.], range=[-.015, .015], limited=True)
         slider.add_geom(type=mj.mjtGeom.mjGEOM_SPHERE, size=[.004, 0, 0],
                         mass=.01, contype=0, conaffinity=0)
         slider.add_site(type=mj.mjtGeom.mjGEOM_SPHERE, size=[.0025, 0, 0],
                         pos=[0, 0, .0205], rgba=[1, .18, .08, 1])
     for side in (-1, 1):
-        face = spec.body("cube").add_body(name=f"face{side}", pos=[0, side*.0155, 0])
+        face = body.add_body(name=f"{prefix}face{side}", pos=[0, side*.0155, 0])
         face.add_joint(type=mj.mjtJoint.mjJNT_SLIDE, axis=[0, -side, 0],
                        stiffness=[220], damping=[2.], range=[0, .006], limited=True)
         face.add_geom(type=mj.mjtGeom.mjGEOM_BOX, size=[.02, .0045, .019],
                       rgba=[.17, .74, .82, 1], mass=.005, friction=[1.3, .01, .001],
                       condim=4)
-    return spec
 
 
 class Elastic(Lab):
@@ -38,6 +42,7 @@ class Elastic(Lab):
         super().__init__("adaptive", hard, elastic_spec(ballast) if spec is None else spec)
         self.faces = [self.m.body(f"face{s}").geomadr[0] for s in (-1, 1)]
         self.parts = {self.cube_geom, *self.faces}
+        self.pad_q = slice(-2, None)
         self.tree = load_policy()
         self.actor = None
         self.strategy = "fixed"
@@ -71,7 +76,7 @@ class Elastic(Lab):
             if body in self.ids:
                 mj.mj_contactForce(self.m, self.d, i, self.wrench)
                 self.force[self.ids.index(body)] += self.wrench[0]
-        self.compression = max(0., float(sum(self.d.qpos[-2:])*1000))
+        self.compression = max(0., float(sum(self.d.qpos[self.pad_q])*1000))
         self.max_mm = max(self.max_mm, self.compression)
         self.peak_force = max(self.peak_force, float(self.force.max()))
         self.broken = self.peak_force > LIMIT or self.max_mm > MAX_MM

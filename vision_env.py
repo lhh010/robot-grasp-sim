@@ -15,18 +15,22 @@ from sensor_lab import configure
 def workcell(shape):
     spec = elastic_spec(True)
     spec.worldbody.add_camera(name="rgbd", pos=CAMERA, fovy=FOV)
+    set_shape(spec, shape, "")
+    return spec
+
+
+def set_shape(spec, shape, prefix):
     half = dict(cube=.020, bar=.048, round=.028)[shape]
-    core = spec.geom("cube_geom")
+    core = spec.geom(prefix+"cube_geom")
     core.size[0] = half
     for s in (-1, 1):
-        spec.body(f"face{s}").geoms[0].size[0] = half
+        spec.body(f"{prefix}face{s}").geoms[0].size[0] = half
     if shape == "round":
         core.mass = .019
         for s in (-1,1):
-            spec.body("cube").add_geom(name=f"cap{s}", type=mj.mjtGeom.mjGEOM_CYLINDER,
+            spec.body(prefix+"cube").add_geom(name=f"{prefix}cap{s}", type=mj.mjtGeom.mjGEOM_CYLINDER,
                 size=[.020,.020,0], pos=[s*half,0,0], mass=.003, condim=4,
                 friction=[1.3,.01,.001], rgba=[.95,.69,.28,1])
-    return spec
 
 
 def capture(renderer, env, seed):

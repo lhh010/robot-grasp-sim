@@ -1,0 +1,5663 @@
+[
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "round",
+      "bar",
+      "cube"
+    ],
+    "seed": 96000,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 23.65,
+          "frees": 0,
+          "score": 23.65
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6523,
+        "duration": 12.26,
+        "material": [
+          0.04165,
+          1.37668,
+          300.87779
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 40.66,
+          "frees": 0,
+          "score": 40.66
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6471,
+        "duration": 12.26,
+        "material": [
+          0.04394,
+          1.39189,
+          320.68069
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6542,
+        "duration": 12.26,
+        "material": [
+          0.04954,
+          1.18269,
+          420.92233
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4145971,
+            "y": -0.0946026,
+            "top": 0.0399739,
+            "yaw": -23.7089663
+          },
+          {
+            "shape": "cube",
+            "x": 0.5136906,
+            "y": -0.1568877,
+            "top": 0.039919,
+            "yaw": 9.9667004
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304144,
+            "y": -0.2029293,
+            "top": 0.0398751,
+            "yaw": -3.0983336
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.65,
+            "frees": 0,
+            "score": 23.65
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 20.08,
+            "frees": 0,
+            "score": 20.08
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": 9.7
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.52,
+            "frees": 0,
+            "score": 7.72
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.78,
+            "frees": 0,
+            "score": -0.02
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 13.03,
+            "frees": 0,
+            "score": -6.77
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -10.1
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5136957,
+            "y": -0.1569226,
+            "top": 0.0398888,
+            "yaw": 9.8199253
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304739,
+            "y": -0.2028916,
+            "top": 0.0398871,
+            "yaw": -3.0879666
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 40.66,
+            "frees": 0,
+            "score": 40.66
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 51.66,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 22.59,
+            "frees": 0,
+            "score": 22.59
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 29.68,
+            "frees": 0,
+            "score": 9.88
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.72,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5136683,
+            "y": -0.1569128,
+            "top": 0.039884,
+            "yaw": 9.8446068
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.98,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "cube",
+      "bar",
+      "round"
+    ],
+    "seed": 96000,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 20.08,
+          "frees": 0,
+          "score": -24.67
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6567,
+        "duration": 12.26,
+        "material": [
+          0.04954,
+          1.18269,
+          420.92233
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 9.7,
+          "frees": 0,
+          "score": -79.63
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6471,
+        "duration": 12.26,
+        "material": [
+          0.04394,
+          1.39189,
+          320.68069
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": -93.52
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6496,
+        "duration": 12.26,
+        "material": [
+          0.04165,
+          1.37668,
+          300.87779
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4145971,
+            "y": -0.0946026,
+            "top": 0.0399739,
+            "yaw": -23.7089663
+          },
+          {
+            "shape": "cube",
+            "x": 0.5136906,
+            "y": -0.1568877,
+            "top": 0.039919,
+            "yaw": 9.9667004
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304144,
+            "y": -0.2029293,
+            "top": 0.0398751,
+            "yaw": -3.0983336
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 20.08,
+            "frees": 0,
+            "score": -24.67
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -79.7
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.65,
+            "frees": 0,
+            "score": -93.57
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 13.03,
+            "frees": 0,
+            "score": -99.5
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -99.5
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.52,
+            "frees": 0,
+            "score": -113.37
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.78,
+            "frees": 0,
+            "score": -113.37
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4146384,
+            "y": -0.0945938,
+            "top": 0.0399366,
+            "yaw": -23.6487062
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304739,
+            "y": -0.2028916,
+            "top": 0.0398871,
+            "yaw": -3.0879666
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -79.63
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.62,
+            "frees": 0,
+            "score": -93.54
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 13.04,
+            "frees": 0,
+            "score": -99.43
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -99.43
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.48,
+            "frees": 0,
+            "score": -113.34
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.75,
+            "frees": 0,
+            "score": -113.34
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.72,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4146511,
+            "y": -0.0946063,
+            "top": 0.0399313,
+            "yaw": -23.7611319
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -93.52
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -113.32
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -113.32
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.98,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "cube",
+      "bar",
+      "round"
+    ],
+    "seed": 96000,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 23.65,
+          "frees": 0,
+          "score": 23.65
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.04165,
+          1.37668,
+          300.87779
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 20.2,
+          "frees": 0,
+          "score": 20.2
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6563,
+        "duration": 12.26,
+        "material": [
+          0.04954,
+          1.18269,
+          420.92233
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 9.66,
+          "frees": 0,
+          "score": 9.66
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.647,
+        "duration": 12.26,
+        "material": [
+          0.04394,
+          1.39189,
+          320.68069
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": -45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6334,
+        "duration": 12.26,
+        "material": [
+          0.04165,
+          1.37668,
+          300.87779
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4145971,
+            "y": -0.0946026,
+            "top": 0.0399739,
+            "yaw": -23.7089663
+          },
+          {
+            "shape": "cube",
+            "x": 0.5136906,
+            "y": -0.1568877,
+            "top": 0.039919,
+            "yaw": 9.9667004
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304144,
+            "y": -0.2029293,
+            "top": 0.0398751,
+            "yaw": -3.0983336
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.65,
+            "frees": 0,
+            "score": 23.65
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 20.08,
+            "frees": 0,
+            "score": 20.08
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": 9.7
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.52,
+            "frees": 0,
+            "score": 7.72
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.78,
+            "frees": 0,
+            "score": -0.02
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 13.03,
+            "frees": 0,
+            "score": -6.77
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -10.1
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4146384,
+            "y": -0.0945938,
+            "top": 0.0399367,
+            "yaw": -23.648689
+          },
+          {
+            "shape": "cube",
+            "x": 0.5136957,
+            "y": -0.1569226,
+            "top": 0.0398888,
+            "yaw": 9.8199253
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304739,
+            "y": -0.2028916,
+            "top": 0.0398871,
+            "yaw": -3.0879666
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 20.2,
+            "frees": 0,
+            "score": 20.2
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": 9.7
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 13.04,
+            "frees": 0,
+            "score": -6.76
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -10.1
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.62,
+            "frees": 0,
+            "score": -66.38
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.48,
+            "frees": 0,
+            "score": -82.32
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.75,
+            "frees": 0,
+            "score": -90.05
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 20.11,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.414651,
+            "y": -0.0946064,
+            "top": 0.0399311,
+            "yaw": -23.7611234
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304637,
+            "y": -0.2029173,
+            "top": 0.0398628,
+            "yaw": -3.1484625
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 9.66,
+            "frees": 0,
+            "score": 9.66
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 12.97,
+            "frees": 0,
+            "score": -6.83
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 9.66,
+            "frees": 0,
+            "score": -10.14
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.62,
+            "frees": 0,
+            "score": -66.38
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.49,
+            "frees": 0,
+            "score": -82.31
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.74,
+            "frees": 0,
+            "score": -90.06
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 32.37,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.414633,
+            "y": -0.0945837,
+            "top": 0.0399167,
+            "yaw": -23.7588034
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -64.8
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -64.8
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 44.63,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "cube",
+      "bar",
+      "round"
+    ],
+    "seed": 96001,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 21.2,
+          "frees": 0,
+          "score": 21.2
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.004,
+        "peak_N": 0.6456,
+        "duration": 12.26,
+        "material": [
+          0.06479,
+          1.32028,
+          196.06083
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.011,
+          "clearance_mm": 4.34,
+          "frees": 1,
+          "score": 19.54
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.7579,
+        "duration": 12.26,
+        "material": [
+          0.08831,
+          1.12103,
+          203.83801
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7788,
+        "duration": 12.26,
+        "material": [
+          0.06819,
+          1.15176,
+          244.47136
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4262087,
+            "y": -0.0930848,
+            "top": 0.0398724,
+            "yaw": 16.0398376
+          },
+          {
+            "shape": "round",
+            "x": 0.5233246,
+            "y": -0.1121734,
+            "top": 0.0399633,
+            "yaw": 26.6707108
+          },
+          {
+            "shape": "bar",
+            "x": 0.5598445,
+            "y": -0.1902103,
+            "top": 0.0398688,
+            "yaw": 15.0772941
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 21.2,
+            "frees": 0,
+            "score": 21.2
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 4.39,
+            "frees": 1,
+            "score": 19.59
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5233955,
+            "y": -0.1121496,
+            "top": 0.0399595,
+            "yaw": 26.6342598
+          },
+          {
+            "shape": "bar",
+            "x": 0.5598696,
+            "y": -0.1901776,
+            "top": 0.0398749,
+            "yaw": 15.1533307
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 4.34,
+            "frees": 1,
+            "score": 19.54
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.72,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5233356,
+            "y": -0.1121743,
+            "top": 0.0399635,
+            "yaw": 26.7206439
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.98,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "cube",
+      "bar",
+      "round"
+    ],
+    "seed": 96001,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 21.2,
+          "frees": 0,
+          "score": -85.49
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.004,
+        "peak_N": 0.6456,
+        "duration": 12.26,
+        "material": [
+          0.06479,
+          1.32028,
+          196.06083
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.011,
+          "clearance_mm": 4.34,
+          "frees": 1,
+          "score": -100.4
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.7579,
+        "duration": 12.26,
+        "material": [
+          0.08831,
+          1.12103,
+          203.83801
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": -50.42
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7788,
+        "duration": 12.26,
+        "material": [
+          0.06819,
+          1.15176,
+          244.47136
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4262087,
+            "y": -0.0930848,
+            "top": 0.0398724,
+            "yaw": 16.0398376
+          },
+          {
+            "shape": "round",
+            "x": 0.5233246,
+            "y": -0.1121734,
+            "top": 0.0399633,
+            "yaw": 26.6707108
+          },
+          {
+            "shape": "bar",
+            "x": 0.5598445,
+            "y": -0.1902103,
+            "top": 0.0398688,
+            "yaw": 15.0772941
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 21.2,
+            "frees": 0,
+            "score": -85.49
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 4.39,
+            "frees": 1,
+            "score": -100.39
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5233955,
+            "y": -0.1121496,
+            "top": 0.0399595,
+            "yaw": 26.6342598
+          },
+          {
+            "shape": "bar",
+            "x": 0.5598696,
+            "y": -0.1901776,
+            "top": 0.0398749,
+            "yaw": 15.1533307
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 4.34,
+            "frees": 1,
+            "score": -100.4
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.72,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5233356,
+            "y": -0.1121743,
+            "top": 0.0399635,
+            "yaw": 26.7206439
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -50.42
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -70.22
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -70.22
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.98,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "round"
+    ],
+    "seed": 96001,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 21.2,
+          "frees": 0,
+          "score": 21.2
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.004,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.06479,
+          1.32028,
+          196.06083
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.011,
+          "clearance_mm": 4.34,
+          "frees": 1,
+          "score": 19.54
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8556,
+        "duration": 9.428,
+        "material": [
+          0.08831,
+          1.12103,
+          203.83801
+        ],
+        "feedback_steps": 21
+      },
+      {
+        "target": "round",
+        "slot": 2,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 40.88,
+          "frees": 0,
+          "score": 40.88
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7738,
+        "duration": 12.26,
+        "material": [
+          0.06819,
+          1.15176,
+          244.47136
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4262087,
+            "y": -0.0930848,
+            "top": 0.0398724,
+            "yaw": 16.0398376
+          },
+          {
+            "shape": "round",
+            "x": 0.5233246,
+            "y": -0.1121734,
+            "top": 0.0399633,
+            "yaw": 26.6707108
+          },
+          {
+            "shape": "bar",
+            "x": 0.5598445,
+            "y": -0.1902103,
+            "top": 0.0398688,
+            "yaw": 15.0772941
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 21.2,
+            "frees": 0,
+            "score": 21.2
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 4.39,
+            "frees": 1,
+            "score": 19.59
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4261883,
+            "y": -0.0930673,
+            "top": 0.0399009,
+            "yaw": 16.0925661
+          },
+          {
+            "shape": "round",
+            "x": 0.5233955,
+            "y": -0.1121495,
+            "top": 0.0399595,
+            "yaw": 26.6342994
+          },
+          {
+            "shape": "bar",
+            "x": 0.5598696,
+            "y": -0.1901776,
+            "top": 0.0398749,
+            "yaw": 15.1533307
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 4.34,
+            "frees": 1,
+            "score": 19.54
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 21.26,
+            "frees": 0,
+            "score": -68.74
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 17.278,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4261883,
+            "y": -0.0930227,
+            "top": 0.0398829,
+            "yaw": 16.1082969
+          },
+          {
+            "shape": "round",
+            "x": 0.5233356,
+            "y": -0.1121743,
+            "top": 0.039964,
+            "yaw": 26.7205685
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 40.88,
+            "frees": 0,
+            "score": 40.88
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 51.69,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 30.06,
+            "frees": 0,
+            "score": 10.26
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 21.16,
+            "frees": 0,
+            "score": -68.84
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 29.538,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.426157,
+            "y": -0.0930547,
+            "top": 0.0398385,
+            "yaw": 15.9983324
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -45.0
+          }
+        ],
+        "issue": "no free destination",
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "bar",
+      "cube"
+    ],
+    "seed": 96002,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 62.96,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6406,
+        "duration": 12.26,
+        "material": [
+          0.04046,
+          1.22644,
+          370.40272
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 51.66,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.885,
+        "duration": 9.182,
+        "material": [
+          0.10516,
+          1.2894,
+          423.81512
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "cube",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 9.34,
+          "frees": 0,
+          "score": 9.34
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6569,
+        "duration": 12.26,
+        "material": [
+          0.06822,
+          1.22166,
+          276.6858
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094211,
+            "y": -0.0870834,
+            "top": 0.039847,
+            "yaw": -16.7286224
+          },
+          {
+            "shape": "round",
+            "x": 0.5597108,
+            "y": -0.1275478,
+            "top": 0.0399606,
+            "yaw": 17.9969293
+          },
+          {
+            "shape": "cube",
+            "x": 0.483231,
+            "y": -0.1968184,
+            "top": 0.0399051,
+            "yaw": -6.224723
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 62.96,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 51.7,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 73.96,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 51.96,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 62.7,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 40.7,
+            "frees": 0,
+            "score": 20.9
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 6.11,
+            "frees": 0,
+            "score": 6.11
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5596165,
+            "y": -0.1275838,
+            "top": 0.0399643,
+            "yaw": 18.0440232
+          },
+          {
+            "shape": "cube",
+            "x": 0.4832177,
+            "y": -0.1968431,
+            "top": 0.0399191,
+            "yaw": -6.1361892
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 51.66,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 62.66,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 40.66,
+            "frees": 0,
+            "score": 20.86
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 6.1,
+            "frees": 0,
+            "score": 6.1
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 21.642,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.562979,
+            "y": -0.1276507,
+            "top": 0.0399568,
+            "yaw": 17.230077
+          },
+          {
+            "shape": "cube",
+            "x": 0.4832143,
+            "y": -0.1968509,
+            "top": 0.039877,
+            "yaw": -6.2134654
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 9.34,
+            "frees": 0,
+            "score": 9.34
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 33.902,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5630202,
+            "y": -0.127654,
+            "top": 0.0399413,
+            "yaw": 17.2711362
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "cube",
+      "bar"
+    ],
+    "seed": 96002,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 6.11,
+          "frees": 0,
+          "score": -47.31
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6548,
+        "duration": 12.26,
+        "material": [
+          0.06822,
+          1.22166,
+          276.6858
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 63.42,
+          "frees": 0,
+          "score": -73.14
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8655,
+        "duration": 9.106,
+        "material": [
+          0.10516,
+          1.2894,
+          423.81512
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": -102.21
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6331,
+        "duration": 12.26,
+        "material": [
+          0.04046,
+          1.22644,
+          370.40272
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094211,
+            "y": -0.0870834,
+            "top": 0.039847,
+            "yaw": -16.7286224
+          },
+          {
+            "shape": "round",
+            "x": 0.5597108,
+            "y": -0.1275478,
+            "top": 0.0399606,
+            "yaw": 17.9969293
+          },
+          {
+            "shape": "cube",
+            "x": 0.483231,
+            "y": -0.1968184,
+            "top": 0.0399051,
+            "yaw": -6.224723
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 6.11,
+            "frees": 0,
+            "score": -47.31
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 51.7,
+            "frees": 0,
+            "score": -73.24
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 40.7,
+            "frees": 0,
+            "score": -93.04
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 62.7,
+            "frees": 0,
+            "score": -93.04
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 62.96,
+            "frees": 0,
+            "score": -102.23
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 73.96,
+            "frees": 0,
+            "score": -122.03
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 51.96,
+            "frees": 0,
+            "score": -122.03
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094254,
+            "y": -0.0870468,
+            "top": 0.039861,
+            "yaw": -16.7614861
+          },
+          {
+            "shape": "round",
+            "x": 0.5596164,
+            "y": -0.1275838,
+            "top": 0.0399643,
+            "yaw": 18.0439246
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 63.42,
+            "frees": 0,
+            "score": -73.14
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 52.42,
+            "frees": 0,
+            "score": -92.94
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 74.42,
+            "frees": 0,
+            "score": -92.94
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -102.25
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -122.05
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 77.67,
+            "frees": 0,
+            "score": -122.05
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 21.566,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094373,
+            "y": -0.087099,
+            "top": 0.039875,
+            "yaw": -16.7454734
+          },
+          {
+            "shape": "round",
+            "x": 0.5653525,
+            "y": -0.1347081,
+            "top": 0.0399507,
+            "yaw": 17.0007946
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -102.21
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -122.01
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -122.01
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 33.826,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5653523,
+            "y": -0.1346911,
+            "top": 0.0399449,
+            "yaw": 16.9914609
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "cube",
+      "bar"
+    ],
+    "seed": 96002,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 62.96,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.04046,
+          1.22644,
+          370.40272
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 51.66,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8807,
+        "duration": 9.186,
+        "material": [
+          0.10516,
+          1.2894,
+          423.81512
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 9.43,
+          "frees": 0,
+          "score": 9.43
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6548,
+        "duration": 12.26,
+        "material": [
+          0.06822,
+          1.22166,
+          276.6858
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": -45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6366,
+        "duration": 12.26,
+        "material": [
+          0.04046,
+          1.22644,
+          370.40272
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094211,
+            "y": -0.0870834,
+            "top": 0.039847,
+            "yaw": -16.7286224
+          },
+          {
+            "shape": "round",
+            "x": 0.5597108,
+            "y": -0.1275478,
+            "top": 0.0399606,
+            "yaw": 17.9969293
+          },
+          {
+            "shape": "cube",
+            "x": 0.483231,
+            "y": -0.1968184,
+            "top": 0.0399051,
+            "yaw": -6.224723
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 62.96,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 51.7,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 73.96,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 51.96,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 62.7,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 40.7,
+            "frees": 0,
+            "score": 20.9
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 6.11,
+            "frees": 0,
+            "score": 6.11
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094254,
+            "y": -0.0870468,
+            "top": 0.039861,
+            "yaw": -16.7614861
+          },
+          {
+            "shape": "round",
+            "x": 0.5596165,
+            "y": -0.1275838,
+            "top": 0.0399642,
+            "yaw": 18.043987
+          },
+          {
+            "shape": "cube",
+            "x": 0.4832177,
+            "y": -0.1968431,
+            "top": 0.0399191,
+            "yaw": -6.1361892
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 51.66,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 62.66,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 40.66,
+            "frees": 0,
+            "score": 20.86
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 6.1,
+            "frees": 0,
+            "score": 6.1
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 62.98,
+            "frees": 0,
+            "score": -45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 73.98,
+            "frees": 0,
+            "score": -64.8
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 51.98,
+            "frees": 0,
+            "score": -64.8
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 17.036,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094373,
+            "y": -0.087099,
+            "top": 0.039875,
+            "yaw": -16.7454734
+          },
+          {
+            "shape": "round",
+            "x": 0.565907,
+            "y": -0.1365153,
+            "top": 0.039945,
+            "yaw": 17.4877228
+          },
+          {
+            "shape": "cube",
+            "x": 0.4832143,
+            "y": -0.1968509,
+            "top": 0.039877,
+            "yaw": -6.2134654
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 9.43,
+            "frees": 0,
+            "score": 9.43
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 62.95,
+            "frees": 0,
+            "score": -45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 73.95,
+            "frees": 0,
+            "score": -64.8
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 51.95,
+            "frees": 0,
+            "score": -64.8
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 29.296,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4094348,
+            "y": -0.0870719,
+            "top": 0.0398654,
+            "yaw": -16.7773242
+          },
+          {
+            "shape": "round",
+            "x": 0.565933,
+            "y": -0.1365161,
+            "top": 0.0399451,
+            "yaw": 17.4640123
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -64.8
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -64.8
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 41.556,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5658449,
+            "y": -0.1365387,
+            "top": 0.0399452,
+            "yaw": 17.4781273
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "bar"
+    ],
+    "seed": 96003,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 50.84,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.8517,
+        "duration": 9.516,
+        "material": [
+          0.10896,
+          1.36503,
+          408.72446
+        ],
+        "feedback_steps": 23
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 42.3,
+          "frees": 0,
+          "score": 42.3
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6538,
+        "duration": 12.26,
+        "material": [
+          0.09423,
+          1.29799,
+          384.75357
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.9134,
+        "duration": 9.578,
+        "material": [
+          0.11769,
+          1.47773,
+          411.58716
+        ],
+        "feedback_steps": 24
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5204122,
+            "y": -0.0899066,
+            "top": 0.0399518,
+            "yaw": -15.5813573
+          },
+          {
+            "shape": "bar",
+            "x": 0.4103686,
+            "y": -0.0992539,
+            "top": 0.0398764,
+            "yaw": -2.0287513
+          },
+          {
+            "shape": "cube",
+            "x": 0.4388654,
+            "y": -0.2342761,
+            "top": 0.0398739,
+            "yaw": 2.5770265
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 50.84,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 42.29,
+            "frees": 0,
+            "score": 42.29
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 36.14,
+            "frees": 0,
+            "score": 36.14
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 47.14,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 53.29,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 31.29,
+            "frees": 0,
+            "score": 11.49
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 25.14,
+            "frees": 0,
+            "score": 5.34
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.716,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5203757,
+            "y": -0.0898946,
+            "top": 0.0399594,
+            "yaw": -15.6142475
+          },
+          {
+            "shape": "bar",
+            "x": 0.4103293,
+            "y": -0.099303,
+            "top": 0.0398843,
+            "yaw": -1.9451012
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 42.3,
+            "frees": 0,
+            "score": 42.3
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 36.09,
+            "frees": 0,
+            "score": 36.09
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 47.09,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 53.3,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 31.3,
+            "frees": 0,
+            "score": 11.5
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 25.09,
+            "frees": 0,
+            "score": 5.29
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 21.976,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5203987,
+            "y": -0.0898685,
+            "top": 0.0399582,
+            "yaw": -15.5417134
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 31.554,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96003,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 36.14,
+          "frees": 0,
+          "score": -67.35
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.851,
+        "duration": 8.938,
+        "material": [
+          0.11769,
+          1.47773,
+          411.58716
+        ],
+        "feedback_steps": 11
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5204122,
+            "y": -0.0899066,
+            "top": 0.0399518,
+            "yaw": -15.5813573
+          },
+          {
+            "shape": "bar",
+            "x": 0.4103686,
+            "y": -0.0992539,
+            "top": 0.0398764,
+            "yaw": -2.0287513
+          },
+          {
+            "shape": "cube",
+            "x": 0.4388654,
+            "y": -0.2342761,
+            "top": 0.0398739,
+            "yaw": 2.5770265
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 36.14,
+            "frees": 0,
+            "score": -67.35
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 25.14,
+            "frees": 0,
+            "score": -87.15
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 47.14,
+            "frees": 0,
+            "score": -87.15
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 42.29,
+            "frees": 0,
+            "score": -94.43
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 50.84,
+            "frees": 0,
+            "score": -98.58
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 53.29,
+            "frees": 0,
+            "score": -114.23
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 31.29,
+            "frees": 0,
+            "score": -114.23
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.138,
+        "objects": [],
+        "candidates": [],
+        "issue": "Incomplete RGB-D foreground",
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96003,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 50.84,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.10896,
+          1.36503,
+          408.72446
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 42.3,
+          "frees": 0,
+          "score": 42.3
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8625,
+        "duration": 11.846,
+        "material": [
+          0.09423,
+          1.29799,
+          384.75357
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 73.73,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8522,
+        "duration": 11.68,
+        "material": [
+          0.11769,
+          1.47773,
+          411.58716
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": -45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8519,
+        "duration": 9.512,
+        "material": [
+          0.10896,
+          1.36503,
+          408.72446
+        ],
+        "feedback_steps": 23
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5204122,
+            "y": -0.0899066,
+            "top": 0.0399518,
+            "yaw": -15.5813573
+          },
+          {
+            "shape": "bar",
+            "x": 0.4103686,
+            "y": -0.0992539,
+            "top": 0.0398764,
+            "yaw": -2.0287513
+          },
+          {
+            "shape": "cube",
+            "x": 0.4388654,
+            "y": -0.2342761,
+            "top": 0.0398739,
+            "yaw": 2.5770265
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 50.84,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 42.29,
+            "frees": 0,
+            "score": 42.29
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 36.14,
+            "frees": 0,
+            "score": 36.14
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 47.14,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 53.29,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 31.29,
+            "frees": 0,
+            "score": 11.49
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 25.14,
+            "frees": 0,
+            "score": 5.34
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5203757,
+            "y": -0.0898945,
+            "top": 0.0399595,
+            "yaw": -15.6141396
+          },
+          {
+            "shape": "bar",
+            "x": 0.4103293,
+            "y": -0.099303,
+            "top": 0.0398843,
+            "yaw": -1.9451012
+          },
+          {
+            "shape": "cube",
+            "x": 0.4387931,
+            "y": -0.2342526,
+            "top": 0.0398407,
+            "yaw": 2.5655541
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 42.3,
+            "frees": 0,
+            "score": 42.3
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 36.09,
+            "frees": 0,
+            "score": 36.09
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 47.09,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 53.3,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 31.3,
+            "frees": 0,
+            "score": 11.5
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 25.09,
+            "frees": 0,
+            "score": 5.29
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 50.84,
+            "frees": 0,
+            "score": -45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 19.696,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.520399,
+            "y": -0.0898675,
+            "top": 0.0399584,
+            "yaw": -15.5416476
+          },
+          {
+            "shape": "cube",
+            "x": 0.4388642,
+            "y": -0.2342451,
+            "top": 0.0398983,
+            "yaw": 2.5241258
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 73.73,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 73.73,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 73.73,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 77.04,
+            "frees": 0,
+            "score": -45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 31.376,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.43879,
+            "y": -0.2342932,
+            "top": 0.0398652,
+            "yaw": 2.5992559
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 40.888,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "bar"
+    ],
+    "seed": 96004,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 38.89,
+          "frees": 0,
+          "score": 38.89
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7157,
+        "duration": 12.26,
+        "material": [
+          0.07491,
+          1.33403,
+          455.80324
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4276279,
+            "y": -0.0996381,
+            "top": 0.0399176,
+            "yaw": 13.3729887
+          },
+          {
+            "shape": "cube",
+            "x": 0.4385701,
+            "y": -0.1486938,
+            "top": 0.0398468,
+            "yaw": 14.3638832
+          },
+          {
+            "shape": "bar",
+            "x": 0.5353067,
+            "y": -0.1947571,
+            "top": 0.0398828,
+            "yaw": 20.2158963
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 38.89
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 19.09
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 29.1,
+            "frees": 0,
+            "score": 9.3
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4274519,
+            "y": -0.099672,
+            "top": 0.0399282,
+            "yaw": 13.2922907
+          },
+          {
+            "shape": "cube",
+            "x": 0.438559,
+            "y": -0.1486996,
+            "top": 0.0398846,
+            "yaw": 14.1702113
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "bar"
+    ],
+    "seed": 96004,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 38.89,
+          "frees": 0,
+          "score": -63.69
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7157,
+        "duration": 12.26,
+        "material": [
+          0.07491,
+          1.33403,
+          455.80324
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4276279,
+            "y": -0.0996381,
+            "top": 0.0399176,
+            "yaw": 13.3729887
+          },
+          {
+            "shape": "cube",
+            "x": 0.4385701,
+            "y": -0.1486938,
+            "top": 0.0398468,
+            "yaw": 14.3638832
+          },
+          {
+            "shape": "bar",
+            "x": 0.5353067,
+            "y": -0.1947571,
+            "top": 0.0398828,
+            "yaw": 20.2158963
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": -63.69
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 29.1,
+            "frees": 0,
+            "score": -83.49
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": -83.49
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4274519,
+            "y": -0.099672,
+            "top": 0.0399282,
+            "yaw": 13.2922907
+          },
+          {
+            "shape": "cube",
+            "x": 0.438559,
+            "y": -0.1486996,
+            "top": 0.0398846,
+            "yaw": 14.1702113
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "bar"
+    ],
+    "seed": 96004,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 38.89,
+          "frees": 0,
+          "score": 38.89
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.07491,
+          1.33403,
+          455.80324
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 38.9,
+          "frees": 0,
+          "score": -51.1
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7214,
+        "duration": 12.26,
+        "material": [
+          0.07491,
+          1.33403,
+          455.80324
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4276279,
+            "y": -0.0996381,
+            "top": 0.0399176,
+            "yaw": 13.3729887
+          },
+          {
+            "shape": "cube",
+            "x": 0.4385701,
+            "y": -0.1486938,
+            "top": 0.0398468,
+            "yaw": 14.3638832
+          },
+          {
+            "shape": "bar",
+            "x": 0.5353067,
+            "y": -0.1947571,
+            "top": 0.0398828,
+            "yaw": 20.2158963
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 38.89
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 19.09
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 29.1,
+            "frees": 0,
+            "score": 9.3
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4274517,
+            "y": -0.0996715,
+            "top": 0.0399278,
+            "yaw": 13.3053994
+          },
+          {
+            "shape": "cube",
+            "x": 0.438559,
+            "y": -0.1486996,
+            "top": 0.0398846,
+            "yaw": 14.1702113
+          },
+          {
+            "shape": "bar",
+            "x": 0.5353205,
+            "y": -0.1947567,
+            "top": 0.0398772,
+            "yaw": 20.2907899
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 38.9,
+            "frees": 0,
+            "score": -51.1
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 38.9,
+            "frees": 0,
+            "score": -70.9
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 29.09,
+            "frees": 0,
+            "score": -80.71
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 20.11,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4276419,
+            "y": -0.0996014,
+            "top": 0.0399466,
+            "yaw": 13.4359903
+          },
+          {
+            "shape": "cube",
+            "x": 0.4385614,
+            "y": -0.1486778,
+            "top": 0.0398736,
+            "yaw": 14.2128237
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "round",
+      "bar"
+    ],
+    "seed": 96005,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 25.96,
+          "frees": 1,
+          "score": 60.96
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.702,
+        "duration": 12.26,
+        "material": [
+          0.10522,
+          1.46081,
+          270.36266
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 39.7,
+          "frees": 0,
+          "score": 39.7
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6556,
+        "duration": 12.26,
+        "material": [
+          0.06093,
+          1.49873,
+          286.48536
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8966,
+        "duration": 8.732,
+        "material": [
+          0.10331,
+          1.37263,
+          407.93334
+        ],
+        "feedback_steps": 0
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.5686544,
+            "y": -0.1167264,
+            "top": 0.0398806,
+            "yaw": -22.48845
+          },
+          {
+            "shape": "cube",
+            "x": 0.4673189,
+            "y": -0.1421475,
+            "top": 0.0398563,
+            "yaw": 25.8009011
+          },
+          {
+            "shape": "round",
+            "x": 0.5094402,
+            "y": -0.2117709,
+            "top": 0.0399564,
+            "yaw": -28.042127
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 25.96,
+            "frees": 1,
+            "score": 60.96
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 28.27,
+            "frees": 1,
+            "score": 43.47
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 14.96,
+            "frees": 1,
+            "score": 30.16
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 28.47,
+            "frees": 0,
+            "score": 28.47
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 29.53,
+            "frees": 0,
+            "score": 9.73
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.4,
+            "frees": 0,
+            "score": 7.6
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.568676,
+            "y": -0.116762,
+            "top": 0.0398794,
+            "yaw": -22.4752134
+          },
+          {
+            "shape": "cube",
+            "x": 0.4673222,
+            "y": -0.1421727,
+            "top": 0.0398936,
+            "yaw": 25.7778657
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 39.7,
+            "frees": 0,
+            "score": 39.7
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 39.44,
+            "frees": 0,
+            "score": 39.44
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 50.7,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 28.7,
+            "frees": 0,
+            "score": 8.9
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.72,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4673193,
+            "y": -0.1421596,
+            "top": 0.0399005,
+            "yaw": 25.7054009
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 33.452,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.466903,
+            "y": -0.141315,
+            "top": 0.0398462,
+            "yaw": 26.0129979
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "round",
+      "bar"
+    ],
+    "seed": 96005,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 25.96,
+          "frees": 1,
+          "score": -64.76
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.702,
+        "duration": 12.26,
+        "material": [
+          0.10522,
+          1.46081,
+          270.36266
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 39.44,
+          "frees": 0,
+          "score": -23.99
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.8957,
+        "duration": 8.292,
+        "material": [
+          0.10331,
+          1.37263,
+          407.93334
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 34.44,
+          "frees": 0,
+          "score": -85.43
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6555,
+        "duration": 12.26,
+        "material": [
+          0.06093,
+          1.49873,
+          286.48536
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.5686544,
+            "y": -0.1167264,
+            "top": 0.0398806,
+            "yaw": -22.48845
+          },
+          {
+            "shape": "cube",
+            "x": 0.4673189,
+            "y": -0.1421475,
+            "top": 0.0398563,
+            "yaw": 25.8009011
+          },
+          {
+            "shape": "round",
+            "x": 0.5094402,
+            "y": -0.2117709,
+            "top": 0.0399564,
+            "yaw": -28.042127
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 25.96,
+            "frees": 1,
+            "score": -64.76
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 14.96,
+            "frees": 1,
+            "score": -84.56
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 28.27,
+            "frees": 1,
+            "score": -84.56
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 28.47,
+            "frees": 0,
+            "score": -85.4
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.4,
+            "frees": 0,
+            "score": -105.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 29.53,
+            "frees": 0,
+            "score": -105.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.568676,
+            "y": -0.116762,
+            "top": 0.0398794,
+            "yaw": -22.4752134
+          },
+          {
+            "shape": "cube",
+            "x": 0.4673222,
+            "y": -0.1421727,
+            "top": 0.0398936,
+            "yaw": 25.7778657
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 39.44,
+            "frees": 0,
+            "score": -23.99
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 39.7,
+            "frees": 0,
+            "score": -85.41
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 28.7,
+            "frees": 0,
+            "score": -105.21
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 50.7,
+            "frees": 0,
+            "score": -105.21
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 20.752,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.5686947,
+            "y": -0.116758,
+            "top": 0.0398708,
+            "yaw": -22.5179047
+          },
+          {
+            "shape": "cube",
+            "x": 0.4717078,
+            "y": -0.1453683,
+            "top": 0.039933,
+            "yaw": 27.0106361
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 34.44,
+            "frees": 0,
+            "score": -85.43
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 23.44,
+            "frees": 0,
+            "score": -105.23
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 45.44,
+            "frees": 0,
+            "score": -105.23
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 33.012,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4716813,
+            "y": -0.1453639,
+            "top": 0.0398551,
+            "yaw": 27.0709564
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "bar",
+      "round"
+    ],
+    "seed": 96005,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 25.96,
+          "frees": 1,
+          "score": 60.96
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.10522,
+          1.46081,
+          270.36266
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 28.43,
+          "frees": 0,
+          "score": 28.43
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6582,
+        "duration": 12.26,
+        "material": [
+          0.06093,
+          1.49873,
+          286.48536
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 25.89,
+          "frees": 1,
+          "score": -29.11
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6682,
+        "duration": 12.26,
+        "material": [
+          0.10522,
+          1.46081,
+          270.36266
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.861,
+        "duration": 11.89,
+        "material": [
+          0.10331,
+          1.37263,
+          407.93334
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.5686544,
+            "y": -0.1167264,
+            "top": 0.0398806,
+            "yaw": -22.48845
+          },
+          {
+            "shape": "cube",
+            "x": 0.4673189,
+            "y": -0.1421475,
+            "top": 0.0398563,
+            "yaw": 25.8009011
+          },
+          {
+            "shape": "round",
+            "x": 0.5094402,
+            "y": -0.2117709,
+            "top": 0.0399564,
+            "yaw": -28.042127
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 25.96,
+            "frees": 1,
+            "score": 60.96
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 28.27,
+            "frees": 1,
+            "score": 43.47
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 14.96,
+            "frees": 1,
+            "score": 30.16
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 28.47,
+            "frees": 0,
+            "score": 28.47
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 29.53,
+            "frees": 0,
+            "score": 9.73
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.4,
+            "frees": 0,
+            "score": 7.6
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.568676,
+            "y": -0.116762,
+            "top": 0.0398794,
+            "yaw": -22.4752134
+          },
+          {
+            "shape": "cube",
+            "x": 0.4673222,
+            "y": -0.1421727,
+            "top": 0.0398936,
+            "yaw": 25.7778657
+          },
+          {
+            "shape": "round",
+            "x": 0.5094713,
+            "y": -0.2117731,
+            "top": 0.0399496,
+            "yaw": -28.0776483
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 28.43,
+            "frees": 0,
+            "score": 28.43
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 29.5,
+            "frees": 0,
+            "score": 9.7
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.36,
+            "frees": 0,
+            "score": 7.56
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 26.0,
+            "frees": 1,
+            "score": -29.0
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 28.24,
+            "frees": 1,
+            "score": -46.56
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 15.0,
+            "frees": 1,
+            "score": -59.8
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 20.11,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4673193,
+            "y": -0.1421596,
+            "top": 0.0399005,
+            "yaw": 25.7054009
+          },
+          {
+            "shape": "round",
+            "x": 0.50942,
+            "y": -0.211744,
+            "top": 0.0399364,
+            "yaw": -28.0111238
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 25.89,
+            "frees": 1,
+            "score": -29.11
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 36.89,
+            "frees": 1,
+            "score": -37.91
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 14.89,
+            "frees": 1,
+            "score": -59.91
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 32.37,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4673451,
+            "y": -0.1421645,
+            "top": 0.0398556,
+            "yaw": 25.6613388
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 44.26,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96006,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 15.9,
+          "frees": 0,
+          "score": 15.9
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.853,
+        "duration": 9.772,
+        "material": [
+          0.10493,
+          1.37521,
+          436.3962
+        ],
+        "feedback_steps": 28
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5643034,
+            "y": -0.0598625,
+            "top": 0.0398549,
+            "yaw": 2.3543495
+          },
+          {
+            "shape": "round",
+            "x": 0.5525336,
+            "y": -0.1584104,
+            "top": 0.0399528,
+            "yaw": -1.2239715
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251196,
+            "y": -0.2192426,
+            "top": 0.0398941,
+            "yaw": 9.2372071
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 15.9,
+            "frees": 0,
+            "score": 15.9
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.972,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5525743,
+            "y": -0.1584077,
+            "top": 0.0399607,
+            "yaw": -1.1548766
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251682,
+            "y": -0.2192493,
+            "top": 0.0398489,
+            "yaw": 9.266792
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96006,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 15.9,
+          "frees": 0,
+          "score": -116.82
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.853,
+        "duration": 9.772,
+        "material": [
+          0.10493,
+          1.37521,
+          436.3962
+        ],
+        "feedback_steps": 28
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5643034,
+            "y": -0.0598625,
+            "top": 0.0398549,
+            "yaw": 2.3543495
+          },
+          {
+            "shape": "round",
+            "x": 0.5525336,
+            "y": -0.1584104,
+            "top": 0.0399528,
+            "yaw": -1.2239715
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251196,
+            "y": -0.2192426,
+            "top": 0.0398941,
+            "yaw": 9.2372071
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 15.9,
+            "frees": 0,
+            "score": -116.82
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.972,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5525743,
+            "y": -0.1584077,
+            "top": 0.0399607,
+            "yaw": -1.1548766
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251682,
+            "y": -0.2192493,
+            "top": 0.0398489,
+            "yaw": 9.266792
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96006,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 15.9,
+          "frees": 0,
+          "score": 15.9
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.10493,
+          1.37521,
+          436.3962
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 15.89,
+          "frees": 0,
+          "score": -74.11
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8626,
+        "duration": 9.816,
+        "material": [
+          0.10493,
+          1.37521,
+          436.3962
+        ],
+        "feedback_steps": 29
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5643034,
+            "y": -0.0598625,
+            "top": 0.0398549,
+            "yaw": 2.3543495
+          },
+          {
+            "shape": "round",
+            "x": 0.5525336,
+            "y": -0.1584104,
+            "top": 0.0399528,
+            "yaw": -1.2239715
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251196,
+            "y": -0.2192426,
+            "top": 0.0398941,
+            "yaw": 9.2372071
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 15.9,
+            "frees": 0,
+            "score": 15.9
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5642997,
+            "y": -0.0598825,
+            "top": 0.0398619,
+            "yaw": 2.2961929
+          },
+          {
+            "shape": "round",
+            "x": 0.5525747,
+            "y": -0.1584077,
+            "top": 0.0399613,
+            "yaw": -1.1419757
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251682,
+            "y": -0.2192493,
+            "top": 0.0398489,
+            "yaw": 9.266792
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 15.89,
+            "frees": 0,
+            "score": -74.11
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 17.666,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5524777,
+            "y": -0.158407,
+            "top": 0.0399527,
+            "yaw": -1.1071945
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251214,
+            "y": -0.2192388,
+            "top": 0.0398727,
+            "yaw": 9.3125298
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "round",
+      "cube"
+    ],
+    "seed": 96007,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.011,
+          "clearance_mm": 4.12,
+          "frees": 1,
+          "score": 19.32
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 1.1535,
+        "duration": 11.814,
+        "material": [
+          0.08747,
+          1.14519,
+          204.64018
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 22.69,
+          "frees": 0,
+          "score": 22.69
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.654,
+        "duration": 12.26,
+        "material": [
+          0.08503,
+          1.27396,
+          463.82459
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.8099,
+        "duration": 12.26,
+        "material": [
+          0.09934,
+          1.1875,
+          315.66767
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4811562,
+            "y": -0.1366345,
+            "top": 0.039954,
+            "yaw": -5.5268096
+          },
+          {
+            "shape": "bar",
+            "x": 0.4975235,
+            "y": -0.2234409,
+            "top": 0.0398697,
+            "yaw": -22.7187827
+          },
+          {
+            "shape": "cube",
+            "x": 0.4084949,
+            "y": -0.2154585,
+            "top": 0.0398933,
+            "yaw": -29.0158878
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 4.12,
+            "frees": 1,
+            "score": 19.32
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 4.7,
+            "frees": 0,
+            "score": 4.7
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.014,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4812472,
+            "y": -0.1366663,
+            "top": 0.0399592,
+            "yaw": -5.3416554
+          },
+          {
+            "shape": "cube",
+            "x": 0.4085007,
+            "y": -0.2153957,
+            "top": 0.0398892,
+            "yaw": -29.3849583
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 22.69,
+            "frees": 0,
+            "score": 22.69
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 33.69,
+            "frees": 0,
+            "score": 13.89
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 4.47,
+            "frees": 0,
+            "score": 4.47
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 16.67,
+            "frees": 0,
+            "score": -3.13
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.274,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4085184,
+            "y": -0.2153676,
+            "top": 0.0398913,
+            "yaw": -29.2141299
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.534,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "round",
+      "cube"
+    ],
+    "seed": 96007,
+    "order": "nearest",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.011,
+          "clearance_mm": 4.12,
+          "frees": 1,
+          "score": -93.63
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 1.1535,
+        "duration": 11.814,
+        "material": [
+          0.08747,
+          1.14519,
+          204.64018
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 22.69,
+          "frees": 0,
+          "score": -15.95
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.654,
+        "duration": 12.26,
+        "material": [
+          0.08503,
+          1.27396,
+          463.82459
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": -104.46
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.8099,
+        "duration": 12.26,
+        "material": [
+          0.09934,
+          1.1875,
+          315.66767
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4811562,
+            "y": -0.1366345,
+            "top": 0.039954,
+            "yaw": -5.5268096
+          },
+          {
+            "shape": "bar",
+            "x": 0.4975235,
+            "y": -0.2234409,
+            "top": 0.0398697,
+            "yaw": -22.7187827
+          },
+          {
+            "shape": "cube",
+            "x": 0.4084949,
+            "y": -0.2154585,
+            "top": 0.0398933,
+            "yaw": -29.0158878
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 4.12,
+            "frees": 1,
+            "score": -93.63
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 4.7,
+            "frees": 0,
+            "score": -104.54
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.014,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4812472,
+            "y": -0.1366663,
+            "top": 0.0399592,
+            "yaw": -5.3416554
+          },
+          {
+            "shape": "cube",
+            "x": 0.4085007,
+            "y": -0.2153957,
+            "top": 0.0398892,
+            "yaw": -29.3849583
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 22.69,
+            "frees": 0,
+            "score": -15.95
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 16.67,
+            "frees": 0,
+            "score": -35.75
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 33.69,
+            "frees": 0,
+            "score": -35.75
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 4.47,
+            "frees": 0,
+            "score": -104.49
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.274,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4085184,
+            "y": -0.2153676,
+            "top": 0.0398913,
+            "yaw": -29.2141299
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": -104.46
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.534,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "cube",
+      "round"
+    ],
+    "seed": 96007,
+    "order": "plan",
+    "fault": true,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.011,
+          "clearance_mm": 4.12,
+          "frees": 1,
+          "score": 19.32
+        },
+        "reason": "empty",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.0,
+        "duration": 7.65,
+        "material": [
+          0.08747,
+          1.14519,
+          204.64018
+        ],
+        "feedback_steps": 0
+      },
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 4.47,
+          "frees": 0,
+          "score": 4.47
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.8351,
+        "duration": 12.26,
+        "material": [
+          0.09934,
+          1.1875,
+          315.66767
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.011,
+          "clearance_mm": 4.14,
+          "frees": 1,
+          "score": -70.66
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8542,
+        "duration": 9.25,
+        "material": [
+          0.08747,
+          1.14519,
+          204.64018
+        ],
+        "feedback_steps": 17
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6552,
+        "duration": 12.26,
+        "material": [
+          0.08503,
+          1.27396,
+          463.82459
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4811562,
+            "y": -0.1366345,
+            "top": 0.039954,
+            "yaw": -5.5268096
+          },
+          {
+            "shape": "bar",
+            "x": 0.4975235,
+            "y": -0.2234409,
+            "top": 0.0398697,
+            "yaw": -22.7187827
+          },
+          {
+            "shape": "cube",
+            "x": 0.4084949,
+            "y": -0.2154585,
+            "top": 0.0398933,
+            "yaw": -29.0158878
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 4.12,
+            "frees": 1,
+            "score": 19.32
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 4.7,
+            "frees": 0,
+            "score": 4.7
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 7.85,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4812472,
+            "y": -0.1366663,
+            "top": 0.0399589,
+            "yaw": -5.3416514
+          },
+          {
+            "shape": "bar",
+            "x": 0.4975233,
+            "y": -0.2234048,
+            "top": 0.0398491,
+            "yaw": -22.7490404
+          },
+          {
+            "shape": "cube",
+            "x": 0.4085007,
+            "y": -0.2153957,
+            "top": 0.0398892,
+            "yaw": -29.3849583
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 4.47,
+            "frees": 0,
+            "score": 4.47
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 4.19,
+            "frees": 1,
+            "score": -70.61
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 20.11,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4812548,
+            "y": -0.1366447,
+            "top": 0.0399754,
+            "yaw": -5.4657548
+          },
+          {
+            "shape": "bar",
+            "x": 0.4974781,
+            "y": -0.2234231,
+            "top": 0.0398776,
+            "yaw": -22.6983669
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 4.14,
+            "frees": 1,
+            "score": -70.66
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 29.36,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4812381,
+            "y": -0.1366516,
+            "top": 0.0399614,
+            "yaw": -5.3897012
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 41.62,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      }
+    ]
+  }
+]

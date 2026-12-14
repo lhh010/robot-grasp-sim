@@ -47,6 +47,8 @@ class Display:
         f.linepnt[:2] = n
         if n:
             samples = np.asarray(l.history)
+            if hasattr(l, "scans"):
+                samples[:, 0] -= samples[0, 0]
             for j in range(2):
                 f.linedata[j, :2*n] = samples[:, [0, j+1]].ravel()
         f.range[1, 1] = max(1.1 if l.delicate else 4.5, l.peak_force*1.1)
@@ -97,8 +99,15 @@ class Display:
             info.append("ML decision   " + ("INCREASE" if l.target > TARGET else "HOLD"))
         if l.task == "rotate":
             info.append(f"Yaw  {l.yaw:.1f} to 30 deg     Tilt peak  {l.tilt:.1f} deg")
-        if l.score:
+        if l.score and "error_mm" in l.score:
             info.append(f"Error  {l.score['error_mm']:.2f} mm   /   {l.score['angle_error_deg']:.2f} deg")
+        if hasattr(l, "scans"):
+            info[0] = f"PANDA   /   {l.order.upper()}   /   {status}"
+            info.insert(1, f"Scan {len(l.scans)}    Target {(l.target_name or '-').upper()}    Sorted {len(l.delivered)}/3")
+            if l.log:
+                info.append("Last   "+l.log[-1]["target"]+"   "+l.log[-1]["reason"])
+            if l.scans and width >= 760 and height >= 500:
+                mj.mjr_drawPixels(l.camera_preview.ravel(), None, mj.MjrRect(width-396,12,384,160), self.ctx)
         mj.mjr_overlay(0, 0, view, "\n".join(info), "", self.ctx)
         menu = "1  Cube\n2  Rotate\n3  Fragile\n4  Adaptive ML\n\nG  Run / new sample\nR  Reset     Esc  Exit"
         if hasattr(l, "strategy"):
@@ -114,6 +123,10 @@ class Display:
             if hasattr(l, "vision_mode"):
                 menu = (f"{mode}  {l.sample}\n1  Ground truth\n2  RGB-D\n3  Camera offset"
                         "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
+        if hasattr(l, "scans"):
+            menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest"
+                    f"\nF  First miss  {'ON' if l.miss_once else 'OFF'}"
+                    "\nG  Run / replay\nN  New layout\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)
 
 

@@ -175,11 +175,11 @@ class Lab(Cell):
 
     def evaluate(self):
         pos = self.d.xpos[self.cube]
-        error = float(np.linalg.norm(pos[:2] - GOAL))
+        error = float(np.linalg.norm(pos[:2] - self.goal))
         rel = rotation(self.angle).T @ self.d.xmat[self.cube].reshape(3, 3)
         angle = float(np.degrees(np.arccos(np.clip((rel.trace()-1)/2, -1, 1))))
         aligned = self.task != "rotate" or (angle < 6 and self.tilt > 12 and error < .010)
-        v = self.d.joint("cube_free").qvel
+        v = self.d.qvel[self.m.body_dofadr[self.cube]:]
         stable = abs(pos[2]-.020) < .005 and np.linalg.norm(v[:3]) < .03
         success = (self.peak > .12 and self.bilateral and self.released and stable
                    and error < .035 and aligned and not self.broken)
