@@ -45,6 +45,7 @@ class Table(SensorCarry):
         self.seed, self.order, self.miss_once = seed, strategy, miss_once
         self.log, self.scans, self.attempts, self.delivered = [], [], {}, {}
         self.decisions, self.joint_rng, self.joint_weights = [], None, None
+        self.probe_reading, self.force_offset = None, 0.
         self.materials = []
         m = self.m
         m.qpos_spring[:] = 0
@@ -132,6 +133,9 @@ class Table(SensorCarry):
         yield from self.move_open(HOME, 150)
 
     def run_pick(self, poses, choice, slot):
+        self.probe_reading = None
+        if self.order=="risk":
+            self.force_offset = 0.
         p = poses[choice["index"]]
         name = self.target_name = p.shape
         self.start = center(p)+choice["offset"]*axes(p.yaw)[0]
@@ -154,7 +158,15 @@ class Table(SensorCarry):
             reason, stages = "IK", []
         for phase, qs, index in stages:
             if index is not None:
+                if index == 0:
+                    self.probe_reading = [float(self.slip), self.compression, *self.force.tolist()]
+                    if self.order=="risk":
+                        from risk_policy import refine
+                        self.force_offset = refine(p,choice,self.probe_reading,self.scans[-1])
                 self.choose(index)
+                if self.force_offset:
+                    self.target = float(np.clip(self.target+self.force_offset,.39,.79))
+                    self.actions[-1] = round(self.target,5)
             yield from self.segment(phase,qs)
             if self.broken or self.lost or self.contacts_other:
                 reason = "damage" if self.broken else "slip" if self.lost else "contact"
@@ -177,11 +189,11 @@ class Table(SensorCarry):
             other_motion_mm=round(float(max(np.delete(shifts,self.index)))*1000,3),
             peak_N=round(self.peak_force,4), duration=round(self.d.time-start_time,3),
             material=[round(float(x),5) for x in self.materials[self.index]],
-            feedback_steps=len(self.trace)))
+            feedback_steps=len(self.trace),probe=self.probe_reading,force_offset=self.force_offset))
 
     def run_table(self, renderer, on_scan=None):
         from push_grasp import MAX_PUSHES, plan_push, execute
-        budget = 6 + (MAX_PUSHES if self.order in ("push","joint") else 0)
+        budget = 6 + (MAX_PUSHES if self.order in ("push","joint","risk") else 0)
         for step in range(budget+1):
             self.phase = "observe"
             frame = capture(renderer,self,self.seed+step*100003)
@@ -201,11 +213,15 @@ class Table(SensorCarry):
             if self.order=="push" and not choices and not issue and free and step<budget:
                 pushes = [s for s in self.log if s.get("kind")=="push"]
                 scan["push"] = plan_push(poses,self.attempts,pushes)
-            if self.order=="joint" and not issue and free and step<budget and len(self.delivered)<3:
-                from joint_policy import load, select
+            if self.order in ("joint","risk") and not issue and free and step<budget and len(self.delivered)<3:
                 pushes = [s for s in self.log if s.get("kind")=="push"]
-                weights = load() if self.joint_weights is None else self.joint_weights
-                action,decision = select(poses,self.attempts,pushes,weights,self.joint_rng)
+                if self.order=="risk":
+                    import risk_policy
+                    action,decision = risk_policy.select(poses,self.attempts,pushes,scan)
+                else:
+                    from joint_policy import load, select
+                    weights = load() if self.joint_weights is None else self.joint_weights
+                    action,decision = select(poses,self.attempts,pushes,weights,self.joint_rng)
                 if action is not None:
                     self.decisions.append(decision)
                     scan["probability"] = decision[2]

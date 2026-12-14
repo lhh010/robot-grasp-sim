@@ -2,6 +2,7 @@
 import json
 
 import mujoco as mj
+import numpy as np
 
 from clutter import ROOT, HEIGHT, WIDTH
 from clutter_env import Table
@@ -26,7 +27,35 @@ def stats(rows):
                 seconds=round(sum(r["scans"][-1]["time"] for r in rows)/len(rows),2))
 
 
-def render(data):
+def prediction_errors(rows):
+    """Evaluate only observed outcomes of executed actions, never alternatives."""
+    from risk_policy import MID
+    residuals, errors, reference = [],[],[]
+    for row in rows:
+        for scan,step in zip(row["scans"],row["log"]):
+            after = scan.get("after_probe")
+            if after:
+                truth = np.array(step["material"])
+                errors.append(abs(truth-after["material"]))
+                reference.append(abs(truth-MID))
+            pred = after or scan["forecast"]
+            residuals.append([(pred["success"]-(step["reason"] in ("pass","pushed")))**2,
+                              (pred["damage"]-(step["reason"]=="damage"))**2,
+                              abs(pred["seconds"]-step["duration"])])
+    scores = np.mean(residuals,axis=0)
+    return dict(actions=len(residuals),probes=len(errors),
+                success_brier=scores[0],damage_brier=scores[1],seconds_mae=scores[2],
+                material_mae=np.mean(errors,axis=0).tolist() if errors else None,
+                midpoint_mae=np.mean(reference,axis=0).tolist() if errors else None)
+
+
+def render(data,risk=False):
+    modes = {**MODES,"risk":"风险 PPO"} if risk else MODES
+    prefix = "risk" if risk else "joint"
+    heading = "几何规划、联合 PPO 和风险 PPO" if risk else "几何规划和联合 PPO"
+    extra = ("风险 PPO 用独立的 36 桌探索数据学习材质、动作结果与耗时。"
+             "预测成功指抓取入位或推移超过 3 mm，推移未必解锁抓位。试提后更新风险并选择夹力修正量。"
+             if risk else "")
     page = ["""<!doctype html><html lang="zh"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Panda · 联合 PPO 对照实验</title><style>
@@ -39,19 +68,33 @@ def render(data):
     th{background:#223748}td{border-bottom:1px solid #486070}</style>
     <svg width="0" height="0"><defs><marker id="tip" markerWidth="5" markerHeight="5"
     refX="5" refY="2.5" orient="auto"><path fill="#fce65e" d="M0 0L5 2.5L0 5Z"/></marker></defs></svg>
-    <h1>推拨与抓取 · 几何规划和联合 PPO</h1>
+    <h1>推拨与抓取 · """+heading+"""</h1>
     <p>同一初始布局、材质、RGB-D 与低层触觉策略。几何规划优先抓取，联合 PPO 对抓取和推拨一起评分。
-    训练使用 1,536 桌近似模拟和 24 桌 MuJoCo 微调。下表均为独立的 MuJoCo 测试，按静止入位计分。</p>
+    联合 PPO 训练使用 1,536 桌近似模拟和 24 桌 MuJoCo 微调。"""+extra+"""下表均为独立的 MuJoCo 测试，按静止入位计分。</p>
     <p>展开布局查看各步决策。黄色箭头表示计划推拨，下一帧为新观测。提前推指仍有抓位时推拨。
     策略概率表示该动作在所有候选中的选择概率，不代表成功率。入位数不同的布局默认展开。
     pass 入位 · pushed 已推移 · force 限力撤回 · damage 损伤。损伤和邻物接触按动作计数。</p>"""]
     output = {}
+    if risk:
+        page.append("<h2>全部布局 · 含定向回归</h2>")
+        for m,label in modes.items():
+            all_rows = [data[s,m][0] for seeds in GROUPS.values() for s in seeds]
+            st = stats(all_rows)
+            page.append(f'<p><b>{label}</b>　入位 {st["settled"]}/{3*len(all_rows)}　'
+                        f'清台 {st["cleared"]}/{len(all_rows)}　损伤 {st["damage"]} 次　'
+                        f'平均 {st["seconds"]:.2f} 仿真秒</p>')
+        errors = prediction_errors([data[s,"risk"][0] for seeds in GROUPS.values() for s in seeds])
+        if errors["probes"]:
+            page.append("<p>试提后的材质预测与固定猜测对照，数值为平均绝对误差。</p>")
+            for tag,label in (("material_mae","网络"),("midpoint_mae","取参数范围中点")):
+                mass,mu,k = errors[tag]
+                page.append(f'<p>{label}　质量 {mass*1000:.1f} g　摩擦系数 {mu:.3f}　刚度 {k:.1f} N/m</p>')
     for title,seeds in GROUPS.items():
         page.append(f"<h2>{title} · {len(seeds)} 桌</h2>")
         page.append("<section><table><tr><th>策略<th>入位<th>清台<th>推拨<th>提前推<th>已推移"
                     "<th>限力<th>损伤<th>邻物接触<th>平均仿真秒</tr>")
         group = output[title] = {}
-        for order,label in MODES.items():
+        for order,label in modes.items():
             rows = [data[seed,order][0] for seed in seeds]
             summary = stats(rows)
             print(title,order,summary)
@@ -60,12 +103,24 @@ def render(data):
                      *list(summary.values())[2:]]
             page.append("<tr>"+"".join(f"<td>{v}</td>" for v in cells)+"</tr>")
         page.append("</table></section>")
+        if risk:
+            metrics = prediction_errors(group["risk"]["rows"])
+            group["risk"]["prediction_errors"] = metrics
+            page.append(f'<p>风险 PPO · {metrics["actions"]} 次执行动作的最终预测，'
+                        f'成功 / 损伤 Brier 分数为 {metrics["success_brier"]:.3f} / '
+                        f'{metrics["damage_brier"]:.3f}（越低越好），耗时平均绝对误差 '
+                        f'{metrics["seconds_mae"]:.2f} 秒。</p>')
+            if metrics["probes"]:
+                mass,mu,k = metrics["material_mae"]
+                page.append(f'<p>{metrics["probes"]} 次试提的平均绝对误差为质量 {mass*1000:.1f} g，'
+                            f'摩擦系数 {mu:.3f}，刚度 {k:.1f} N/m。</p>')
         for seed in seeds:
-            a,b = (data[seed,m][0] for m in MODES)
-            assert a["scans"][0]["objects"]==b["scans"][0]["objects"]
-            opened = " open" if a["count"]!=b["count"] else ""
-            page.append(f'<details{opened}><summary>布局 {seed}　几何 {a["count"]} 件　<b>PPO {b["count"]} 件</b></summary>')
-            for order,label in MODES.items():
+            runs = [data[seed,m][0] for m in modes]
+            assert all(r["scans"][0]["objects"]==runs[0]["scans"][0]["objects"] for r in runs)
+            opened = " open" if len({r["count"] for r in runs})>1 else ""
+            counts = "　".join(f'{modes[r["order"]]} {r["count"]} 件' for r in runs)
+            page.append(f'<details{opened}><summary>布局 {seed}　<b>{counts}</b></summary>')
+            for order,label in modes.items():
                 row,frames = data[seed,order]
                 assert row["seed"]==seed and row["order"]==order
                 page.append(f'<p>{label} · {row["scans"][-1]["time"]:.1f} 秒</p><section>')
@@ -74,22 +129,37 @@ def render(data):
                     scan = args[0]
                     if "probability" in scan:
                         policy = f'<br>{scan["action_count"]} 个候选 · 策略概率 {scan["probability"]:.1%}'
+                        if "forecast" in scan:
+                            for key,label in (("forecast","规划"),("after_probe","试提")):
+                                if key not in scan:
+                                    continue
+                                est = scan[key]
+                                policy += (f'<br>{label} · 成功 {est["success"]:.0%}'
+                                           f'<br>损伤 {est["damage"]:.0%} · {est["seconds"]:.1f} 秒')
+                                if "material" in est:
+                                    mass,mu,k = est["material"]
+                                    policy += (f'<br>估计 {1000*mass:.0f} g · μ {mu:.2f}'
+                                               f'<br>刚度 {k:.0f} N/m<br>夹力 {est["offset"]:+.3f} N')
                         tile = tile.replace("</figcaption>",policy+"</figcaption>")
                     page.append(tile)
                 page.append("</section>")
             page.append("</details>")
-    (ROOT/"joint_results.json").write_text(json.dumps(output,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-    (ROOT/"joint_comparison.html").write_text("\n".join(page)+"\n</html>\n",encoding="utf-8")
+    (ROOT/f"{prefix}_results.json").write_text(json.dumps(output,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    (ROOT/f"{prefix}_comparison.html").write_text("\n".join(page)+"\n</html>\n",encoding="utf-8")
 
 
 if __name__=="__main__":
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--risk",action="store_true")
+    risk = parser.parse_args().risk
     env = Table()
     data = {}
     with mj.Renderer(env.m,HEIGHT,WIDTH) as renderer:
         for seeds in GROUPS.values():
             for seed in seeds:
-                for order in MODES:
+                for order in (list(MODES)+["risk"] if risk else MODES):
                     frames = []
                     row = attempt(env,renderer,seed,order,False,frames)
                     data[seed,order] = row,frames
-    render(data)
+    render(data,risk)

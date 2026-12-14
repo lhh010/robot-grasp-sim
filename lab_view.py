@@ -109,6 +109,13 @@ class Display:
             if l.scans and l.scans[-1].get("push"):
                 plan = l.scans[-1]["push"]
                 info.append(f"Push {plan['mm']} mm    Expected targets {plan['predicted']}")
+            if l.scans and "forecast" in l.scans[-1]:
+                scan = l.scans[-1]
+                est = scan.get("after_probe",scan["forecast"])
+                info.append(f"Est. success {est['success']:.0%}   Damage {est['damage']:.0%}   {est['seconds']:.1f} s")
+                if "material" in est:
+                    mass,mu,k = est["material"]
+                    info.append(f"Est. {mass*1000:.0f} g   mu {mu:.2f}   k {k:.0f} N/m   dF {est['offset']:+.3f} N")
             if l.scans and width >= 760 and height >= 500:
                 mj.mjr_drawPixels(l.camera_preview.ravel(), None, mj.MjrRect(width-396,12,384,160), self.ctx)
         mj.mjr_overlay(0, 0, view, "\n".join(info), "", self.ctx)
@@ -128,6 +135,7 @@ class Display:
                         "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         if hasattr(l, "scans"):
             menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest\n3  Push + pick    4  Joint PPO"
+                    "\n5  Risk PPO\nLMB Orbit   RMB Pan   Wheel Zoom\nV  Top    C  Reset view"
                     f"\nF  First miss  {'ON' if l.miss_once else 'OFF'}"
                     "\nG  Run / replay\nN  New layout\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)

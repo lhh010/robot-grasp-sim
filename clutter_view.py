@@ -11,6 +11,26 @@ from rgbd import HEIGHT, WIDTH
 from vision_lab import thumbnails
 
 
+def reset_camera(cam, overhead=False):
+    cam.lookat[:] = [.45,0,.04] if overhead else [.39,0,.20]
+    cam.azimuth,cam.elevation,cam.distance = (90,-89.9,1.12) if overhead else (135,-42,1.45)
+
+
+def drag_camera(cam, dx, dy, height, pan=False):
+    if pan:
+        a,e = np.radians([cam.azimuth,cam.elevation])
+        right = np.array([np.sin(a),-np.cos(a),0])
+        up = np.array([-np.sin(e)*np.cos(a),-np.sin(e)*np.sin(a),np.cos(e)])
+        cam.lookat[:] += (dy*up-dx*right)*cam.distance/max(1,height)
+    else:
+        cam.azimuth = (cam.azimuth-.3*dx)%360
+        cam.elevation = np.clip(cam.elevation-.3*dy,-89.9,0)
+
+
+def zoom_camera(cam, steps):
+    cam.distance = np.clip(cam.distance*.9**np.clip(steps,-40,40),.28,3.)
+
+
 def show(seed, order, fault, smoke=False):
     if not glfw.init():
         raise RuntimeError("GLFW unavailable")
@@ -25,9 +45,22 @@ def show(seed, order, fault, smoke=False):
         glfw.make_context_current(window)
         glfw.swap_interval(0 if smoke else 1)
         display = Display(env)
-        display.cam.lookat[:] = [.39,0,.20]
-        display.cam.elevation = -42
+        reset_camera(display.cam)
         action = None
+        cursor = None
+
+        def mouse(win,button,event,mods):
+            nonlocal cursor
+            cursor = glfw.get_cursor_pos(win) if event==glfw.PRESS else None
+
+        def move(win,x,y):
+            nonlocal cursor
+            if cursor is None:
+                return
+            pan = glfw.get_mouse_button(win,glfw.MOUSE_BUTTON_RIGHT)==glfw.PRESS
+            if pan or glfw.get_mouse_button(win,glfw.MOUSE_BUTTON_LEFT)==glfw.PRESS:
+                drag_camera(display.cam,x-cursor[0],y-cursor[1],glfw.get_window_size(win)[1],pan)
+            cursor = x,y
 
         def scan(frame, record):
             glfw.make_context_current(window)
@@ -54,22 +87,34 @@ def show(seed, order, fault, smoke=False):
                 return
             if code == glfw.KEY_ESCAPE:
                 glfw.set_window_should_close(win,True)
+            elif code in (glfw.KEY_C,glfw.KEY_V):
+                reset_camera(display.cam,code==glfw.KEY_V)
             elif code == glfw.KEY_G and action is None:
                 if env.score:
                     reset()
                 action = env.run_table(renderer, scan)
-            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F, glfw.KEY_1, glfw.KEY_2, glfw.KEY_3, glfw.KEY_4):
+            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F) or glfw.KEY_1 <= code <= glfw.KEY_5:
                 if code == glfw.KEY_N:
                     seed += 1
                 elif code == glfw.KEY_F:
                     fault = not fault
-                elif glfw.KEY_1 <= code <= glfw.KEY_4:
-                    order = ("plan","nearest","push","joint")[code-glfw.KEY_1]
+                elif glfw.KEY_1 <= code <= glfw.KEY_5:
+                    order = ("plan","nearest","push","joint","risk")[code-glfw.KEY_1]
                 reset()
 
         reset()
         glfw.set_key_callback(window,key)
+        glfw.set_mouse_button_callback(window,mouse)
+        glfw.set_cursor_pos_callback(window,move)
+        glfw.set_scroll_callback(window,lambda win,x,y: zoom_camera(display.cam,y))
         if smoke:
+            drag_camera(display.cam,45,20,760)
+            drag_camera(display.cam,20,10,760,True)
+            zoom_camera(display.cam,2)
+            display.draw(1200,760)
+            for code in (glfw.KEY_V,glfw.KEY_C):
+                key(window,code,0,glfw.PRESS,0)
+                display.draw(1200,760)
             key(window,glfw.KEY_G,0,glfw.PRESS,0)
             for i,_ in enumerate(action):
                 if i%180==0 or env.phase=="observe":
