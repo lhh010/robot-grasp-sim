@@ -1,0 +1,3245 @@
+[
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "round",
+      "bar",
+      "cube"
+    ],
+    "seed": 96000,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 23.65,
+          "frees": 0,
+          "score": 23.65
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6523,
+        "duration": 12.26,
+        "material": [
+          0.04165,
+          1.37668,
+          300.87779
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 40.66,
+          "frees": 0,
+          "score": 40.66
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6471,
+        "duration": 12.26,
+        "material": [
+          0.04394,
+          1.39189,
+          320.68069
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6542,
+        "duration": 12.26,
+        "material": [
+          0.04954,
+          1.18269,
+          420.92233
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4145971,
+            "y": -0.0946026,
+            "top": 0.0399739,
+            "yaw": -23.7089663
+          },
+          {
+            "shape": "cube",
+            "x": 0.5136906,
+            "y": -0.1568877,
+            "top": 0.039919,
+            "yaw": 9.9667004
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304144,
+            "y": -0.2029293,
+            "top": 0.0398751,
+            "yaw": -3.0983336
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.65,
+            "frees": 0,
+            "score": 23.65
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 20.08,
+            "frees": 0,
+            "score": 20.08
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": 9.7
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.52,
+            "frees": 0,
+            "score": 7.72
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.78,
+            "frees": 0,
+            "score": -0.02
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 13.03,
+            "frees": 0,
+            "score": -6.77
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -10.1
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5136957,
+            "y": -0.1569226,
+            "top": 0.0398888,
+            "yaw": 9.8199253
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304739,
+            "y": -0.2028916,
+            "top": 0.0398871,
+            "yaw": -3.0879666
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 40.66,
+            "frees": 0,
+            "score": 40.66
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 51.66,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 22.59,
+            "frees": 0,
+            "score": 22.59
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 29.68,
+            "frees": 0,
+            "score": 9.88
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.72,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5136683,
+            "y": -0.1569128,
+            "top": 0.039884,
+            "yaw": 9.8446068
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.98,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "round",
+      "bar",
+      "cube"
+    ],
+    "seed": 96000,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 23.65,
+          "frees": 0,
+          "score": 23.65
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6523,
+        "duration": 12.26,
+        "material": [
+          0.04165,
+          1.37668,
+          300.87779
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 40.66,
+          "frees": 0,
+          "score": 40.66
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6471,
+        "duration": 12.26,
+        "material": [
+          0.04394,
+          1.39189,
+          320.68069
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6542,
+        "duration": 12.26,
+        "material": [
+          0.04954,
+          1.18269,
+          420.92233
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4145971,
+            "y": -0.0946026,
+            "top": 0.0399739,
+            "yaw": -23.7089663
+          },
+          {
+            "shape": "cube",
+            "x": 0.5136906,
+            "y": -0.1568877,
+            "top": 0.039919,
+            "yaw": 9.9667004
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304144,
+            "y": -0.2029293,
+            "top": 0.0398751,
+            "yaw": -3.0983336
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 23.65,
+            "frees": 0,
+            "score": 23.65
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 20.08,
+            "frees": 0,
+            "score": 20.08
+          },
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": 9.7
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 27.52,
+            "frees": 0,
+            "score": 7.72
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 19.78,
+            "frees": 0,
+            "score": -0.02
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 13.03,
+            "frees": 0,
+            "score": -6.77
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 9.7,
+            "frees": 0,
+            "score": -10.1
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5136957,
+            "y": -0.1569226,
+            "top": 0.0398888,
+            "yaw": 9.8199253
+          },
+          {
+            "shape": "bar",
+            "x": 0.4304739,
+            "y": -0.2028916,
+            "top": 0.0398871,
+            "yaw": -3.0879666
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 40.66,
+            "frees": 0,
+            "score": 40.66
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 51.66,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 22.59,
+            "frees": 0,
+            "score": 22.59
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 29.68,
+            "frees": 0,
+            "score": 9.88
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 24.72,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5136683,
+            "y": -0.1569128,
+            "top": 0.039884,
+            "yaw": 9.8446068
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 36.98,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "bar"
+    ],
+    "seed": 96004,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 38.89,
+          "frees": 0,
+          "score": 38.89
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7157,
+        "duration": 12.26,
+        "material": [
+          0.07491,
+          1.33403,
+          455.80324
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4276279,
+            "y": -0.0996381,
+            "top": 0.0399176,
+            "yaw": 13.3729887
+          },
+          {
+            "shape": "cube",
+            "x": 0.4385701,
+            "y": -0.1486938,
+            "top": 0.0398468,
+            "yaw": 14.3638832
+          },
+          {
+            "shape": "bar",
+            "x": 0.5353067,
+            "y": -0.1947571,
+            "top": 0.0398828,
+            "yaw": 20.2158963
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 38.89
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 19.09
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 29.1,
+            "frees": 0,
+            "score": 9.3
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4274519,
+            "y": -0.099672,
+            "top": 0.0399282,
+            "yaw": 13.2922907
+          },
+          {
+            "shape": "cube",
+            "x": 0.438559,
+            "y": -0.1486996,
+            "top": 0.0398846,
+            "yaw": 14.1702113
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "bar"
+    ],
+    "seed": 96004,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 2,
+          "offset": 0.0,
+          "clearance_mm": 38.89,
+          "frees": 0,
+          "score": 38.89
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7157,
+        "duration": 12.26,
+        "material": [
+          0.07491,
+          1.33403,
+          455.80324
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "kind": "push",
+        "target": "cube",
+        "choice": {
+          "index": 1,
+          "axis": 0,
+          "sign": 1,
+          "mm": 80,
+          "target": "cube",
+          "direction": [
+            0.9695727568455317,
+            0.24480332755695047
+          ],
+          "predicted": 2,
+          "score": 120
+        },
+        "reason": "force",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "achieved_mm": 0.66,
+        "peak_N": 0.7667,
+        "duration": 9.806
+      },
+      {
+        "kind": "push",
+        "target": "round",
+        "choice": {
+          "index": 0,
+          "axis": 0,
+          "sign": 1,
+          "mm": 80,
+          "target": "round",
+          "direction": [
+            0.9726839549301162,
+            0.23213341814893385
+          ],
+          "predicted": 2,
+          "score": 105
+        },
+        "reason": "force",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "achieved_mm": 0.21,
+        "peak_N": 0.8318,
+        "duration": 9.492
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4276279,
+            "y": -0.0996381,
+            "top": 0.0399176,
+            "yaw": 13.3729887
+          },
+          {
+            "shape": "cube",
+            "x": 0.4385701,
+            "y": -0.1486938,
+            "top": 0.0398468,
+            "yaw": 14.3638832
+          },
+          {
+            "shape": "bar",
+            "x": 0.5353067,
+            "y": -0.1947571,
+            "top": 0.0398828,
+            "yaw": 20.2158963
+          }
+        ],
+        "candidates": [
+          {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 38.89
+          },
+          {
+            "index": 2,
+            "offset": 0.011,
+            "clearance_mm": 38.89,
+            "frees": 0,
+            "score": 19.09
+          },
+          {
+            "index": 2,
+            "offset": -0.011,
+            "clearance_mm": 29.1,
+            "frees": 0,
+            "score": 9.3
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4274519,
+            "y": -0.099672,
+            "top": 0.0399282,
+            "yaw": 13.2922907
+          },
+          {
+            "shape": "cube",
+            "x": 0.438559,
+            "y": -0.1486996,
+            "top": 0.0398846,
+            "yaw": 14.1702113
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 1,
+          "axis": 0,
+          "sign": 1,
+          "mm": 80,
+          "target": "cube",
+          "direction": [
+            0.9695727568455317,
+            0.24480332755695047
+          ],
+          "predicted": 2,
+          "score": 120
+        }
+      },
+      {
+        "time": 22.266,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4276419,
+            "y": -0.0996025,
+            "top": 0.0399467,
+            "yaw": 13.4227076
+          },
+          {
+            "shape": "cube",
+            "x": 0.439223,
+            "y": -0.1484682,
+            "top": 0.0398755,
+            "yaw": 14.1626047
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 0,
+          "axis": 0,
+          "sign": 1,
+          "mm": 80,
+          "target": "round",
+          "direction": [
+            0.9726839549301162,
+            0.23213341814893385
+          ],
+          "predicted": 2,
+          "score": 105
+        }
+      },
+      {
+        "time": 31.758,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4277881,
+            "y": -0.0995957,
+            "top": 0.0399459,
+            "yaw": 13.5002883
+          },
+          {
+            "shape": "cube",
+            "x": 0.4391967,
+            "y": -0.1484879,
+            "top": 0.0398667,
+            "yaw": 14.1020545
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": null
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96006,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 15.9,
+          "frees": 0,
+          "score": 15.9
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.853,
+        "duration": 9.772,
+        "material": [
+          0.10493,
+          1.37521,
+          436.3962
+        ],
+        "feedback_steps": 28
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5643034,
+            "y": -0.0598625,
+            "top": 0.0398549,
+            "yaw": 2.3543495
+          },
+          {
+            "shape": "round",
+            "x": 0.5525336,
+            "y": -0.1584104,
+            "top": 0.0399528,
+            "yaw": -1.2239715
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251196,
+            "y": -0.2192426,
+            "top": 0.0398941,
+            "yaw": 9.2372071
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 15.9,
+            "frees": 0,
+            "score": 15.9
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.972,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5525743,
+            "y": -0.1584077,
+            "top": 0.0399607,
+            "yaw": -1.1548766
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251682,
+            "y": -0.2192493,
+            "top": 0.0398489,
+            "yaw": 9.266792
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "round",
+      "bar"
+    ],
+    "seed": 96006,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 15.9,
+          "frees": 0,
+          "score": 15.9
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.853,
+        "duration": 9.772,
+        "material": [
+          0.10493,
+          1.37521,
+          436.3962
+        ],
+        "feedback_steps": 28
+      },
+      {
+        "kind": "push",
+        "target": "bar",
+        "choice": {
+          "index": 1,
+          "axis": 0,
+          "sign": -1,
+          "mm": 40,
+          "target": "bar",
+          "direction": [
+            -0.9869492145631152,
+            -0.1610318225483709
+          ],
+          "predicted": 2,
+          "score": 160
+        },
+        "reason": "force",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "achieved_mm": 0.11,
+        "peak_N": 0.751,
+        "duration": 8.906
+      },
+      {
+        "kind": "push",
+        "target": "round",
+        "choice": {
+          "index": 0,
+          "axis": 0,
+          "sign": -1,
+          "mm": 100,
+          "target": "round",
+          "direction": [
+            -0.9998088838865063,
+            0.019549826127576483
+          ],
+          "predicted": 1,
+          "score": -15
+        },
+        "reason": "pushed",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "achieved_mm": 99.51,
+        "peak_N": 0.6408,
+        "duration": 21.55
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 6.12,
+          "frees": 1,
+          "score": 41.12
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6502,
+        "duration": 12.26,
+        "material": [
+          0.07064,
+          1.41641,
+          268.90009
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.807,
+        "duration": 12.26,
+        "material": [
+          0.10209,
+          1.15665,
+          277.92199
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5643034,
+            "y": -0.0598625,
+            "top": 0.0398549,
+            "yaw": 2.3543495
+          },
+          {
+            "shape": "round",
+            "x": 0.5525336,
+            "y": -0.1584104,
+            "top": 0.0399528,
+            "yaw": -1.2239715
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251196,
+            "y": -0.2192426,
+            "top": 0.0398941,
+            "yaw": 9.2372071
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 15.9,
+            "frees": 0,
+            "score": 15.9
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.972,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5525743,
+            "y": -0.1584077,
+            "top": 0.0399607,
+            "yaw": -1.1548766
+          },
+          {
+            "shape": "bar",
+            "x": 0.5251682,
+            "y": -0.2192493,
+            "top": 0.0398489,
+            "yaw": 9.266792
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 1,
+          "axis": 0,
+          "sign": -1,
+          "mm": 40,
+          "target": "bar",
+          "direction": [
+            -0.9869492145631152,
+            -0.1610318225483709
+          ],
+          "predicted": 2,
+          "score": 160
+        }
+      },
+      {
+        "time": 18.878,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.552477,
+            "y": -0.1584066,
+            "top": 0.0399528,
+            "yaw": -1.1201939
+          },
+          {
+            "shape": "bar",
+            "x": 0.5250271,
+            "y": -0.2192706,
+            "top": 0.039873,
+            "yaw": 9.2879943
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 0,
+          "axis": 0,
+          "sign": -1,
+          "mm": 100,
+          "target": "round",
+          "direction": [
+            -0.9998088838865063,
+            0.019549826127576483
+          ],
+          "predicted": 1,
+          "score": -15
+        }
+      },
+      {
+        "time": 40.428,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4530651,
+            "y": -0.156642,
+            "top": 0.0399273,
+            "yaw": -0.8273987
+          },
+          {
+            "shape": "bar",
+            "x": 0.525029,
+            "y": -0.2192818,
+            "top": 0.0398644,
+            "yaw": 9.1779689
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 6.12,
+            "frees": 1,
+            "score": 41.12
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 17.12,
+            "frees": 1,
+            "score": 32.32
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 9.17,
+            "frees": 0,
+            "score": -10.63
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 52.688,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.5249782,
+            "y": -0.2193048,
+            "top": 0.039854,
+            "yaw": 9.2234014
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 64.948,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96009,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 60.01,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8508,
+        "duration": 9.086,
+        "material": [
+          0.09965,
+          1.38468,
+          460.11412
+        ],
+        "feedback_steps": 14
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4450194,
+            "y": -0.1016449,
+            "top": 0.0398847,
+            "yaw": -31.5775816
+          },
+          {
+            "shape": "round",
+            "x": 0.5670549,
+            "y": -0.1377618,
+            "top": 0.0399509,
+            "yaw": -22.7145788
+          },
+          {
+            "shape": "cube",
+            "x": 0.4324176,
+            "y": -0.1670343,
+            "top": 0.039809,
+            "yaw": 30.5364191
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 60.01,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 49.01,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 71.01,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.286,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4450256,
+            "y": -0.1016386,
+            "top": 0.0398776,
+            "yaw": -31.6454094
+          },
+          {
+            "shape": "cube",
+            "x": 0.4323789,
+            "y": -0.1670567,
+            "top": 0.0398291,
+            "yaw": 30.5059521
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "cube",
+      "bar"
+    ],
+    "seed": 96009,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 60.01,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.8508,
+        "duration": 9.086,
+        "material": [
+          0.09965,
+          1.38468,
+          460.11412
+        ],
+        "feedback_steps": 14
+      },
+      {
+        "kind": "push",
+        "target": "bar",
+        "choice": {
+          "index": 0,
+          "axis": 0,
+          "sign": 1,
+          "mm": 70,
+          "target": "bar",
+          "direction": [
+            0.8513113850348997,
+            -0.5246607720327114
+          ],
+          "predicted": 2,
+          "score": 130
+        },
+        "reason": "pushed",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "achieved_mm": 68.52,
+        "peak_N": 0.4507,
+        "duration": 18.4
+      },
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 20.24,
+          "frees": 1,
+          "score": 55.24
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6727,
+        "duration": 12.26,
+        "material": [
+          0.05842,
+          1.13312,
+          426.47581
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6934,
+        "duration": 12.26,
+        "material": [
+          0.04695,
+          1.34827,
+          459.56522
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4450194,
+            "y": -0.1016449,
+            "top": 0.0398847,
+            "yaw": -31.5775816
+          },
+          {
+            "shape": "round",
+            "x": 0.5670549,
+            "y": -0.1377618,
+            "top": 0.0399509,
+            "yaw": -22.7145788
+          },
+          {
+            "shape": "cube",
+            "x": 0.4324176,
+            "y": -0.1670343,
+            "top": 0.039809,
+            "yaw": 30.5364191
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 60.01,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 49.01,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 71.01,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 9.286,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4450256,
+            "y": -0.1016386,
+            "top": 0.0398776,
+            "yaw": -31.6454094
+          },
+          {
+            "shape": "cube",
+            "x": 0.4323789,
+            "y": -0.1670567,
+            "top": 0.0398291,
+            "yaw": 30.5059521
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ],
+        "push": {
+          "index": 0,
+          "axis": 0,
+          "sign": 1,
+          "mm": 70,
+          "target": "bar",
+          "direction": [
+            0.8513113850348997,
+            -0.5246607720327114
+          ],
+          "predicted": 2,
+          "score": 130
+        }
+      },
+      {
+        "time": 27.686,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.5034241,
+            "y": -0.1373052,
+            "top": 0.0398573,
+            "yaw": -31.5925907
+          },
+          {
+            "shape": "cube",
+            "x": 0.4323482,
+            "y": -0.1670765,
+            "top": 0.0398118,
+            "yaw": 30.5665525
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 20.24,
+            "frees": 1,
+            "score": 55.24
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 12.92,
+            "frees": 0,
+            "score": -6.88
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 39.946,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.5034229,
+            "y": -0.1373266,
+            "top": 0.0398543,
+            "yaw": -31.5932629
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 52.206,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          2
+        ],
+        "push": null
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96014,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": -0.011,
+          "clearance_mm": 5.16,
+          "frees": 1,
+          "score": 20.36
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.857,
+        "duration": 11.766,
+        "material": [
+          0.08965,
+          1.39413,
+          348.81643
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4659264,
+            "y": -0.0720662,
+            "top": 0.0398514,
+            "yaw": 5.1227124
+          },
+          {
+            "shape": "round",
+            "x": 0.5338743,
+            "y": -0.1374301,
+            "top": 0.0399746,
+            "yaw": 21.4249303
+          },
+          {
+            "shape": "cube",
+            "x": 0.537107,
+            "y": -0.1992343,
+            "top": 0.0398812,
+            "yaw": 23.4274472
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 5.16,
+            "frees": 1,
+            "score": 20.36
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 11.966,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5338858,
+            "y": -0.1374332,
+            "top": 0.0399626,
+            "yaw": 21.3892399
+          },
+          {
+            "shape": "cube",
+            "x": 0.5371173,
+            "y": -0.1992432,
+            "top": 0.0398735,
+            "yaw": 23.3296111
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "round",
+      "cube"
+    ],
+    "seed": 96014,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "bar",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": -0.011,
+          "clearance_mm": 5.16,
+          "frees": 1,
+          "score": 20.36
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.857,
+        "duration": 11.766,
+        "material": [
+          0.08965,
+          1.39413,
+          348.81643
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "kind": "push",
+        "target": "cube",
+        "choice": {
+          "index": 1,
+          "axis": 0,
+          "sign": -1,
+          "mm": 60,
+          "target": "cube",
+          "direction": [
+            -0.9182418366644972,
+            -0.39602011236679735
+          ],
+          "predicted": 2,
+          "score": 140
+        },
+        "reason": "pushed",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "achieved_mm": 57.29,
+        "peak_N": 0.6114,
+        "duration": 17.35
+      },
+      {
+        "target": "round",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 40.67,
+          "frees": 0,
+          "score": 40.67
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6563,
+        "duration": 12.26,
+        "material": [
+          0.04541,
+          1.20535,
+          352.2701
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.661,
+        "duration": 12.26,
+        "material": [
+          0.04289,
+          1.37651,
+          244.8733
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4659264,
+            "y": -0.0720662,
+            "top": 0.0398514,
+            "yaw": 5.1227124
+          },
+          {
+            "shape": "round",
+            "x": 0.5338743,
+            "y": -0.1374301,
+            "top": 0.0399746,
+            "yaw": 21.4249303
+          },
+          {
+            "shape": "cube",
+            "x": 0.537107,
+            "y": -0.1992343,
+            "top": 0.0398812,
+            "yaw": 23.4274472
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 5.16,
+            "frees": 1,
+            "score": 20.36
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 11.966,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5338858,
+            "y": -0.1374332,
+            "top": 0.0399626,
+            "yaw": 21.3892399
+          },
+          {
+            "shape": "cube",
+            "x": 0.5371173,
+            "y": -0.1992432,
+            "top": 0.0398735,
+            "yaw": 23.3296111
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 1,
+          "axis": 0,
+          "sign": -1,
+          "mm": 60,
+          "target": "cube",
+          "direction": [
+            -0.9182418366644972,
+            -0.39602011236679735
+          ],
+          "predicted": 2,
+          "score": 140
+        }
+      },
+      {
+        "time": 29.316,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5339566,
+            "y": -0.1374455,
+            "top": 0.0399529,
+            "yaw": 21.3673524
+          },
+          {
+            "shape": "cube",
+            "x": 0.4847194,
+            "y": -0.2222448,
+            "top": 0.0398576,
+            "yaw": 23.4317815
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 40.67,
+            "frees": 0,
+            "score": 40.67
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 51.67,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 14.21,
+            "frees": 0,
+            "score": 14.21
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 29.68,
+            "frees": 0,
+            "score": 9.88
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 41.576,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4847341,
+            "y": -0.2222022,
+            "top": 0.0398873,
+            "yaw": 23.5254246
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 53.836,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "round"
+    ],
+    "seed": 96023,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 12.57,
+          "frees": 0,
+          "score": 12.57
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6558,
+        "duration": 12.26,
+        "material": [
+          0.08436,
+          1.43443,
+          236.79196
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5189793,
+            "y": -0.0778273,
+            "top": 0.0399341,
+            "yaw": 0.6770238
+          },
+          {
+            "shape": "bar",
+            "x": 0.4987133,
+            "y": -0.1846404,
+            "top": 0.0398251,
+            "yaw": 16.5885633
+          },
+          {
+            "shape": "cube",
+            "x": 0.509539,
+            "y": -0.2366522,
+            "top": 0.0398837,
+            "yaw": -4.0073195
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 12.57,
+            "frees": 0,
+            "score": 12.57
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 15.59,
+            "frees": 0,
+            "score": -4.21
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 12.17,
+            "frees": 0,
+            "score": -7.63
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4987399,
+            "y": -0.1846499,
+            "top": 0.0398813,
+            "yaw": 16.6269726
+          },
+          {
+            "shape": "cube",
+            "x": 0.509557,
+            "y": -0.2366494,
+            "top": 0.0398696,
+            "yaw": -4.0528312
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "round",
+      "bar",
+      "cube"
+    ],
+    "seed": 96023,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 12.57,
+          "frees": 0,
+          "score": 12.57
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6558,
+        "duration": 12.26,
+        "material": [
+          0.08436,
+          1.43443,
+          236.79196
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "kind": "push",
+        "target": "bar",
+        "choice": {
+          "index": 0,
+          "axis": 0,
+          "sign": -1,
+          "mm": 70,
+          "target": "bar",
+          "direction": [
+            -0.958187977279508,
+            -0.28613947682381236
+          ],
+          "predicted": 2,
+          "score": 130
+        },
+        "reason": "pushed",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "achieved_mm": 69.23,
+        "peak_N": 0.4727,
+        "duration": 18.4
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 22.69,
+          "frees": 0,
+          "score": 22.69
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6462,
+        "duration": 12.26,
+        "material": [
+          0.03825,
+          1.42956,
+          197.21634
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6467,
+        "duration": 12.26,
+        "material": [
+          0.04726,
+          1.48198,
+          318.45668
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5189793,
+            "y": -0.0778273,
+            "top": 0.0399341,
+            "yaw": 0.6770238
+          },
+          {
+            "shape": "bar",
+            "x": 0.4987133,
+            "y": -0.1846404,
+            "top": 0.0398251,
+            "yaw": 16.5885633
+          },
+          {
+            "shape": "cube",
+            "x": 0.509539,
+            "y": -0.2366522,
+            "top": 0.0398837,
+            "yaw": -4.0073195
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 12.57,
+            "frees": 0,
+            "score": 12.57
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 15.59,
+            "frees": 0,
+            "score": -4.21
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 12.17,
+            "frees": 0,
+            "score": -7.63
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4987399,
+            "y": -0.1846499,
+            "top": 0.0398813,
+            "yaw": 16.6269726
+          },
+          {
+            "shape": "cube",
+            "x": 0.509557,
+            "y": -0.2366494,
+            "top": 0.0398696,
+            "yaw": -4.0528312
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 0,
+          "axis": 0,
+          "sign": -1,
+          "mm": 70,
+          "target": "bar",
+          "direction": [
+            -0.958187977279508,
+            -0.28613947682381236
+          ],
+          "predicted": 2,
+          "score": 130
+        }
+      },
+      {
+        "time": 30.86,
+        "objects": [
+          {
+            "shape": "bar",
+            "x": 0.4325317,
+            "y": -0.2044275,
+            "top": 0.0398626,
+            "yaw": 16.7051408
+          },
+          {
+            "shape": "cube",
+            "x": 0.5095564,
+            "y": -0.2366285,
+            "top": 0.0398472,
+            "yaw": -4.2353804
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 22.69,
+            "frees": 0,
+            "score": 22.69
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 33.69,
+            "frees": 0,
+            "score": 13.89
+          },
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 11.21,
+            "frees": 0,
+            "score": 11.21
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 11.82,
+            "frees": 0,
+            "score": -7.98
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 43.12,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.5095529,
+            "y": -0.2366503,
+            "top": 0.039877,
+            "yaw": -4.1980246
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 55.38,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 1,
+    "settled": [
+      "cube"
+    ],
+    "seed": 96071,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 16.74,
+          "frees": 0,
+          "score": 16.74
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6455,
+        "duration": 12.26,
+        "material": [
+          0.07868,
+          1.18799,
+          287.71158
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4382674,
+            "y": -0.0665237,
+            "top": 0.0398544,
+            "yaw": -4.834666
+          },
+          {
+            "shape": "round",
+            "x": 0.5290531,
+            "y": -0.130661,
+            "top": 0.0399692,
+            "yaw": -28.7692147
+          },
+          {
+            "shape": "bar",
+            "x": 0.4924773,
+            "y": -0.1820979,
+            "top": 0.0398508,
+            "yaw": -19.9873003
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 16.74,
+            "frees": 0,
+            "score": 16.74
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5289919,
+            "y": -0.130652,
+            "top": 0.0399424,
+            "yaw": -28.7310509
+          },
+          {
+            "shape": "bar",
+            "x": 0.4924858,
+            "y": -0.1821063,
+            "top": 0.039861,
+            "yaw": -20.0040349
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": true,
+    "count": 3,
+    "settled": [
+      "cube",
+      "bar",
+      "round"
+    ],
+    "seed": 96071,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "cube",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 16.74,
+          "frees": 0,
+          "score": 16.74
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "peak_N": 0.6455,
+        "duration": 12.26,
+        "material": [
+          0.07868,
+          1.18799,
+          287.71158
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "kind": "push",
+        "target": "bar",
+        "choice": {
+          "index": 1,
+          "axis": 0,
+          "sign": -1,
+          "mm": 60,
+          "target": "bar",
+          "direction": [
+            -0.9396685328129918,
+            0.3420863172374472
+          ],
+          "predicted": 2,
+          "score": 140
+        },
+        "reason": "pushed",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "achieved_mm": 59.38,
+        "peak_N": 0.4407,
+        "duration": 17.35
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 9.79,
+          "frees": 1,
+          "score": 44.79
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6706,
+        "duration": 12.26,
+        "material": [
+          0.04072,
+          1.49778,
+          261.25323
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "round",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6694,
+        "duration": 12.26,
+        "material": [
+          0.05929,
+          1.2891,
+          298.68447
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4382674,
+            "y": -0.0665237,
+            "top": 0.0398544,
+            "yaw": -4.834666
+          },
+          {
+            "shape": "round",
+            "x": 0.5290531,
+            "y": -0.130661,
+            "top": 0.0399692,
+            "yaw": -28.7692147
+          },
+          {
+            "shape": "bar",
+            "x": 0.4924773,
+            "y": -0.1820979,
+            "top": 0.0398508,
+            "yaw": -19.9873003
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 16.74,
+            "frees": 0,
+            "score": 16.74
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 12.46,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5289919,
+            "y": -0.130652,
+            "top": 0.0399424,
+            "yaw": -28.7310509
+          },
+          {
+            "shape": "bar",
+            "x": 0.4924858,
+            "y": -0.1821063,
+            "top": 0.039861,
+            "yaw": -20.0040349
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 1,
+          "axis": 0,
+          "sign": -1,
+          "mm": 60,
+          "target": "bar",
+          "direction": [
+            -0.9396685328129918,
+            0.3420863172374472
+          ],
+          "predicted": 2,
+          "score": 140
+        }
+      },
+      {
+        "time": 29.81,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5290183,
+            "y": -0.1306714,
+            "top": 0.039937,
+            "yaw": -28.6822755
+          },
+          {
+            "shape": "bar",
+            "x": 0.4365813,
+            "y": -0.1619214,
+            "top": 0.0398712,
+            "yaw": -19.9029281
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 9.79,
+            "frees": 1,
+            "score": 44.79
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 20.79,
+            "frees": 1,
+            "score": 35.99
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 13.87,
+            "frees": 0,
+            "score": -5.93
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 42.07,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.5289678,
+            "y": -0.1306475,
+            "top": 0.0399516,
+            "yaw": -28.7583938
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 25.2
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 54.33,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 0,
+    "settled": [],
+    "seed": 96073,
+    "order": "plan",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 42.66,
+          "frees": 1,
+          "score": 77.66
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 1.0399,
+        "duration": 11.286,
+        "material": [
+          0.06909,
+          1.37175,
+          251.75957
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4135984,
+            "y": -0.1020335,
+            "top": 0.0399294,
+            "yaw": -17.0200165
+          },
+          {
+            "shape": "cube",
+            "x": 0.4840624,
+            "y": -0.1630915,
+            "top": 0.039875,
+            "yaw": 8.0202301
+          },
+          {
+            "shape": "bar",
+            "x": 0.536308,
+            "y": -0.2050711,
+            "top": 0.0398639,
+            "yaw": 26.0099854
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 42.66,
+            "frees": 1,
+            "score": 77.66
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 53.66,
+            "frees": 1,
+            "score": 60.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 31.66,
+            "frees": 1,
+            "score": 46.86
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 11.486,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4840345,
+            "y": -0.1630899,
+            "top": 0.0398587,
+            "yaw": 8.014175
+          },
+          {
+            "shape": "bar",
+            "x": 0.5363373,
+            "y": -0.2050967,
+            "top": 0.0398623,
+            "yaw": 25.9079576
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "success": false,
+    "count": 2,
+    "settled": [
+      "bar",
+      "cube"
+    ],
+    "seed": 96073,
+    "order": "push",
+    "fault": false,
+    "log": [
+      {
+        "target": "round",
+        "slot": 0,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 42.66,
+          "frees": 1,
+          "score": 77.66
+        },
+        "reason": "damage",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 1.0399,
+        "duration": 11.286,
+        "material": [
+          0.06909,
+          1.37175,
+          251.75957
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "kind": "push",
+        "target": "cube",
+        "choice": {
+          "index": 0,
+          "axis": 0,
+          "sign": -1,
+          "mm": 40,
+          "target": "cube",
+          "direction": [
+            -0.9902336068926851,
+            -0.13941808986033033
+          ],
+          "predicted": 2,
+          "score": 160
+        },
+        "reason": "pushed",
+        "contacts": [],
+        "other_motion_mm": 0.001,
+        "achieved_mm": 37.37,
+        "peak_N": 0.4129,
+        "duration": 15.25
+      },
+      {
+        "target": "bar",
+        "slot": 1,
+        "choice": {
+          "index": 1,
+          "offset": 0.0,
+          "clearance_mm": 28.95,
+          "frees": 0,
+          "score": 28.95
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.7347,
+        "duration": 12.26,
+        "material": [
+          0.06912,
+          1.28271,
+          433.95014
+        ],
+        "feedback_steps": 30
+      },
+      {
+        "target": "cube",
+        "slot": 2,
+        "choice": {
+          "index": 0,
+          "offset": 0.0,
+          "clearance_mm": 80.0,
+          "frees": 0,
+          "score": 45.0
+        },
+        "reason": "pass",
+        "contacts": [],
+        "other_motion_mm": 0.0,
+        "peak_N": 0.6405,
+        "duration": 12.26,
+        "material": [
+          0.04084,
+          1.13456,
+          204.58258
+        ],
+        "feedback_steps": 30
+      }
+    ],
+    "scans": [
+      {
+        "time": 0.2,
+        "objects": [
+          {
+            "shape": "round",
+            "x": 0.4135984,
+            "y": -0.1020335,
+            "top": 0.0399294,
+            "yaw": -17.0200165
+          },
+          {
+            "shape": "cube",
+            "x": 0.4840624,
+            "y": -0.1630915,
+            "top": 0.039875,
+            "yaw": 8.0202301
+          },
+          {
+            "shape": "bar",
+            "x": 0.536308,
+            "y": -0.2050711,
+            "top": 0.0398639,
+            "yaw": 26.0099854
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 42.66,
+            "frees": 1,
+            "score": 77.66
+          },
+          {
+            "index": 0,
+            "offset": -0.011,
+            "clearance_mm": 53.66,
+            "frees": 1,
+            "score": 60.2
+          },
+          {
+            "index": 0,
+            "offset": 0.011,
+            "clearance_mm": 31.66,
+            "frees": 1,
+            "score": 46.86
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "time": 11.486,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4840345,
+            "y": -0.1630899,
+            "top": 0.0398587,
+            "yaw": 8.014175
+          },
+          {
+            "shape": "bar",
+            "x": 0.5363373,
+            "y": -0.2050967,
+            "top": 0.0398623,
+            "yaw": 25.9079576
+          }
+        ],
+        "candidates": [],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ],
+        "push": {
+          "index": 0,
+          "axis": 0,
+          "sign": -1,
+          "mm": 40,
+          "target": "cube",
+          "direction": [
+            -0.9902336068926851,
+            -0.13941808986033033
+          ],
+          "predicted": 2,
+          "score": 160
+        }
+      },
+      {
+        "time": 26.736,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4471149,
+            "y": -0.1683814,
+            "top": 0.0398643,
+            "yaw": 8.194853
+          },
+          {
+            "shape": "bar",
+            "x": 0.5363358,
+            "y": -0.2050809,
+            "top": 0.0398544,
+            "yaw": 25.9376499
+          }
+        ],
+        "candidates": [
+          {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 28.95,
+            "frees": 0,
+            "score": 28.95
+          },
+          {
+            "index": 1,
+            "offset": 0.011,
+            "clearance_mm": 39.42,
+            "frees": 0,
+            "score": 19.62
+          },
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 15.27,
+            "frees": 0,
+            "score": 15.27
+          },
+          {
+            "index": 1,
+            "offset": -0.011,
+            "clearance_mm": 18.47,
+            "frees": 0,
+            "score": -1.33
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "time": 38.996,
+        "objects": [
+          {
+            "shape": "cube",
+            "x": 0.4470879,
+            "y": -0.1683852,
+            "top": 0.0398722,
+            "yaw": 8.0963922
+          }
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          }
+        ],
+        "issue": null,
+        "free_slots": [
+          2
+        ]
+      },
+      {
+        "time": 51.256,
+        "objects": [],
+        "candidates": [],
+        "issue": null,
+        "free_slots": []
+      }
+    ]
+  }
+]

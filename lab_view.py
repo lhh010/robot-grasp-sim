@@ -43,10 +43,10 @@ class Display:
         mj.mjv_updateScene(l.m, l.d, self.opt, None, self.cam, mj.mjtCatBit.mjCAT_ALL, self.scene)
         mj.mjr_render(view, self.scene, self.ctx)
         f = self.fig
-        n = len(l.history)
+        n = min(len(l.history), f.linedata.shape[1]//2)
         f.linepnt[:2] = n
         if n:
-            samples = np.asarray(l.history)
+            samples = np.asarray(l.history[-n:])
             if hasattr(l, "scans"):
                 samples[:, 0] -= samples[0, 0]
             for j in range(2):
@@ -106,6 +106,9 @@ class Display:
             info.insert(1, f"Scan {len(l.scans)}    Target {(l.target_name or '-').upper()}    Sorted {len(l.delivered)}/3")
             if l.log:
                 info.append("Last   "+l.log[-1]["target"]+"   "+l.log[-1]["reason"])
+            if l.scans and l.scans[-1].get("push"):
+                plan = l.scans[-1]["push"]
+                info.append(f"Push {plan['mm']} mm    Expected targets {plan['predicted']}")
             if l.scans and width >= 760 and height >= 500:
                 mj.mjr_drawPixels(l.camera_preview.ravel(), None, mj.MjrRect(width-396,12,384,160), self.ctx)
         mj.mjr_overlay(0, 0, view, "\n".join(info), "", self.ctx)
@@ -124,7 +127,7 @@ class Display:
                 menu = (f"{mode}  {l.sample}\n1  Ground truth\n2  RGB-D\n3  Camera offset"
                         "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         if hasattr(l, "scans"):
-            menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest"
+            menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest\n3  Push + pick"
                     f"\nF  First miss  {'ON' if l.miss_once else 'OFF'}"
                     "\nG  Run / replay\nN  New layout\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)

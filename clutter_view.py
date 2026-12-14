@@ -36,6 +36,8 @@ def show(seed, order, fault, smoke=False):
                 choice = record["candidates"][0]
                 p = record["objects"][choice["index"]]
                 env.target_name = p["shape"]
+            elif record.get("push"):
+                env.target_name = record["push"]["target"]
             else:
                 env.target_name = None
 
@@ -56,13 +58,13 @@ def show(seed, order, fault, smoke=False):
                 if env.score:
                     reset()
                 action = env.run_table(renderer, scan)
-            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F, glfw.KEY_1, glfw.KEY_2):
+            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F, glfw.KEY_1, glfw.KEY_2, glfw.KEY_3):
                 if code == glfw.KEY_N:
                     seed += 1
                 elif code == glfw.KEY_F:
                     fault = not fault
-                elif code in (glfw.KEY_1,glfw.KEY_2):
-                    order = "plan" if code==glfw.KEY_1 else "nearest"
+                elif code in (glfw.KEY_1,glfw.KEY_2,glfw.KEY_3):
+                    order = ("plan","nearest","push")[code-glfw.KEY_1]
                 reset()
 
         reset()

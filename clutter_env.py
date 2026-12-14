@@ -179,7 +179,9 @@ class Table(SensorCarry):
             feedback_steps=len(self.trace)))
 
     def run_table(self, renderer, on_scan=None):
-        for step in range(7):
+        from push_grasp import MAX_PUSHES, plan_push, execute
+        budget = 6 + (MAX_PUSHES if self.order=="push" else 0)
+        for step in range(budget+1):
             self.phase = "observe"
             frame = capture(renderer,self,self.seed+step*100003)
             issue = None
@@ -195,10 +197,18 @@ class Table(SensorCarry):
             scan = dict(time=round(self.d.time,3), objects=[p.record() for p in poses],
                         candidates=choices, issue=issue, free_slots=free)
             self.scans.append(scan)
+            if self.order=="push" and not choices and not issue and free and step<budget:
+                pushes = [s for s in self.log if s.get("kind")=="push"]
+                scan["push"] = plan_push(poses,self.attempts,pushes)
             if on_scan:
                 on_scan(frame,scan)
             yield
-            if len(self.delivered)==3 or not choices or step==6:
+            if len(self.delivered)==3 or step==budget:
+                break
+            if scan.get("push"):
+                yield from execute(self, poses, scan["push"])
+                continue
+            if not choices:
                 break
             if not free:
                 scan["issue"]="no free destination"

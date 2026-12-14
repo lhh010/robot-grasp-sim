@@ -45,7 +45,7 @@ def main():
         modes.add_argument("--"+name,action="store_true")
     parser.add_argument("--seed",type=int,default=96000)
     parser.add_argument("--scenes",type=int,default=8)
-    parser.add_argument("--order",choices=("plan","nearest"),default="plan")
+    parser.add_argument("--order",choices=("plan","nearest","push"),default="plan")
     parser.add_argument("--miss-once",action="store_true")
     a = parser.parse_args()
     if a.seed < 0 or a.scenes < 1:
