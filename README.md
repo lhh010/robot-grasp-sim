@@ -465,3 +465,26 @@ Panda 闭合指尖接触物体，随推拨略微上抬。单指接触力超过 0
 | 空间排序，首次强制空夹 | 11/24 | 1/8 桌 | 27 | 0 |
 
 8 次强制空夹都触发了重新观察和下一次抓取，6 次换了目标，4 次最终放稳了起初漏抓的物体。普通空间排序组有 6 件因损伤失败、4 件未能尝试。两种排序只差一件，不能据此认定空间排序普遍更好。96004 展示了夹爪净空不足时主动停止的情况。未对触觉 PPO 重新训练。
+
+## v0.14 日用品深度识别与抓取姿态学习
+
+这个实验不沿用 v0.13 的已知工位类别和朝向。每次桌面仅放一件可见物品，使用俯视深度图估计球、蛋、瓶、杯四类，生成抓取部位、抓取高度和夹爪方向候选，再用 MuJoCo 的实际抓放和损伤结果训练候选评分器。分类、候选与排序都只读深度图。规划结束后才由仿真器绑定所选物体的传感器、损伤阈值和评测指标。
+
+训练、阈值校准和测试使用不同种子与尺寸比例。将姿态学习与原触觉前端分开比较：已知中心与类别/固定方向、几何姿态+原自适应触觉、学习姿态+原自适应触觉、学习姿态+关闭额外触觉探索。第四组仍使用接触反馈和原风险修正，仅关闭抓取前的额外触探。所有方法在相同场景初始条件逐一重放；旧版多物体报告不混入这组对照。评分的 bootstrap 区间是对各场景配对，样本少时不能据此宣称领先。
+
+PowerShell（已有项目虚拟环境）：
+
+```powershell
+.\.venv\Scripts\python.exe household_learning.py --train 10 --valid 4 --test 10 --tries 5 --workers 4 --out experiments\household
+.\.venv\Scripts\python.exe household_open_set.py experiments\household\household_model.npz --out experiments\household\open_set.json
+.\.venv\Scripts\python.exe household_scaling.py experiments\household\fit_data.json --out experiments\household\scaling.json
+.\.venv\Scripts\python.exe household_calibration.py experiments\household
+.\.venv\Scripts\python.exe household_open_set.py experiments\household\household_model.npz --per-class 3 --grasp --out experiments\household\open_set_grasp.json
+.\.venv\Scripts\python.exe -m unittest test_household_learning
+```
+
+Linux 无图形桌面可使用 `MUJOCO_GL=egl PYOPENGL_PLATFORM=egl LP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1`。可以调小 `--workers`，改变并行度不会改变数据种子。快速整条链路用 `--train 2 --valid 1 --test 1 --tries 2`，不能当作正式结果。训练仍使用仓库现有的 MuJoCo 依赖，不需深度学习框架或 GPU。
+
+输出包括 `household_model.npz`、可复算的 `fit_data.json`、配对测试 `results.json`，以及独立开集检查的 `open_set.json`。`scaling.json` 在固定留出的训练场景上对比三种训练数据量，只统计实际执行过的候选；它不是正式测试集的抓放成功率。模型可通过 `household_learning.predict_depth(depth, weights)` 调用，返回类别／拒识、三维抓取点与夹持方向。开集检查对从未参与拟合的方块、长条、圆角几何进行拒识统计；“unknown”不是自动命名新类，亦不代表开集抓取成功。当前只测试单件仿真代理物、共享标定的俯视相机、有限的腕部方向；不包含真实相机、堆叠遮挡或可证明的最优抓法。
+
+可选的 `household_calibration.py` 只重拟合类别头，使用尺寸归一的形态特征；它用额外独立尺寸检查拒识和四类分类，不重训抓取评分器。

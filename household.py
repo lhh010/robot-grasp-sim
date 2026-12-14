@@ -18,7 +18,7 @@ LANES = np.array([.395,.49,.585])
 G = mj.mjtGeom
 
 
-def configure(spec,variant):
+def configure(spec,variant, *, scale=1.):
     items = SETS[variant]
     for prefix,name in zip(PREFIXES,items):
         # The compliant shells overlap inside one item. Only external contact
@@ -82,6 +82,20 @@ def configure(spec,variant):
                 body.add_geom(type=G.mjGEOM_CAPSULE,size=[.002,0,0],
                     fromto=[.016+.018*np.sin(u) if j==0 else 0 if j==1 else .012*np.cos(u)
                             for u in (a,b) for j in range(3)],rgba=color,mass=0)
+    if scale != 1.:
+        for prefix in PREFIXES:
+            for suffix in ("cube", "face-1", "face1"):
+                body = spec.body(prefix+suffix)
+                if suffix.startswith("face"):
+                    body.pos[:] *= scale
+                for g in body.geoms:
+                    g.pos[:] *= scale
+                    g.size[:] *= scale
+                    if np.isfinite(g.fromto[0]):
+                        g.fromto[:] *= scale
+                for site in body.sites:
+                    site.pos[:] *= scale
+                    site.size[:] *= scale
     return items
 
 

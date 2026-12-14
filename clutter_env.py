@@ -12,12 +12,12 @@ from vision_env import capture
 
 
 class Table(SensorCarry):
-    def __init__(self,household=None):
+    def __init__(self,household=None, *, household_scale=1.):
         spec = scene()
         self.items = SHAPES
         if household:
             from household import configure
-            self.items = configure(spec,household)
+            self.items = configure(spec,household,scale=household_scale)
         super().__init__(spec=spec)
         self.strategy = "robust"
         net = network()
@@ -161,7 +161,7 @@ class Table(SensorCarry):
         yield from self.move_open(HOME, 700)
         yield from self.move_open(HOME, 150)
 
-    def run_pick(self, poses, choice, slot):
+    def run_pick(self, poses, choice, slot, *, body_index=None):
         self.probe_reading = None
         if self.order in ("risk","active","adaptive"):
             self.force_offset = 0.
@@ -170,8 +170,8 @@ class Table(SensorCarry):
         self.start = center(p)+choice["offset"]*axes(p.yaw)[0]
         self.yaw, self.pick_height = p.yaw, .5*p.top+.004
         self.goal = SLOTS[slot].copy()
-        # One instance per category. Bind its simulated sensors after planning.
-        self.bind(self.items.index(name))
+        # Simulator-only sensor/metric binding, after the plan is selected.
+        self.bind(self.items.index(name) if body_index is None else body_index)
         trial = self.attempts.get(name,0)
         self.prepare_control(trial)
         self.attempts[name] = trial+1
