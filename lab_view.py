@@ -70,6 +70,10 @@ class Display:
                 info.append(f"Probe slip  {l.slip:.2f} mm")
             if l.actions:
                 info.append("Targets (N)    " + "  >  ".join(f"{a:.2f}" for a in l.actions))
+            if hasattr(l, "trace"):
+                info.append(f"Shear  {l.shear:.2f} N    Down  {l.push:.2f} N")
+                if l.trace:
+                    info.append(f"COM shift  {l.trace[-1][7]:+.2f} mm    Drift  {l.trace[-1][6]:+.2f} mm")
             if l.lost:
                 info.append("Grip lost")
             if l.score:
@@ -87,15 +91,21 @@ class Display:
             mode = "HARD" if l.hard else "NORMAL"
             menu = (f"{mode}   /   {l.sample}\n1  Fixed\n2  High\n3  Tree\n4  PPO"
                     "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
+            if hasattr(l, "trace"):
+                menu = (f"{mode}  {l.sample}  /  {l.scene.upper()}\n1  PPO\n2  Feedback PPO"
+                        "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)
 
 
-def show(task, seed, target, smoke=False, hard=False, elastic=False):
+def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None):
     choices = TASKS
     if elastic:
         from elastic import Elastic, POLICIES
         from train_ppo import load_actor
         choices = POLICIES
+        if scene:
+            from tactile import Carry, load_feedback
+            choices = ("ppo", "feedback")
     if not glfw.init():
         raise RuntimeError("GLFW initialization failed")
     display = None
@@ -127,9 +137,11 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False):
                 display.ctx.free()
                 display = None
             if elastic:
-                lab = Elastic(hard)
+                lab = Carry(hard, scene) if scene else Elastic(hard)
                 lab.strategy = name
-                if name == "ppo":
+                if name == "feedback":
+                    lab.feedback = load_feedback()
+                elif name == "ppo" and not scene:
                     lab.actor = load_actor()
                 display = Display(lab)
             else:
@@ -140,7 +152,7 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False):
             nonlocal run, seed
             if action != glfw.PRESS:
                 return
-            if glfw.KEY_1 <= code <= glfw.KEY_4:
+            if glfw.KEY_1 <= code < glfw.KEY_1+len(choices):
                 select(choices[code-glfw.KEY_1])
             elif elastic and code == glfw.KEY_N:
                 seed += 1

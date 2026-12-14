@@ -11,10 +11,18 @@ MAX_MM = 8.
 POLICIES = ("fixed", "high", "tree", "ppo")
 
 
-def elastic_spec():
+def elastic_spec(ballast=False):
     spec = mj.MjSpec.from_file(str(SCENE))
     core = spec.geom("cube_geom")
     core.size[1] = .011
+    if ballast:
+        slider = spec.body("cube").add_body(name="ballast")
+        slider.add_joint(name="shift", type=mj.mjtJoint.mjJNT_SLIDE, axis=[1, 0, 0],
+                         stiffness=[180], damping=[4.], range=[-.015, .015], limited=True)
+        slider.add_geom(type=mj.mjtGeom.mjGEOM_SPHERE, size=[.004, 0, 0],
+                        mass=.01, contype=0, conaffinity=0)
+        slider.add_site(type=mj.mjtGeom.mjGEOM_SPHERE, size=[.0025, 0, 0],
+                        pos=[0, 0, .0205], rgba=[1, .18, .08, 1])
     for side in (-1, 1):
         face = spec.body("cube").add_body(name=f"face{side}", pos=[0, side*.0155, 0])
         face.add_joint(type=mj.mjtJoint.mjJNT_SLIDE, axis=[0, -side, 0],
@@ -26,8 +34,8 @@ def elastic_spec():
 
 
 class Elastic(Lab):
-    def __init__(self, hard=False):
-        super().__init__("adaptive", hard, elastic_spec())
+    def __init__(self, hard=False, ballast=False):
+        super().__init__("adaptive", hard, elastic_spec(ballast))
         self.faces = [self.m.body(f"face{s}").geomadr[0] for s in (-1, 1)]
         self.parts = {self.cube_geom, *self.faces}
         self.tree = load_policy()
