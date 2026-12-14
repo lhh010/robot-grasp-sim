@@ -46,6 +46,7 @@ class Table(SensorCarry):
         self.log, self.scans, self.attempts, self.delivered = [], [], {}, {}
         self.decisions, self.joint_rng, self.joint_weights = [], None, None
         self.probe_reading, self.force_offset = None, 0.
+        self.collect_touch = False
         self.materials = []
         m = self.m
         m.qpos_spring[:] = 0
@@ -72,6 +73,7 @@ class Table(SensorCarry):
         self.prepare_control(0)
 
     def prepare_control(self, trial):
+        self.touch_cap = None
         self.cmd, self.target = 255., TARGET
         self.force = np.zeros(2)
         self.peak_force = self.peak = self.tilt = self.compression = self.max_mm = 0.
@@ -105,6 +107,8 @@ class Table(SensorCarry):
     def grip(self):
         if self.miss_once and not self.log and self.phase == "close":
             return 255.
+        if self.touch_cap is not None:
+            self.target = min(self.target,self.touch_cap)
         return super().grip()
 
     def trajectory(self):
@@ -134,7 +138,7 @@ class Table(SensorCarry):
 
     def run_pick(self, poses, choice, slot):
         self.probe_reading = None
-        if self.order=="risk":
+        if self.order in ("risk","active"):
             self.force_offset = 0.
         p = poses[choice["index"]]
         name = self.target_name = p.shape
@@ -157,15 +161,31 @@ class Table(SensorCarry):
                 raise
             reason, stages = "IK", []
         for phase, qs, index in stages:
+            if phase=="close" and (self.collect_touch or self.order=="active"):
+                from active_touch import explore
+                lift = next(path for name,path,_ in stages if name=="probe")
+                reason = yield from explore(self,qs,lift,self.scans[-1])
+                if reason:
+                    break
+                if self.order=="active":
+                    from touch_policy import infer
+                    scan = self.scans[-1]
+                    estimate = infer(scan["touch"],p.shape,scan["forecast"]["damage"])
+                    scan["before_close"] = estimate
+                    self.touch_cap = estimate["cap"]
+                    self.target = min(TARGET,self.touch_cap)
             if index is not None:
                 if index == 0:
                     self.probe_reading = [float(self.slip), self.compression, *self.force.tolist()]
-                    if self.order=="risk":
+                    if self.order in ("risk","active"):
                         from risk_policy import refine
                         self.force_offset = refine(p,choice,self.probe_reading,self.scans[-1])
                 self.choose(index)
                 if self.force_offset:
                     self.target = float(np.clip(self.target+self.force_offset,.39,.79))
+                if self.touch_cap is not None:
+                    self.target = min(self.target,self.touch_cap)
+                if self.force_offset or self.touch_cap is not None:
                     self.actions[-1] = round(self.target,5)
             yield from self.segment(phase,qs)
             if self.broken or self.lost or self.contacts_other:
@@ -193,7 +213,7 @@ class Table(SensorCarry):
 
     def run_table(self, renderer, on_scan=None):
         from push_grasp import MAX_PUSHES, plan_push, execute
-        budget = 6 + (MAX_PUSHES if self.order in ("push","joint","risk") else 0)
+        budget = 6 + (MAX_PUSHES if self.order in ("push","joint","risk","active") else 0)
         for step in range(budget+1):
             self.phase = "observe"
             frame = capture(renderer,self,self.seed+step*100003)
@@ -213,9 +233,9 @@ class Table(SensorCarry):
             if self.order=="push" and not choices and not issue and free and step<budget:
                 pushes = [s for s in self.log if s.get("kind")=="push"]
                 scan["push"] = plan_push(poses,self.attempts,pushes)
-            if self.order in ("joint","risk") and not issue and free and step<budget and len(self.delivered)<3:
+            if self.order in ("joint","risk","active") and not issue and free and step<budget and len(self.delivered)<3:
                 pushes = [s for s in self.log if s.get("kind")=="push"]
-                if self.order=="risk":
+                if self.order in ("risk","active"):
                     import risk_policy
                     action,decision = risk_policy.select(poses,self.attempts,pushes,scan)
                 else:

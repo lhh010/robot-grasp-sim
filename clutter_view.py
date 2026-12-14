@@ -93,13 +93,13 @@ def show(seed, order, fault, smoke=False):
                 if env.score:
                     reset()
                 action = env.run_table(renderer, scan)
-            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F) or glfw.KEY_1 <= code <= glfw.KEY_5:
+            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F) or glfw.KEY_1 <= code <= glfw.KEY_6:
                 if code == glfw.KEY_N:
                     seed += 1
                 elif code == glfw.KEY_F:
                     fault = not fault
-                elif glfw.KEY_1 <= code <= glfw.KEY_5:
-                    order = ("plan","nearest","push","joint","risk")[code-glfw.KEY_1]
+                elif glfw.KEY_1 <= code <= glfw.KEY_6:
+                    order = ("plan","nearest","push","joint","risk","active")[code-glfw.KEY_1]
                 reset()
 
         reset()

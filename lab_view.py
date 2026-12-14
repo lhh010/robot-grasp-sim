@@ -116,6 +116,9 @@ class Display:
                 if "material" in est:
                     mass,mu,k = est["material"]
                     info.append(f"Est. {mass*1000:.0f} g   mu {mu:.2f}   k {k:.0f} N/m   dF {est['offset']:+.3f} N")
+                if "before_close" in scan:
+                    pre = scan["before_close"]
+                    info.append(f"Touch   k {pre['material'][2]:.0f} N/m   Damage {pre['damage']:.1%}   Cap {pre['cap']:.2f} N")
             if l.scans and width >= 760 and height >= 500:
                 mj.mjr_drawPixels(l.camera_preview.ravel(), None, mj.MjrRect(width-396,12,384,160), self.ctx)
         mj.mjr_overlay(0, 0, view, "\n".join(info), "", self.ctx)
@@ -135,7 +138,7 @@ class Display:
                         "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         if hasattr(l, "scans"):
             menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest\n3  Push + pick    4  Joint PPO"
-                    "\n5  Risk PPO\nLMB Orbit   RMB Pan   Wheel Zoom\nV  Top    C  Reset view"
+                    "\n5  Risk PPO    6  Active touch\nLMB Orbit   RMB Pan   Wheel Zoom\nV  Top    C  Reset view"
                     f"\nF  First miss  {'ON' if l.miss_once else 'OFF'}"
                     "\nG  Run / replay\nN  New layout\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)

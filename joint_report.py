@@ -49,13 +49,41 @@ def prediction_errors(rows):
                 midpoint_mae=np.mean(reference,axis=0).tolist() if errors else None)
 
 
-def render(data,risk=False):
+def touch_metrics(rows):
+    """Compare two forecasts on exactly the same completed touches and outcomes."""
+    pairs = [(s,a) for row in rows for s,a in zip(row["scans"],row["log"]) if "touch" in s]
+    done = [(s,a) for s,a in pairs if "before_close" in s]
+    result = dict(attempts=len(pairs),completed=len(done),
+                  seconds=sum(s["touch"]["seconds"] for s,_ in pairs),
+                  exploration_damage=sum(s["touch"]["result"]=="damage" for s,_ in pairs))
+    if done:
+        y = np.array([a["reason"]=="damage" for _,a in done],float)
+        result["damage"] = int(y.sum())
+        for key in ("forecast","before_close"):
+            p = np.array([s[key]["damage"] for s,_ in done])
+            diff = p[y==1,None]-p[y==0]
+            auc = float(np.mean((diff>0)+.5*(diff==0))) if diff.size else None
+            result[key] = dict(brier=float(np.mean((p-y)**2)),
+                               correct=int(np.sum((p>=.5)==y)),
+                               false_alarms=int(np.sum((p>=.5)*(1-y))),auc=auc,
+                               detected=int(np.sum((p>=.5)*y)))
+        result["mae"] = np.mean([abs(np.array(s["before_close"]["material"])-a["material"])
+                                 for s,a in done],axis=0).tolist()
+    return result
+
+
+def render(data,risk=False,active=False):
+    risk = risk or active
     modes = {**MODES,"risk":"风险 PPO"} if risk else MODES
     prefix = "risk" if risk else "joint"
     heading = "几何规划、联合 PPO 和风险 PPO" if risk else "几何规划和联合 PPO"
     extra = ("风险 PPO 用独立的 36 桌探索数据学习材质、动作结果与耗时。"
              "预测成功指抓取入位或推移超过 3 mm，推移未必解锁抓位。试提后更新风险并选择夹力修正量。"
              if risk else "")
+    if active:
+        modes["active"] = "主动触觉"
+        prefix,heading = "active","主动触觉与三种基线"
+        extra += "主动触觉在闭合前先轻触、微压、短程试载并卸压，再更新损伤概率和夹力上限。"
     page = ["""<!doctype html><html lang="zh"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Panda · 联合 PPO 对照实验</title><style>
@@ -83,9 +111,26 @@ def render(data,risk=False):
             page.append(f'<p><b>{label}</b>　入位 {st["settled"]}/{3*len(all_rows)}　'
                         f'清台 {st["cleared"]}/{len(all_rows)}　损伤 {st["damage"]} 次　'
                         f'平均 {st["seconds"]:.2f} 仿真秒</p>')
+        if active:
+            metrics = touch_metrics([data[s,"active"][0] for seeds in GROUPS.values() for s in seeds])
+            n = metrics["completed"]
+            page.append(f'<h2>同一批抓取的风险预测</h2><p>完成 {n}/{metrics["attempts"]} 次探索，'
+                        f'探索用时共 {metrics["seconds"]:.2f} 秒，探索阶段损伤 {metrics["exploration_damage"]} 次。'
+                        '只比较探索完成的抓取，两次预测均对照同一动作最后的结果。推拨不参与此项。'
+                        'Brier 分数越低越好，分类阈值为 50%。AUC 衡量损伤动作能否排在未损伤动作之前，越高越好。'
+                        '夹力目标连续随预测调整，不使用此分类阈值。</p>')
+            if n:
+                for key,label in (("forecast","接触前"),("before_close","微压试载后")):
+                    score = metrics[key]
+                    auc = "—" if score["auc"] is None else f'{score["auc"]:.3f}'
+                    page.append(f'<p>{label} · Brier {score["brier"]:.4f}　'
+                                f'AUC {auc}　分类正确 {score["correct"]}/{n}　'
+                                f'检出损伤 {score["detected"]}/{metrics["damage"]}　误报 {score["false_alarms"]}</p>')
+                mass,mu,k = metrics["mae"]
+                page.append(f'<p>正式闭合前的平均绝对误差 · 质量 {mass*1000:.1f} g　摩擦系数 {mu:.3f}　刚度 {k:.1f} N/m</p>')
         errors = prediction_errors([data[s,"risk"][0] for seeds in GROUPS.values() for s in seeds])
         if errors["probes"]:
-            page.append("<p>试提后的材质预测与固定猜测对照，数值为平均绝对误差。</p>")
+            page.append("<p>风险 PPO 试提后的材质预测与固定猜测对照，数值为平均绝对误差。</p>")
             for tag,label in (("material_mae","网络"),("midpoint_mae","取参数范围中点")):
                 mass,mu,k = errors[tag]
                 page.append(f'<p>{label}　质量 {mass*1000:.1f} g　摩擦系数 {mu:.3f}　刚度 {k:.1f} N/m</p>')
@@ -103,6 +148,8 @@ def render(data,risk=False):
                      *list(summary.values())[2:]]
             page.append("<tr>"+"".join(f"<td>{v}</td>" for v in cells)+"</tr>")
         page.append("</table></section>")
+        if active:
+            group["active"]["touch_metrics"] = touch_metrics(group["active"]["rows"])
         if risk:
             metrics = prediction_errors(group["risk"]["rows"])
             group["risk"]["prediction_errors"] = metrics
@@ -131,6 +178,13 @@ def render(data,risk=False):
                         policy = f'<br>{scan["action_count"]} 个候选 · 策略概率 {scan["probability"]:.1%}'
                         if "forecast" in scan:
                             for key,label in (("forecast","规划"),("after_probe","试提")):
+                                if key=="after_probe" and "touch" in scan:
+                                    t = scan["touch"]
+                                    policy += f'<br>触探 {t["seconds"]:.2f} 秒 · {t["peak"]:.2f} N'
+                                    if "before_close" in scan:
+                                        pre = scan["before_close"]
+                                        policy += (f'<br>闭合前损伤风险 {pre["damage"]:.1%}'
+                                                   f'<br>刚度 {pre["material"][2]:.0f} N/m · 上限 {pre["cap"]:.2f} N')
                                 if key not in scan:
                                     continue
                                 est = scan[key]
@@ -152,14 +206,17 @@ if __name__=="__main__":
     import argparse
     parser = argparse.ArgumentParser()
     parser.add_argument("--risk",action="store_true")
-    risk = parser.parse_args().risk
+    parser.add_argument("--active",action="store_true")
+    args = parser.parse_args()
+    risk = args.risk or args.active
+    orders = list(MODES)+(["risk"] if risk else [])+(["active"] if args.active else [])
     env = Table()
     data = {}
     with mj.Renderer(env.m,HEIGHT,WIDTH) as renderer:
         for seeds in GROUPS.values():
             for seed in seeds:
-                for order in (list(MODES)+["risk"] if risk else MODES):
+                for order in orders:
                     frames = []
                     row = attempt(env,renderer,seed,order,False,frames)
                     data[seed,order] = row,frames
-    render(data,risk)
+    render(data,risk,args.active)

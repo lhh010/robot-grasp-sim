@@ -63,16 +63,20 @@ class Carry(Elastic):
         self.d.xfrc_applied[self.cube, :3] = (self.push*.45*self.kick_dir, 0, -self.push)
         self.ticks += 1
 
-    def sense(self):
+    def contact_shear(self):
         # Tangential load from actual finger-object contacts, in N.
-        self.shear = 0.
+        shear = 0.
         for i, c in enumerate(self.d.contact):
             a, b = c.geom
             if a not in self.parts and b not in self.parts:
                 continue
             if self.m.geom_bodyid[b if a in self.parts else a] in self.ids:
                 mj.mj_contactForce(self.m, self.d, i, self.wrench)
-                self.shear += np.hypot(*self.wrench[1:3])
+                shear += np.hypot(*self.wrench[1:3])
+        return shear
+
+    def sense(self):
+        self.shear = self.contact_shear()
         gap = self.distance()
         speed = 0. if self.last_gap is None else (gap-self.last_gap)*1000
         self.last_gap = gap
