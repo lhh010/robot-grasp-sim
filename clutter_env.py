@@ -44,6 +44,7 @@ class Table(SensorCarry):
         self.sample = seed
         self.seed, self.order, self.miss_once = seed, strategy, miss_once
         self.log, self.scans, self.attempts, self.delivered = [], [], {}, {}
+        self.decisions, self.joint_rng, self.joint_weights = [], None, None
         self.materials = []
         m = self.m
         m.qpos_spring[:] = 0
@@ -180,7 +181,7 @@ class Table(SensorCarry):
 
     def run_table(self, renderer, on_scan=None):
         from push_grasp import MAX_PUSHES, plan_push, execute
-        budget = 6 + (MAX_PUSHES if self.order=="push" else 0)
+        budget = 6 + (MAX_PUSHES if self.order in ("push","joint") else 0)
         for step in range(budget+1):
             self.phase = "observe"
             frame = capture(renderer,self,self.seed+step*100003)
@@ -200,6 +201,20 @@ class Table(SensorCarry):
             if self.order=="push" and not choices and not issue and free and step<budget:
                 pushes = [s for s in self.log if s.get("kind")=="push"]
                 scan["push"] = plan_push(poses,self.attempts,pushes)
+            if self.order=="joint" and not issue and free and step<budget and len(self.delivered)<3:
+                from joint_policy import load, select
+                pushes = [s for s in self.log if s.get("kind")=="push"]
+                weights = load() if self.joint_weights is None else self.joint_weights
+                action,decision = select(poses,self.attempts,pushes,weights,self.joint_rng)
+                if action is not None:
+                    self.decisions.append(decision)
+                    scan["probability"] = decision[2]
+                    scan["action_count"] = len(decision[0])
+                    if "mm" in action:
+                        scan["push"] = action
+                    else:
+                        choices.remove(action)
+                        choices.insert(0,action)
             if on_scan:
                 on_scan(frame,scan)
             yield

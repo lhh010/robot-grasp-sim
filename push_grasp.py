@@ -18,8 +18,15 @@ def moved(p, displacement):
 
 def plan_push(poses, attempts, previous):
     """Search for the smallest robust push opening a collision-free grasp."""
-    if len(previous)>=MAX_PUSHES or len(poses)<2 or candidates(poses, attempts):
+    if candidates(poses, attempts):
         return None
+    return max(push_options(poses,attempts,previous),key=lambda v:v["score"],default=None)
+
+
+def push_options(poses, attempts, previous, include_partial=False):
+    """Shared sweep checks. A learned policy can also consider multi-step moves."""
+    if len(previous)>=MAX_PUSHES or len(poses)<2:
+        return []
     failed = {s["target"] for s in previous if s["reason"]!="pushed"}
     options = []
     for i,p in enumerate(poses):
@@ -51,13 +58,13 @@ def plan_push(poses, attempts, previous):
                         future[i] = moved(p,end+err*u)
                         moves = candidates(future,attempts)
                         outcomes.append(len(set(m["index"] for m in moves)))
-                    if min(outcomes)==0:
+                    if min(outcomes)==0 and not include_partial:
                         continue
                     repeats = sum(s["target"]==p.shape for s in previous)
                     score = 100*min(outcomes)-mm-20*axis-35*repeats-15*(p.shape=='round')
                     options.append(dict(index=i,axis=axis,sign=sign,mm=mm,
                         target=p.shape, direction=u.tolist(), predicted=min(outcomes), score=score))
-    return max(options,key=lambda v:v["score"],default=None)
+    return options
 
 
 def trajectory(env, p, action):

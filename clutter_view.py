@@ -32,12 +32,12 @@ def show(seed, order, fault, smoke=False):
         def scan(frame, record):
             glfw.make_context_current(window)
             env.camera_preview = np.ascontiguousarray(np.hstack(thumbnails(*frame))[::-1])
-            if record["candidates"]:
+            if record.get("push"):
+                env.target_name = record["push"]["target"]
+            elif record["candidates"]:
                 choice = record["candidates"][0]
                 p = record["objects"][choice["index"]]
                 env.target_name = p["shape"]
-            elif record.get("push"):
-                env.target_name = record["push"]["target"]
             else:
                 env.target_name = None
 
@@ -58,13 +58,13 @@ def show(seed, order, fault, smoke=False):
                 if env.score:
                     reset()
                 action = env.run_table(renderer, scan)
-            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F, glfw.KEY_1, glfw.KEY_2, glfw.KEY_3):
+            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F, glfw.KEY_1, glfw.KEY_2, glfw.KEY_3, glfw.KEY_4):
                 if code == glfw.KEY_N:
                     seed += 1
                 elif code == glfw.KEY_F:
                     fault = not fault
-                elif code in (glfw.KEY_1,glfw.KEY_2,glfw.KEY_3):
-                    order = ("plan","nearest","push")[code-glfw.KEY_1]
+                elif glfw.KEY_1 <= code <= glfw.KEY_4:
+                    order = ("plan","nearest","push","joint")[code-glfw.KEY_1]
                 reset()
 
         reset()

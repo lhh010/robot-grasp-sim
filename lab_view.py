@@ -127,7 +127,7 @@ class Display:
                 menu = (f"{mode}  {l.sample}\n1  Ground truth\n2  RGB-D\n3  Camera offset"
                         "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         if hasattr(l, "scans"):
-            menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest\n3  Push + pick"
+            menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest\n3  Push + pick    4  Joint PPO"
                     f"\nF  First miss  {'ON' if l.miss_once else 'OFF'}"
                     "\nG  Run / replay\nN  New layout\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)
