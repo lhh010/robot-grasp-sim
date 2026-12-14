@@ -80,7 +80,7 @@ class Lab(Cell):
         self.history = []
         self.score = None
 
-    def trajectory(self):
+    def trajectory(self, pick_height=.024, approach_time=1.5):
         a, b = self.yaw, self.angle
         x, y = self.start
         if self.task == "adaptive":
@@ -88,13 +88,13 @@ class Lab(Cell):
             x += .0034
             y -= .0009
         gx, gy = self.goal
-        pick = (x, y, .024, a, 0, 0)
+        pick = (x, y, pick_height, a, 0, 0)
         drop = (gx, gy, .027, b, 0, 0)
         stages = [
-            ("approach", (x, y, .17, a, 0, 0), 1.5),
+            ("approach", (x, y, .17, a, 0, 0), approach_time),
             ("lower", pick, 1.), ("close", pick, 1.8 if self.task == "adaptive" else 1.2)]
         if self.task == "adaptive":
-            probe = (x, y, .028, a, 0, 0)
+            probe = (x, y, pick_height+.004, a, 0, 0)
             stages += [("probe", probe, .36), ("adjust", probe, .4)]
         stages.append(("lift", (x, y, .17, a, 0, 0), 1.))
         if self.task == "rotate":

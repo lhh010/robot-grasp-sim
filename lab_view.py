@@ -86,6 +86,12 @@ class Display:
                 info.append("Grip lost")
             if l.score:
                 info.append(f"{l.mass*1000:.1f} g    k {l.spring:.0f} N/m    friction {l.mu:.2f}")
+            if hasattr(l, "vision_mode"):
+                p = l.plan_input
+                info.append(f"{l.vision_mode.upper()}   {p.shape}   yaw {p.yaw:+.2f} deg")
+                info.append(f"X {p.x*1000:.1f}   Y {p.y*1000:.1f}   top {p.top*1000:.1f} mm")
+                if l.camera_preview is not None and width >= 720 and height >= 510:
+                    mj.mjr_drawPixels(l.camera_preview.ravel(), None, mj.MjrRect(width-396, 12, 384, 160), self.ctx)
         elif l.slip is not None:
             info.append(f"Probe slip  {l.slip:.2f} mm")
             info.append("ML decision   " + ("INCREASE" if l.target > TARGET else "HOLD"))
@@ -105,10 +111,15 @@ class Display:
             if hasattr(l, "packets"):
                 menu = (f"{mode}  {l.sample}  /  {l.scene.upper()}\n1  Feedback PPO\n2  Filtered PPO"
                         "\n3  Robust PPO\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
+            if hasattr(l, "vision_mode"):
+                menu = (f"{mode}  {l.sample}\n1  Ground truth\n2  RGB-D\n3  Camera offset"
+                        "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)
 
 
-def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None, profile=None):
+def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None, profile=None,
+         vision=None):
+    renderer = None
     choices = TASKS
     if elastic:
         from elastic import Elastic, POLICIES
@@ -121,6 +132,12 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None,
             from sensor_lab import configure, POLICIES as sensor_choices
             from sensors import SensorCarry, network
             choices = sensor_choices
+        if vision:
+            from vision_env import VisionCell, capture
+            from vision_lab import MODES, thumbnails
+            from rgbd import HEIGHT, WIDTH, infer, load_model
+            choices = MODES
+            classifier = load_model()
     if not glfw.init():
         raise RuntimeError("GLFW initialization failed")
     display = None
@@ -141,6 +158,19 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None,
             lab = display.lab
             if elastic:
                 lab.sample = seed
+                if vision:
+                    lab.setup(seed, hard, shifted=lab.vision_mode == "shifted")
+                    lab.camera_preview = None
+                    if lab.vision_mode == "truth":
+                        lab.command(lab.truth())
+                    else:
+                        try:
+                            frame = capture(renderer, lab, seed)
+                        finally:
+                            glfw.make_context_current(window)
+                        lab.command(infer(*frame, classifier))
+                        lab.camera_preview = np.ascontiguousarray(np.hstack(thumbnails(*frame))[::-1])
+                    return
                 if profile:
                     configure(lab, seed, profile, lab.strategy)
                 lab.prepare(np.random.default_rng(seed))
@@ -149,7 +179,16 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None,
                         load_policy() if lab.task == "adaptive" else None)
 
         def select(name):
-            nonlocal display
+            nonlocal display, renderer
+            if vision:
+                if display is None:
+                    lab = VisionCell(vision)
+                    renderer = mj.Renderer(lab.m, HEIGHT, WIDTH)
+                    glfw.make_context_current(window)
+                    display = Display(lab)
+                display.lab.vision_mode = name
+                reset()
+                return
             if display:
                 display.ctx.free()
                 display = None
@@ -236,5 +275,6 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None,
     finally:
         if display:
             display.ctx.free()
+        if renderer:
+            renderer.close()
         glfw.terminate()
-

@@ -34,8 +34,8 @@ def elastic_spec(ballast=False):
 
 
 class Elastic(Lab):
-    def __init__(self, hard=False, ballast=False):
-        super().__init__("adaptive", hard, elastic_spec(ballast))
+    def __init__(self, hard=False, ballast=False, spec=None):
+        super().__init__("adaptive", hard, elastic_spec(ballast) if spec is None else spec)
         self.faces = [self.m.body(f"face{s}").geomadr[0] for s in (-1, 1)]
         self.parts = {self.cube_geom, *self.faces}
         self.tree = load_policy()

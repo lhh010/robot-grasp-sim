@@ -18,8 +18,8 @@ def load_feedback():
 
 
 class Carry(Elastic):
-    def __init__(self, hard=False, scene="both"):
-        super().__init__(hard, ballast=True)
+    def __init__(self, hard=False, scene="both", spec=None):
+        super().__init__(hard, ballast=True, spec=spec)
         self.scene = scene
         self.actor = load_actor()
         self.strategy = "ppo"
