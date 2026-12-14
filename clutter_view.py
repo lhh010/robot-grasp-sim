@@ -31,7 +31,7 @@ def zoom_camera(cam, steps):
     cam.distance = np.clip(cam.distance*.9**np.clip(steps,-40,40),.28,3.)
 
 
-def show(seed, order, fault, smoke=False):
+def show(seed, order, fault, smoke=False, household=None):
     if not glfw.init():
         raise RuntimeError("GLFW unavailable")
     display = renderer = None
@@ -40,7 +40,7 @@ def show(seed, order, fault, smoke=False):
         window = glfw.create_window(1200,760,"Panda | Table clearing",None,None)
         if not window:
             raise RuntimeError("OpenGL unavailable")
-        env = Table()
+        env = Table(household)
         renderer = mj.Renderer(env.m,HEIGHT,WIDTH)
         glfw.make_context_current(window)
         glfw.swap_interval(0 if smoke else 1)
@@ -93,13 +93,13 @@ def show(seed, order, fault, smoke=False):
                 if env.score:
                     reset()
                 action = env.run_table(renderer, scan)
-            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F) or glfw.KEY_1 <= code <= glfw.KEY_6:
+            elif code in (glfw.KEY_R, glfw.KEY_N, glfw.KEY_F) or glfw.KEY_1 <= code <= glfw.KEY_7:
                 if code == glfw.KEY_N:
                     seed += 1
                 elif code == glfw.KEY_F:
                     fault = not fault
-                elif glfw.KEY_1 <= code <= glfw.KEY_6:
-                    order = ("plan","nearest","push","joint","risk","active")[code-glfw.KEY_1]
+                elif glfw.KEY_1 <= code <= glfw.KEY_7:
+                    order = ("plan","nearest","push","joint","risk","active","adaptive")[code-glfw.KEY_1]
                 reset()
 
         reset()

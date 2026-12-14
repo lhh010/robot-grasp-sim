@@ -7,7 +7,7 @@ TOUCH_LIMIT = .50
 MM_LIMIT = 4.5
 
 
-def explore(env,close,lift,record):
+def explore(env,close,lift,record,pressure=.32,repeat=False):
     # Small vertical excursion along the already checked 4 mm probe path.
     # At 0.32 N this tests tangential load before committing to full closure.
     q = close[0]
@@ -16,8 +16,8 @@ def explore(env,close,lift,record):
     log = record["touch"] = {}
     reason = None
     for phase,target,n,low,high in (
-        ("touch",.14,570,0,0), ("press",.32,170,0,0),
-        ("test_load",.32,140,0,1), ("unload",.16,150,1,0)):
+        ("touch",.14,120 if repeat else 570,0,0), ("press",pressure,170,0,0),
+        ("test_load",pressure,140,0,1), ("unload",.16,150,1,0)):
         env.phase,env.target = phase,target
         samples = []
         for i in range(1,n+1):

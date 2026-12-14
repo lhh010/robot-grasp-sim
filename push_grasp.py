@@ -25,7 +25,7 @@ def plan_push(poses, attempts, previous):
 
 def push_options(poses, attempts, previous, include_partial=False):
     """Shared sweep checks. A learned policy can also consider multi-step moves."""
-    if len(previous)>=MAX_PUSHES or len(poses)<2:
+    if len(previous)>=MAX_PUSHES or len(poses)<2 or any(p.shape not in SHAPES for p in poses):
         return []
     failed = {s["target"] for s in previous if s["reason"]!="pushed"}
     options = []

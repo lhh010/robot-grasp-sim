@@ -72,7 +72,16 @@ def touch_metrics(rows):
     return result
 
 
-def render(data,risk=False,active=False):
+def exploration_stats(rows):
+    attempts = [s["exploration"] for r in rows for s in r["scans"] if "exploration" in s]
+    counts = [sum(len(a["cycles"])==n for a in attempts) for n in range(3)]
+    return dict(counts=counts,seconds=round(sum(a["seconds"] for a in attempts),3),
+                light=sum(t["pressure"]==.24 for a in attempts for t in a["cycles"]),
+                standard=sum(t["pressure"]==.32 for a in attempts for t in a["cycles"]))
+
+
+def render(data,risk=False,active=False,adaptive=False):
+    active = active or adaptive
     risk = risk or active
     modes = {**MODES,"risk":"风险 PPO"} if risk else MODES
     prefix = "risk" if risk else "joint"
@@ -84,6 +93,10 @@ def render(data,risk=False,active=False):
         modes["active"] = "主动触觉"
         prefix,heading = "active","主动触觉与三种基线"
         extra += "主动触觉在闭合前先轻触、微压、短程试载并卸压，再更新损伤概率和夹力上限。"
+    if adaptive:
+        modes["adaptive"] = "自适应探索"
+        prefix,heading = "adaptive","自适应探索与四种基线"
+        extra += "自适应策略根据视觉和接触前风险决定是否探索及首轮压力，再根据首轮触觉决定是否换档复测。"
     page = ["""<!doctype html><html lang="zh"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Panda · 联合 PPO 对照实验</title><style>
@@ -108,13 +121,24 @@ def render(data,risk=False,active=False):
         for m,label in modes.items():
             all_rows = [data[s,m][0] for seeds in GROUPS.values() for s in seeds]
             st = stats(all_rows)
+            split = ""
+            if adaptive:
+                picks = [a for r in all_rows for a in r["log"] if a.get("kind")!="push"]
+                damaged = sum(a["reason"]=="damage" for a in picks)
+                split = f'（抓取 {damaged}/{len(picks)}，推拨 {st["damage"]-damaged}/{st["pushes"]}）'
             page.append(f'<p><b>{label}</b>　入位 {st["settled"]}/{3*len(all_rows)}　'
-                        f'清台 {st["cleared"]}/{len(all_rows)}　损伤 {st["damage"]} 次　'
+                        f'清台 {st["cleared"]}/{len(all_rows)}　损伤 {st["damage"]} 次{split}　'
                         f'平均 {st["seconds"]:.2f} 仿真秒</p>')
+        if adaptive:
+            summary = exploration_stats([data[s,"adaptive"][0] for seeds in GROUPS.values() for s in seeds])
+            skip,one,two = summary["counts"]
+            page.append(f'<h2>自适应探索</h2><p>跳过 {skip} 次，探索一轮 {one} 次，探索两轮 {two} 次。'
+                        f'共用 {summary["seconds"]:.2f} 仿真秒。0.24 N 微压 {summary["light"]} 轮，'
+                        f'0.32 N 微压 {summary["standard"]} 轮。两轮共用接近动作。</p>')
         if active:
             metrics = touch_metrics([data[s,"active"][0] for seeds in GROUPS.values() for s in seeds])
             n = metrics["completed"]
-            page.append(f'<h2>同一批抓取的风险预测</h2><p>完成 {n}/{metrics["attempts"]} 次探索，'
+            page.append(f'<h2>固定主动触觉的风险预测</h2><p>完成 {n}/{metrics["attempts"]} 次探索，'
                         f'探索用时共 {metrics["seconds"]:.2f} 秒，探索阶段损伤 {metrics["exploration_damage"]} 次。'
                         '只比较探索完成的抓取，两次预测均对照同一动作最后的结果。推拨不参与此项。'
                         'Brier 分数越低越好，分类阈值为 50%。AUC 衡量损伤动作能否排在未损伤动作之前，越高越好。'
@@ -150,6 +174,8 @@ def render(data,risk=False,active=False):
         page.append("</table></section>")
         if active:
             group["active"]["touch_metrics"] = touch_metrics(group["active"]["rows"])
+        if adaptive:
+            group["adaptive"]["exploration"] = exploration_stats(group["adaptive"]["rows"])
         if risk:
             metrics = prediction_errors(group["risk"]["rows"])
             group["risk"]["prediction_errors"] = metrics
@@ -178,7 +204,13 @@ def render(data,risk=False,active=False):
                         policy = f'<br>{scan["action_count"]} 个候选 · 策略概率 {scan["probability"]:.1%}'
                         if "forecast" in scan:
                             for key,label in (("forecast","规划"),("after_probe","试提")):
-                                if key=="after_probe" and "touch" in scan:
+                                if key=="after_probe" and "exploration" in scan:
+                                    exp = scan["exploration"]
+                                    plan = " → ".join(f'{c["pressure"]:.2f} N' for c in exp["cycles"]) or "跳过"
+                                    policy += f'<br>探索 {plan} · {exp["seconds"]:.2f} 秒'
+                                    if "before_close" in scan:
+                                        policy += f'<br>夹力上限 {scan["before_close"]["cap"]:.2f} N'
+                                elif key=="after_probe" and "touch" in scan:
                                     t = scan["touch"]
                                     policy += f'<br>触探 {t["seconds"]:.2f} 秒 · {t["peak"]:.2f} N'
                                     if "before_close" in scan:
@@ -207,9 +239,13 @@ if __name__=="__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--risk",action="store_true")
     parser.add_argument("--active",action="store_true")
+    parser.add_argument("--adaptive",action="store_true")
     args = parser.parse_args()
+    args.active = args.active or args.adaptive
     risk = args.risk or args.active
     orders = list(MODES)+(["risk"] if risk else [])+(["active"] if args.active else [])
+    if args.adaptive:
+        orders.append("adaptive")
     env = Table()
     data = {}
     with mj.Renderer(env.m,HEIGHT,WIDTH) as renderer:
@@ -219,4 +255,4 @@ if __name__=="__main__":
                     frames = []
                     row = attempt(env,renderer,seed,order,False,frames)
                     data[seed,order] = row,frames
-    render(data,risk,args.active)
+    render(data,risk,args.active,args.adaptive)

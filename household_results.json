@@ -1,0 +1,1586 @@
+{
+  "bottle": [
+    {
+      "success": true,
+      "count": 3,
+      "settled": [
+        "egg",
+        "ball",
+        "bottle"
+      ],
+      "seed": 96071,
+      "order": "adaptive",
+      "fault": false,
+      "log": [
+        {
+          "target": "egg",
+          "slot": 0,
+          "choice": {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 51.32,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 5.868,
+          "peak_N": 0.689,
+          "duration": 12.26,
+          "material": [
+            0.053,
+            1.35,
+            450.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.22292553137007176,
+            2.0025059169022787,
+            0.46565644243571225,
+            0.4595166487238165
+          ],
+          "force_offset": 0.0
+        },
+        {
+          "target": "ball",
+          "slot": 1,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 0.116,
+          "peak_N": 0.7033,
+          "duration": 12.26,
+          "material": [
+            0.043,
+            1.48,
+            190.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.2484754007991974,
+            5.225067647279282,
+            0.5416642500253881,
+            0.5406241226250864
+          ],
+          "force_offset": 0.0
+        },
+        {
+          "target": "bottle",
+          "slot": 2,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 1.237,
+          "peak_N": 0.7135,
+          "duration": 12.26,
+          "material": [
+            0.068,
+            1.36,
+            300.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.821153076225295,
+            2.514816484958172,
+            0.3405313491027984,
+            0.4166804593465074
+          ],
+          "force_offset": 0.0
+        }
+      ],
+      "scans": [
+        {
+          "time": 0.2,
+          "objects": [
+            {
+              "shape": "ball",
+              "x": 0.3995844,
+              "y": -0.153714,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "egg",
+              "x": 0.4879019,
+              "y": -0.127347,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "bottle",
+              "x": 0.5835991,
+              "y": -0.1684363,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 51.32,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 2,
+              "offset": 0.0,
+              "clearance_mm": 49.7,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 42.32,
+              "frees": 0,
+              "score": 42.32
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            0,
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.3333333333333333,
+          "action_count": 3,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.062349755606591145,
+              1.3700504311579182,
+              449.3632956519658
+            ],
+            "alternatives": [
+              {
+                "success": 0.8916996768900786,
+                "damage": 0.06297695373284162,
+                "seconds": 13.027582998302087
+              },
+              {
+                "success": 0.9372593678156208,
+                "damage": 0.049614602660988154,
+                "seconds": 13.087889246188565
+              },
+              {
+                "success": 0.9461837086882859,
+                "damage": 0.04574821782737367,
+                "seconds": 13.081281800363191
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.9372593678156208,
+            "damage": 0.049614602660988154,
+            "seconds": 13.087889246188565
+          }
+        },
+        {
+          "time": 12.46,
+          "objects": [
+            {
+              "shape": "ball",
+              "x": 0.3996378,
+              "y": -0.1479711,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "bottle",
+              "x": 0.583604,
+              "y": -0.1684082,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 80.0,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 80.0,
+              "frees": 0,
+              "score": 45.0
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.5,
+          "action_count": 2,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.08370144780842763,
+              1.2828030081879465,
+              193.32211638438008
+            ],
+            "alternatives": [
+              {
+                "success": 0.9246389498747407,
+                "damage": 0.03873268074620979,
+                "seconds": 12.911794164467786
+              },
+              {
+                "success": 0.9593806780682613,
+                "damage": 0.029403159758247716,
+                "seconds": 13.010086351483647
+              },
+              {
+                "success": 0.9658392649207707,
+                "damage": 0.026994685998569832,
+                "seconds": 13.012847879830888
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.9593806780682613,
+            "damage": 0.029403159758247716,
+            "seconds": 13.010086351483647
+          }
+        },
+        {
+          "time": 24.72,
+          "objects": [
+            {
+              "shape": "bottle",
+              "x": 0.5837359,
+              "y": -0.1683974,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 80.0,
+              "frees": 0,
+              "score": 45.0
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.049477487435411444,
+            "seconds": 12.845524233491794
+          },
+          "probability": 1.0,
+          "action_count": 1,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623433,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.07729302168776864,
+              1.3808087871963037,
+              315.24209341233956
+            ],
+            "alternatives": [
+              {
+                "success": 0.93254720817369,
+                "damage": 0.039153824602442794,
+                "seconds": 13.167786923404094
+              },
+              {
+                "success": 0.9609616593739129,
+                "damage": 0.030359701136102726,
+                "seconds": 13.233856879559719
+              },
+              {
+                "success": 0.9662386970791952,
+                "damage": 0.028187964581971692,
+                "seconds": 13.22244323836696
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.9609616593739129,
+            "damage": 0.030359701136102726,
+            "seconds": 13.233856879559719
+          }
+        },
+        {
+          "time": 36.98,
+          "objects": [],
+          "candidates": [],
+          "issue": null,
+          "free_slots": []
+        }
+      ]
+    },
+    {
+      "success": true,
+      "count": 3,
+      "settled": [
+        "ball",
+        "egg",
+        "bottle"
+      ],
+      "seed": 96072,
+      "order": "adaptive",
+      "fault": false,
+      "log": [
+        {
+          "target": "ball",
+          "slot": 0,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 49.62,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 5.704,
+          "peak_N": 0.6823,
+          "duration": 12.26,
+          "material": [
+            0.043,
+            1.48,
+            190.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.12360120232356164,
+            5.421902669205448,
+            0.5396079912810215,
+            0.5296445143014179
+          ],
+          "force_offset": 0.0
+        },
+        {
+          "target": "egg",
+          "slot": 1,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 57.1,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 1.136,
+          "peak_N": 0.7773,
+          "duration": 12.26,
+          "material": [
+            0.053,
+            1.35,
+            450.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.23670767247364888,
+            2.2259079983764503,
+            0.5390900789878166,
+            0.5474777197772529
+          ],
+          "force_offset": 0.025
+        },
+        {
+          "target": "bottle",
+          "slot": 2,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 0.026,
+          "peak_N": 0.7092,
+          "duration": 12.26,
+          "material": [
+            0.068,
+            1.36,
+            300.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.7206455787833188,
+            3.00775500110122,
+            0.5247749348435786,
+            0.3831278099846799
+          ],
+          "force_offset": 0.0
+        }
+      ],
+      "scans": [
+        {
+          "time": 0.2,
+          "objects": [
+            {
+              "shape": "ball",
+              "x": 0.3981163,
+              "y": -0.1306072,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "egg",
+              "x": 0.4937313,
+              "y": -0.1716974,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "bottle",
+              "x": 0.5878213,
+              "y": -0.157537,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 49.62,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 57.09,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 2,
+              "offset": 0.0,
+              "clearance_mm": 48.09,
+              "frees": 0,
+              "score": 45.0
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            0,
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.3333333333333333,
+          "action_count": 3,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.07440255148477484,
+              1.3151688632782272,
+              190.02403134115517
+            ],
+            "alternatives": [
+              {
+                "success": 0.9485422335864604,
+                "damage": 0.026891287793238815,
+                "seconds": 13.257117840979701
+              },
+              {
+                "success": 0.9717102294043275,
+                "damage": 0.020516357457132553,
+                "seconds": 13.349656775065444
+              },
+              {
+                "success": 0.9759898197422657,
+                "damage": 0.018938003042853407,
+                "seconds": 13.35017213873338
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.9717102294043275,
+            "damage": 0.020516357457132553,
+            "seconds": 13.349656775065444
+          }
+        },
+        {
+          "time": 12.46,
+          "objects": [
+            {
+              "shape": "egg",
+              "x": 0.493728,
+              "y": -0.1660104,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "bottle",
+              "x": 0.5878295,
+              "y": -0.1575741,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 57.1,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 48.1,
+              "frees": 0,
+              "score": 45.0
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.5,
+          "action_count": 2,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.07903724421319507,
+              1.2636863313096762,
+              470.0
+            ],
+            "alternatives": [
+              {
+                "success": 0.715340756880915,
+                "damage": 0.15562781649083693,
+                "seconds": 12.17951315887402
+              },
+              {
+                "success": 0.8291171703697893,
+                "damage": 0.13287928293170972,
+                "seconds": 12.248959547733257
+              },
+              {
+                "success": 0.855415898152932,
+                "damage": 0.12218887934239232,
+                "seconds": 12.258587126268832
+              }
+            ],
+            "index": 2,
+            "offset": 0.025,
+            "success": 0.855415898152932,
+            "damage": 0.12218887934239232,
+            "seconds": 12.258587126268832
+          }
+        },
+        {
+          "time": 24.72,
+          "objects": [
+            {
+              "shape": "bottle",
+              "x": 0.587851,
+              "y": -0.1575584,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 80.0,
+              "frees": 0,
+              "score": 45.0
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.049477487435411444,
+            "seconds": 12.845524233491794
+          },
+          "probability": 1.0,
+          "action_count": 1,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623433,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.0835726736838886,
+              1.3794672363252427,
+              304.04646035631913
+            ],
+            "alternatives": [
+              {
+                "success": 0.927371807629838,
+                "damage": 0.042500206942072065,
+                "seconds": 13.069288202872748
+              },
+              {
+                "success": 0.9577689250439722,
+                "damage": 0.03298274593209288,
+                "seconds": 13.133960108510866
+              },
+              {
+                "success": 0.9634440003456601,
+                "damage": 0.03061697090230674,
+                "seconds": 13.12173271028873
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.9577689250439722,
+            "damage": 0.03298274593209288,
+            "seconds": 13.133960108510866
+          }
+        },
+        {
+          "time": 36.98,
+          "objects": [],
+          "candidates": [],
+          "issue": null,
+          "free_slots": []
+        }
+      ]
+    }
+  ],
+  "mug": [
+    {
+      "success": true,
+      "count": 3,
+      "settled": [
+        "mug",
+        "egg",
+        "ball"
+      ],
+      "seed": 96071,
+      "order": "adaptive",
+      "fault": false,
+      "log": [
+        {
+          "target": "mug",
+          "slot": 0,
+          "choice": {
+            "index": 2,
+            "offset": 0.0,
+            "clearance_mm": 50.92,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 5.868,
+          "peak_N": 0.7575,
+          "duration": 12.26,
+          "material": [
+            0.075,
+            1.38,
+            460.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.1035634174603034,
+            2.3736013702788754,
+            0.5509256756275575,
+            0.5409504155715442
+          ],
+          "force_offset": 0.025
+        },
+        {
+          "target": "egg",
+          "slot": 1,
+          "choice": {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 51.27,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 0.016,
+          "peak_N": 0.7603,
+          "duration": 12.26,
+          "material": [
+            0.053,
+            1.35,
+            450.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.2265176788686929,
+            2.260697984725309,
+            0.5400821070796731,
+            0.5453727837144756
+          ],
+          "force_offset": 0.025
+        },
+        {
+          "target": "ball",
+          "slot": 2,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 0.034,
+          "peak_N": 0.698,
+          "duration": 12.26,
+          "material": [
+            0.043,
+            1.48,
+            190.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.2484417440529879,
+            5.2277465929447855,
+            0.5418418542575235,
+            0.5408366059091695
+          ],
+          "force_offset": 0.0
+        }
+      ],
+      "scans": [
+        {
+          "time": 0.2,
+          "objects": [
+            {
+              "shape": "ball",
+              "x": 0.3995844,
+              "y": -0.153714,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "egg",
+              "x": 0.4879019,
+              "y": -0.127347,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "mug",
+              "x": 0.5848177,
+              "y": -0.1692693,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 2,
+              "offset": 0.0,
+              "clearance_mm": 50.92,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 42.32,
+              "frees": 0,
+              "score": 42.32
+            },
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 40.92,
+              "frees": 0,
+              "score": 40.92
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            0,
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.3333333333333333,
+          "action_count": 3,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.06732666031347333,
+              1.3058874978323471,
+              451.2411722296251
+            ],
+            "alternatives": [
+              {
+                "success": 0.8311180375580998,
+                "damage": 0.09311896347038295,
+                "seconds": 12.676021899075288
+              },
+              {
+                "success": 0.9036710109217526,
+                "damage": 0.07469303946887779,
+                "seconds": 12.745968625405153
+              },
+              {
+                "success": 0.9186163024599004,
+                "damage": 0.06843740696822966,
+                "seconds": 12.748406116521597
+              }
+            ],
+            "index": 2,
+            "offset": 0.025,
+            "success": 0.9186163024599004,
+            "damage": 0.06843740696822966,
+            "seconds": 12.748406116521597
+          }
+        },
+        {
+          "time": 12.46,
+          "objects": [
+            {
+              "shape": "ball",
+              "x": 0.3996378,
+              "y": -0.1479711,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "egg",
+              "x": 0.4879085,
+              "y": -0.1216713,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 51.27,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 42.27,
+              "frees": 0,
+              "score": 42.27
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.5,
+          "action_count": 2,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.0779591328795477,
+              1.2678097892527855,
+              466.30073049323244
+            ],
+            "alternatives": [
+              {
+                "success": 0.7309165943085739,
+                "damage": 0.14711755833387954,
+                "seconds": 12.234980125492426
+              },
+              {
+                "success": 0.8398445652823652,
+                "damage": 0.12444400700966621,
+                "seconds": 12.304776845113656
+              },
+              {
+                "success": 0.8646138932474678,
+                "damage": 0.11431908087704422,
+                "seconds": 12.313492155711291
+              }
+            ],
+            "index": 2,
+            "offset": 0.025,
+            "success": 0.8646138932474678,
+            "damage": 0.11431908087704422,
+            "seconds": 12.313492155711291
+          }
+        },
+        {
+          "time": 24.72,
+          "objects": [
+            {
+              "shape": "ball",
+              "x": 0.3996262,
+              "y": -0.1479929,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 80.0,
+              "frees": 0,
+              "score": 45.0
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.049477487435411444,
+            "seconds": 12.845524233491794
+          },
+          "probability": 1.0,
+          "action_count": 1,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623433,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.08371206683141742,
+              1.2825291662258966,
+              193.25248433096777
+            ],
+            "alternatives": [
+              {
+                "success": 0.9245256254473988,
+                "damage": 0.038778896844567486,
+                "seconds": 12.910461843723544
+              },
+              {
+                "success": 0.9593277955461199,
+                "damage": 0.02943712224546696,
+                "seconds": 13.008828196745583
+              },
+              {
+                "success": 0.9657977467405973,
+                "damage": 0.027024867628453648,
+                "seconds": 13.011624225089797
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.9593277955461199,
+            "damage": 0.02943712224546696,
+            "seconds": 13.008828196745583
+          }
+        },
+        {
+          "time": 36.98,
+          "objects": [],
+          "candidates": [],
+          "issue": null,
+          "free_slots": []
+        }
+      ]
+    },
+    {
+      "success": true,
+      "count": 3,
+      "settled": [
+        "ball",
+        "mug",
+        "egg"
+      ],
+      "seed": 96072,
+      "order": "adaptive",
+      "fault": false,
+      "log": [
+        {
+          "target": "ball",
+          "slot": 0,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 49.62,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 5.704,
+          "peak_N": 0.6823,
+          "duration": 12.26,
+          "material": [
+            0.043,
+            1.48,
+            190.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.12360120232356164,
+            5.421902669205448,
+            0.5396079912810215,
+            0.5296445143014179
+          ],
+          "force_offset": 0.0
+        },
+        {
+          "target": "mug",
+          "slot": 1,
+          "choice": {
+            "index": 1,
+            "offset": 0.0,
+            "clearance_mm": 49.28,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 1.136,
+          "peak_N": 0.8111,
+          "duration": 12.26,
+          "material": [
+            0.075,
+            1.38,
+            460.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.10259246190821858,
+            2.3078250182972058,
+            0.5395098186571483,
+            0.5223764927474296
+          ],
+          "force_offset": 0.0
+        },
+        {
+          "target": "egg",
+          "slot": 2,
+          "choice": {
+            "index": 0,
+            "offset": 0.0,
+            "clearance_mm": 80.0,
+            "frees": 0,
+            "score": 45.0
+          },
+          "reason": "pass",
+          "contacts": [],
+          "other_motion_mm": 0.004,
+          "peak_N": 0.7713,
+          "duration": 12.26,
+          "material": [
+            0.053,
+            1.35,
+            450.0
+          ],
+          "feedback_steps": 30,
+          "probe": [
+            0.2370976940199998,
+            2.2253386679067537,
+            0.5375206768892593,
+            0.5476131110980826
+          ],
+          "force_offset": 0.025
+        }
+      ],
+      "scans": [
+        {
+          "time": 0.2,
+          "objects": [
+            {
+              "shape": "ball",
+              "x": 0.3981163,
+              "y": -0.1306072,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "egg",
+              "x": 0.4937313,
+              "y": -0.1716974,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "mug",
+              "x": 0.5889974,
+              "y": -0.1577382,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 49.62,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 2,
+              "offset": 0.0,
+              "clearance_mm": 49.27,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 39.27,
+              "frees": 0,
+              "score": 39.27
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            0,
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.3362869005164717,
+          "action_count": 3,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.07440255148477484,
+              1.3151688632782272,
+              190.02403134115517
+            ],
+            "alternatives": [
+              {
+                "success": 0.9485422335864604,
+                "damage": 0.026891287793238815,
+                "seconds": 13.257117840979701
+              },
+              {
+                "success": 0.9717102294043275,
+                "damage": 0.020516357457132553,
+                "seconds": 13.349656775065444
+              },
+              {
+                "success": 0.9759898197422657,
+                "damage": 0.018938003042853407,
+                "seconds": 13.35017213873338
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.9717102294043275,
+            "damage": 0.020516357457132553,
+            "seconds": 13.349656775065444
+          }
+        },
+        {
+          "time": 12.46,
+          "objects": [
+            {
+              "shape": "egg",
+              "x": 0.493728,
+              "y": -0.1660104,
+              "top": 0.04,
+              "yaw": 0.0
+            },
+            {
+              "shape": "mug",
+              "x": 0.589005,
+              "y": -0.1577008,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 1,
+              "offset": 0.0,
+              "clearance_mm": 49.28,
+              "frees": 0,
+              "score": 45.0
+            },
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 39.28,
+              "frees": 0,
+              "score": 39.28
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            1,
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.04947748743541146,
+            "seconds": 12.845524233491794
+          },
+          "probability": 0.5065836701208744,
+          "action_count": 2,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623436,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.06541187833817842,
+              1.33088912734606,
+              452.40208059976277
+            ],
+            "alternatives": [
+              {
+                "success": 0.8565764824657929,
+                "damage": 0.08084213451573137,
+                "seconds": 12.812145000596493
+              },
+              {
+                "success": 0.917835209860086,
+                "damage": 0.06426149894880341,
+                "seconds": 12.878448642500292
+              },
+              {
+                "success": 0.9302041198236728,
+                "damage": 0.05898479698730836,
+                "seconds": 12.877444310135635
+              }
+            ],
+            "index": 1,
+            "offset": 0.0,
+            "success": 0.917835209860086,
+            "damage": 0.06426149894880341,
+            "seconds": 12.878448642500292
+          }
+        },
+        {
+          "time": 24.72,
+          "objects": [
+            {
+              "shape": "egg",
+              "x": 0.4936926,
+              "y": -0.1660002,
+              "top": 0.04,
+              "yaw": 0.0
+            }
+          ],
+          "candidates": [
+            {
+              "index": 0,
+              "offset": 0.0,
+              "clearance_mm": 80.0,
+              "frees": 0,
+              "score": 45.0
+            }
+          ],
+          "issue": null,
+          "free_slots": [
+            2
+          ],
+          "forecast": {
+            "success": 0.9308998551175229,
+            "damage": 0.049477487435411444,
+            "seconds": 12.845524233491794
+          },
+          "probability": 1.0,
+          "action_count": 1,
+          "exploration": {
+            "context": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.14843246230623433,
+              0.9308998551175229
+            ],
+            "cycles": [],
+            "seconds": 0.0,
+            "scores": [
+              0.0,
+              -0.6408038950858609,
+              -0.30137229542466387
+            ]
+          },
+          "after_probe": {
+            "material": [
+              0.07905231661922905,
+              1.265098412639313,
+              470.0
+            ],
+            "alternatives": [
+              {
+                "success": 0.7172473166338436,
+                "damage": 0.1548215198665918,
+                "seconds": 12.185883454011002
+              },
+              {
+                "success": 0.8303043234154709,
+                "damage": 0.13204342529514398,
+                "seconds": 12.255184658723167
+              },
+              {
+                "success": 0.8563966144302747,
+                "damage": 0.12140954145353926,
+                "seconds": 12.264614786282621
+              }
+            ],
+            "index": 2,
+            "offset": 0.025,
+            "success": 0.8563966144302747,
+            "damage": 0.12140954145353926,
+            "seconds": 12.264614786282621
+          }
+        },
+        {
+          "time": 36.98,
+          "objects": [],
+          "candidates": [],
+          "issue": null,
+          "free_slots": []
+        }
+      ]
+    }
+  ]
+}

@@ -63,7 +63,9 @@ class Display:
                 f"L  {l.force[0]:.2f} N     R  {l.force[1]:.2f} N",
                 f"Peak  {l.peak_force:.2f} N     Gap  {sum(l.d.qpos[7:9])*1000:.1f} mm"]
         if l.delicate:
-            info.append(f"Target  {l.target:.2f} N     Limit  {LIMIT:.2f} N")
+            limit = getattr(l,"damage_limit",LIMIT)
+            f.linedata[2,1:4:2] = limit
+            info.append(f"Target  {l.target:.2f} N     Limit  {limit:.2f} N")
         if hasattr(l, "strategy"):
             from elastic import MAX_MM
             info[0] = f"PANDA   /   {l.strategy.upper()}   /   {status}"
@@ -119,6 +121,10 @@ class Display:
                 if "before_close" in scan:
                     pre = scan["before_close"]
                     info.append(f"Touch   k {pre['material'][2]:.0f} N/m   Damage {pre['damage']:.1%}   Cap {pre['cap']:.2f} N")
+                if "exploration" in scan:
+                    exp = scan["exploration"]
+                    info.append("Probe targets (N)   "+(" > ".join(f"{p:.2f}" for p in exp["targets"])
+                                or "skip"))
             if l.scans and width >= 760 and height >= 500:
                 mj.mjr_drawPixels(l.camera_preview.ravel(), None, mj.MjrRect(width-396,12,384,160), self.ctx)
         mj.mjr_overlay(0, 0, view, "\n".join(info), "", self.ctx)
@@ -138,7 +144,7 @@ class Display:
                         "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         if hasattr(l, "scans"):
             menu = (f"CLUTTER   {l.seed}\n1  Clearance    2  Nearest\n3  Push + pick    4  Joint PPO"
-                    "\n5  Risk PPO    6  Active touch\nLMB Orbit   RMB Pan   Wheel Zoom\nV  Top    C  Reset view"
+                    "\n5  Risk PPO    6  Active touch\n7  Adaptive touch\nLMB Orbit   RMB Pan   Wheel Zoom\nV  Top    C  Reset view"
                     f"\nF  First miss  {'ON' if l.miss_once else 'OFF'}"
                     "\nG  Run / replay\nN  New layout\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)

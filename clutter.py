@@ -52,7 +52,7 @@ def center(p):
 
 
 def half(p):
-    return np.array([.020 if p.shape == "cube" else .048, .020])
+    return np.array([{"cube":.020,"ball":.021,"egg":.030,"bottle":.021,"mug":.040}.get(p.shape,.048), .020])
 
 
 def separation(a, b, size=None, offset=0.):
@@ -105,7 +105,7 @@ def candidates(poses, attempts, strategy="plan"):
         # Finger pads and knuckles sweep across the short axis on closing.
         if any(separation(p,q)<.002 for q in others):
             continue
-        offsets = [0.] if p.shape=="cube" else [0.,-.011,.011]
+        offsets = [0.,-.011,.011] if p.shape in ("bar","round") else [0.]
         for offset in offsets:
             gap = min([separation(p,q,[.016,.062],offset) for q in others]+[.08])
             if gap < .004:

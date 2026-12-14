@@ -45,20 +45,23 @@ def main():
         modes.add_argument("--"+name,action="store_true")
     parser.add_argument("--seed",type=int,default=96000)
     parser.add_argument("--scenes",type=int,default=8)
-    parser.add_argument("--order",choices=("plan","nearest","push","joint","risk","active"),default="plan")
+    parser.add_argument("--order",choices=("plan","nearest","push","joint","risk","active","adaptive"),default="plan")
+    parser.add_argument("--household",choices=("mug","bottle"),help="Ball, egg and selected third item")
     parser.add_argument("--miss-once",action="store_true")
     a = parser.parse_args()
     if a.seed < 0 or a.scenes < 1:
         parser.error("invalid seed or scenes")
     if a.compare:
+        if a.household:
+            parser.error("Use --headless or --smoke for household scenes")
         benchmark(a.seed,a.scenes)
     elif a.headless:
-        env = Table()
+        env = Table(a.household)
         with mj.Renderer(env.m,HEIGHT,WIDTH) as renderer:
             print(json.dumps(attempt(env,renderer,a.seed,a.order,a.miss_once)))
     else:
         from clutter_view import show
-        show(a.seed, a.order, a.miss_once, a.smoke)
+        show(a.seed, a.order, a.miss_once, a.smoke, a.household)
 
 
 if __name__ == "__main__":

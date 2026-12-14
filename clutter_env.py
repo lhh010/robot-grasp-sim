@@ -12,8 +12,13 @@ from vision_env import capture
 
 
 class Table(SensorCarry):
-    def __init__(self):
-        super().__init__(spec=scene())
+    def __init__(self,household=None):
+        spec = scene()
+        self.items = SHAPES
+        if household:
+            from household import configure
+            self.items = configure(spec,household)
+        super().__init__(spec=spec)
         self.strategy = "robust"
         net = network()
         self.feedback = lambda x: net.forward(x)[0]
@@ -47,6 +52,7 @@ class Table(SensorCarry):
         self.decisions, self.joint_rng, self.joint_weights = [], None, None
         self.probe_reading, self.force_offset = None, 0.
         self.collect_touch = False
+        self.schedule = None
         self.materials = []
         m = self.m
         m.qpos_spring[:] = 0
@@ -54,19 +60,27 @@ class Table(SensorCarry):
             self.bind(i)
             rng = np.random.default_rng([seed,i,91])
             mass, mu, spring = rng.uniform([.038,1.12,180],[.118,1.5,470])
+            if self.items!=SHAPES:
+                from household import PROPERTIES
+                mass,mu,spring,_ = PROPERTIES[self.items[i]]
             self.materials.append((mass,mu,spring))
             m.body_mass[self.cube] = .7*mass-.01
             m.body_inertia[self.cube] = self.nominal[self.cube]*((.7*mass-.01)/.025)
             m.body_mass[self.slider] = .3*mass
             m.body_inertia[self.slider] = .4*.3*mass*.004**2
             m.geom_friction[list(self.parts),0] = mu
-            m.geom_rgba[self.cube_geom] = [.95,.69,.28,1]
+            m.geom_rgba[self.cube_geom] = ([.95,.69,.28,1] if self.items==SHAPES
+                                            else PROPERTIES[self.items[i]][3])
             for side in (-1,1):
                 b = m.body(f"{PREFIXES[i]}face{side}").id
                 m.jnt_stiffness[m.body_jntadr[b]] = spring
                 m.dof_damping[m.body_dofadr[b]] = 1.7*np.sqrt(.005*spring)
         mj.mj_setConst(m,self.d)
-        reset_scene(self,layout(np.random.default_rng(seed)))
+        if self.items==SHAPES:
+            reset_scene(self,layout(np.random.default_rng(seed)))
+        else:
+            from household import place
+            place(self,seed)
         mj.mj_step(m,self.d,nstep=100)
         self.phase, self.score = "ready", None
         self.target_name = None
@@ -111,6 +125,17 @@ class Table(SensorCarry):
             self.target = min(self.target,self.touch_cap)
         return super().grip()
 
+    @property
+    def damage_limit(self):
+        from lab import LIMIT
+        return .78 if self.items[self.index]=="egg" else LIMIT
+
+    def measure(self):
+        super().measure()
+        if self.items[self.index]=="egg" and self.peak_force>self.damage_limit:
+            self.broken = True
+            self.m.geom_rgba[self.cube_geom] = [.9,.03,.05,1]
+
     def trajectory(self):
         return super().trajectory(self.pick_height, 1.75)
 
@@ -138,7 +163,7 @@ class Table(SensorCarry):
 
     def run_pick(self, poses, choice, slot):
         self.probe_reading = None
-        if self.order in ("risk","active"):
+        if self.order in ("risk","active","adaptive"):
             self.force_offset = 0.
         p = poses[choice["index"]]
         name = self.target_name = p.shape
@@ -146,7 +171,7 @@ class Table(SensorCarry):
         self.yaw, self.pick_height = p.yaw, .5*p.top+.004
         self.goal = SLOTS[slot].copy()
         # One instance per category. Bind its simulated sensors after planning.
-        self.bind(SHAPES.index(name))
+        self.bind(self.items.index(name))
         trial = self.attempts.get(name,0)
         self.prepare_control(trial)
         self.attempts[name] = trial+1
@@ -161,7 +186,13 @@ class Table(SensorCarry):
                 raise
             reason, stages = "IK", []
         for phase, qs, index in stages:
-            if phase=="close" and (self.collect_touch or self.order=="active"):
+            if phase=="close" and self.order=="adaptive":
+                from exploration import probe
+                lift = next(path for name,path,_ in stages if name=="probe")
+                reason = yield from probe(self,qs,lift,self.scans[-1],p,choice)
+                if reason:
+                    break
+            elif phase=="close" and (self.collect_touch or self.order=="active"):
                 from active_touch import explore
                 lift = next(path for name,path,_ in stages if name=="probe")
                 reason = yield from explore(self,qs,lift,self.scans[-1])
@@ -177,7 +208,7 @@ class Table(SensorCarry):
             if index is not None:
                 if index == 0:
                     self.probe_reading = [float(self.slip), self.compression, *self.force.tolist()]
-                    if self.order in ("risk","active"):
+                    if self.order in ("risk","active","adaptive"):
                         from risk_policy import refine
                         self.force_offset = refine(p,choice,self.probe_reading,self.scans[-1])
                 self.choose(index)
@@ -205,7 +236,7 @@ class Table(SensorCarry):
             self.delivered[name] = slot
         shifts = np.linalg.norm(self.d.xpos[self.bodies,:2]-before[:,:2],axis=1)
         self.log.append(dict(target=name, slot=slot, choice=choice, reason=reason or "pass",
-            contacts=[SHAPES[j] for j in sorted(self.contacts_other)],
+            contacts=[self.items[j] for j in sorted(self.contacts_other)],
             other_motion_mm=round(float(max(np.delete(shifts,self.index)))*1000,3),
             peak_N=round(self.peak_force,4), duration=round(self.d.time-start_time,3),
             material=[round(float(x),5) for x in self.materials[self.index]],
@@ -213,13 +244,17 @@ class Table(SensorCarry):
 
     def run_table(self, renderer, on_scan=None):
         from push_grasp import MAX_PUSHES, plan_push, execute
-        budget = 6 + (MAX_PUSHES if self.order in ("push","joint","risk","active") else 0)
+        budget = 6 + (MAX_PUSHES if self.order in ("push","joint","risk","active","adaptive") else 0)
         for step in range(budget+1):
             self.phase = "observe"
             frame = capture(renderer,self,self.seed+step*100003)
             issue = None
             try:
-                poses = observe(*frame,self.weights)
+                if self.items==SHAPES:
+                    poses = observe(*frame,self.weights)
+                else:
+                    from household import detect
+                    poses = detect(frame[1],self.items)
                 if len({p.shape for p in poses})!=len(poses):
                     raise NoDetection("ambiguous instances")
             except NoDetection as exc:
@@ -230,12 +265,12 @@ class Table(SensorCarry):
             scan = dict(time=round(self.d.time,3), objects=[p.record() for p in poses],
                         candidates=choices, issue=issue, free_slots=free)
             self.scans.append(scan)
-            if self.order=="push" and not choices and not issue and free and step<budget:
+            if self.order=="push" and self.items==SHAPES and not choices and not issue and free and step<budget:
                 pushes = [s for s in self.log if s.get("kind")=="push"]
                 scan["push"] = plan_push(poses,self.attempts,pushes)
-            if self.order in ("joint","risk","active") and not issue and free and step<budget and len(self.delivered)<3:
+            if self.order in ("joint","risk","active","adaptive") and not issue and free and step<budget and len(self.delivered)<3:
                 pushes = [s for s in self.log if s.get("kind")=="push"]
-                if self.order in ("risk","active"):
+                if self.order in ("risk","active","adaptive"):
                     import risk_policy
                     action,decision = risk_policy.select(poses,self.attempts,pushes,scan)
                 else:
@@ -268,7 +303,7 @@ class Table(SensorCarry):
         self.phase="done"
         settled = []
         for name,slot in self.delivered.items():
-            b = self.bodies[SHAPES.index(name)]
+            b = self.bodies[self.items.index(name)]
             pos = self.d.xpos[b]
             velocity = self.d.qvel[self.m.body_dofadr[b]:][:3]
             if (np.linalg.norm(pos[:2]-SLOTS[slot])<.035 and abs(pos[2]-.02)<.005
