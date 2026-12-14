@@ -74,7 +74,7 @@ def advantages(steps, gamma=.99, lam=.95):
     return out
 
 
-def update(actor, critic, batch, sigma):
+def update(actor, critic, batch, sigma, actor_lr=.009):
     x, z, old, adv, returns = map(np.array, zip(*batch))
     adv = (adv-adv.mean())/(adv.std()+1e-8)
     for _ in range(6):
@@ -86,7 +86,7 @@ def update(actor, critic, batch, sigma):
             break
         active = np.where(adv > 0, ratio < 1.2, ratio > .8)
         grad = -active.astype(float)*adv*ratio*(z-mean)/(sigma**2*len(x))
-        actor.step(x, h, grad, .009)
+        actor.step(x, h, grad, actor_lr)
     for _ in range(8):
         v, h = critic.forward(x)
         critic.step(x, h, (v-returns)/len(x), .018)

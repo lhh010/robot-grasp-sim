@@ -74,6 +74,14 @@ class Display:
                 info.append(f"Shear  {l.shear:.2f} N    Down  {l.push:.2f} N")
                 if l.trace:
                     info.append(f"COM shift  {l.trace[-1][7]:+.2f} mm    Drift  {l.trace[-1][6]:+.2f} mm")
+            if hasattr(l, "packets"):
+                _, scale, delay, smooth = l.settings
+                info.append(f"Noise x{scale:g}   Delay {50*delay} ms   Filter {'ON' if smooth else 'OFF'}")
+                packet = l.packets[-1] if l.packets else None
+                if packet is not None:
+                    info.append(f"Sensor L {packet[0]:.2f}   R {packet[1]:.2f}   Shear {packet[2]:.2f} N")
+                elif l.phase == "carry":
+                    info.append("Waiting for first sensor packet")
             if l.lost:
                 info.append("Grip lost")
             if l.score:
@@ -94,10 +102,13 @@ class Display:
             if hasattr(l, "trace"):
                 menu = (f"{mode}  {l.sample}  /  {l.scene.upper()}\n1  PPO\n2  Feedback PPO"
                         "\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
+            if hasattr(l, "packets"):
+                menu = (f"{mode}  {l.sample}  /  {l.scene.upper()}\n1  Feedback PPO\n2  Filtered PPO"
+                        "\n3  Robust PPO\n\nG  Run / replay\nN  Next sample\nR  Reset     Esc  Exit")
         mj.mjr_overlay(0, 1, view, menu, "", self.ctx)
 
 
-def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None):
+def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None, profile=None):
     choices = TASKS
     if elastic:
         from elastic import Elastic, POLICIES
@@ -106,6 +117,10 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None)
         if scene:
             from tactile import Carry, load_feedback
             choices = ("ppo", "feedback")
+        if profile:
+            from sensor_lab import configure, POLICIES as sensor_choices
+            from sensors import SensorCarry, network
+            choices = sensor_choices
     if not glfw.init():
         raise RuntimeError("GLFW initialization failed")
     display = None
@@ -126,6 +141,8 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None)
             lab = display.lab
             if elastic:
                 lab.sample = seed
+                if profile:
+                    configure(lab, seed, profile, lab.strategy)
                 lab.prepare(np.random.default_rng(seed))
                 return
             lab.prepare(rng, TARGET if lab.task == "adaptive" else target,
@@ -137,9 +154,15 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None)
                 display.ctx.free()
                 display = None
             if elastic:
-                lab = Carry(hard, scene) if scene else Elastic(hard)
+                if profile:
+                    lab = SensorCarry(hard, scene)
+                else:
+                    lab = Carry(hard, scene) if scene else Elastic(hard)
                 lab.strategy = name
-                if name == "feedback":
+                if name == "robust":
+                    net = network()
+                    lab.feedback = lambda x: net.forward(x)[0]
+                elif name in ("feedback", "filtered"):
                     lab.feedback = load_feedback()
                 elif name == "ppo" and not scene:
                     lab.actor = load_actor()
@@ -191,7 +214,7 @@ def show(task, seed, target, smoke=False, hard=False, elastic=False, scene=None)
                     if j in (0, 250):
                         display.draw(1200, 760)
                 display.draw(1200, 760)
-                print(display.lab.score, flush=True)
+                print({k: v for k, v in display.lab.score.items() if k != "trace"}, flush=True)
                 if (not elastic and not display.lab.score["success"]) or mj.mjr_getError():
                     raise RuntimeError("Simulation or GL check failed")
             return
