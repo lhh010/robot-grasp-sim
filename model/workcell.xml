@@ -1,0 +1,24 @@
+<mujoco model="Panda tabletop pick and place">
+  <include file="panda.xml"/>
+  <option timestep="0.002" cone="elliptic" impratio="5"/>
+  <visual>
+    <headlight ambient=".45 .45 .45" diffuse=".65 .65 .65"/>
+    <global azimuth="135" elevation="-24" offwidth="1280" offheight="720"/>
+  </visual>
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".16 .19 .23" rgb2=".22 .26 .31" width="128" height="128"/>
+    <material name="floor_grid" texture="grid" texrepeat="5 5" texuniform="true"/>
+  </asset>
+  <worldbody>
+    <light pos="0 -1 2" dir="0 .3 -1" directional="true"/>
+    <geom type="plane" pos="0 0 -.70" size="3 3 .1" material="floor_grid"/>
+    <geom name="desk" type="box" pos=".55 0 -.037" size=".40 .45 .037" rgba=".25 .32 .42 1" friction=".85 .005 .0001"/>
+    <geom type="box" pos="0 0 -.35" size=".13 .16 .35" rgba=".16 .2 .28 1" contype="0" conaffinity="0"/>
+    <geom type="box" pos=".74 0 -.38" size=".08 .38 .32" rgba=".17 .22 .29 1" contype="0" conaffinity="0"/>
+    <site name="Goal" type="box" pos=".52 .18 .0006" size=".057 .057 .0005" rgba=".18 .85 .48 .9"/>
+    <body name="cube" pos=".49 -.15 .021">
+      <freejoint name="cube_free"/>
+      <geom name="cube_geom" type="box" size=".02 .02 .02" mass=".025" friction="1.6 .01 .001" condim="4" rgba="1 .48 .12 1"/>
+    </body>
+  </worldbody>
+</mujoco>

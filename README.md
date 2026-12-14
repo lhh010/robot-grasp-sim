@@ -1,0 +1,123 @@
+# 桌面机械臂抓取仿真 v0.1
+
+Franka Emika Panda、双指夹爪、桌面、橙色方块和绿色投放区。当前是**规则控制基线**，尚未训练强化学习模型。不连接真实机械臂。
+
+## Windows 启动
+
+将压缩包解压到 `E:\codex-pj`，它自带 `robot-grasp-sim` 文件夹。装好 64 位 Python 3.12 后，在 PowerShell 运行：
+
+```powershell
+cd E:\codex-pj\robot-grasp-sim
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1
+```
+
+这里的执行策略只用于新开的 PowerShell 进程，不修改系统设置。若不想用启动脚本，也可手动运行：
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe grasp.py
+```
+
+首次需联网安装依赖；机械臂素材已打包。打开窗口后按 **G** 开始，完成后继续按 **G** 可重播，关闭窗口退出。
+
+## 无窗口测试
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 -Headless -Episodes 10
+```
+
+第一轮是固定起点，后续按指定种子把起点在 X/Y 各扰动最多 2.5 cm。成功要求有双指接触抬升、夹爪张开释放、方块稳定落在桌面且距离目标中心小于 3.5 cm。方块由接触仿真搬运，没有焊接、绑定或中途改写物体位姿。
+
+- `grasp.py`：位置逆运动学、夹爪控制、动作序列与评估。
+- `model/workcell.xml`：桌面、方块和投放区。
+- `model/panda.xml` 与素材：Google DeepMind MuJoCo Menagerie 的 Franka Emika Panda；来源提交见 `model/UPSTREAM_COMMIT`，许可证见 `model/LICENSE`。
+
+## 精细操作实验台 v0.2 / v0.3
+
+原来的 run.ps1 和 grasp.py 仍启动 v0.1。新实验台共用项目 .venv 和原有依赖，在项目目录运行以下任一命令。
+
+```powershell
+.\.venv\Scripts\python.exe lab.py
+.\.venv\Scripts\python.exe lab.py --task adaptive --hard --seed 123
+```
+
+按 G 开始，结束后再次按 G 自动抽取下一个样本。R 中断并重抽，数字键立即切换任务，鼠标左键拖动视角，滚轮缩放，Esc 退出。窗口显示双指法向力、开度和全程峰值。曲线每 20 ms 采样，破损判定和峰值统计每 2 ms 更新。
+
+| 键 | 任务 | 实验内容 |
+|---|---|---|
+| 1 | cube | 普通方块，起点 X/Y 各随机 ±2 cm |
+| 2 | rotate | 长方体初始偏航 −40° 至 −10°，空中俯仰 15°、横滚 18°，最终水平放入偏航 30° 的浅槽。要求实际倾角超过 12°，落点误差小于 10 mm，三维角误差小于 6° |
+| 3 | fragile | 粉色刚体，逐步闭合并根据受力较大一指的法向力调节夹爪。默认目标 0.55 N，任一指超过 0.85 N 即变红并判失败。用 --force 0.05 或 --force 0.98 观察失败 |
+| 4 | adaptive | 质量、摩擦和起点随机，试提后由监督学习模型决定是否加力。--hard 只影响此任务 |
+
+![自适应抓取与接触力曲线](lab-preview.png)
+
+### 学习任务和复现
+
+物体质量 35–130 g，滑动摩擦系数 1.05–1.50。困难组取 105–130 g 和 1.05–1.20。先用 0.55 N 指令试提 4 mm，记录手腕和物体之间竖直距离的变化。输入来自仿真位姿，模型看不到质量和摩擦参数。训练标签为维持低力时整轮是否失败。枚举相邻样本的滑移中点，选分类错误最少的阈值。随附模型在 64 个样本上有 9 次低力失败，分类误差 4/64。试提滑移超过约 2.575 mm 时提高至 0.73 N，否则保持 0.55 N。两档力度由人工指定，轨迹和底层控制仍由规则生成。
+
+```powershell
+# 重新训练会覆盖项目内的 slip_tree.json
+.\.venv\Scripts\python.exe lab.py --train --episodes 64 --seed 2026
+# 三种策略按相同顺序重放同一批随机参数，每组独立计分
+.\.venv\Scripts\python.exe lab.py --compare --episodes 30 --seed 42
+.\.venv\Scripts\python.exe lab.py --compare --hard --episodes 12 --seed 123
+# 单任务回归，任务名可换成上表中的英文名
+.\.venv\Scripts\python.exe lab.py --headless --task rotate --episodes 10
+.\.venv\Scripts\python.exe -m unittest -v test_lab
+# 隐藏 GLFW 窗口，调用按键回调并实际渲染四个任务，需要 OpenGL
+.\.venv\Scripts\python.exe lab.py --smoke
+```
+
+| 本机测试 | 固定 0.55 N | 试提后统一 0.73 N | 学习策略 |
+|---|---:|---:|---:|
+| 普通组成功 | 29/30 | 30/30 | 30/30 |
+| 普通组平均单指峰值 | 0.634 N | 0.757 N | 0.602 N |
+| 困难组成功 | 0/12 | 11/12 | 11/12 |
+| 困难组平均单指峰值 | 1.360 N | 0.783 N | 0.783 N |
+
+目标力不等于实际峰值，滑动和碰撞也可能造成超限。困难组全部触发加力，第 2 个样本在抬升时达到 0.853 N，虽然落点误差只有 1.87 mm，仍记为破损。小样本结果仅适用于上述仿真条件。破损由阈值标记，不模拟材料断裂或弹性变形。初始物体平放，抓取位姿来自场景参数，尚未加入视觉估计。
+
+## 未知材质抓取实验
+
+在项目目录执行。只需原有 .venv 中的 NumPy 和 MuJoCo 等依赖，训练与对比都不创建窗口。
+
+```powershell
+# 使用已训练模型，运行 5 次无窗口抓取
+.\.venv\Scripts\python.exe material_lab.py --headless --policy ppo --episodes 5
+# 查看同一物体，按 1–4 切换控制器，再按 G
+.\.venv\Scripts\python.exe material_lab.py --seed 21000
+# 重新训练，会覆盖 elastic_ppo.npz 和 ppo_training.json
+.\.venv\Scripts\python.exe train_ppo.py --seed 17000 --updates 24 --batch 16
+# 每组 24 个物体，共 192 次评测，更新 elastic_results.json 和 comparison.html
+.\.venv\Scripts\python.exe material_lab.py --compare --episodes 24 --seed 21000
+# 单元测试与隐藏渲染检查
+.\.venv\Scripts\python.exe -m unittest -v test_lab test_elastic
+.\.venv\Scripts\python.exe material_lab.py --smoke
+```
+
+打开 [本机对比报告](comparison.html) 可切换测试组和样本。命令行参数 --hard 选择困难组，--compare 总是评测两组。3D 窗口中 G 重播当前样本，N 换下一个，R 中止并重置。数字键切换策略后沿用同一物体。左键拖动旋转视角，滚轮缩放。原实验台仍由 lab.py 启动。
+
+| 键 | --policy | 试提后的目标力 |
+|---|---|---|
+| 1 | fixed | 始终 0.55 N |
+| 2 | high | 始终 0.73 N |
+| 3 | tree | 加载原有 slip_tree.json，依据试提滑移选择 0.55 或 0.73 N |
+| 4 | ppo | 试提后、开始抬升和抬升 0.3 秒时各输出一次连续目标力，最后一次保持至释放 |
+
+### 物理模型与评分
+
+elastic.py 在原工作台上生成 40 mm 宽的夹心块。22 mm 刚性内芯的两侧各有一块 9 mm 厚的接触面，每侧通过独立的滑动关节、线性弹簧和阻尼器向内压缩，单侧最大行程 6 mm。两侧位移之和为压缩量。弹性沿夹取方向生效，未建模任意方向的弯曲、撕裂或断裂。
+
+单侧刚度在 150–480 N/m 之间随机采样，普通组总质量 35–130 g、摩擦系数 1.05–1.50，困难组总质量 105–130 g、摩擦系数 1.05–1.20。起点各轴随机 ±2 cm。所有控制器先用 0.55 N 试提 4 mm，再由控制策略给出目标力。底层每 2 ms 根据较大单指法向力调整夹爪指令。
+
+任一指超过 0.85 N 或总压缩超过 8 mm 记损伤。抬升、搬运中相对闭合时向下滑移超过 12 mm 记滑脱。出现这些情况提前结束，失败样本的最终位置和残余形变为中止时刻读数。成功需要双指抬升、峰值高度超过 12 cm、张开释放、落点误差小于 35 mm、高度误差小于 5 mm、平移速度低于 0.03 m/s，且残余压缩小于 0.3 mm。
+
+### 训练和评测方法
+
+train_ppo.py 用 NumPy 实现 PPO。策略网络和价值网络各有一个 12 单元 tanh 隐层。输入是试提滑移、当前压缩、较大单指力、相对试提后的新增滑移和动作阶段。滑移与压缩直接来自仿真状态，尚未引入传感噪声。训练采用高斯探索，经 tanh 映射至 0.39–0.79 N，测试采用确定性输出。动作在真实的 MuJoCo 仿真回合中执行，机械臂路径仍由逆运动学和规则生成。
+
+成功获得 2 分，失败扣 2 分。各次目标力按范围线性扣 0–0.1 分，最大压缩量按 8 mm 归一并最多扣 0.25 分。使用 GAE，折扣因子 0.99，λ 为 0.95，PPO 比率裁剪范围 0.8–1.2。每次更新对同一批数据最多优化策略 6 次，近似 KL 超过 0.035 即停止本批策略更新。价值网络每批更新 8 次。
+
+默认训练使用种子 17000–17047 的 48 个物体，普通和困难各半。缓存共同的试提状态，每次更新抽取 16 个样本并用当前策略重新执行后续物理过程。384 个训练回合会重复使用这些物体。默认测试使用独立种子 21000–21023 和 21024–21047，四种策略共享每个物体的试提快照。已有决策树沿用刚体任务权重，PPO 针对弹性任务训练，两者输入和决策次数也不同。结果只比较完整控制方案，不能据此推断算法普遍优劣。
