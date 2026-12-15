@@ -11,12 +11,12 @@ class ArmTests(unittest.TestCase):
         for noisy,name in ((False,"results"),(True,"noisy")):
             rows = json.loads(Path(f"experiments/arms/{name}.json").read_text())
             index = {(r["robot"],r["item"],r["seed"]):r for r in rows}
-            self.assertEqual(len(index),12*len(ARMS)*len(ITEMS))
+            self.assertEqual(len(index),12*3*len(ITEMS))
             self.assertEqual(len(index),len(rows))
             for seed in range(3190000,3190012):
                 start,yaw = fixture(seed)
                 errors = set()
-                for robot in ARMS:
+                for robot in ("panda","piper","ur5e"):
                     for item in ITEMS:
                         row = index[robot,item,seed]
                         self.assertEqual(row["start"],start.tolist())

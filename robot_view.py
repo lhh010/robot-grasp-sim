@@ -11,11 +11,14 @@ import numpy as np
 from clutter_view import drag_camera, zoom_camera
 from robot_bench import ARMS, ITEMS, Trial
 
+from transfer_ppo import GRIPS, MODES, choose, load_models
+
 ROBOTS = tuple(ARMS)
 
 
 class Session:
     def __init__(self,robot,item,seed):
+        self.mode,self.models = "rule",None
         self.seed,self.noisy = seed,False
         self.paused,self.action = False,None
         self.switch(robot,item)
@@ -30,10 +33,15 @@ class Session:
             self.action.close()
         self.action,self.paused = None,False
         self.env.reset(self.seed,self.noisy)
+        if self.mode!="rule" and self.models is None:
+            self.models = load_models()
+        self.grip = GRIPS[choose(self.env,self.mode,self.models)]
 
     def play(self):
         self.reset()
-        self.action = self.env.run()
+        grip = self.grip
+        print(self.mode,grip,"N",flush=True)
+        self.action = self.env.run(grip)
 
     def step(self):
         if self.action is not None and not self.paused:
@@ -83,6 +91,9 @@ class Window:
             i = (ITEMS.index(e.item)+(-1 if key==glfw.KEY_LEFT else 1))%len(ITEMS)
             s.switch(e.robot,ITEMS[i])
             self.load()
+        elif key==glfw.KEY_P:
+            s.mode = MODES[(MODES.index(s.mode)+1)%len(MODES)]
+            s.reset()
         elif key==glfw.KEY_G:
             s.play()
         elif key==glfw.KEY_SPACE and s.action is not None:
@@ -144,14 +155,17 @@ class Window:
 
         width = min(148,(w-340)//len(ROBOTS))
         for i,robot in enumerate(ROBOTS):
-            label(12+i*(width+4),h-48,width,f"{i+1}  {ARMS[robot].label}",
+            title = "WX250S" if robot=="wx250s" else ARMS[robot].label
+            label(12+i*(width+4),h-48,width,f"{i+1}  {title}",
                   glfw.KEY_1+i,robot==e.robot)
         label(w-302,h-48,44,"<",glfw.KEY_LEFT)
         label(w-254,h-48,194,e.item.upper(),glfw.KEY_TAB)
         label(w-56,h-48,44,">",glfw.KEY_RIGHT)
         status = "PAUSED" if s.paused else (e.score["reason"] if e.score else e.phase).upper()
         label(12,h-89,178,status,active=bool(e.score and e.score["success"]))
+        label(438,h-89,150,f"{s.grip:.3f} N")
         label(w-302,h-89,290,f"E   {'Pose error' if s.noisy else 'Known pose'}   /   {s.seed}",glfw.KEY_E,s.noisy)
+        label(194,h-89,240,f"P   {s.mode.upper()}",glfw.KEY_P,s.mode!="rule")
         label(12,12,145,"G   Replay" if e.score else "G   Start",glfw.KEY_G,True)
         label(161,12,153,"Space  Play" if s.paused else "Space  Pause",glfw.KEY_SPACE)
         label(318,12,125,"N   Next",glfw.KEY_N)
@@ -183,6 +197,8 @@ def smoke(ui,out):
     ui.key(w,glfw.KEY_F)
     ui.draw()
     ui.key(w,glfw.KEY_C)
+    ui.key(w,glfw.KEY_P)
+    assert s.mode=="shared"
     for i,name in enumerate(ROBOTS):
         ui.key(w,glfw.KEY_1+i)
         assert s.env.robot==name
@@ -210,10 +226,10 @@ def show(robot="panda",item="cube",seed=42,hidden=False,out=None):
     ui = win = None
     try:
         glfw.window_hint(glfw.VISIBLE,not hidden)
-        win = glfw.create_window(1200,760,"Grasp Lab  /  v0.19",None,None)
+        win = glfw.create_window(1200,760,"Grasp Lab  /  v0.20",None,None)
         if not win:
             raise RuntimeError("Cannot create OpenGL context")
-        glfw.set_window_size_limits(win,860,530,glfw.DONT_CARE,glfw.DONT_CARE)
+        glfw.set_window_size_limits(win,1080,530,glfw.DONT_CARE,glfw.DONT_CARE)
         glfw.make_context_current(win)
         glfw.swap_interval(0 if hidden else 1)
         ui = Window(win,Session(robot,item,seed))

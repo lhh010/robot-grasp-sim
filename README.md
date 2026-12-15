@@ -1,8 +1,8 @@
-# Panda、PiPER 与 UR5e 桌面抓取仿真
+# 五机械臂桌面抓取仿真
 
-MuJoCo 仿真项目，包含规则控制、决策树、弹性物体抓取和 PPO 触觉反馈。默认启动三机械臂演示。`run.ps1 -Classic` 或 `grasp.py --classic` 保留 v0.1 原版窗口。所有任务都在仿真中完成，不连接真实机械臂。
+MuJoCo 仿真项目，包含规则控制、决策树、弹性物体抓取和 PPO 触觉反馈。默认启动五机械臂演示。`run.ps1 -Classic` 或 `grasp.py --classic` 保留 v0.1 原版窗口。所有任务都在仿真中完成，不连接真实机械臂。
 
-最新实验见 [v0.19 三机械臂抓取对比](experiments/arms/README.md)。此前版本见 [v0.18 柔顺指尖与分阶段 PPO](experiments/compliant/README.md)。刚性附件对照见 [v0.17 六自由度抓取与杯耳穿入](experiments/threading/README.md)。基线见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
+最新实验见 [v0.20 五机械臂共享 PPO 与留一迁移](experiments/transfer/README.md)。上一版见 [v0.19 三机械臂抓取对比](experiments/arms/README.md)。此前版本见 [v0.18 柔顺指尖与分阶段 PPO](experiments/compliant/README.md)。刚性附件对照见 [v0.17 六自由度抓取与杯耳穿入](experiments/threading/README.md)。基线见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
 
 ## Windows 启动
 
@@ -23,20 +23,23 @@ py -3.12 -m venv .venv
 
 首次需联网安装依赖；机械臂素材已打包。打开窗口后按 **G** 开始，完成后继续按 **G** 可重播，关闭窗口退出。
 
-## v0.19 三机械臂抓取对比
+## v0.20 五机械臂演示
 
 [实验报告与三台机械臂的仿真画面](experiments/arms/README.md) · [模型来源及许可证](model/SOURCES.md)
 
-在同一个 3D 窗口里切换 Panda、PiPER 和 UR5e。切换会停止当前动作并回到同一种子和物品的初始状态。可点击按钮，也可用以下快捷键。
+在同一个 3D 窗口里切换五台机械臂。切换会停止当前动作并回到同一种子和物品的初始状态。可点击按钮，也可用以下快捷键。
 
 | 按键 | 操作 |
 |---|---|
-| 1 / 2 / 3 | Panda / PiPER / UR5e |
+| 1 / 2 / 3 / 4 / 5 | Panda / PiPER / UR5e / WidowX 250S / SO-101 |
+| P | 规则、共享 PPO、独立 PPO、留一迁移 PPO 循环切换，按 G 运行 |
 | 左右方向键或 Tab | 切换方块、弹性球、水瓶、鸡蛋、马克杯 |
 | G / 空格 / R | 开始或重播 / 暂停与继续 / 重置 |
 | N / E | 下一个场景 / 切换模拟定位误差 |
 | F / C / V | 跟随物体近看 / 恢复默认视角 / 俯视 |
 | 左键拖动 / 右键拖动 / 滚轮 | 旋转 / 平移 / 缩放 |
+
+## v0.19 三机械臂抓取对比
 
 使用相同规则控制时，已知位姿组三台各通过 60/60。加入位置和偏航误差后，Panda 通过 53/60，PiPER 41/60，UR5e 60/60。UR5e 使用本项目的简化双指夹爪，PiPER 增设 15 cm 底座。本轮建立跨机器人规则基线，原有 Panda 触觉 PPO 和柔性附件实验保留各自入口。
 
@@ -44,9 +47,9 @@ py -3.12 -m venv .venv
 
 ```powershell
 .\.venv\Scripts\python.exe robot_view.py --robot piper --item mug --seed 42
-.\.venv\Scripts\python.exe robot_bench.py
-.\.venv\Scripts\python.exe robot_bench.py --noisy
-.\.venv\Scripts\python.exe robot_view.py --smoke --item mug --out experiments/arms
+.\.venv\Scripts\python.exe robot_bench.py --legacy
+.\.venv\Scripts\python.exe robot_bench.py --legacy --noisy
+.\.venv\Scripts\python.exe robot_view.py --smoke --item mug --out __pycache__/smoke
 ```
 
 ## Panda 原版无窗口测试

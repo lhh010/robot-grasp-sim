@@ -27,11 +27,13 @@ class Arm:
     yaw_offset: float = 0.
     riser: float = 0.
     ik_seed: tuple = ()
+    base_x: float = 0.
+    forward_x: bool = False
 
 
 def parallel_tool(spec):
     """Project-local 80 mm parallel tool on the UR flange, not a vendor gripper."""
-    wrist = spec.body("wrist_3_link")
+    wrist = spec.body("wrist_3_link") or spec.body("gripper")
     site = spec.site("attachment_site")
     hand = wrist.add_body(name="parallel80",pos=site.pos,quat=site.quat)
     hand.add_geom(type=G.mjGEOM_BOX,pos=[0,0,.021],size=[.026,.054,.021],
@@ -50,6 +52,27 @@ def parallel_tool(spec):
                           forcelimited=True,forcerange=[-8,8])
 
 
+def so_tool(spec):
+    # Keep the five arm joints. Exchange the asymmetric claw at the roll flange.
+    spec.delete(spec.actuator("gripper"))
+    hand = spec.body("gripper")
+    for obj in [*hand.bodies,*hand.geoms,*hand.sites]:
+        spec.delete(obj)
+    hand.add_site(name="attachment_site",pos=[0,0,-.01],quat=[0,1,0,0],size=[.001]*3)
+    parallel_tool(spec)
+
+
+def widow_pads(spec):
+    # Simplified flat contact surfaces on the coupled sliders.
+    for side,name in [(1,"left"),(-1,"right")]:
+        finger = spec.body(f"wx250s/{name}_finger_link")
+        for geom in list(finger.geoms):
+            if geom.contype:
+                spec.delete(geom)
+        finger.add_geom(type=G.mjGEOM_BOX,size=[.012,.005,.012],pos=[.045,side*.005,0],
+                        rgba=[.19,.22,.25,1],mass=0)
+
+
 ARMS = {
     "panda":Arm("Panda","panda",tuple(HOME),"hand",.103,
                 ("left_finger","right_finger"),(1,1),(2.,),ik_seed=(-.32,.05,0.,-2.58,0.,2.63,.45)),
@@ -57,6 +80,12 @@ ARMS = {
                 "link6",.123,("link7","link8"),(1,-1),(2.,),yaw_offset=180.,riser=.15),
     "ur5e":Arm("UR5e","universal_robots_ur5e/ur5e",(-3.14,-1.57,1.57,-1.57,-1.57,-1.57),
                "parallel80",.087,("jaw_l","jaw_r"),(1,1),(1.,1.),parallel_tool),
+    "wx250s":Arm("WidowX 250S","trossen_wx250s/wx250s",(0,-.96,1.16,0,-.3,0),
+                 "wx250s/gripper_link",.111,("wx250s/left_finger_link","wx250s/right_finger_link"),
+                 (1,-1),(2.,),widow_pads,ik_seed=(0,.4,.1,0,1.07,0),forward_x=True),
+    "so101":Arm("SO-101","robotstudio_so101/so101",(0,0,0,0,0),
+                "parallel80",.087,("jaw_l","jaw_r"),(1,1),(1.,1.),so_tool,
+                riser=.08,base_x=.204,ik_seed=(.6,.3,.2,1.,-.6)),
 }
 
 
@@ -66,10 +95,11 @@ def robot_spec(arm):
         s.delete(key)
     if arm.mount:
         arm.mount(s)
+    s.worldbody.bodies[0].pos[0] += arm.base_x
     if arm.riser:
         s.worldbody.bodies[0].pos[2] += arm.riser
         s.worldbody.add_geom(type=G.mjGEOM_CYLINDER,size=[.081,arm.riser/2,0],
-                             pos=[0,0,arm.riser/2],rgba=[.17,.21,.28,1])
+                             pos=[arm.base_x,0,arm.riser/2],rgba=[.17,.21,.28,1])
     for body in s.bodies:
         if body.name!="world":
             body.gravcomp = 1.
@@ -86,6 +116,12 @@ class Robot:
         joints = m.body_jntadr[self.fingers]
         self.jaws = m.jnt_qposadr[joints]
         self.tcp = np.array([0.,0.,arm.tcp])
+        self.frame = rotation(arm.yaw_offset)@DOWN
+        if arm.forward_x:
+            self.tcp = np.array([arm.tcp,0.,0.])
+            self.frame = rotation(0,90)
+            m.dof_armature[joints] = .01
+            m.dof_frictionloss[joints] = 0.
         self.jp,self.jr = np.empty((2,3,m.nv))
         self.lo,self.hi = m.jnt_range[:n].T
         assert np.array_equal(m.actuator_trnid[:n,0],np.arange(n))
@@ -106,7 +142,7 @@ class Robot:
     def solve(self,xyz,yaw,start):
         m,d = self.m,self.ik
         target = np.empty(4)
-        mj.mju_mat2Quat(target,(rotation(yaw+self.arm.yaw_offset)@DOWN).ravel())
+        mj.mju_mat2Quat(target,(rotation(yaw)@self.frame).ravel())
         q = np.array(start,float)
         for _ in range(160):
             d.qpos[:self.n] = q

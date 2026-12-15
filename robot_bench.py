@@ -95,7 +95,7 @@ class Trial:
         rot = self.d.xmat[self.arm.hand].reshape(3,3)
         return dict(robot=self.robot,phase=self.phase,
                     tcp_m=self.d.xpos[self.arm.hand]+rot@self.arm.tcp,
-                    orientation=rot@rotation(-self.config.yaw_offset),
+                    orientation=rot@self.arm.frame.T@np.diag([1.,-1.,-1.]),
                     gap_m=self.arm.opening(),normal_N=self.force.copy(),
                     joints_rad=self.d.qpos[:self.arm.n].copy(),
                     pick_xy_m=self.start+self.offset[:2],yaw_deg=self.yaw+self.offset[2],
@@ -159,7 +159,7 @@ class Trial:
         if self.phase in ("lift","carry") and h>.075 and min(self.force)>.01:
             self.bilateral = True
 
-    def run(self):
+    def run(self,grip=.435):
         reason = None
         try:
             stages = list(self.plan())
@@ -173,7 +173,7 @@ class Trial:
                 if self.phase in ("approach","lower","release","retreat"):
                     effort = 150*(.064-gap)
                 else:
-                    effort = -.435*min(1.,(i+1)/180) if self.phase=="close" else -.435
+                    effort = -grip*min(1.,(i+1)/180) if self.phase=="close" else -grip
                 self.arm.step(q,qd,effort)
                 self.measure()
                 if self.damaged:
@@ -228,14 +228,16 @@ if __name__=="__main__":
     parser.add_argument("--seed",type=int,default=3190000)
     parser.add_argument("--episodes",type=int,default=12,help="per arm and item")
     parser.add_argument("--workers",type=int,default=3)
+    parser.add_argument("--legacy",action="store_true",help="v0.19 three-arm suite")
     parser.add_argument("--noisy",action="store_true")
     parser.add_argument("--out",type=Path)
     args = parser.parse_args()
     if min(args.episodes,args.workers)<1 or args.seed<0:
         parser.error("expected positive counts and non-negative seed")
     if args.out is None:
-        args.out = Path("experiments/arms")/("noisy.json" if args.noisy else "results.json")
-    jobs = [(a,i,range(args.seed,args.seed+args.episodes),args.noisy) for i in ITEMS for a in ARMS]
+        args.out = Path("experiments/arms" if args.legacy else "experiments/five_arms")/("noisy.json" if args.noisy else "results.json")
+    robots = ("panda","piper","ur5e") if args.legacy else tuple(ARMS)
+    jobs = [(a,i,range(args.seed,args.seed+args.episodes),args.noisy) for i in ITEMS for a in robots]
     with ProcessPoolExecutor(args.workers) as pool:
         results = [r for rows in pool.map(group,jobs) for r in rows]
     args.out.parent.mkdir(exist_ok=True,parents=True)
