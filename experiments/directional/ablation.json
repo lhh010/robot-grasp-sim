@@ -1,0 +1,5099 @@
+[
+  {
+    "policy": "body_static",
+    "seed": 970000,
+    "scale": 0.95,
+    "obs": [
+      0.5108900030082864,
+      -0.15437275701310063,
+      18.081260743779882,
+      0.9524475336074829
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6312,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 162.86,
+    "pairs": {
+      "body/body": 449
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      1.541416386012795,
+      1.1375947893622111,
+      0.3474648903700599,
+      0.18393681924741276
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970000,
+    "scale": 0.95,
+    "obs": [
+      0.5108900030082864,
+      -0.15437275701310063,
+      18.081260743779882,
+      0.9524475336074829
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6394,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 162.87,
+    "pairs": {
+      "body/body": 449
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      1.541416386012795,
+      1.1375947893622111,
+      0.3474648903700599,
+      0.18393681924741276
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970000,
+    "scale": 0.95,
+    "obs": [
+      0.5108900030082864,
+      -0.15437275701310063,
+      18.081260743779882,
+      0.9524475336074829
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5758,
+    "duration": 9.668,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 142.36,
+    "pairs": {
+      "rim/body": 115,
+      "rim/rim": 7,
+      "body/rim": 199,
+      "body/body": 54
+    },
+    "lift": {
+      "body/body": 22,
+      "body/rim": 109,
+      "rim/rim": 4
+    },
+    "probe": [
+      0.46867027382609117,
+      1.2367776284648055,
+      0.4122825205855991,
+      0.46493208818554177
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970000,
+    "scale": 0.95,
+    "obs": [
+      0.5108900030082864,
+      -0.15437275701310063,
+      18.081260743779882,
+      0.9524475336074829
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.2292,
+    "duration": 8.196,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "probe",
+    "peak_mm": 20.39,
+    "pairs": {
+      "body/rim": 18,
+      "rim/rim": 1
+    },
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970000,
+    "scale": 0.95,
+    "obs": [
+      0.5108900030082864,
+      -0.15437275701310063,
+      18.081260743779882,
+      0.9524475336074829
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5597,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.81,
+    "pairs": {
+      "rim/handle": 391
+    },
+    "lift": {
+      "rim/handle": 214
+    },
+    "probe": [
+      1.925457411596554,
+      1.546612286158502e-05,
+      0.0,
+      0.3640408716656246
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970000,
+    "scale": 0.95,
+    "obs": [
+      0.5108900030082864,
+      -0.15437275701310063,
+      18.081260743779882,
+      0.9524475336074829
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5927,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.82,
+    "pairs": {
+      "rim/handle": 391
+    },
+    "lift": {
+      "rim/handle": 214
+    },
+    "probe": [
+      1.925457411596554,
+      1.546612286158502e-05,
+      0.0,
+      0.3640408716656246
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 970001,
+    "scale": 1.08,
+    "obs": [
+      0.50067243025286,
+      -0.17456493439901621,
+      -11.520275719316956,
+      1.0812619924545288
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7181,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.6,
+    "pairs": {
+      "body/body": 593
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.13103281140085243,
+      2.0168611872630815,
+      0.472224377048838,
+      0.4564916823418893
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970001,
+    "scale": 1.08,
+    "obs": [
+      0.50067243025286,
+      -0.17456493439901621,
+      -11.520275719316956,
+      1.0812619924545288
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.748,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.61,
+    "pairs": {
+      "body/body": 593
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.13103281140085243,
+      2.0168611872630815,
+      0.472224377048838,
+      0.4564916823418893
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970001,
+    "scale": 1.08,
+    "obs": [
+      0.50067243025286,
+      -0.17456493439901621,
+      -11.520275719316956,
+      1.0812619924545288
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5433,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.75,
+    "pairs": {
+      "body/rim": 402,
+      "rim/rim": 194
+    },
+    "lift": {
+      "body/rim": 144,
+      "rim/rim": 66
+    },
+    "probe": [
+      0.2528772385117506,
+      2.161210624119985,
+      0.49907636215286666,
+      0.4952678455766168
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970001,
+    "scale": 1.08,
+    "obs": [
+      0.50067243025286,
+      -0.17456493439901621,
+      -11.520275719316956,
+      1.0812619924545288
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5795,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.76,
+    "pairs": {
+      "body/rim": 403,
+      "rim/rim": 193
+    },
+    "lift": {
+      "body/rim": 145,
+      "rim/rim": 65
+    },
+    "probe": [
+      0.2528772385117506,
+      2.161210624119985,
+      0.49907636215286666,
+      0.4952678455766168
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970001,
+    "scale": 1.08,
+    "obs": [
+      0.50067243025286,
+      -0.17456493439901621,
+      -11.520275719316956,
+      1.0812619924545288
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.246,
+    "duration": 5.99,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970001,
+    "scale": 1.08,
+    "obs": [
+      0.50067243025286,
+      -0.17456493439901621,
+      -11.520275719316956,
+      1.0812619924545288
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.6105,
+    "duration": 6.034,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 970002,
+    "scale": 0.95,
+    "obs": [
+      0.5300299467055272,
+      -0.134768092887239,
+      -33.48593520259677,
+      0.9513574242591858
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8563,
+    "duration": 8.914,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 31.09,
+    "pairs": {
+      "body/body": 87
+    },
+    "lift": {},
+    "probe": [
+      2.245849766887256,
+      1.299885532813555,
+      0.3207777247274842,
+      0.2705740759789168
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970002,
+    "scale": 0.95,
+    "obs": [
+      0.5300299467055272,
+      -0.134768092887239,
+      -33.48593520259677,
+      0.9513574242591858
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8563,
+    "duration": 8.914,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 31.09,
+    "pairs": {
+      "body/body": 87
+    },
+    "lift": {},
+    "probe": [
+      2.245849766887256,
+      1.299885532813555,
+      0.3207777247274842,
+      0.2705740759789168
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970002,
+    "scale": 0.95,
+    "obs": [
+      0.5300299467055272,
+      -0.134768092887239,
+      -33.48593520259677,
+      0.9513574242591858
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7411,
+    "duration": 9.79,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 141.45,
+    "pairs": {
+      "rim/body": 312,
+      "rim/rim": 10
+    },
+    "lift": {
+      "rim/body": 137,
+      "rim/rim": 10
+    },
+    "probe": [
+      0.5768726749297431,
+      1.7422489184023926,
+      0.41599607994512433,
+      0.38743314652168714
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970002,
+    "scale": 0.95,
+    "obs": [
+      0.5300299467055272,
+      -0.134768092887239,
+      -33.48593520259677,
+      0.9513574242591858
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7734,
+    "duration": 10.176,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 141.46,
+    "pairs": {
+      "rim/body": 312,
+      "rim/rim": 49
+    },
+    "lift": {
+      "rim/body": 137,
+      "rim/rim": 49
+    },
+    "probe": [
+      0.5768726749297431,
+      1.7422489184023926,
+      0.41599607994512433,
+      0.38743314652168714
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970002,
+    "scale": 0.95,
+    "obs": [
+      0.5300299467055272,
+      -0.134768092887239,
+      -33.48593520259677,
+      0.9513574242591858
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.8458,
+    "duration": 10.104,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 161.29,
+    "pairs": {
+      "handle/body": 117,
+      "handle/rim": 114
+    },
+    "lift": {
+      "handle/body": 68,
+      "handle/rim": 114
+    },
+    "probe": [
+      1.9094852447821968,
+      0.0,
+      0.3984478944014893,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970002,
+    "scale": 0.95,
+    "obs": [
+      0.5300299467055272,
+      -0.134768092887239,
+      -33.48593520259677,
+      0.9513574242591858
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7118,
+    "duration": 9.694,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 154.9,
+    "pairs": {
+      "handle/body": 83,
+      "body/rim": 94,
+      "handle/rim": 1,
+      "body/body": 17,
+      "rim/body": 57
+    },
+    "lift": {
+      "handle/body": 2,
+      "rim/body": 34,
+      "body/body": 16,
+      "body/rim": 88
+    },
+    "probe": [
+      1.8978238395259694,
+      0.0006478557804343558,
+      0.18023742381848315,
+      0.3474587398535036
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 970003,
+    "scale": 1.08,
+    "obs": [
+      0.5145409542133772,
+      -0.17928624291124,
+      30.660981978073337,
+      1.0789977312088013
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7968,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.35,
+    "pairs": {
+      "body/body": 451
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      1.5013465162768274,
+      1.2016689588442708,
+      0.38950347106359695,
+      0.15157232899625683
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970003,
+    "scale": 1.08,
+    "obs": [
+      0.5145409542133772,
+      -0.17928624291124,
+      30.660981978073337,
+      1.0789977312088013
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8548,
+    "duration": 12.584,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "place",
+    "peak_mm": 160.36,
+    "pairs": {
+      "body/body": 443
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      1.5013465162768274,
+      1.2016689588442708,
+      0.38950347106359695,
+      0.15157232899625683
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970003,
+    "scale": 1.08,
+    "obs": [
+      0.5145409542133772,
+      -0.17928624291124,
+      30.660981978073337,
+      1.0789977312088013
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.6394,
+    "duration": 9.744,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 140.0,
+    "pairs": {
+      "rim/rim": 126,
+      "body/rim": 203,
+      "body/body": 57
+    },
+    "lift": {
+      "body/body": 22,
+      "body/rim": 110,
+      "rim/rim": 9
+    },
+    "probe": [
+      0.6350427809932446,
+      0.8869930066171156,
+      0.45504156023553954,
+      0.4749524242580135
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970003,
+    "scale": 1.08,
+    "obs": [
+      0.5145409542133772,
+      -0.17928624291124,
+      30.660981978073337,
+      1.0789977312088013
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5957,
+    "duration": 9.842,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 137.18,
+    "pairs": {
+      "body/rim": 93,
+      "rim/rim": 187
+    },
+    "lift": {
+      "rim/rim": 150
+    },
+    "probe": [
+      2.7676000982944373,
+      1.59046760145111,
+      0.40879628130925416,
+      0.33854267017412365
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970003,
+    "scale": 1.08,
+    "obs": [
+      0.5145409542133772,
+      -0.17928624291124,
+      30.660981978073337,
+      1.0789977312088013
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9215,
+    "duration": 6.092,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970003,
+    "scale": 1.08,
+    "obs": [
+      0.5145409542133772,
+      -0.17928624291124,
+      30.660981978073337,
+      1.0789977312088013
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9215,
+    "duration": 6.092,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 970004,
+    "scale": 0.95,
+    "obs": [
+      0.49121824271723336,
+      -0.15001082205725896,
+      -26.857837760782065,
+      0.9547743201255798
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6811,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 165.71,
+    "pairs": {
+      "body/body": 520
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      0.5092132221533457,
+      1.6651886439005348,
+      0.39895154601576555,
+      0.371142002604773
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970004,
+    "scale": 0.95,
+    "obs": [
+      0.49121824271723336,
+      -0.15001082205725896,
+      -26.857837760782065,
+      0.9547743201255798
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6811,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 165.71,
+    "pairs": {
+      "body/body": 520
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      0.5092132221533457,
+      1.6651886439005348,
+      0.39895154601576555,
+      0.371142002604773
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970004,
+    "scale": 0.95,
+    "obs": [
+      0.49121824271723336,
+      -0.15001082205725896,
+      -26.857837760782065,
+      0.9547743201255798
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.8376,
+    "duration": 9.784,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 141.67,
+    "pairs": {
+      "rim/body": 293,
+      "rim/rim": 71
+    },
+    "lift": {
+      "rim/body": 76,
+      "rim/rim": 71
+    },
+    "probe": [
+      0.35710717379262846,
+      1.837695494982866,
+      0.44844012365547925,
+      0.41639916728630944
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970004,
+    "scale": 0.95,
+    "obs": [
+      0.49121824271723336,
+      -0.15001082205725896,
+      -26.857837760782065,
+      0.9547743201255798
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.8376,
+    "duration": 10.14,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 141.68,
+    "pairs": {
+      "rim/body": 293,
+      "rim/rim": 106
+    },
+    "lift": {
+      "rim/body": 76,
+      "rim/rim": 106
+    },
+    "probe": [
+      0.35710717379262846,
+      1.837695494982866,
+      0.44844012365547925,
+      0.41639916728630944
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970004,
+    "scale": 0.95,
+    "obs": [
+      0.49121824271723336,
+      -0.15001082205725896,
+      -26.857837760782065,
+      0.9547743201255798
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.0331,
+    "duration": 9.688,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 160.82,
+    "pairs": {
+      "handle/body": 82,
+      "handle/rim": 110
+    },
+    "lift": {
+      "handle/body": 32,
+      "handle/rim": 110
+    },
+    "probe": [
+      1.9060055980900659,
+      0.0,
+      0.39877742538398386,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970004,
+    "scale": 0.95,
+    "obs": [
+      0.49121824271723336,
+      -0.15001082205725896,
+      -26.857837760782065,
+      0.9547743201255798
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9102,
+    "duration": 8.812,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 21.74,
+    "pairs": {
+      "handle/rim": 6
+    },
+    "lift": {},
+    "probe": [
+      1.9150638777468143,
+      0.0,
+      0.3783919708162092,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 970005,
+    "scale": 1.08,
+    "obs": [
+      0.46947489529392583,
+      -0.159114762801567,
+      -36.078427765293384,
+      1.0801185369491577
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7396,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.32,
+    "pairs": {
+      "body/body": 467
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      2.233932827446619,
+      1.4707129812221758,
+      0.3287996823619344,
+      0.3532712325321299
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970005,
+    "scale": 1.08,
+    "obs": [
+      0.46947489529392583,
+      -0.159114762801567,
+      -36.078427765293384,
+      1.0801185369491577
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7394,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.32,
+    "pairs": {
+      "body/body": 467
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      2.233932827446619,
+      1.4707129812221758,
+      0.3287996823619344,
+      0.3532712325321299
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970005,
+    "scale": 1.08,
+    "obs": [
+      0.46947489529392583,
+      -0.159114762801567,
+      -36.078427765293384,
+      1.0801185369491577
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "placement",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7252,
+    "duration": 13.82,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.21,
+    "pairs": {
+      "rim/rim": 367,
+      "rim/body": 79
+    },
+    "lift": {
+      "rim/rim": 210
+    },
+    "probe": [
+      0.4291803927220089,
+      1.83975008712151,
+      0.43689375017740223,
+      0.40971940546971314
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970005,
+    "scale": 1.08,
+    "obs": [
+      0.46947489529392583,
+      -0.159114762801567,
+      -36.078427765293384,
+      1.0801185369491577
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "placement",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7325,
+    "duration": 13.82,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.22,
+    "pairs": {
+      "rim/rim": 372,
+      "rim/body": 79
+    },
+    "lift": {
+      "rim/rim": 210
+    },
+    "probe": [
+      0.4291803927220089,
+      1.83975008712151,
+      0.43689375017740223,
+      0.40971940546971314
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970005,
+    "scale": 1.08,
+    "obs": [
+      0.46947489529392583,
+      -0.159114762801567,
+      -36.078427765293384,
+      1.0801185369491577
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.4849,
+    "duration": 6.006,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970005,
+    "scale": 1.08,
+    "obs": [
+      0.46947489529392583,
+      -0.159114762801567,
+      -36.078427765293384,
+      1.0801185369491577
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8634,
+    "duration": 6.09,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 970006,
+    "scale": 0.95,
+    "obs": [
+      0.46830533767373167,
+      -0.1789012492653254,
+      -33.04459551137291,
+      0.9519011378288269
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.784,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 165.25,
+    "pairs": {
+      "body/body": 486
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      1.0030461062035811,
+      1.5222428893904787,
+      0.34500015513835414,
+      0.4093773001195915
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970006,
+    "scale": 0.95,
+    "obs": [
+      0.46830533767373167,
+      -0.1789012492653254,
+      -33.04459551137291,
+      0.9519011378288269
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.784,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 165.25,
+    "pairs": {
+      "body/body": 486
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      1.0030461062035811,
+      1.5222428893904787,
+      0.34500015513835414,
+      0.4093773001195915
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970006,
+    "scale": 0.95,
+    "obs": [
+      0.46830533767373167,
+      -0.1789012492653254,
+      -33.04459551137291,
+      0.9519011378288269
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6116,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.66,
+    "pairs": {
+      "rim/body": 233,
+      "rim/rim": 286
+    },
+    "lift": {
+      "rim/body": 34,
+      "rim/rim": 176
+    },
+    "probe": [
+      0.37445318118120574,
+      1.6757317327159722,
+      0.3981299939725055,
+      0.41215120176426956
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970006,
+    "scale": 0.95,
+    "obs": [
+      0.46830533767373167,
+      -0.1789012492653254,
+      -33.04459551137291,
+      0.9519011378288269
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6366,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.66,
+    "pairs": {
+      "rim/body": 233,
+      "rim/rim": 310
+    },
+    "lift": {
+      "rim/body": 34,
+      "rim/rim": 176
+    },
+    "probe": [
+      0.37445318118120574,
+      1.6757317327159722,
+      0.3981299939725055,
+      0.41215120176426956
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970006,
+    "scale": 0.95,
+    "obs": [
+      0.46830533767373167,
+      -0.1789012492653254,
+      -33.04459551137291,
+      0.9519011378288269
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5712,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.75,
+    "pairs": {
+      "handle/body": 114,
+      "handle/rim": 281
+    },
+    "lift": {
+      "handle/body": 61,
+      "handle/rim": 153
+    },
+    "probe": [
+      1.9014800249396446,
+      0.0,
+      0.3999186597118275,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970006,
+    "scale": 0.95,
+    "obs": [
+      0.46830533767373167,
+      -0.1789012492653254,
+      -33.04459551137291,
+      0.9519011378288269
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.6072,
+    "duration": 9.65,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 158.04,
+    "pairs": {
+      "handle/body": 2,
+      "handle/rim": 185
+    },
+    "lift": {
+      "handle/rim": 135
+    },
+    "probe": [
+      1.9162742911081332,
+      0.0,
+      0.3760955190909988,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 970007,
+    "scale": 1.08,
+    "obs": [
+      0.48803454698944354,
+      -0.14564677731218678,
+      -1.3056184434499924,
+      1.0786747932434082
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6727,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.56,
+    "pairs": {
+      "body/body": 561
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.1977605476479044,
+      1.812825469371497,
+      0.391101186648425,
+      0.4444115718856251
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 970007,
+    "scale": 1.08,
+    "obs": [
+      0.48803454698944354,
+      -0.14564677731218678,
+      -1.3056184434499924,
+      1.0786747932434082
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6818,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.56,
+    "pairs": {
+      "body/body": 561
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.1977605476479044,
+      1.812825469371497,
+      0.391101186648425,
+      0.4444115718856251
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 970007,
+    "scale": 1.08,
+    "obs": [
+      0.48803454698944354,
+      -0.14564677731218678,
+      -1.3056184434499924,
+      1.0786747932434082
+    ],
+    "action": 4,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.523,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 140.93,
+    "pairs": {
+      "body/rim": 342,
+      "rim/rim": 231
+    },
+    "lift": {
+      "body/rim": 108,
+      "rim/rim": 103
+    },
+    "probe": [
+      0.29639290204620805,
+      1.8294636682145367,
+      0.3838936740198132,
+      0.4582422881899231
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 970007,
+    "scale": 1.08,
+    "obs": [
+      0.48803454698944354,
+      -0.14564677731218678,
+      -1.3056184434499924,
+      1.0786747932434082
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5889,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.83,
+    "pairs": {
+      "body/rim": 368,
+      "rim/rim": 208
+    },
+    "lift": {
+      "body/rim": 130,
+      "rim/rim": 80
+    },
+    "probe": [
+      0.24754828819804897,
+      1.9823104992348688,
+      0.44286920020060316,
+      0.4688599876314574
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 970007,
+    "scale": 1.08,
+    "obs": [
+      0.48803454698944354,
+      -0.14564677731218678,
+      -1.3056184434499924,
+      1.0786747932434082
+    ],
+    "action": 8,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.97,
+    "duration": 6.082,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 970007,
+    "scale": 1.08,
+    "obs": [
+      0.48803454698944354,
+      -0.14564677731218678,
+      -1.3056184434499924,
+      1.0786747932434082
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.4205,
+    "duration": 6.044,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680000,
+    "scale": 0.95,
+    "obs": [
+      0.45543125023429604,
+      -0.16650708875008735,
+      -0.05541571824266517,
+      0.9490218758583069
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7752,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.99,
+    "pairs": {
+      "body/body": 468
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      2.073884607568674,
+      1.441057285119225,
+      0.34813545660883577,
+      0.3546298508817773
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680000,
+    "scale": 0.95,
+    "obs": [
+      0.45543125023429604,
+      -0.16650708875008735,
+      -0.05541571824266517,
+      0.9490218758583069
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7752,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.99,
+    "pairs": {
+      "body/body": 468
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      2.073884607568674,
+      1.441057285119225,
+      0.34813545660883577,
+      0.3546298508817773
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680000,
+    "scale": 0.95,
+    "obs": [
+      0.45543125023429604,
+      -0.16650708875008735,
+      -0.05541571824266517,
+      0.9490218758583069
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 4.9956,
+    "duration": 12.582,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "place",
+    "peak_mm": 141.91,
+    "pairs": {
+      "body/rim": 307,
+      "rim/rim": 125
+    },
+    "lift": {
+      "body/rim": 118,
+      "rim/rim": 92
+    },
+    "probe": [
+      0.4250325045443287,
+      1.8278916792650763,
+      0.4087354108493549,
+      0.4306442843428699
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680000,
+    "scale": 0.95,
+    "obs": [
+      0.45543125023429604,
+      -0.16650708875008735,
+      -0.05541571824266517,
+      0.9490218758583069
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7108,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.92,
+    "pairs": {
+      "body/rim": 307,
+      "rim/rim": 131
+    },
+    "lift": {
+      "body/rim": 118,
+      "rim/rim": 92
+    },
+    "probe": [
+      0.4250325045443287,
+      1.8278916792650763,
+      0.4087354108493549,
+      0.4306442843428699
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680000,
+    "scale": 0.95,
+    "obs": [
+      0.45543125023429604,
+      -0.16650708875008735,
+      -0.05541571824266517,
+      0.9490218758583069
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9131,
+    "duration": 9.844,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 159.62,
+    "pairs": {
+      "handle/body": 70,
+      "handle/rim": 135
+    },
+    "lift": {
+      "handle/body": 20,
+      "handle/rim": 135
+    },
+    "probe": [
+      1.9000919306049469,
+      0.0,
+      0.3988976630458313,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680000,
+    "scale": 0.95,
+    "obs": [
+      0.45543125023429604,
+      -0.16650708875008735,
+      -0.05541571824266517,
+      0.9490218758583069
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8972,
+    "duration": 9.824,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 159.25,
+    "pairs": {
+      "handle/rim": 204
+    },
+    "lift": {
+      "handle/rim": 155
+    },
+    "probe": [
+      1.9441442986412456,
+      1.058522812736426e-05,
+      0.3616966827861938,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680001,
+    "scale": 1.08,
+    "obs": [
+      0.4686771261925634,
+      -0.1610462743590283,
+      26.52928202037797,
+      1.081002950668335
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6618,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 158.32,
+    "pairs": {
+      "body/body": 227,
+      "body/rim": 221
+    },
+    "lift": {
+      "body/body": 91,
+      "body/rim": 123
+    },
+    "probe": [
+      1.5510234351785168,
+      1.1060759903631197,
+      0.43959704333525745,
+      0.08678926948020252
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680001,
+    "scale": 1.08,
+    "obs": [
+      0.4686771261925634,
+      -0.1610462743590283,
+      26.52928202037797,
+      1.081002950668335
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6987,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 158.33,
+    "pairs": {
+      "body/body": 227,
+      "body/rim": 221
+    },
+    "lift": {
+      "body/body": 91,
+      "body/rim": 123
+    },
+    "probe": [
+      1.5510234351785168,
+      1.1060759903631197,
+      0.43959704333525745,
+      0.08678926948020252
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680001,
+    "scale": 1.08,
+    "obs": [
+      0.4686771261925634,
+      -0.1610462743590283,
+      26.52928202037797,
+      1.081002950668335
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.55,
+    "duration": 9.784,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 139.53,
+    "pairs": {
+      "rim/rim": 234,
+      "body/rim": 117,
+      "body/body": 28,
+      "rim/body": 18
+    },
+    "lift": {
+      "rim/rim": 145
+    },
+    "probe": [
+      0.32965344718782763,
+      0.9278737387288469,
+      0.40748586915900264,
+      0.42998857415235614
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680001,
+    "scale": 1.08,
+    "obs": [
+      0.4686771261925634,
+      -0.1610462743590283,
+      26.52928202037797,
+      1.081002950668335
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5551,
+    "duration": 9.636,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 137.52,
+    "pairs": {
+      "body/rim": 30,
+      "rim/rim": 225
+    },
+    "lift": {
+      "rim/rim": 131
+    },
+    "probe": [
+      2.5057606513886195,
+      1.703740431996332,
+      0.40458394740508513,
+      0.40874872440731735
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680001,
+    "scale": 1.08,
+    "obs": [
+      0.4686771261925634,
+      -0.1610462743590283,
+      26.52928202037797,
+      1.081002950668335
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9381,
+    "duration": 6.088,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680001,
+    "scale": 1.08,
+    "obs": [
+      0.4686771261925634,
+      -0.1610462743590283,
+      26.52928202037797,
+      1.081002950668335
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9381,
+    "duration": 6.088,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680002,
+    "scale": 0.95,
+    "obs": [
+      0.45112002923475425,
+      -0.14200054729883166,
+      35.11829256462986,
+      0.9522343277931213
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6615,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 159.92,
+    "pairs": {
+      "body/body": 71,
+      "rim/body": 79,
+      "body/rim": 286,
+      "rim/rim": 1
+    },
+    "lift": {
+      "rim/body": 31,
+      "body/body": 22,
+      "body/rim": 160
+    },
+    "probe": [
+      1.5821370694790726,
+      0.993308933612721,
+      0.45549350489210916,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680002,
+    "scale": 0.95,
+    "obs": [
+      0.45112002923475425,
+      -0.14200054729883166,
+      35.11829256462986,
+      0.9522343277931213
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6939,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 159.93,
+    "pairs": {
+      "body/body": 71,
+      "rim/body": 79,
+      "body/rim": 285,
+      "rim/rim": 2
+    },
+    "lift": {
+      "rim/body": 31,
+      "body/body": 22,
+      "body/rim": 160
+    },
+    "probe": [
+      1.5821370694790726,
+      0.993308933612721,
+      0.45549350489210916,
+      0.0
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680002,
+    "scale": 0.95,
+    "obs": [
+      0.45112002923475425,
+      -0.14200054729883166,
+      35.11829256462986,
+      0.9522343277931213
+    ],
+    "action": 20,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 2.6826,
+    "duration": 9.586,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 144.65,
+    "pairs": {
+      "rim/body": 166,
+      "body/body": 112,
+      "body/rim": 57,
+      "rim/rim": 2
+    },
+    "lift": {
+      "body/body": 59,
+      "body/rim": 27,
+      "rim/body": 38,
+      "rim/rim": 2
+    },
+    "probe": [
+      0.10100074496346978,
+      8.598460905036656e-05,
+      0.4570843381296617,
+      0.45835715954729367
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680002,
+    "scale": 0.95,
+    "obs": [
+      0.45112002923475425,
+      -0.14200054729883166,
+      35.11829256462986,
+      0.9522343277931213
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7362,
+    "duration": 9.27,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 139.63,
+    "pairs": {
+      "body/rim": 43,
+      "rim/rim": 172
+    },
+    "lift": {
+      "rim/rim": 93
+    },
+    "probe": [
+      2.675549185299317,
+      1.2111428246846228,
+      0.3432132748215706,
+      0.22317681741561274
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680002,
+    "scale": 0.95,
+    "obs": [
+      0.45112002923475425,
+      -0.14200054729883166,
+      35.11829256462986,
+      0.9522343277931213
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8743,
+    "duration": 9.48,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 162.64,
+    "pairs": {
+      "body/handle": 190,
+      "rim/handle": 32
+    },
+    "lift": {
+      "body/handle": 92,
+      "rim/handle": 32
+    },
+    "probe": [
+      1.8739232524232348,
+      9.287560192034121e-05,
+      0.0,
+      0.40072987779578434
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680002,
+    "scale": 0.95,
+    "obs": [
+      0.45112002923475425,
+      -0.14200054729883166,
+      35.11829256462986,
+      0.9522343277931213
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8841,
+    "duration": 9.482,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 162.64,
+    "pairs": {
+      "body/handle": 190,
+      "rim/handle": 32
+    },
+    "lift": {
+      "body/handle": 92,
+      "rim/handle": 32
+    },
+    "probe": [
+      1.8739232524232348,
+      9.287560192034121e-05,
+      0.0,
+      0.40072987779578434
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680003,
+    "scale": 1.08,
+    "obs": [
+      0.4485333356746296,
+      -0.17813455398433625,
+      10.709337319185405,
+      1.0783042907714844
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6773,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.54,
+    "pairs": {
+      "body/body": 457
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      2.9645780955533385,
+      1.2151963513722481,
+      0.2905882634349322,
+      0.3250596606466812
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680003,
+    "scale": 1.08,
+    "obs": [
+      0.4485333356746296,
+      -0.17813455398433625,
+      10.709337319185405,
+      1.0783042907714844
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7033,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.55,
+    "pairs": {
+      "body/body": 457
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      2.9645780955533385,
+      1.2151963513722481,
+      0.2905882634349322,
+      0.3250596606466812
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680003,
+    "scale": 1.08,
+    "obs": [
+      0.4485333356746296,
+      -0.17813455398433625,
+      10.709337319185405,
+      1.0783042907714844
+    ],
+    "action": 17,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.0015,
+    "duration": 9.486,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 138.82,
+    "pairs": {
+      "body/rim": 108,
+      "rim/rim": 123
+    },
+    "lift": {
+      "rim/rim": 119
+    },
+    "probe": [
+      1.410427544915216,
+      0.0,
+      0.2735567208341641,
+      0.2520117000243256
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680003,
+    "scale": 1.08,
+    "obs": [
+      0.4485333356746296,
+      -0.17813455398433625,
+      10.709337319185405,
+      1.0783042907714844
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5707,
+    "duration": 9.778,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 138.67,
+    "pairs": {
+      "body/rim": 162,
+      "rim/rim": 119
+    },
+    "lift": {
+      "body/rim": 26,
+      "rim/rim": 119
+    },
+    "probe": [
+      1.1315937556500706,
+      1.5829562835871407,
+      0.35480508316245546,
+      0.3672157770864031
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680003,
+    "scale": 1.08,
+    "obs": [
+      0.4485333356746296,
+      -0.17813455398433625,
+      10.709337319185405,
+      1.0783042907714844
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.985,
+    "duration": 6.066,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680003,
+    "scale": 1.08,
+    "obs": [
+      0.4485333356746296,
+      -0.17813455398433625,
+      10.709337319185405,
+      1.0783042907714844
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.985,
+    "duration": 6.066,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680004,
+    "scale": 0.95,
+    "obs": [
+      0.5213073797578839,
+      -0.12789106856459134,
+      26.4540401238507,
+      0.950700044631958
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.0674,
+    "duration": 8.728,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 20.36,
+    "pairs": {
+      "body/body": 50
+    },
+    "lift": {},
+    "probe": [
+      1.5968992329145337,
+      0.9863503118234661,
+      0.45846422868405845,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680004,
+    "scale": 0.95,
+    "obs": [
+      0.5213073797578839,
+      -0.12789106856459134,
+      26.4540401238507,
+      0.950700044631958
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.0674,
+    "duration": 8.728,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 20.36,
+    "pairs": {
+      "body/body": 50
+    },
+    "lift": {},
+    "probe": [
+      1.5968992329145337,
+      0.9863503118234661,
+      0.45846422868405845,
+      0.0
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680004,
+    "scale": 0.95,
+    "obs": [
+      0.5213073797578839,
+      -0.12789106856459134,
+      26.4540401238507,
+      0.950700044631958
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.629,
+    "duration": 9.754,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 142.43,
+    "pairs": {
+      "rim/rim": 108,
+      "body/rim": 221,
+      "body/body": 50
+    },
+    "lift": {
+      "body/body": 20,
+      "body/rim": 117,
+      "rim/rim": 5
+    },
+    "probe": [
+      0.4138206760508495,
+      0.9572329140689881,
+      0.4350926185193569,
+      0.4264788445149028
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680004,
+    "scale": 0.95,
+    "obs": [
+      0.5213073797578839,
+      -0.12789106856459134,
+      26.4540401238507,
+      0.950700044631958
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.8236,
+    "duration": 9.748,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 138.54,
+    "pairs": {
+      "body/rim": 15,
+      "rim/rim": 124,
+      "body/body": 1,
+      "rim/body": 129
+    },
+    "lift": {
+      "rim/body": 19,
+      "rim/rim": 122
+    },
+    "probe": [
+      2.732046813140945,
+      1.4274610461440904,
+      0.33968376523437466,
+      0.3370955825863889
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680004,
+    "scale": 0.95,
+    "obs": [
+      0.5213073797578839,
+      -0.12789106856459134,
+      26.4540401238507,
+      0.950700044631958
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5662,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.3,
+    "pairs": {
+      "rim/handle": 392
+    },
+    "lift": {
+      "rim/handle": 213
+    },
+    "probe": [
+      1.901685600277439,
+      0.00025690801504892226,
+      0.0,
+      0.37431096589083335
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680004,
+    "scale": 0.95,
+    "obs": [
+      0.5213073797578839,
+      -0.12789106856459134,
+      26.4540401238507,
+      0.950700044631958
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5662,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.3,
+    "pairs": {
+      "rim/handle": 392
+    },
+    "lift": {
+      "rim/handle": 213
+    },
+    "probe": [
+      1.901685600277439,
+      0.00025690801504892226,
+      0.0,
+      0.37431096589083335
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680005,
+    "scale": 1.08,
+    "obs": [
+      0.49277333713784344,
+      -0.13620603499871167,
+      31.99276272406389,
+      1.080083966255188
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.8173,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 157.91,
+    "pairs": {
+      "body/body": 144,
+      "rim/body": 148,
+      "body/rim": 152,
+      "rim/rim": 1
+    },
+    "lift": {
+      "rim/body": 69,
+      "body/rim": 66,
+      "body/body": 78
+    },
+    "probe": [
+      1.5334020175747642,
+      0.9690551660823596,
+      0.4445011440460378,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680005,
+    "scale": 1.08,
+    "obs": [
+      0.49277333713784344,
+      -0.13620603499871167,
+      31.99276272406389,
+      1.080083966255188
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.8173,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 157.92,
+    "pairs": {
+      "body/body": 96,
+      "rim/body": 146,
+      "body/rim": 203
+    },
+    "lift": {
+      "rim/body": 70,
+      "body/rim": 127,
+      "body/body": 16
+    },
+    "probe": [
+      1.5334020175747642,
+      0.9690551660823596,
+      0.4445011440460378,
+      0.0
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680005,
+    "scale": 1.08,
+    "obs": [
+      0.49277333713784344,
+      -0.13620603499871167,
+      31.99276272406389,
+      1.080083966255188
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7037,
+    "duration": 9.704,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 139.59,
+    "pairs": {
+      "rim/rim": 190,
+      "body/rim": 131,
+      "body/body": 61
+    },
+    "lift": {
+      "body/body": 6,
+      "body/rim": 40,
+      "rim/rim": 92
+    },
+    "probe": [
+      0.38973460511733393,
+      0.9059060350320516,
+      0.373461616603541,
+      0.4062348272575501
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680005,
+    "scale": 1.08,
+    "obs": [
+      0.49277333713784344,
+      -0.13620603499871167,
+      31.99276272406389,
+      1.080083966255188
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9355,
+    "duration": 6.138,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680005,
+    "scale": 1.08,
+    "obs": [
+      0.49277333713784344,
+      -0.13620603499871167,
+      31.99276272406389,
+      1.080083966255188
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9671,
+    "duration": 6.106,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680005,
+    "scale": 1.08,
+    "obs": [
+      0.49277333713784344,
+      -0.13620603499871167,
+      31.99276272406389,
+      1.080083966255188
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9671,
+    "duration": 6.106,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680006,
+    "scale": 0.95,
+    "obs": [
+      0.4956270637519679,
+      -0.14721120589891606,
+      38.42487986537227,
+      0.9541704058647156
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5322,
+    "duration": 9.03,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 34.44,
+    "pairs": {
+      "body/body": 48,
+      "rim/body": 13,
+      "body/rim": 4
+    },
+    "lift": {},
+    "probe": [
+      1.5972166676126998,
+      0.9903026385688788,
+      0.4540462154576017,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680006,
+    "scale": 0.95,
+    "obs": [
+      0.4956270637519679,
+      -0.14721120589891606,
+      38.42487986537227,
+      0.9541704058647156
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5322,
+    "duration": 9.03,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 34.44,
+    "pairs": {
+      "body/body": 48,
+      "rim/body": 13,
+      "body/rim": 4
+    },
+    "lift": {},
+    "probe": [
+      1.5972166676126998,
+      0.9903026385688788,
+      0.4540462154576017,
+      0.0
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680006,
+    "scale": 0.95,
+    "obs": [
+      0.4956270637519679,
+      -0.14721120589891606,
+      38.42487986537227,
+      0.9541704058647156
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6388,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 142.1,
+    "pairs": {
+      "body/rim": 252,
+      "rim/rim": 216,
+      "body/body": 65
+    },
+    "lift": {
+      "body/body": 26,
+      "body/rim": 97,
+      "rim/rim": 87
+    },
+    "probe": [
+      1.2389943212604282,
+      0.7459665835662206,
+      0.3770495443256039,
+      0.39899609478380593
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680006,
+    "scale": 0.95,
+    "obs": [
+      0.4956270637519679,
+      -0.14721120589891606,
+      38.42487986537227,
+      0.9541704058647156
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5723,
+    "duration": 9.57,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 139.69,
+    "pairs": {
+      "body/rim": 142,
+      "rim/rim": 101
+    },
+    "lift": {
+      "body/rim": 22,
+      "rim/rim": 101
+    },
+    "probe": [
+      2.156243250011389,
+      1.1136496179130062,
+      0.32924841858885173,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680006,
+    "scale": 0.95,
+    "obs": [
+      0.4956270637519679,
+      -0.14721120589891606,
+      38.42487986537227,
+      0.9541704058647156
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9339,
+    "duration": 9.928,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 159.34,
+    "pairs": {
+      "body/handle": 2,
+      "rim/handle": 215
+    },
+    "lift": {
+      "rim/handle": 164
+    },
+    "probe": [
+      1.9175858946801072,
+      3.8494367412119576e-05,
+      0.0,
+      0.3739286627024555
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680006,
+    "scale": 0.95,
+    "obs": [
+      0.4956270637519679,
+      -0.14721120589891606,
+      38.42487986537227,
+      0.9541704058647156
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9039,
+    "duration": 9.934,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 159.34,
+    "pairs": {
+      "body/handle": 2,
+      "rim/handle": 216
+    },
+    "lift": {
+      "rim/handle": 165
+    },
+    "probe": [
+      1.9175858946801072,
+      3.8494367412119576e-05,
+      0.0,
+      0.3739286627024555
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680007,
+    "scale": 1.08,
+    "obs": [
+      0.47534633064057175,
+      -0.13452168028109343,
+      -21.293879078515765,
+      1.0783636569976807
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.695,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.64,
+    "pairs": {
+      "body/body": 577
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.12740864403870678,
+      1.935274857525831,
+      0.46031514897326925,
+      0.43096180637545645
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680007,
+    "scale": 1.08,
+    "obs": [
+      0.47534633064057175,
+      -0.13452168028109343,
+      -21.293879078515765,
+      1.0783636569976807
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.718,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.65,
+    "pairs": {
+      "body/body": 577
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.12740864403870678,
+      1.935274857525831,
+      0.46031514897326925,
+      0.43096180637545645
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680007,
+    "scale": 1.08,
+    "obs": [
+      0.47534633064057175,
+      -0.13452168028109343,
+      -21.293879078515765,
+      1.0783636569976807
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5998,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.83,
+    "pairs": {
+      "rim/body": 324,
+      "rim/rim": 263
+    },
+    "lift": {
+      "rim/body": 75,
+      "rim/rim": 135
+    },
+    "probe": [
+      0.2242769725605276,
+      2.104372596841355,
+      0.4968927235178963,
+      0.4710700836778059
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680007,
+    "scale": 1.08,
+    "obs": [
+      0.47534633064057175,
+      -0.13452168028109343,
+      -21.293879078515765,
+      1.0783636569976807
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6158,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.83,
+    "pairs": {
+      "rim/body": 324,
+      "rim/rim": 263
+    },
+    "lift": {
+      "rim/body": 75,
+      "rim/rim": 135
+    },
+    "probe": [
+      0.2242769725605276,
+      2.104372596841355,
+      0.4968927235178963,
+      0.4710700836778059
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680007,
+    "scale": 1.08,
+    "obs": [
+      0.47534633064057175,
+      -0.13452168028109343,
+      -21.293879078515765,
+      1.0783636569976807
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.6145,
+    "duration": 6.004,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680007,
+    "scale": 1.08,
+    "obs": [
+      0.47534633064057175,
+      -0.13452168028109343,
+      -21.293879078515765,
+      1.0783636569976807
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.882,
+    "duration": 6.074,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680008,
+    "scale": 0.95,
+    "obs": [
+      0.4931938423799601,
+      -0.17052445535111405,
+      -5.916767900338391,
+      0.9506186246871948
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7276,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 166.06,
+    "pairs": {
+      "body/body": 556
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.1819290104109056,
+      1.857966560776891,
+      0.4263822409538778,
+      0.4296038577924263
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680008,
+    "scale": 0.95,
+    "obs": [
+      0.4931938423799601,
+      -0.17052445535111405,
+      -5.916767900338391,
+      0.9506186246871948
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7459,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 166.07,
+    "pairs": {
+      "body/body": 556
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.1819290104109056,
+      1.857966560776891,
+      0.4263822409538778,
+      0.4296038577924263
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680008,
+    "scale": 0.95,
+    "obs": [
+      0.4931938423799601,
+      -0.17052445535111405,
+      -5.916767900338391,
+      0.9506186246871948
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7159,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.81,
+    "pairs": {
+      "body/rim": 379,
+      "rim/rim": 185
+    },
+    "lift": {
+      "body/rim": 153,
+      "rim/rim": 57
+    },
+    "probe": [
+      0.3503458346065108,
+      2.0173474907828832,
+      0.4441051882759572,
+      0.4849367676920121
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680008,
+    "scale": 0.95,
+    "obs": [
+      0.4931938423799601,
+      -0.17052445535111405,
+      -5.916767900338391,
+      0.9506186246871948
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7159,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.82,
+    "pairs": {
+      "body/rim": 380,
+      "rim/rim": 184
+    },
+    "lift": {
+      "body/rim": 154,
+      "rim/rim": 56
+    },
+    "probe": [
+      0.3503458346065108,
+      2.0173474907828832,
+      0.4441051882759572,
+      0.4849367676920121
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680008,
+    "scale": 0.95,
+    "obs": [
+      0.4931938423799601,
+      -0.17052445535111405,
+      -5.916767900338391,
+      0.9506186246871948
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.854,
+    "duration": 12.668,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "place",
+    "peak_mm": 160.68,
+    "pairs": {
+      "handle/body": 78,
+      "handle/rim": 311
+    },
+    "lift": {
+      "handle/body": 29,
+      "handle/rim": 184
+    },
+    "probe": [
+      1.9079079071396832,
+      8.493890654601827e-06,
+      0.39828502008482813,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680008,
+    "scale": 0.95,
+    "obs": [
+      0.4931938423799601,
+      -0.17052445535111405,
+      -5.916767900338391,
+      0.9506186246871948
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.7498,
+    "duration": 9.788,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 156.64,
+    "pairs": {
+      "handle/rim": 200
+    },
+    "lift": {
+      "handle/rim": 150
+    },
+    "probe": [
+      1.9154011835035707,
+      0.0,
+      0.3783142240175326,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680009,
+    "scale": 1.08,
+    "obs": [
+      0.5298074521172448,
+      -0.16227689236184017,
+      10.690372329496672,
+      1.0803866386413574
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.2499,
+    "duration": 9.638,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 161.19,
+    "pairs": {
+      "body/body": 260
+    },
+    "lift": {
+      "body/body": 140
+    },
+    "probe": [
+      2.449895906095581,
+      1.3781356693736164,
+      0.3119858288443642,
+      0.32084443638774884
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680009,
+    "scale": 1.08,
+    "obs": [
+      0.5298074521172448,
+      -0.16227689236184017,
+      10.690372329496672,
+      1.0803866386413574
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6641,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.2,
+    "pairs": {
+      "body/body": 463
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      2.449895906095581,
+      1.3781356693736164,
+      0.3119858288443642,
+      0.32084443638774884
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680009,
+    "scale": 1.08,
+    "obs": [
+      0.5298074521172448,
+      -0.16227689236184017,
+      10.690372329496672,
+      1.0803866386413574
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6469,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.38,
+    "pairs": {
+      "body/rim": 289,
+      "rim/rim": 215
+    },
+    "lift": {
+      "body/rim": 123,
+      "rim/rim": 87
+    },
+    "probe": [
+      0.6468784122271726,
+      1.7260459582241838,
+      0.38288676957394224,
+      0.4076833248460439
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680009,
+    "scale": 1.08,
+    "obs": [
+      0.5298074521172448,
+      -0.16227689236184017,
+      10.690372329496672,
+      1.0803866386413574
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6232,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.39,
+    "pairs": {
+      "body/rim": 290,
+      "rim/rim": 214
+    },
+    "lift": {
+      "body/rim": 124,
+      "rim/rim": 86
+    },
+    "probe": [
+      0.6468784122271726,
+      1.7260459582241838,
+      0.38288676957394224,
+      0.4076833248460439
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680009,
+    "scale": 1.08,
+    "obs": [
+      0.5298074521172448,
+      -0.16227689236184017,
+      10.690372329496672,
+      1.0803866386413574
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.6906,
+    "duration": 6.024,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680009,
+    "scale": 1.08,
+    "obs": [
+      0.5298074521172448,
+      -0.16227689236184017,
+      10.690372329496672,
+      1.0803866386413574
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.6906,
+    "duration": 6.024,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680010,
+    "scale": 0.95,
+    "obs": [
+      0.5281020630140437,
+      -0.16042853049261774,
+      -21.49714732843273,
+      0.9505479335784912
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7745,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 166.35,
+    "pairs": {
+      "body/body": 544
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.20154895210933166,
+      1.7907910782012322,
+      0.4401262526942053,
+      0.3856574276030877
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680010,
+    "scale": 0.95,
+    "obs": [
+      0.5281020630140437,
+      -0.16042853049261774,
+      -21.49714732843273,
+      0.9505479335784912
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.8077,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 166.36,
+    "pairs": {
+      "body/body": 544
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.20154895210933166,
+      1.7907910782012322,
+      0.4401262526942053,
+      0.3856574276030877
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680010,
+    "scale": 0.95,
+    "obs": [
+      0.5281020630140437,
+      -0.16042853049261774,
+      -21.49714732843273,
+      0.9505479335784912
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.8491,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.83,
+    "pairs": {
+      "rim/body": 347,
+      "rim/rim": 213
+    },
+    "lift": {
+      "rim/body": 125,
+      "rim/rim": 85
+    },
+    "probe": [
+      0.3608448475304199,
+      1.9738279875250504,
+      0.4908938277843113,
+      0.43724487796178224
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680010,
+    "scale": 0.95,
+    "obs": [
+      0.5281020630140437,
+      -0.16042853049261774,
+      -21.49714732843273,
+      0.9505479335784912
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.8491,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.84,
+    "pairs": {
+      "rim/body": 348,
+      "rim/rim": 212
+    },
+    "lift": {
+      "rim/body": 126,
+      "rim/rim": 84
+    },
+    "probe": [
+      0.3608448475304199,
+      1.9738279875250504,
+      0.4908938277843113,
+      0.43724487796178224
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680010,
+    "scale": 0.95,
+    "obs": [
+      0.5281020630140437,
+      -0.16042853049261774,
+      -21.49714732843273,
+      0.9505479335784912
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5744,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.84,
+    "pairs": {
+      "handle/body": 90,
+      "handle/rim": 299
+    },
+    "lift": {
+      "handle/body": 43,
+      "handle/rim": 171
+    },
+    "probe": [
+      1.91017317958396,
+      0.0,
+      0.39806825140828134,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680010,
+    "scale": 0.95,
+    "obs": [
+      0.5281020630140437,
+      -0.16042853049261774,
+      -21.49714732843273,
+      0.9505479335784912
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8558,
+    "duration": 8.83,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 23.21,
+    "pairs": {
+      "handle/body": 3,
+      "handle/rim": 5
+    },
+    "lift": {},
+    "probe": [
+      1.9028884563087878,
+      0.0,
+      0.37858955130539657,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680011,
+    "scale": 1.08,
+    "obs": [
+      0.45680494306810904,
+      -0.14639489337712205,
+      -9.030338755434665,
+      1.0788843631744385
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6774,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.63,
+    "pairs": {
+      "body/body": 557
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.19072280415817489,
+      1.8095848948576365,
+      0.39102033911006856,
+      0.44359321746182945
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680011,
+    "scale": 1.08,
+    "obs": [
+      0.45680494306810904,
+      -0.14639489337712205,
+      -9.030338755434665,
+      1.0788843631744385
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7076,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 163.64,
+    "pairs": {
+      "body/body": 557
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.19072280415817489,
+      1.8095848948576365,
+      0.39102033911006856,
+      0.44359321746182945
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680011,
+    "scale": 1.08,
+    "obs": [
+      0.45680494306810904,
+      -0.14639489337712205,
+      -9.030338755434665,
+      1.0788843631744385
+    ],
+    "action": 4,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7063,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 140.78,
+    "pairs": {
+      "body/rim": 240,
+      "body/body": 5,
+      "rim/body": 32,
+      "rim/rim": 220
+    },
+    "lift": {
+      "rim/body": 10,
+      "body/body": 3,
+      "body/rim": 32,
+      "rim/rim": 166
+    },
+    "probe": [
+      0.32281194952363257,
+      1.8326604804798132,
+      0.3936839346074193,
+      0.4504285211340207
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680011,
+    "scale": 1.08,
+    "obs": [
+      0.45680494306810904,
+      -0.14639489337712205,
+      -9.030338755434665,
+      1.0788843631744385
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5918,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.77,
+    "pairs": {
+      "body/rim": 135,
+      "rim/rim": 441
+    },
+    "lift": {
+      "rim/rim": 210
+    },
+    "probe": [
+      0.29459271439932766,
+      1.9737939574929344,
+      0.4378823187129437,
+      0.47138060293784073
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680011,
+    "scale": 1.08,
+    "obs": [
+      0.45680494306810904,
+      -0.14639489337712205,
+      -9.030338755434665,
+      1.0788843631744385
+    ],
+    "action": 8,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.9062,
+    "duration": 6.128,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680011,
+    "scale": 1.08,
+    "obs": [
+      0.45680494306810904,
+      -0.14639489337712205,
+      -9.030338755434665,
+      1.0788843631744385
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.968,
+    "duration": 6.076,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680012,
+    "scale": 0.95,
+    "obs": [
+      0.49278639164196464,
+      -0.13315034087385463,
+      26.84566740483584,
+      0.953768253326416
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.6059,
+    "duration": 8.74,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 20.44,
+    "pairs": {
+      "body/body": 54
+    },
+    "lift": {},
+    "probe": [
+      1.5872838163634995,
+      0.9951631535108237,
+      0.45796033113056617,
+      0.022354751445785366
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680012,
+    "scale": 0.95,
+    "obs": [
+      0.49278639164196464,
+      -0.13315034087385463,
+      26.84566740483584,
+      0.953768253326416
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.6059,
+    "duration": 8.74,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 20.44,
+    "pairs": {
+      "body/body": 54
+    },
+    "lift": {},
+    "probe": [
+      1.5872838163634995,
+      0.9951631535108237,
+      0.45796033113056617,
+      0.022354751445785366
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680012,
+    "scale": 0.95,
+    "obs": [
+      0.49278639164196464,
+      -0.13315034087385463,
+      26.84566740483584,
+      0.953768253326416
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5603,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.94,
+    "pairs": {
+      "rim/rim": 384,
+      "body/rim": 115,
+      "body/body": 65
+    },
+    "lift": {
+      "body/body": 27,
+      "body/rim": 22,
+      "rim/rim": 160
+    },
+    "probe": [
+      0.4468425514122798,
+      1.0422792510305108,
+      0.3887962009684871,
+      0.441386645926033
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680012,
+    "scale": 0.95,
+    "obs": [
+      0.49278639164196464,
+      -0.13315034087385463,
+      26.84566740483584,
+      0.953768253326416
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.2719,
+    "duration": 8.166,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "probe",
+    "peak_mm": 20.11,
+    "pairs": {
+      "body/rim": 13
+    },
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680012,
+    "scale": 0.95,
+    "obs": [
+      0.49278639164196464,
+      -0.13315034087385463,
+      26.84566740483584,
+      0.953768253326416
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.8501,
+    "duration": 9.926,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 159.32,
+    "pairs": {
+      "rim/handle": 212
+    },
+    "lift": {
+      "rim/handle": 162
+    },
+    "probe": [
+      1.9225824878393443,
+      0.00027985320816127787,
+      0.0,
+      0.36768174140328325
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680012,
+    "scale": 0.95,
+    "obs": [
+      0.49278639164196464,
+      -0.13315034087385463,
+      26.84566740483584,
+      0.953768253326416
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.851,
+    "duration": 12.63,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "place",
+    "peak_mm": 159.32,
+    "pairs": {
+      "rim/handle": 384
+    },
+    "lift": {
+      "rim/handle": 210
+    },
+    "probe": [
+      1.9225824878393443,
+      0.00027985320816127787,
+      0.0,
+      0.36768174140328325
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680013,
+    "scale": 1.08,
+    "obs": [
+      0.48052776209813075,
+      -0.1582609211968777,
+      7.297252731259384,
+      1.0816130638122559
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6541,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.2,
+    "pairs": {
+      "body/body": 465
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      2.1928109686115,
+      1.4352722167257532,
+      0.32732653767625347,
+      0.3269404134353095
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680013,
+    "scale": 1.08,
+    "obs": [
+      0.48052776209813075,
+      -0.1582609211968777,
+      7.297252731259384,
+      1.0816130638122559
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6627,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 161.2,
+    "pairs": {
+      "body/body": 465
+    },
+    "lift": {
+      "body/body": 216
+    },
+    "probe": [
+      2.1928109686115,
+      1.4352722167257532,
+      0.32732653767625347,
+      0.3269404134353095
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680013,
+    "scale": 1.08,
+    "obs": [
+      0.48052776209813075,
+      -0.1582609211968777,
+      7.297252731259384,
+      1.0816130638122559
+    ],
+    "action": 4,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5814,
+    "duration": 10.322,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 140.3,
+    "pairs": {
+      "body/rim": 248,
+      "rim/rim": 126
+    },
+    "lift": {
+      "body/rim": 74,
+      "rim/rim": 126
+    },
+    "probe": [
+      0.5690651846426698,
+      1.6535898574813792,
+      0.36358230831505955,
+      0.39384439250935493
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680013,
+    "scale": 1.08,
+    "obs": [
+      0.48052776209813075,
+      -0.1582609211968777,
+      7.297252731259384,
+      1.0816130638122559
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "placement",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5999,
+    "duration": 13.82,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 139.26,
+    "pairs": {
+      "body/rim": 286,
+      "rim/rim": 110
+    },
+    "lift": {
+      "body/rim": 105,
+      "rim/rim": 105
+    },
+    "probe": [
+      0.45820252178788157,
+      1.7891025730612489,
+      0.4059063600901785,
+      0.4150285375360337
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680013,
+    "scale": 1.08,
+    "obs": [
+      0.48052776209813075,
+      -0.1582609211968777,
+      7.297252731259384,
+      1.0816130638122559
+    ],
+    "action": 8,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.8327,
+    "duration": 8.886,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 24.25,
+    "pairs": {
+      "body/handle": 100,
+      "body/rim": 2
+    },
+    "lift": {},
+    "probe": [
+      1.4891267551802727,
+      0.0,
+      0.4906560146215659,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680013,
+    "scale": 1.08,
+    "obs": [
+      0.48052776209813075,
+      -0.1582609211968777,
+      7.297252731259384,
+      1.0816130638122559
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.5576,
+    "duration": 6.044,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680014,
+    "scale": 0.95,
+    "obs": [
+      0.5216885155611168,
+      -0.13276814648966745,
+      -19.49279291151749,
+      0.9509810209274292
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7289,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 166.1,
+    "pairs": {
+      "body/body": 548
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.20253915228654606,
+      1.8053794621173422,
+      0.44868157888439353,
+      0.3833578475931391
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680014,
+    "scale": 0.95,
+    "obs": [
+      0.5216885155611168,
+      -0.13276814648966745,
+      -19.49279291151749,
+      0.9509810209274292
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.7289,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 166.11,
+    "pairs": {
+      "body/body": 548
+    },
+    "lift": {
+      "body/body": 217
+    },
+    "probe": [
+      0.20253915228654606,
+      1.8053794621173422,
+      0.44868157888439353,
+      0.3833578475931391
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680014,
+    "scale": 0.95,
+    "obs": [
+      0.5216885155611168,
+      -0.13276814648966745,
+      -19.49279291151749,
+      0.9509810209274292
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.691,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.63,
+    "pairs": {
+      "rim/body": 325,
+      "rim/rim": 236
+    },
+    "lift": {
+      "rim/body": 102,
+      "rim/rim": 108
+    },
+    "probe": [
+      0.3685744634305266,
+      2.0057237371401095,
+      0.4808288939734532,
+      0.4429799603381243
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680014,
+    "scale": 0.95,
+    "obs": [
+      0.5216885155611168,
+      -0.13276814648966745,
+      -19.49279291151749,
+      0.9509810209274292
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.691,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 141.63,
+    "pairs": {
+      "rim/body": 325,
+      "rim/rim": 236
+    },
+    "lift": {
+      "rim/body": 102,
+      "rim/rim": 108
+    },
+    "probe": [
+      0.3685744634305266,
+      2.0057237371401095,
+      0.4808288939734532,
+      0.4429799603381243
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680014,
+    "scale": 0.95,
+    "obs": [
+      0.5216885155611168,
+      -0.13276814648966745,
+      -19.49279291151749,
+      0.9509810209274292
+    ],
+    "action": 11,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.5727,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.51,
+    "pairs": {
+      "handle/body": 71,
+      "handle/rim": 318
+    },
+    "lift": {
+      "handle/body": 23,
+      "handle/rim": 190
+    },
+    "probe": [
+      1.9114266518651946,
+      0.0,
+      0.3976099160905739,
+      0.0
+    ]
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680014,
+    "scale": 0.95,
+    "obs": [
+      0.5216885155611168,
+      -0.13276814648966745,
+      -19.49279291151749,
+      0.9509810209274292
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 0.967,
+    "duration": 8.766,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lift",
+    "peak_mm": 20.73,
+    "pairs": {
+      "handle/rim": 2
+    },
+    "lift": {},
+    "probe": [
+      1.904127390613533,
+      3.969460432021003e-06,
+      0.37588941113640884,
+      0.0
+    ]
+  },
+  {
+    "policy": "body_static",
+    "seed": 1680015,
+    "scale": 1.08,
+    "obs": [
+      0.4884575017402286,
+      -0.15750113074227445,
+      19.974708390126168,
+      1.0795849561691284
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.636,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.35,
+    "pairs": {
+      "body/body": 451
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      1.603740913707824,
+      1.2809687995227381,
+      0.287577635126456,
+      0.33202209208193334
+    ]
+  },
+  {
+    "policy": "body_fixed",
+    "seed": 1680015,
+    "scale": 1.08,
+    "obs": [
+      0.4884575017402286,
+      -0.15750113074227445,
+      19.974708390126168,
+      1.0795849561691284
+    ],
+    "action": 14,
+    "part": "body",
+    "guard": true,
+    "confirmed": true,
+    "reason": "pass",
+    "success": true,
+    "damage": false,
+    "peak_N": 0.6505,
+    "duration": 13.42,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "retreat",
+    "peak_mm": 160.36,
+    "pairs": {
+      "body/body": 451
+    },
+    "lift": {
+      "body/body": 215
+    },
+    "probe": [
+      1.603740913707824,
+      1.2809687995227381,
+      0.287577635126456,
+      0.33202209208193334
+    ]
+  },
+  {
+    "policy": "rim_static",
+    "seed": 1680015,
+    "scale": 1.08,
+    "obs": [
+      0.4884575017402286,
+      -0.15750113074227445,
+      19.974708390126168,
+      1.0795849561691284
+    ],
+    "action": 16,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.5606,
+    "duration": 9.768,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 139.91,
+    "pairs": {
+      "rim/body": 118,
+      "body/body": 66,
+      "rim/rim": 85,
+      "body/rim": 125
+    },
+    "lift": {
+      "body/body": 27,
+      "body/rim": 35,
+      "rim/rim": 82
+    },
+    "probe": [
+      0.3284828464924644,
+      0.9697458946868267,
+      0.44915995506214657,
+      0.45267171172897097
+    ]
+  },
+  {
+    "policy": "rim_fixed",
+    "seed": 1680015,
+    "scale": 1.08,
+    "obs": [
+      0.4884575017402286,
+      -0.15750113074227445,
+      19.974708390126168,
+      1.0795849561691284
+    ],
+    "action": 2,
+    "part": "rim",
+    "guard": true,
+    "confirmed": false,
+    "reason": "slip",
+    "success": false,
+    "damage": false,
+    "peak_N": 0.764,
+    "duration": 9.61,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "carry",
+    "peak_mm": 137.48,
+    "pairs": {
+      "body/rim": 79,
+      "rim/rim": 180
+    },
+    "lift": {
+      "rim/rim": 128
+    },
+    "probe": [
+      2.4849575507022994,
+      1.6662121509828764,
+      0.3402316919808999,
+      0.4145466038430716
+    ]
+  },
+  {
+    "policy": "bridge_static",
+    "seed": 1680015,
+    "scale": 1.08,
+    "obs": [
+      0.4884575017402286,
+      -0.15750113074227445,
+      19.974708390126168,
+      1.0795849561691284
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.2661,
+    "duration": 6.056,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  },
+  {
+    "policy": "bridge_fixed",
+    "seed": 1680015,
+    "scale": 1.08,
+    "obs": [
+      0.4884575017402286,
+      -0.15750113074227445,
+      19.974708390126168,
+      1.0795849561691284
+    ],
+    "action": 7,
+    "part": "bridge",
+    "guard": true,
+    "confirmed": false,
+    "reason": "damage",
+    "success": false,
+    "damage": true,
+    "peak_N": 1.2661,
+    "duration": 6.056,
+    "touches": 0,
+    "touch_s": 0.0,
+    "stage": "lower",
+    "peak_mm": 21.47,
+    "pairs": {},
+    "lift": {},
+    "probe": null
+  }
+]

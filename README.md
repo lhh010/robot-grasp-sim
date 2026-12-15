@@ -2,7 +2,7 @@
 
 MuJoCo 仿真项目，包含规则控制、决策树、弹性物体抓取和 PPO 触觉反馈。原版启动脚本仍运行 v0.1 规则控制基线。所有任务都在仿真中完成，不连接真实机械臂。
 
-最新实验见 [v0.14–0.15 正式结果](#正式训练与部位采样结果)。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
+最新实验见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
 
 ## Windows 启动
 
@@ -465,6 +465,23 @@ Panda 闭合指尖接触物体，随推拨略微上抬。单指接触力超过 0
 | 空间排序，首次强制空夹 | 11/24 | 1/8 桌 | 27 | 0 |
 
 8 次强制空夹都触发了重新观察和下一次抓取，6 次换了目标，4 次最终放稳了起初漏抓的物体。普通空间排序组有 6 件因损伤失败、4 件未能尝试。两种排序只差一件，不能据此认定空间排序普遍更好。96004 展示了夹爪净空不足时主动停止的情况。未对触觉 PPO 重新训练。
+
+## v0.16 多方向抓取与防滑控制
+
+[马克杯配对实验报告](experiments/directional/README.md) 包含逐场景成绩、部位接触判定和控制器对比。24 个测试场景中自动选择放稳 19 次，已知类别旧几何 4 次，深度几何 3 次，原学习姿态 4 次。固定杯身候选也放稳 19 次。杯沿严格成功 13 次，混合夹持 6 次，单独夹把手 0 次。原杯体、摩擦、损伤阈值和扰动保持不变。
+
+- 从单个直立马克杯的俯视深度图估计杯口中心、尺寸和把手朝向。23 个动作组合腕部偏航、俯仰、径向偏移、高度、预开度和目标力。最后 28 mm 沿工具轴接近，放置时补偿抓取点偏移和高度。仅尝试斜向与垂直接近，未实现水平穿入杯耳。
+- 在 20 个独立训练场景采集 460 次试验。部位策略用高斯核岭回归估计各动作严格成功、损伤和滑落的分数，按成功分减 0.45 倍损伤分和 0.12 倍滑落分排序。可用 `mug_policy.rank(obs, weights, part)` 限定 `body`、`rim`、`handle`、`bridge`，省略部位则自动选择。只夹把手没有成功训练样本，限定此动作仅用于诊断。
+- 新控制器用双指法向力调节开度。搬运中每 50 ms 从有噪声和延迟的触觉总线读取切向负载比与相对位移变化，最多增力 0.075 N。原有 PPO 权重保持冻结，旧控制对照使用原风险控制与 PPO，新控制使用独立力伺服。
+
+在项目根目录运行以下命令复现。第一条会重新采样并拟合，去掉 `--collect` 可直接用已发布的训练数据拟合。第二条运行全部基线、部位和消融实验。
+
+```powershell
+.\.venv\Scripts\python.exe mug_policy.py --collect
+.\.venv\Scripts\python.exe mug_benchmark.py
+.\.venv\Scripts\python.exe mug_report.py
+.\.venv\Scripts\python.exe -m unittest -q
+```
 
 ## 正式训练与部位采样结果
 
