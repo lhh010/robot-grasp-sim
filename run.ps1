@@ -1,4 +1,4 @@
-param([switch]$Headless, [int]$Episodes = 10, [int]$Seed = 42)
+param([switch]$Headless, [int]$Episodes = 10, [int]$Seed = 42, [switch]$Classic)
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 $python = Join-Path $PSScriptRoot '.venv\Scripts\python.exe'
@@ -19,7 +19,9 @@ if (-not (Test-Path -LiteralPath $ready)) {
 }
 if ($Headless) {
     & $python grasp.py --headless --episodes $Episodes --seed $Seed
+} elseif ($Classic) {
+    & $python grasp.py --classic
 } else {
-    & $python grasp.py
+    & $python grasp.py --seed $Seed
 }
 exit $LASTEXITCODE

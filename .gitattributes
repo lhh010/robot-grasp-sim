@@ -1,0 +1,5 @@
+# Keep upstream mesh and MJCF blobs identical to their source commits.
+model/agilex_piper/** -text
+model/universal_robots_ur5e/** -text
+model/agilex_piper/assets/** -diff
+model/universal_robots_ur5e/assets/** -diff

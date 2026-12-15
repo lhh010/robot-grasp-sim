@@ -152,11 +152,16 @@ class Cell:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--headless", action="store_true")
+    parser.add_argument("--classic", action="store_true", help="original Panda viewer")
     parser.add_argument("--episodes", type=int, default=1)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     if args.episodes < 1:
         parser.error("--episodes must be positive")
+    if not args.headless and not args.classic:
+        from robot_view import show
+        show(seed=args.seed)
+        return 0
     cell = Cell()
     if args.headless:
         rng = np.random.default_rng(args.seed)

@@ -18,9 +18,10 @@ LANES = np.array([.395,.49,.585])
 G = mj.mjtGeom
 
 
-def configure(spec,variant, *, scale=1.):
-    items = SETS[variant]
-    for prefix,name in zip(PREFIXES,items):
+def configure(spec,variant, *, scale=1., single=None):
+    items = SETS[variant] if single is None else (single,)
+    prefixes = PREFIXES[:len(items)]
+    for prefix,name in zip(prefixes,items):
         # The compliant shells overlap inside one item. Only external contact
         # should compress them, never their own overlapping surfaces.
         spec.add_exclude(bodyname1=prefix+"face-1",bodyname2=prefix+"face1")
@@ -83,7 +84,7 @@ def configure(spec,variant, *, scale=1.):
                     fromto=[.016+.018*np.sin(u) if j==0 else 0 if j==1 else .012*np.cos(u)
                             for u in (a,b) for j in range(3)],rgba=color,mass=0)
     if scale != 1.:
-        for prefix in PREFIXES:
+        for prefix in prefixes:
             for suffix in ("cube", "face-1", "face1"):
                 body = spec.body(prefix+suffix)
                 if suffix.startswith("face"):
