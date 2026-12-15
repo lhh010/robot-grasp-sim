@@ -1,15 +1,18 @@
-# 五机械臂桌面抓取仿真
+# 五机械臂桌面抓取仿真 · v0.20
 
-MuJoCo 仿真项目，包含规则控制、决策树、弹性物体抓取和 PPO 触觉反馈。默认启动五机械臂演示。`run.ps1 -Classic` 或 `grasp.py --classic` 保留 v0.1 原版窗口。所有任务都在仿真中完成，不连接真实机械臂。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。
 
-最新实验见 [v0.20 五机械臂共享 PPO 与留一迁移](experiments/transfer/README.md)。上一版见 [v0.19 三机械臂抓取对比](experiments/arms/README.md)。此前版本见 [v0.18 柔顺指尖与分阶段 PPO](experiments/compliant/README.md)。刚性附件对照见 [v0.17 六自由度抓取与杯耳穿入](experiments/threading/README.md)。基线见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
+[Windows 启动](#windows-启动) · [演示快捷键](#v020-五机械臂演示) · [配对实验与截图](experiments/transfer/README.md) · [模型来源及许可证](model/SOURCES.md) · [历史实验](#历史实验)
+
+| WidowX 250S | SO-101 + Parallel80 |
+|---|---|
+| ![WidowX 250S 搬运马克杯](experiments/transfer/wx250s.png) | ![SO-101 搬运马克杯](experiments/transfer/so101.png) |
 
 ## Windows 启动
 
-将压缩包解压到 `E:\codex-pj`，它自带 `robot-grasp-sim` 文件夹。装好 64 位 Python 3.12 后，在 PowerShell 运行：
+安装 64 位 Python 3.12。克隆仓库或解压 ZIP 后，在含有 `run.ps1` 的目录打开 PowerShell。启动脚本会创建项目内的 `.venv` 并安装依赖。
 
 ```powershell
-cd E:\codex-pj\robot-grasp-sim
 powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1
 ```
 
@@ -21,11 +24,9 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe grasp.py
 ```
 
-首次需联网安装依赖；机械臂素材已打包。打开窗口后按 **G** 开始，完成后继续按 **G** 可重播，关闭窗口退出。
+首次安装需要联网。默认打开 Panda、方块和规则控制，种子为 42。按 **G** 开始，再按 **G** 从头重播。按 **Esc** 退出。用 `grasp.py --classic` 可打开 v0.1 原版窗口。
 
 ## v0.20 五机械臂演示
-
-[实验报告与三台机械臂的仿真画面](experiments/arms/README.md) · [模型来源及许可证](model/SOURCES.md)
 
 在同一个 3D 窗口里切换五台机械臂。切换会停止当前动作并回到同一种子和物品的初始状态。可点击按钮，也可用以下快捷键。
 
@@ -39,17 +40,68 @@ py -3.12 -m venv .venv
 | F / C / V | 跟随物体近看 / 恢复默认视角 / 俯视 |
 | 左键拖动 / 右键拖动 / 滚轮 | 旋转 / 平移 / 缩放 |
 
-## v0.19 三机械臂抓取对比
+### 复现一次鸡蛋抓取
 
-使用相同规则控制时，已知位姿组三台各通过 60/60。加入位置和偏航误差后，Panda 通过 53/60，PiPER 41/60，UR5e 60/60。UR5e 使用本项目的简化双指夹爪，PiPER 增设 15 cm 底座。本轮建立跨机器人规则基线，原有 Panda 触觉 PPO 和柔性附件实验保留各自入口。
-
-以下命令依次为直接打开指定演示、运行两轮无窗口对比，以及隐藏窗口切换和渲染验证。两轮对比各执行 180 次抓取，默认覆盖对应的 JSON 结果。
+在项目根目录运行以下命令，打开 WidowX 250S 的留出场景。窗口中的 WX250S 对应这台机械臂。
 
 ```powershell
-.\.venv\Scripts\python.exe robot_view.py --robot piper --item mug --seed 42
+.\.venv\Scripts\python.exe robot_view.py --robot wx250s --item egg --seed 4300000
+```
+
+1. 按 **E** 切到 Pose error，再按 **G** 运行规则控制。该样本的接触峰值达到 1.0004 N，超过鸡蛋的 0.78 N 损伤阈值。
+2. 按一次 **P** 切到 SHARED，保持定位误差开启，再按 **G**。共享策略在同一场景中完成放置，接触峰值为 0.7489 N。
+
+上方的 0.435 N 和 0.500 N 是两次运行的目标夹持力。下方的 Peak 是仿真测得的单指接触峰值。两者受接触过程影响，目标值更高也可能出现更低的峰值。此例来自[测试记录](experiments/transfer/test.json)。
+
+### 五台机械臂的配对结果
+
+每种策略测试 5 台机械臂 × 5 种物品 × 12 个留出场景。各组使用相同的位置和偏航误差。表中的损伤次数包含在失败次数内。
+
+| 窗口策略 | 训练数据 | 成功 | 成功率 | 损伤次数 |
+|---|---|---:|---:|---:|
+| RULE | 固定夹持力，无需训练 | 267/300 | 89.0% | 25 |
+| SHARED | 五台共同训练一个策略 | 274/300 | 91.3% | 18 |
+| INDEPENDENT | 每台用自己的数据单独训练 | 270/300 | 90.0% | 20 |
+| TRANSFER | 每次只用其余四台训练，直接测试第五台 | 246/300 | 82.0% | 35 |
+
+共享 PPO 比独立 PPO 多成功 4 次，样本规模有限。SO-101 在共享训练时成功 52/60，留一迁移时为 34/60。详见[分机械臂结果](experiments/transfer/scores.md)。
+
+v0.20 的 PPO 在抓取前选择一次夹持力，轨迹由逆运动学与规则控制生成。定位误差为人工模拟。连续触觉控制和 RGB-D 感知有各自的实验入口。SO-101 与 UR5e 使用项目的 Parallel80 夹爪，WidowX 使用加长的仿真指垫，结果仅适用于这些仿真配置。
+
+### 无窗口验证与训练
+
+```powershell
+# 检查抓取、训练划分、模型权重和配对记录
+.\.venv\Scripts\python.exe -m unittest test_robot_bench test_transfer_ppo
+# 用已有权重重新评测四种策略，会覆盖 test.json 和 scores.md
+.\.venv\Scripts\python.exe transfer_ppo.py test --workers 4
+# 隐藏窗口验证五台机械臂的共享策略和渲染，需要 OpenGL
+.\.venv\Scripts\python.exe robot_view.py --smoke --item mug --out __pycache__/smoke
+```
+
+[完整复现步骤](experiments/transfer/README.md#复现与演示)列出了采集、训练和评测命令。`run.ps1 -Headless` 只运行原版 Panda 方块回归。
+
+## 历史实验
+
+| 任务 | 实验与报告 |
+|---|---|
+| 三机械臂规则基线 | [v0.19 抓取对照](experiments/arms/README.md) |
+| 马克杯操作 | [v0.18 柔顺指尖与分阶段 PPO](experiments/compliant/README.md) · [v0.17 杯耳穿入](experiments/threading/README.md) · [v0.16 多方向抓取](experiments/directional/README.md) |
+| 日用品识别与采样 | [v0.14–0.15 正式结果](#正式训练与部位采样结果) · [日用品与马克杯报告](experiments/household_comparison.html) |
+| 材质与损伤风险 | [自适应探索](adaptive_comparison.html) · [主动触觉](active_comparison.html) · [风险预测](risk_comparison.html) |
+| 多物体抓取 | [联合 PPO](joint_comparison.html) · [几何推抓](push_comparison.html) · [多物体分拣](clutter_comparison.html) |
+| 视觉与触觉 | [RGB-D 抓取](#v07-rgb-d-视觉抓取) · [连续触觉反馈](#v05-搬运时的连续触觉反馈) · [视觉报告](vision_comparison.html) · [触觉报告](sensor_comparison.html) |
+
+HTML 报告可下载后在本地浏览器打开。以下各版本的按键和启动命令适用于各自的实验窗口。
+
+## v0.19 三机械臂抓取对比
+
+原版三台机械臂在已知位姿组各通过 60/60。加入定位误差后，Panda 通过 53/60，PiPER 41/60，UR5e 60/60。该版本与 v0.20 使用不同的测试种子。
+
+```powershell
+# 每条命令运行 180 次抓取，覆盖 experiments/arms 下对应的 JSON
 .\.venv\Scripts\python.exe robot_bench.py --legacy
 .\.venv\Scripts\python.exe robot_bench.py --legacy --noisy
-.\.venv\Scripts\python.exe robot_view.py --smoke --item mug --out __pycache__/smoke
 ```
 
 ## Panda 原版无窗口测试

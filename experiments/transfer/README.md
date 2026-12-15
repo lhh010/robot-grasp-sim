@@ -28,14 +28,31 @@ SO-101 共享策略通过 52/60，剩余 5 次逆解失败、3 次碰撞。留�
 
 ## 复现与演示
 
-在项目根目录运行。第一行重新采集、训练和测试并覆盖本目录结果。也可用 train 或 test 代替 all 单独重训或评估。演示按 1 至 5 切换机械臂，P 切换策略，E 切换定位误差，G 开始。
+在项目根目录的 PowerShell 中运行。已提交的权重可直接用于演示和测试。首次使用请先按[安装说明](../../README.md#windows-启动)准备项目环境。
+
+| transfer_ppo.py 参数 | 读取 | 写入本目录 |
+|---|---|---|
+| collect | MuJoCo 模型与训练种子 | train.json |
+| train | train.json | actors.npz |
+| test | actors.npz 与留出种子 | test.json、scores.md |
+| all | 依次执行前三步 | 上述四个文件 |
+
+以下命令按需执行。生成的文件会覆盖同名文件。重新采集或训练后，需继续完成后续阶段才能保持记录、权重与评分一致。
 
 ~~~powershell
-.\.venv\Scripts\python.exe transfer_ppo.py all --workers 5
+# 直接核验仓库中的记录和权重
 .\.venv\Scripts\python.exe -m unittest test_robot_bench test_transfer_ppo
+# 仅用已提交权重运行留出评测
+.\.venv\Scripts\python.exe transfer_ppo.py test --workers 4
+# 从头采集、训练、评测
+.\.venv\Scripts\python.exe transfer_ppo.py all --workers 5
+# 打开交互演示
 .\.venv\Scripts\python.exe robot_view.py --robot so101 --item mug
+# 隐藏窗口验证并更新五张截图
 .\.venv\Scripts\python.exe robot_view.py --smoke --item mug --out experiments/transfer
 ~~~
+
+演示按 1 至 5 切换机械臂，P 切换策略，E 切换定位误差，G 开始。可按[鸡蛋抓取示例](../../README.md#复现一次鸡蛋抓取)对照目标夹持力和实测接触峰值。
 
 下图来自隐藏窗口的共享 PPO 验证，种子 42，已知位姿，五台均完成马克杯搬运和释放。
 
