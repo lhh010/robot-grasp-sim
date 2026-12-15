@@ -488,3 +488,15 @@ Linux 无图形桌面可使用 `MUJOCO_GL=egl PYOPENGL_PLATFORM=egl LP_NUM_THREA
 输出包括 `household_model.npz`、可复算的 `fit_data.json`、配对测试 `results.json`，以及独立开集检查的 `open_set.json`。`scaling.json` 在固定留出的训练场景上对比三种训练数据量，只统计实际执行过的候选；它不是正式测试集的抓放成功率。模型可通过 `household_learning.predict_depth(depth, weights)` 调用，返回类别／拒识、三维抓取点与夹持方向。开集检查对从未参与拟合的方块、长条、圆角几何进行拒识统计；“unknown”不是自动命名新类，亦不代表开集抓取成功。当前只测试单件仿真代理物、共享标定的俯视相机、有限的腕部方向；不包含真实相机、堆叠遮挡或可证明的最优抓法。
 
 可选的 `household_calibration.py` 只重拟合类别头，使用尺寸归一的形态特征；它用额外独立尺寸检查拒识和四类分类，不重训抓取评分器。
+
+## v0.15 马克杯部位抓取样本
+
+以 v0.14 为基础，导出杯身、杯沿、把手的独立仿真采样。候选以静止后杯子的真值位姿生成，仅用于采样和标注，不作为视觉模型输入。杯身以两侧夹持为主；杯沿和把手另有缩小预开口的诊断组。输出既记录意图部位，也按仿真碰撞几何和接触高度记录实际双指部位。完整抓放必须满足原物理通过条件；部位正例还要求实际在对应部位双指提起（高于 75 mm 阶段至少三次采样）。普通触觉闭环保留在全部组里。
+
+```powershell
+.\.venv\Scripts\python.exe mug_grasp_samples.py --workers 6 --out experiments\mug\standard
+.\.venv\Scripts\python.exe mug_grasp_samples.py --targeted --pilot --workers 4 --out experiments\mug\targeted_pilot
+.\.venv\Scripts\python.exe -m unittest test_mug_grasp_samples test_household_learning
+```
+
+Linux 无窗口运行继续使用 v0.14 的 EGL 环境变量。试运行可加 `--smoke`。复用原模型、同一仿真损伤判据和抓取控制。试验只覆盖同一杯模型的尺寸、朝向与桌面位置变化，并未验证真实杯或不同设计的杯把。不把碰到杯把或杯沿算作在该部位抓放成功。

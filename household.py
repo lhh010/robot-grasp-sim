@@ -74,12 +74,12 @@ def configure(spec,variant, *, scale=1.):
                 if i in (4,12):
                     continue
                 a = i*np.pi/8
-                body.add_geom(type=G.mjGEOM_BOX,pos=[.016*np.cos(a),.016*np.sin(a),.001],
+                body.add_geom(name=f"{prefix}mug_wall_{i}",type=G.mjGEOM_BOX,pos=[.016*np.cos(a),.016*np.sin(a),.001],
                     quat=[np.cos(a/2),0,0,np.sin(a/2)],size=[.0014,.0034,.019],
                     rgba=color,mass=.020/14)
             for i in range(10):
                 a,b = np.arange(i,i+2)*np.pi/10
-                body.add_geom(type=G.mjGEOM_CAPSULE,size=[.002,0,0],
+                body.add_geom(name=f"{prefix}mug_handle_{i}",type=G.mjGEOM_CAPSULE,size=[.002,0,0],
                     fromto=[.016+.018*np.sin(u) if j==0 else 0 if j==1 else .012*np.cos(u)
                             for u in (a,b) for j in range(3)],rgba=color,mass=0)
     if scale != 1.:
