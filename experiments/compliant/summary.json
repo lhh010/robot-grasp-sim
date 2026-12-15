@@ -1,0 +1,190 @@
+{
+  "pin_ppo": {
+    "n": 24,
+    "success": 7,
+    "through": 24,
+    "raised": 20,
+    "loaded": 2,
+    "loaded_pass": 0,
+    "damage": 16,
+    "damage_stage": {
+      "carry": 2,
+      "release": 7,
+      "place": 4,
+      "lift": 3
+    },
+    "slip": 1,
+    "release": 14,
+    "retracted": null,
+    "seconds": 12.854
+  },
+  "late": {
+    "n": 24,
+    "success": 19,
+    "through": 24,
+    "raised": 24,
+    "loaded": 18,
+    "loaded_pass": 16,
+    "damage": 5,
+    "damage_stage": {
+      "release": 1,
+      "place": 4
+    },
+    "slip": 0,
+    "release": 20,
+    "retracted": 0,
+    "seconds": 13.643
+  },
+  "fixed": {
+    "n": 24,
+    "success": 20,
+    "through": 24,
+    "raised": 24,
+    "loaded": 18,
+    "loaded_pass": 17,
+    "damage": 4,
+    "damage_stage": {
+      "place": 4
+    },
+    "slip": 0,
+    "release": 20,
+    "retracted": 20,
+    "seconds": 13.677
+  },
+  "ppo": {
+    "n": 24,
+    "success": 18,
+    "through": 24,
+    "raised": 24,
+    "loaded": 23,
+    "loaded_pass": 17,
+    "damage": 5,
+    "damage_stage": {
+      "place": 5
+    },
+    "slip": 1,
+    "release": 18,
+    "retracted": 18,
+    "seconds": 13.479
+  },
+  "fixed_relief": {
+    "n": 24,
+    "success": 22,
+    "through": 24,
+    "raised": 24,
+    "loaded": 18,
+    "loaded_pass": 18,
+    "damage": 2,
+    "damage_stage": {
+      "place": 2
+    },
+    "slip": 0,
+    "release": 22,
+    "retracted": 22,
+    "seconds": 13.762
+  },
+  "ppo_relief": {
+    "n": 24,
+    "success": 20,
+    "through": 24,
+    "raised": 24,
+    "loaded": 23,
+    "loaded_pass": 19,
+    "damage": 3,
+    "damage_stage": {
+      "release": 1,
+      "place": 2
+    },
+    "slip": 1,
+    "release": 21,
+    "retracted": 21,
+    "seconds": 13.563
+  },
+  "train": {
+    "n": 192,
+    "success": 141,
+    "through": 192,
+    "raised": 192,
+    "loaded": 133,
+    "loaded_pass": 93,
+    "damage": 39,
+    "damage_stage": {
+      "place": 28,
+      "carry": 4,
+      "release": 7
+    },
+    "slip": 12,
+    "release": 148,
+    "retracted": 148,
+    "seconds": 13.352
+  },
+  "fresh": {
+    "fixed": {
+      "n": 24,
+      "success": 21,
+      "through": 24,
+      "raised": 24,
+      "loaded": 18,
+      "loaded_pass": 16,
+      "damage": 3,
+      "damage_stage": {
+        "place": 3
+      },
+      "slip": 0,
+      "release": 21,
+      "retracted": 21,
+      "seconds": 13.716
+    },
+    "ppo": {
+      "n": 24,
+      "success": 20,
+      "through": 24,
+      "raised": 24,
+      "loaded": 24,
+      "loaded_pass": 20,
+      "damage": 4,
+      "damage_stage": {
+        "place": 3,
+        "release": 1
+      },
+      "slip": 0,
+      "release": 21,
+      "retracted": 21,
+      "seconds": 13.687
+    },
+    "fixed_relief": {
+      "n": 24,
+      "success": 22,
+      "through": 24,
+      "raised": 24,
+      "loaded": 18,
+      "loaded_pass": 17,
+      "damage": 2,
+      "damage_stage": {
+        "release": 1,
+        "place": 1
+      },
+      "slip": 0,
+      "release": 23,
+      "retracted": 23,
+      "seconds": 13.761
+    },
+    "ppo_relief": {
+      "n": 24,
+      "success": 20,
+      "through": 24,
+      "raised": 24,
+      "loaded": 24,
+      "loaded_pass": 20,
+      "damage": 4,
+      "damage_stage": {
+        "place": 3,
+        "release": 1
+      },
+      "slip": 0,
+      "release": 21,
+      "retracted": 21,
+      "seconds": 13.684
+    }
+  }
+}

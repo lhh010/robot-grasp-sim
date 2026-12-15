@@ -2,7 +2,7 @@
 
 MuJoCo 仿真项目，包含规则控制、决策树、弹性物体抓取和 PPO 触觉反馈。原版启动脚本仍运行 v0.1 规则控制基线。所有任务都在仿真中完成，不连接真实机械臂。
 
-最新实验见 [v0.17 六自由度抓取与杯耳穿入](experiments/threading/README.md)。基线见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
+最新实验见 [v0.18 柔顺指尖与分阶段 PPO](experiments/compliant/README.md)。刚性附件对照见 [v0.17 六自由度抓取与杯耳穿入](experiments/threading/README.md)。基线见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
 
 ## Windows 启动
 
@@ -465,6 +465,24 @@ Panda 闭合指尖接触物体，随推拨略微上抬。单指接触力超过 0
 | 空间排序，首次强制空夹 | 11/24 | 1/8 桌 | 27 | 0 |
 
 8 次强制空夹都触发了重新观察和下一次抓取，6 次换了目标，4 次最终放稳了起初漏抓的物体。普通空间排序组有 6 件因损伤失败、4 件未能尝试。两种排序只差一件，不能据此认定空间排序普遍更好。96004 展示了夹爪净空不足时主动停止的情况。未对触觉 PPO 重新训练。
+
+## v0.18 柔顺操作与全流程强化学习
+
+[查看放置与松爪对照实验](experiments/compliant/README.md)。本版本保留 v0.17 刚性附件和原装控制，单独建立可伸缩的柔性指尖模型。依然是单个直立马克杯的仿真任务。
+
+- 触杆和导轨的附加总质量为 1 g。三个带限位的滑动关节分别模拟伸缩、竖向支撑和侧向让位，用受速率限制的弹簧平衡点驱动。它是柔顺机构的近似模型，不模拟材料内部应力。触杆法向力计入左指，超过 0.18 N 时限制上托目标。每指损伤阈值仍为 0.85 N。
+- 深度图估计杯耳方向和尺度，径向位置随尺度调整。接近姿态固定为俯仰 10°，实际动作前仍检查碰撞。下降时先减小竖向支撑，再主动缩回触杆。放置高度相对于抓取时的工具中心高度，按所选补偿量截短下降路径。
+- 采用分阶段 PPO，在闭合前选伸出量（10、13、16 mm），试提后选支撑位移（6、10、14 mm），搬运后选放置高度补偿（5、8、11 mm），最后选松爪等待时间（0、120、240 ms）。各阶段使用独立线性策略和价值函数，后续观测增加双指力、压缩量、触杆力和位移。底层力伺服和退出顺序由规则执行。阶段决策读取仿真接触信号，搬运增力保留原有带噪声与延迟的触觉总线。
+- 48 个训练场景各采样 4 次，共 12 批，每批 16 次新仿真，每批更新 4 次，折扣 0.98，PPO 裁剪范围 0.8 至 1.2。放稳、承重、收杆得到奖励，损伤、滑落、放置或释放损伤、释放峰值力和耗时扣分。提前终止只更新已经执行的决策。完整奖励见 [训练脚本](mug_flex_ppo.py)。
+
+在项目根目录执行。第一条使用已发布权重重跑测试，添加 `--train` 会重新训练并覆盖权重和实验记录。第二条运行额外减压对照与新种子复核。第三条核验逐批动作概率、模型权重和配对关系，再生成报告。
+
+```powershell
+.\.venv\Scripts\python.exe mug_flex_ppo.py
+.\.venv\Scripts\python.exe mug_relief.py
+.\.venv\Scripts\python.exe mug_flex_report.py
+.\.venv\Scripts\python.exe -m unittest -q test_mug_flex
+```
 
 ## v0.17 六自由度抓取与杯耳穿入
 

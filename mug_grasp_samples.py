@@ -98,7 +98,7 @@ class LoggedMug(Table):
                 a,b=b,a
             if a not in self.parts:
                 continue
-            body=self.m.geom_bodyid[b]
+            body=self.contact_owner[b]
             if body not in self.ids:
                 continue
             mj.mj_contactForce(self.m,self.d,j,self.label_force)

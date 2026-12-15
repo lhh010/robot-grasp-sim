@@ -52,6 +52,7 @@ class Lab(Cell):
             obj.rgba[:] = [1, .37, .57, 1]
         super().__init__(spec.compile())
         self.ids = [self.m.body(side+"_finger").id for side in ("left", "right")]
+        self.contact_owner = self.m.geom_bodyid.copy()
         self.wrench = np.empty(6)
         self.inertia = self.m.body_inertia[self.cube].copy()
 

@@ -70,7 +70,7 @@ class Carry(Elastic):
             a, b = c.geom
             if a not in self.parts and b not in self.parts:
                 continue
-            if self.m.geom_bodyid[b if a in self.parts else a] in self.ids:
+            if self.contact_owner[b if a in self.parts else a] in self.ids:
                 mj.mj_contactForce(self.m, self.d, i, self.wrench)
                 shear += np.hypot(*self.wrench[1:3])
         return shear

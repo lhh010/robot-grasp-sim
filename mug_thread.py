@@ -41,6 +41,9 @@ class Threading(Directional):
         self.first = None
         self.boost = 0.
 
+    def preview(self,d,name,opening,gap,size):
+        """Optional moving tool pose during collision checks."""
+
     def trajectory(self):
         # Separate MjData: a dry run never advances physics or moves the real cup.
         from lab import quat
@@ -60,7 +63,8 @@ class Threading(Directional):
                 for q,gap in zip(samples,widths):
                     d.qpos[:] = self.d.qpos
                     d.qpos[:7] = q
-                    d.qpos[7:9] = gap
+                    d.qpos[self.jaw_q] = gap
+                    self.preview(d,name,opening,gap,size)
                     # Inverse calibrated servo deflection for the nominal IK pose.
                     d.joint(PREFIXES[MUG]+"cube_free").qpos[:] = [
                         *(center+[.0034,-.0009]),.020*size+.005,*quat(yaw)]
@@ -128,9 +132,10 @@ def attempt(env,seed,obs,a):
     env.preopen = 226 if env.pin is not None else 160
     env.close_time = 2.5 if env.pin is not None else 1.65
     env.drop_gap = .002 if env.pin is not None else .009
-    env.prepare_log()
-    pose = [*(center+env.offset-[.0034,-.0009]),yaw+da,.04*size+.001*z,0.]
     env.obs = obs
+    env.prepare_log()
+    pose = [*(center+env.offset-getattr(env,"bias_cancel",[.0034,-.0009])),yaw+da,.04*size+.001*z,0.]
+
     env.blocked = None
     try:
         result = run(env,MUG,seed,env.scale,pose,"mug","risk")

@@ -72,7 +72,7 @@ class Elastic(Lab):
             a, b = c.geom
             if a not in self.parts and b not in self.parts:
                 continue
-            body = self.m.geom_bodyid[b if a in self.parts else a]
+            body = self.contact_owner[b if a in self.parts else a]
             if body in self.ids:
                 mj.mj_contactForce(self.m, self.d, i, self.wrench)
                 self.force[self.ids.index(body)] += self.wrench[0]
@@ -137,7 +137,7 @@ class Elastic(Lab):
         elif name == "probe":
             self.slip = (self.distance()-self.gap)*1000
         elif name == "release":
-            self.released = bool(max(self.force) == 0 and min(self.d.qpos[7:9]) > .03)
+            self.released = bool(max(self.force) == 0 and min(self.d.qpos[self.jaw_q]) > .03)
 
     def run(self):
         for name, qs, index in self.stages():

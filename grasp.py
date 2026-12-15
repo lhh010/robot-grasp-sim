@@ -22,6 +22,7 @@ class Cell:
         self.ik = mj.MjData(self.m)
         self.hand = self.m.body("hand").id
         self.fingers = {self.m.body(n).id for n in ("left_finger", "right_finger")}
+        self.jaw_q = [int(self.m.joint(f"finger_joint{i}").qposadr[0]) for i in (1,2)]
         self.cube_geom = self.m.geom("cube_geom").id
         self.cube = self.m.body("cube").id
         self.cube_q = int(self.m.joint("cube_free").qposadr[0])
@@ -38,7 +39,7 @@ class Cell:
     def reset(self, xy=START):
         mj.mj_resetData(self.m, self.d)
         self.d.qpos[:7] = HOME
-        self.d.qpos[7:9] = .04
+        self.d.qpos[self.jaw_q] = .04
         self.d.qpos[self.cube_q:self.cube_q + 3] = (*xy, .021)
         self.d.ctrl[:7] = HOME
         self.d.ctrl[7] = 255.
@@ -133,7 +134,7 @@ class Cell:
                 if name in ("lift", "carry") and self.d.xpos[self.cube, 2] > .075:
                     bilateral |= self.contacts()
                 if name == "release" and i == count-1:
-                    released = not self.contacts() and float(self.d.qpos[7:9].min()) > .030
+                    released = not self.contacts() and float(self.d.qpos[self.jaw_q].min()) > .030
         pos = self.d.xpos[self.cube].copy()
         speed = float(np.linalg.norm(self.d.qvel[-6:-3]))
         error = float(np.linalg.norm(pos[:2] - self.goal))
