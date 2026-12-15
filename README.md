@@ -2,7 +2,7 @@
 
 MuJoCo 仿真项目，包含规则控制、决策树、弹性物体抓取和 PPO 触觉反馈。原版启动脚本仍运行 v0.1 规则控制基线。所有任务都在仿真中完成，不连接真实机械臂。
 
-最新实验见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
+最新实验见 [v0.17 六自由度抓取与杯耳穿入](experiments/threading/README.md)。基线见 [v0.16 马克杯多方向抓取与防滑控制](experiments/directional/README.md)。此前的 [v0.14–0.15 正式结果](#正式训练与部位采样结果) 也可查阅。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
 
 ## Windows 启动
 
@@ -465,6 +465,19 @@ Panda 闭合指尖接触物体，随推拨略微上抬。单指接触力超过 0
 | 空间排序，首次强制空夹 | 11/24 | 1/8 桌 | 27 | 0 |
 
 8 次强制空夹都触发了重新观察和下一次抓取，6 次换了目标，4 次最终放稳了起初漏抓的物体。普通空间排序组有 6 件因损伤失败、4 件未能尝试。两种排序只差一件，不能据此认定空间排序普遍更好。96004 展示了夹爪净空不足时主动停止的情况。未对触觉 PPO 重新训练。
+
+## v0.17 六自由度抓取与杯耳穿入
+
+[配对结果与承重判定](experiments/threading/README.md) 记录了原装夹爪和带细杆附件两种配置。原装 PPO 和固定排序均放稳 20/24 次，v0.16 自主选择为 19/24 次。附件 PPO 在 24 场都穿入杯耳，7 次最终放稳，尚无同时满足承重和放稳的测试样本。附件仅在独立实验启用，原演示和物理基线不变。
+
+以下命令在项目根目录后台运行，不打开交互窗口。已发布仿真表和模型，直接运行第三条即可重新评估。重新采集、训练或评估会覆盖对应输出。
+
+```powershell
+.\.venv\Scripts\python.exe mug_rollouts.py
+.\.venv\Scripts\python.exe mug_ppo.py
+.\.venv\Scripts\python.exe mug_thread_bench.py
+.\.venv\Scripts\python.exe -m unittest -q test_mug_thread
+```
 
 ## v0.16 多方向抓取与防滑控制
 

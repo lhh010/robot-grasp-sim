@@ -12,12 +12,14 @@ from vision_env import capture
 
 
 class Table(SensorCarry):
-    def __init__(self,household=None, *, household_scale=1.):
+    def __init__(self,household=None, *, household_scale=1.,tool=None):
         spec = scene()
         self.items = SHAPES
         if household:
             from household import configure
             self.items = configure(spec,household,scale=household_scale)
+        if tool is not None:
+            tool(spec)
         super().__init__(spec=spec)
         self.strategy = "robust"
         net = network()

@@ -15,13 +15,13 @@ class Directional(LoggedMug):
         gx,gy = self.goal + self.offset
         a = self.yaw
         pose = np.array([x,y,h])
-        rot = rotation(a,self.pitch) @ DOWN
+        rot = rotation(a,self.pitch,getattr(self,"roll",0.)) @ DOWN
         mj.mju_mat2Quat(self.target_quat,rot.ravel())
         top = np.array([x,y,.17])
         via = pose - rot[:,2]*.028
-        drop = np.array([gx,gy,h+.009])
+        drop = np.array([gx,gy,h+getattr(self,"drop_gap",.009)])
         stages = [('approach',top,1.75),('lower',via,.8),('lower',pose,.55),
-                  ('close',pose,1.65),('probe',pose+[0,0,.004],.36),
+                  ('close',pose,getattr(self,'close_time',1.65)),('probe',pose+[0,0,.004],.36),
                   ('adjust',pose+[0,0,.004],.4),('lift',top,1.28),
                   ('carry',np.array([gx,gy,.17]),1.5),('place',drop,1.28),
                   ('release',drop,.8),('retreat',drop-rot[:,2]*.03,.55),
