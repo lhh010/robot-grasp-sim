@@ -1,0 +1,2770 @@
+{
+  "summary": {
+    "n": 40,
+    "classification": 20,
+    "rejected": 20,
+    "by_arm": {
+      "fixed_known": {
+        "success": 26,
+        "damage": 14,
+        "touches": 0,
+        "reasons": {
+          "pass": 26,
+          "damage": 14
+        },
+        "wins_vs_geometry": 23,
+        "losses_vs_geometry": 1,
+        "delta_ci95_pp": [
+          37.5,
+          72.5
+        ]
+      },
+      "geometry_adaptive": {
+        "success": 4,
+        "damage": 32,
+        "touches": 11,
+        "reasons": {
+          "pass": 4,
+          "damage": 32,
+          "slip": 4
+        },
+        "wins_vs_geometry": 0,
+        "losses_vs_geometry": 0,
+        "delta_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "learned_adaptive": {
+        "success": 24,
+        "damage": 16,
+        "touches": 15,
+        "reasons": {
+          "pass": 24,
+          "damage": 16
+        },
+        "wins_vs_geometry": 21,
+        "losses_vs_geometry": 1,
+        "delta_ci95_pp": [
+          32.5,
+          67.5
+        ]
+      },
+      "learned_no_explore": {
+        "success": 25,
+        "damage": 15,
+        "touches": 0,
+        "reasons": {
+          "pass": 25,
+          "damage": 15
+        },
+        "wins_vs_geometry": 22,
+        "losses_vs_geometry": 1,
+        "delta_ci95_pp": [
+          35.0,
+          67.5
+        ]
+      }
+    }
+  },
+  "threshold": 0.3731771818908374,
+  "sizes": {
+    "train": [
+      0.9,
+      0.97,
+      1.03
+    ],
+    "valid": [
+      1.0
+    ],
+    "test": [
+      0.94,
+      1.09
+    ]
+  },
+  "train_scenes": 40,
+  "train_rollouts": 200,
+  "valid_scenes": 16,
+  "results": [
+    {
+      "name": "ball",
+      "seed": 370000,
+      "scale": 0.94,
+      "body_yaw": 21.978578294932547,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6754,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5200576245713664,
+            -0.16575583022950646,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6891,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5290576245713664,
+            -0.16575583022950646,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7313,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5290576245713664,
+            -0.16575583022950646,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7313,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "ball",
+      "distance": 0.02008673367685476
+    },
+    {
+      "name": "ball",
+      "seed": 370001,
+      "scale": 1.09,
+      "body_yaw": -0.8517609771108923,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6865,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5012287438513099,
+            -0.14960512269465678,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9912,
+          "duration": 11.782,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5192287438513099,
+            -0.14960512269465678,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7605,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5192287438513099,
+            -0.14960512269465678,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7605,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.9022113424279161
+    },
+    {
+      "name": "ball",
+      "seed": 370002,
+      "scale": 0.94,
+      "body_yaw": -1.5153148997822399,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.667,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.46458533712006633,
+            -0.16436779279158392,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8546,
+          "duration": 11.908,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4714797371081371,
+            -0.15858270430440508,
+            40.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7993,
+          "duration": 14.32,
+          "touches": 1,
+          "touch_s": 2.06
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4714797371081371,
+            -0.15858270430440508,
+            40.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7998,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "ball",
+      "distance": 0.023285661415250524
+    },
+    {
+      "name": "ball",
+      "seed": 370003,
+      "scale": 1.09,
+      "body_yaw": -8.753898015128058,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6701,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4986038687801105,
+            -0.1511872373695466,
+            0.0,
+            0.029,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7985,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4986038687801105,
+            -0.1511872373695466,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7389,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4986038687801105,
+            -0.1511872373695466,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7389,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.9390501864489336
+    },
+    {
+      "name": "ball",
+      "seed": 370004,
+      "scale": 0.94,
+      "body_yaw": 21.116134150573338,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6899,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.45251048374156233,
+            -0.14478448092388824,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8682,
+          "duration": 11.896,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.46151048374156234,
+            -0.14478448092388824,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7785,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.46151048374156234,
+            -0.14478448092388824,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7785,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "ball",
+      "distance": 0.028308247690398785
+    },
+    {
+      "name": "ball",
+      "seed": 370005,
+      "scale": 1.09,
+      "body_yaw": -34.28943523928759,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.684,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5154566288431313,
+            -0.16880928556869312,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.5586,
+          "duration": 11.814,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5334566288431313,
+            -0.16880928556869312,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7685,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5334566288431313,
+            -0.16880928556869312,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7685,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.8700988235478827
+    },
+    {
+      "name": "ball",
+      "seed": 370006,
+      "scale": 0.94,
+      "body_yaw": 28.01370648229104,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6696,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5048549501772481,
+            -0.1268861930604242,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0348,
+          "duration": 11.9,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5138549501772481,
+            -0.1268861930604242,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7133,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5138549501772481,
+            -0.1268861930604242,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7133,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "ball",
+      "distance": 0.019308219748943246
+    },
+    {
+      "name": "ball",
+      "seed": 370007,
+      "scale": 1.09,
+      "body_yaw": 34.15325758943335,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7057,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5017629140356755,
+            -0.12195850559989518,
+            0.0,
+            0.029,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9746,
+          "duration": 11.88,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5017629140356755,
+            -0.12195850559989518,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7901,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5017629140356755,
+            -0.12195850559989518,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7901,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.8801788851318305
+    },
+    {
+      "name": "ball",
+      "seed": 370008,
+      "scale": 0.94,
+      "body_yaw": -19.97154286962002,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6844,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5081614118219596,
+            -0.1423376190300342,
+            -0.93,
+            0.029,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.8461,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5171614118219596,
+            -0.1423376190300342,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7507,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5171614118219596,
+            -0.1423376190300342,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7507,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "ball",
+      "distance": 0.02406433849315287
+    },
+    {
+      "name": "ball",
+      "seed": 370009,
+      "scale": 1.09,
+      "body_yaw": -14.935270193067282,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7035,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4753833337860757,
+            -0.14474435962439886,
+            0.0,
+            0.029,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0045,
+          "duration": 11.904,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.47435698167481605,
+            -0.14891819950469937,
+            -27.63,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7815,
+          "duration": 15.48,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.47435698167481605,
+            -0.14891819950469937,
+            -27.63,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7711,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.9437614689039796
+    },
+    {
+      "name": "egg",
+      "seed": 380000,
+      "scale": 0.94,
+      "body_yaw": 32.57017760650375,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.751,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5024533745759303,
+            -0.16658307361911576,
+            10.34,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.3366,
+          "duration": 11.862,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5024533745759303,
+            -0.16658307361911576,
+            -40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7231,
+          "duration": 15.48,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5024533745759303,
+            -0.16658307361911576,
+            -40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7229,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "egg",
+      "distance": 0.024069579662837515
+    },
+    {
+      "name": "egg",
+      "seed": 380001,
+      "scale": 1.09,
+      "body_yaw": 28.22171712085131,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7427,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5252323957530416,
+            -0.12697305728375327,
+            28.29,
+            0.029,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.1235,
+          "duration": 13.81,
+          "touches": 1,
+          "touch_s": 2.06
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5421574365099436,
+            -0.1227076465179019,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6231,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5421574365099436,
+            -0.1227076465179019,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6231,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.0148575948106944
+    },
+    {
+      "name": "egg",
+      "seed": 380002,
+      "scale": 0.94,
+      "body_yaw": -29.242796541628824,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.755,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5235884808705653,
+            -0.15764870521180385,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.2141,
+          "duration": 11.86,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5235884808705653,
+            -0.15764870521180385,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7524,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5235884808705653,
+            -0.15764870521180385,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7524,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "egg",
+      "distance": 0.023047225876960523
+    },
+    {
+      "name": "egg",
+      "seed": 380003,
+      "scale": 1.09,
+      "body_yaw": -19.836353184970235,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7216,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.47736641073902397,
+            -0.15508874911888137,
+            -20.1,
+            0.029,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8937,
+          "duration": 15.08,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4689145624701716,
+            -0.15199581186761082,
+            2.4,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7414,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4689145624701716,
+            -0.15199581186761082,
+            2.4,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7414,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.9982760802601508
+    },
+    {
+      "name": "egg",
+      "seed": 380004,
+      "scale": 0.94,
+      "body_yaw": -37.908793499221616,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.727,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.48475280189987874,
+            -0.14631724336760843,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.5185,
+          "duration": 11.836,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.48475280189987874,
+            -0.14631724336760843,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.748,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.48475280189987874,
+            -0.14631724336760843,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.748,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "egg",
+      "distance": 0.022936978147431845
+    },
+    {
+      "name": "egg",
+      "seed": 380005,
+      "scale": 1.09,
+      "body_yaw": -37.47539924502839,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7275,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4650333960932651,
+            -0.12281361823730241,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.2162,
+          "duration": 11.85,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4650333960932651,
+            -0.12281361823730241,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7601,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4650333960932651,
+            -0.12281361823730241,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7601,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.9965647874246031
+    },
+    {
+      "name": "egg",
+      "seed": 380006,
+      "scale": 0.94,
+      "body_yaw": -3.3880225150732812,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6837,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.49121614121590973,
+            -0.12868460002019483,
+            -3.24,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0755,
+          "duration": 11.872,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.49121614121590973,
+            -0.12868460002019483,
+            19.26,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7239,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.49121614121590973,
+            -0.12868460002019483,
+            19.26,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7239,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "egg",
+      "distance": 0.02372694032270924
+    },
+    {
+      "name": "egg",
+      "seed": 380007,
+      "scale": 1.09,
+      "body_yaw": -3.8589780496289663,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7561,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4591845912548891,
+            -0.1669869974883461,
+            0.0,
+            0.029,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0608,
+          "duration": 11.832,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4501845912548891,
+            -0.1669869974883461,
+            40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.781,
+          "duration": 12.568,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4501845912548891,
+            -0.1669869974883461,
+            40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7776,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.977472990596283
+    },
+    {
+      "name": "egg",
+      "seed": 380008,
+      "scale": 0.94,
+      "body_yaw": 30.39994531023288,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7702,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.523260285419814,
+            -0.16645025535250582,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.7846,
+          "duration": 9.378,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.523260285419814,
+            -0.16645025535250582,
+            -40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7687,
+          "duration": 15.48,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.523260285419814,
+            -0.16645025535250582,
+            -40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7228,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "egg",
+      "distance": 0.02393849333116411
+    },
+    {
+      "name": "egg",
+      "seed": 380009,
+      "scale": 1.09,
+      "body_yaw": -9.999530145122527,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7366,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.46419972074858035,
+            -0.15367016331891298,
+            -9.84,
+            0.029,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.1987,
+          "duration": 11.794,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.47306732021595305,
+            -0.15520823993802246,
+            12.66,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7634,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.47306732021595305,
+            -0.15520823993802246,
+            12.66,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7634,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.0034965953017292
+    },
+    {
+      "name": "bottle",
+      "seed": 390000,
+      "scale": 0.94,
+      "body_yaw": -0.6198877188933949,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7509,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.52360766412355,
+            -0.14425513719403205,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "slip",
+          "success": false,
+          "damage": false,
+          "peak_N": 0.7075,
+          "duration": 9.138,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.53260766412355,
+            -0.14425513719403205,
+            -0.54,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6833,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.53260766412355,
+            -0.14425513719403205,
+            -0.54,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6833,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "bottle",
+      "distance": 0.10063238425928646
+    },
+    {
+      "name": "bottle",
+      "seed": 390001,
+      "scale": 1.09,
+      "body_yaw": -10.914123942959588,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9054,
+          "duration": 11.898,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5120001536945092,
+            -0.15039609049219999,
+            0.0,
+            0.021,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 2.2081,
+          "duration": 11.77,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5300001536945093,
+            -0.15039609049219999,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8866,
+          "duration": 8.508,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5300001536945093,
+            -0.15039609049219999,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8866,
+          "duration": 8.508,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.2075666138622962
+    },
+    {
+      "name": "bottle",
+      "seed": 390002,
+      "scale": 0.94,
+      "body_yaw": -15.868610467641673,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.738,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5107991360612103,
+            -0.14577416384734881,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "slip",
+          "success": false,
+          "damage": false,
+          "peak_N": 0.6868,
+          "duration": 9.238,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5197991360612103,
+            -0.14577416384734881,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6839,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5197991360612103,
+            -0.14577416384734881,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6839,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "bottle",
+      "distance": 0.033584002841598876
+    },
+    {
+      "name": "bottle",
+      "seed": 390003,
+      "scale": 1.09,
+      "body_yaw": -7.4966627859535,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8532,
+          "duration": 11.91,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4764396545483937,
+            -0.1645998261166109,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8508,
+          "duration": 11.898,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4764396545483937,
+            -0.1645998261166109,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8508,
+          "duration": 11.898,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4764396545483937,
+            -0.1645998261166109,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8508,
+          "duration": 11.898,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.2784168528741584
+    },
+    {
+      "name": "bottle",
+      "seed": 390004,
+      "scale": 0.94,
+      "body_yaw": 17.474853221879236,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6936,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5084067476470173,
+            -0.16705610605562518,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "slip",
+          "success": false,
+          "damage": false,
+          "peak_N": 0.7041,
+          "duration": 9.68,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5174067476470173,
+            -0.16705610605562518,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6932,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5174067476470173,
+            -0.16705610605562518,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6932,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "bottle",
+      "distance": 0.025673000653905806
+    },
+    {
+      "name": "bottle",
+      "seed": 390005,
+      "scale": 1.09,
+      "body_yaw": -19.992587160525748,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.1264,
+          "duration": 11.9,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.49038952857160467,
+            -0.14363092292992397,
+            40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.1309,
+          "duration": 15.116,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4993895285716047,
+            -0.14363092292992397,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9613,
+          "duration": 11.884,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4993895285716047,
+            -0.14363092292992397,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9613,
+          "duration": 11.884,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.3670942114043563
+    },
+    {
+      "name": "bottle",
+      "seed": 390006,
+      "scale": 0.94,
+      "body_yaw": -13.518312541518046,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.6829,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4786276317396362,
+            -0.13135467139785542,
+            0.0,
+            0.029,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9271,
+          "duration": 11.878,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4786276317396362,
+            -0.13135467139785542,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7462,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4786276317396362,
+            -0.13135467139785542,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7462,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "bottle",
+      "distance": 0.032166070410951576
+    },
+    {
+      "name": "bottle",
+      "seed": 390007,
+      "scale": 1.09,
+      "body_yaw": -8.563240939187928,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8528,
+          "duration": 11.9,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5015906333043586,
+            -0.14137454233838154,
+            0.0,
+            0.021,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.3507,
+          "duration": 11.762,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5195906333043586,
+            -0.14137454233838154,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8645,
+          "duration": 11.906,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5195906333043586,
+            -0.14137454233838154,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8645,
+          "duration": 11.906,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.3209797225494158
+    },
+    {
+      "name": "bottle",
+      "seed": 390008,
+      "scale": 0.94,
+      "body_yaw": -27.19703555702803,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7502,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4877301661214858,
+            -0.16243560996451312,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.6414,
+          "duration": 11.96,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4967301661214858,
+            -0.16243560996451312,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7056,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4967301661214858,
+            -0.16243560996451312,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7056,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "bottle",
+      "distance": 0.03271735247619001
+    },
+    {
+      "name": "bottle",
+      "seed": 390009,
+      "scale": 1.09,
+      "body_yaw": 32.707291443432894,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.3511,
+          "duration": 11.902,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4983057534171999,
+            -0.15411484436840742,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.3454,
+          "duration": 11.904,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5073057534171999,
+            -0.15411484436840742,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.3236,
+          "duration": 11.898,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5073057534171999,
+            -0.15411484436840742,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.3236,
+          "duration": 11.898,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.3648541399605343
+    },
+    {
+      "name": "mug",
+      "seed": 400000,
+      "scale": 0.94,
+      "body_yaw": -10.119186872023043,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9251,
+          "duration": 9.094,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.45191866304106554,
+            -0.15872888960365555,
+            0.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9147,
+          "duration": 9.14,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4588130630291363,
+            -0.1529438011164767,
+            40.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8585,
+          "duration": 11.424,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4588130630291363,
+            -0.1529438011164767,
+            40.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0002,
+          "duration": 8.506,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "mug",
+      "distance": 0.04888560574991586
+    },
+    {
+      "name": "mug",
+      "seed": 400001,
+      "scale": 1.09,
+      "body_yaw": -11.309299737048796,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9091,
+          "duration": 9.196,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.48475026498684304,
+            -0.12976458165493043,
+            -40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8526,
+          "duration": 13.278,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.48475026498684304,
+            -0.12976458165493043,
+            4.03,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8552,
+          "duration": 8.512,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.48475026498684304,
+            -0.12976458165493043,
+            4.03,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8552,
+          "duration": 8.512,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.1322646961154066
+    },
+    {
+      "name": "mug",
+      "seed": 400002,
+      "scale": 0.94,
+      "body_yaw": 36.10609205166078,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.1273,
+          "duration": 9.142,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.49314512630347895,
+            -0.1772094631256851,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.954,
+          "duration": 8.406,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.502145126303479,
+            -0.1772094631256851,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8755,
+          "duration": 8.732,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.502145126303479,
+            -0.1772094631256851,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8755,
+          "duration": 8.732,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "mug",
+      "distance": 0.030866781007095626
+    },
+    {
+      "name": "mug",
+      "seed": 400003,
+      "scale": 1.09,
+      "body_yaw": -11.412390798802125,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.859,
+          "duration": 8.494,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.5273222430641321,
+            -0.1304631052071919,
+            0.0,
+            0.021,
+            -0.009
+          ],
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.7653,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.5453222430641321,
+            -0.1304631052071919,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.1467,
+          "duration": 8.796,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.5453222430641321,
+            -0.1304631052071919,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.1467,
+          "duration": 8.796,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.9169390033197766
+    },
+    {
+      "name": "mug",
+      "seed": 400004,
+      "scale": 0.94,
+      "body_yaw": -5.776793686170386,
+      "arms": {
+        "fixed_known": {
+          "reason": "pass",
+          "success": true,
+          "damage": false,
+          "peak_N": 0.8055,
+          "duration": 12.26,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4778724206698769,
+            -0.13369984592864317,
+            -40.0,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 6.6389,
+          "duration": 12.68,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4868724206698769,
+            -0.13369984592864317,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8519,
+          "duration": 11.23,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4868724206698769,
+            -0.13369984592864317,
+            0.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8519,
+          "duration": 11.23,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "mug",
+      "distance": 0.04746750404687967
+    },
+    {
+      "name": "mug",
+      "seed": 400005,
+      "scale": 1.09,
+      "body_yaw": 20.70988431673146,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.901,
+          "duration": 9.018,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4358507413767409,
+            -0.15668117750739954,
+            0.0,
+            0.021,
+            -0.009
+          ],
+          "reason": "slip",
+          "success": false,
+          "damage": false,
+          "peak_N": 0.8403,
+          "duration": 8.658,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4448507413767409,
+            -0.15668117750739954,
+            -9.24,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.856,
+          "duration": 9.396,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4448507413767409,
+            -0.15668117750739954,
+            -9.24,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.856,
+          "duration": 9.396,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 0.9881142455568245
+    },
+    {
+      "name": "mug",
+      "seed": 400006,
+      "scale": 0.94,
+      "body_yaw": -2.474323967709047,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8642,
+          "duration": 11.162,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.48147384663162396,
+            -0.14877288183280105,
+            -3.56,
+            0.029,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.852,
+          "duration": 11.824,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.48836824661969475,
+            -0.1429877933456222,
+            40.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9232,
+          "duration": 11.506,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.48836824661969475,
+            -0.1429877933456222,
+            40.0,
+            0.021,
+            0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0294,
+          "duration": 8.308,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "mug",
+      "distance": 0.0492043412995202
+    },
+    {
+      "name": "mug",
+      "seed": 400007,
+      "scale": 1.09,
+      "body_yaw": -22.24780480657956,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8567,
+          "duration": 8.422,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.48060303441330726,
+            -0.11978791303055702,
+            0.0,
+            0.021,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8514,
+          "duration": 8.556,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.48960303441330727,
+            -0.11978791303055702,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8571,
+          "duration": 8.616,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.48960303441330727,
+            -0.11978791303055702,
+            0.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8571,
+          "duration": 8.616,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.031187605492346
+    },
+    {
+      "name": "mug",
+      "seed": 400008,
+      "scale": 0.94,
+      "body_yaw": -24.806465242022618,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8506,
+          "duration": 9.054,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4380449919033229,
+            -0.14872255786573807,
+            0.0,
+            0.029,
+            -0.009
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8542,
+          "duration": 8.656,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4470449919033229,
+            -0.14872255786573807,
+            40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0438,
+          "duration": 11.998,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4470449919033229,
+            -0.14872255786573807,
+            40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.2701,
+          "duration": 8.75,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "mug",
+      "distance": 0.08445517494118626
+    },
+    {
+      "name": "mug",
+      "seed": 400009,
+      "scale": 1.09,
+      "body_yaw": 8.704034402310349,
+      "arms": {
+        "fixed_known": {
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.8577,
+          "duration": 11.88,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "geometry_adaptive": {
+          "pose": [
+            0.4840924499043066,
+            -0.16634446081465604,
+            40.0,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 1.0166,
+          "duration": 12.922,
+          "touches": 2,
+          "touch_s": 3.2199999999999998
+        },
+        "learned_adaptive": {
+          "pose": [
+            0.4840924499043066,
+            -0.16634446081465604,
+            -6.52,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9562,
+          "duration": 8.52,
+          "touches": 0,
+          "touch_s": 0.0
+        },
+        "learned_no_explore": {
+          "pose": [
+            0.4840924499043066,
+            -0.16634446081465604,
+            -6.52,
+            0.021,
+            0.0
+          ],
+          "reason": "damage",
+          "success": false,
+          "damage": true,
+          "peak_N": 0.9562,
+          "duration": 8.52,
+          "touches": 0,
+          "touch_s": 0.0
+        }
+      },
+      "pred": "unknown",
+      "distance": 1.137398839113046
+    }
+  ]
+}

@@ -108,7 +108,7 @@ def place(env,seed):
     mj.mj_forward(env.m,env.d)
 
 
-def detect(depth,items):
+def detect(depth,items, *, lanes=LANES, half_width=.034):
     # The fixture supplies category and orientation. Estimate xy from the
     # projected surface, ignoring the asymmetric handle and the table.
     v,u = np.nonzero((depth<.367)&(depth>.31))
@@ -116,8 +116,8 @@ def detect(depth,items):
     x = CAMERA[0]+(u-(WIDTH-1)/2)*d/FOCAL
     y = CAMERA[1]-(v-(HEIGHT-1)/2)*d/FOCAL
     result = []
-    for lane,name in zip(LANES,items):
-        keep = (abs(x-lane)<.034)&(abs(y-START[1])<.072)
+    for lane,name in zip(lanes,items):
+        keep = (abs(x-lane)<half_width)&(abs(y-START[1])<.072)
         if keep.sum()<100:
             continue
         xx,yy = x[keep],y[keep]

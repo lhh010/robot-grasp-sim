@@ -2,7 +2,7 @@
 
 MuJoCo 仿真项目，包含规则控制、决策树、弹性物体抓取和 PPO 触觉反馈。原版启动脚本仍运行 v0.1 规则控制基线。所有任务都在仿真中完成，不连接真实机械臂。
 
-最新实验见 [v0.13 自适应探索与日常物品](#v013-自适应探索与日常物品)。下载 [五策略报告](adaptive_comparison.html) 后可离线查看每步相机画面、探索决策及夹力上限。另有 [四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
+最新实验见 [v0.14–0.15 正式结果](#正式训练与部位采样结果)。下载 [日用品与马克杯对照报告](experiments/household_comparison.html) 后可离线查看各物品的配对结果、留出场景图像和双指接触标签。另有 [五策略报告](adaptive_comparison.html)、[四策略报告](active_comparison.html)、[三策略报告](risk_comparison.html)、[联合策略报告](joint_comparison.html)、[几何推抓报告](push_comparison.html)、[多物体报告](clutter_comparison.html)、[单物体视觉报告](vision_comparison.html) 和 [触觉报告](sensor_comparison.html)。
 
 ## Windows 启动
 
@@ -466,6 +466,44 @@ Panda 闭合指尖接触物体，随推拨略微上抬。单指接触力超过 0
 
 8 次强制空夹都触发了重新观察和下一次抓取，6 次换了目标，4 次最终放稳了起初漏抓的物体。普通空间排序组有 6 件因损伤失败、4 件未能尝试。两种排序只差一件，不能据此认定空间排序普遍更好。96004 展示了夹爪净空不足时主动停止的情况。未对触觉 PPO 重新训练。
 
+## 正式训练与部位采样结果
+
+### v0.14 单件桌面抓放
+
+分别用 40 个场景训练、16 个场景校准、40 个场景测试，每种物品各占四分之一。训练时对每桌实际执行 5 个候选，共 200 次。测试表中每类均为 10 次，损伤按动作统计。
+
+| 方法 | 球 | 蛋 | 瓶 | 杯 | 放稳 | 损伤 |
+|---|---:|---:|---:|---:|---:|---:|
+| v0.13 旧几何适配 | 10 | 10 | 5 | 2 | 27/40 | 13 |
+| 已知初始中心及类别，固定方向 | 10 | 10 | 5 | 1 | 26/40 | 14 |
+| 深度几何评分 + 自适应探索 | 3 | 0 | 0 | 1 | 4/40 | 32 |
+| 学习姿态 + 自适应探索 | 10 | 9 | 5 | 0 | 24/40 | 16 |
+| 学习姿态，关闭额外探索 | 10 | 10 | 5 | 0 | 25/40 | 15 |
+
+旧几何采用已知类别、深度分位数定位、固定腕姿与 24 mm 抓取高度，为随机单件位置将三个工位改为一个宽窗口。它不需要从图像推断类别。深度几何和学习姿态共享同一候选集与自适应探索，适合单独比较排序。学习排序独赢 21 桌、独输 1 桌，成功率差值的配对 bootstrap 95% 区间为 +32.5 至 +67.5 个百分点。相比旧几何则独赢 0 桌、独输 3 桌。学习策略选择的高度全部为 21 mm，几何评分有 30 次选择 29 mm。两者的候选集中均无 24 mm。该对照不足以说明高度是差异的唯一原因。
+
+[原模型](experiments/household/household_model.npz) 在 0.94 倍尺寸上识别正确 20/20，1.09 倍全部拒识。使用 [尺寸归一化模型](experiments/household/household_model_scale_robust.npz) 重放相同深度观测后分类正确 40/40，40 个姿态的选点和腕角保持一致。另在独立尺寸 0.87 和 1.12 上分类正确 48/48，独立的 18 个非训练类样本全部拒识。分类重放不增加物理抓放次数。原模型在开集抓取子集上拒识 9/9，继续按无类别候选抓取时学习组放稳 4/9，几何组 3/9。
+
+[训练与校准明细](experiments/household/fit_data.json) · [配对测试](experiments/household/results.json) · [旧几何](experiments/household/legacy.json) · [识别重放](experiments/household/recognition.json) · [开集抓取](experiments/household/open_set_grasp.json)
+
+### v0.15 马克杯采样
+
+49 帧初始 RGB-D 观测对应 386 次抓取尝试。每个目录包含 `frames.npz`、逐次记录 `attempts.jsonl`、简表 `attempts.csv` 和汇总 `summary.json`。按 `scene_id` 连接观测，深度单位 0.1 mm，0 为缺测。标准组的 legacy 场景与 v0.14 杯子测试场景重合。训练时只选 train 或 targeted_train，并按场景隔离，避免同帧候选跨集合。
+
+| 采集组 | 尝试 | 指定部位双指接触 | 指定部位提起 | 指定部位抓放成功 |
+|---|---:|---:|---:|---:|
+| [标准](experiments/mug/standard) · 杯身 | 78 | 75 | 49 | 37 |
+| 标准 · 杯沿 | 78 | 0 | 0 | 0 |
+| 标准 · 把手 | 78 | 8 | 0 | 0 |
+| [缩口试采](experiments/mug/targeted_pilot) · 杯沿 | 16 | 7 | 0 | 0 |
+| 缩口试采 · 把手 | 16 | 16 | 0 | 0 |
+| [缩口](experiments/mug/targeted) · 杯沿 | 60 | 21 | 0 | 0 |
+| 缩口 · 把手 | 60 | 60 | 0 | 0 |
+
+缩口把手组 60 次均在抬升时滑落。当前数据可用于失败分析，缺少杯沿和把手的严格正例。各组采样预算和控制参数不同，不能用其中任一组的最佳候选直接对比单次几何规划。
+
+另用标准组的 8 个 holdout 布局做 [32 次配对基线运行](experiments/mug/paired.json)。在 risk 和 adaptive 两种触觉模式下，深度几何各放稳 2/8，学习姿态各 1/8。对照同布局的标准真值候选 0，杯身各 1/8，杯沿和把手各 0/8。几何组两次放稳中仅一次满足同一部位的双指提起判据。该组与 v0.14 的 10 个杯子场景分开统计。
+
 ## v0.14 日用品深度识别与抓取姿态学习
 
 这个实验不沿用 v0.13 的已知工位类别和朝向。每次桌面仅放一件可见物品，使用俯视深度图估计球、蛋、瓶、杯四类，生成抓取部位、抓取高度和夹爪方向候选，再用 MuJoCo 的实际抓放和损伤结果训练候选评分器。分类、候选与排序都只读深度图。规划结束后才由仿真器绑定所选物体的传感器、损伤阈值和评测指标。
@@ -496,7 +534,17 @@ Linux 无图形桌面可使用 `MUJOCO_GL=egl PYOPENGL_PLATFORM=egl LP_NUM_THREA
 ```powershell
 .\.venv\Scripts\python.exe mug_grasp_samples.py --workers 6 --out experiments\mug\standard
 .\.venv\Scripts\python.exe mug_grasp_samples.py --targeted --pilot --workers 4 --out experiments\mug\targeted_pilot
+.\.venv\Scripts\python.exe mug_grasp_samples.py --targeted --workers 2 --out experiments\mug\targeted
 .\.venv\Scripts\python.exe -m unittest test_mug_grasp_samples test_household_learning
 ```
 
 Linux 无窗口运行继续使用 v0.14 的 EGL 环境变量。试运行可加 `--smoke`。复用原模型、同一仿真损伤判据和抓取控制。试验只覆盖同一杯模型的尺寸、朝向与桌面位置变化，并未验证真实杯或不同设计的杯把。不把碰到杯把或杯沿算作在该部位抓放成功。
+
+使用上面的正式参数生成两组实验文件后，以下命令补跑旧几何、杯子配对基线和识别重放，再检查模型、种子与接触标签并生成离线报告。已下载完整仓库时可仅运行最后一条。
+
+```powershell
+.\.venv\Scripts\python.exe household_baselines.py legacy
+.\.venv\Scripts\python.exe household_baselines.py mug
+.\.venv\Scripts\python.exe household_replay.py
+.\.venv\Scripts\python.exe household_report.py
+```

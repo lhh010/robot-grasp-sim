@@ -1,0 +1,105 @@
+{
+  "holdout": {
+    "body": {
+      "n": 32,
+      "placed": 14,
+      "part_success": 14,
+      "part_contact": 30,
+      "reasons": {
+        "damage": 17,
+        "pass": 14,
+        "no_touch": 1
+      }
+    },
+    "rim": {
+      "n": 32,
+      "placed": 0,
+      "part_success": 0,
+      "part_contact": 0,
+      "reasons": {
+        "slip": 5,
+        "damage": 26,
+        "touch_limit": 1
+      }
+    },
+    "handle": {
+      "n": 32,
+      "placed": 0,
+      "part_success": 0,
+      "part_contact": 4,
+      "reasons": {
+        "slip": 15,
+        "empty": 7,
+        "damage": 7,
+        "no_touch": 3
+      }
+    }
+  },
+  "legacy": {
+    "body": {
+      "n": 10,
+      "placed": 4,
+      "part_success": 4,
+      "part_contact": 10,
+      "reasons": {
+        "pass": 4,
+        "damage": 6
+      }
+    },
+    "rim": {
+      "n": 10,
+      "placed": 0,
+      "part_success": 0,
+      "part_contact": 0,
+      "reasons": {
+        "damage": 9,
+        "slip": 1
+      }
+    },
+    "handle": {
+      "n": 10,
+      "placed": 0,
+      "part_success": 0,
+      "part_contact": 2,
+      "reasons": {
+        "slip": 4,
+        "empty": 4,
+        "damage": 2
+      }
+    }
+  },
+  "train": {
+    "body": {
+      "n": 36,
+      "placed": 19,
+      "part_success": 19,
+      "part_contact": 35,
+      "reasons": {
+        "damage": 16,
+        "pass": 19,
+        "empty": 1
+      }
+    },
+    "rim": {
+      "n": 36,
+      "placed": 0,
+      "part_success": 0,
+      "part_contact": 0,
+      "reasons": {
+        "damage": 26,
+        "slip": 10
+      }
+    },
+    "handle": {
+      "n": 36,
+      "placed": 0,
+      "part_success": 0,
+      "part_contact": 2,
+      "reasons": {
+        "damage": 9,
+        "slip": 18,
+        "empty": 9
+      }
+    }
+  }
+}
