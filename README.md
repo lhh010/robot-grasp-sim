@@ -26,6 +26,10 @@ py -3.12 -m venv .venv
 
 首次安装需要联网。默认打开 Panda、方块和规则控制，种子为 42。按 **G** 开始，再按 **G** 从头重播。按 **Esc** 退出。用 `grasp.py --classic` 可打开 v0.1 原版窗口。
 
+## v0.26 SO-101 马克杯实际接触验证
+
+记录双指受力的部位，区分朝把手移动和实际夹住把手。固定姿态的横移未建立双指把手夹持。[无扰动对照与复现代码](experiments/mug_footprint/README.md)。
+
 ## v0.25 SO-101 强扰动抓姿排查
 
 固定夹力控制时，扫描抓取高度和夹持方向。1 N 扰动下未找到可推广的偏移，保留原策略。[方法、逐场景记录和独立基线](experiments/grasp_geometry_stress/README.md)。

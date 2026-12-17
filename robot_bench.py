@@ -105,8 +105,11 @@ class Trial:
         """Return (TCP height, world yaw, horizontal pre-grasp offset)."""
         return .021, self.yaw+self.offset[2], (0.,0.)
 
-    def plan(self, *, hover=.159, pick_lift=.159, carry_s=1.5, place_clearance=.007):
+    def plan(self, *, hover=.159, pick_lift=.159, carry_s=1.5, place_clearance=.007, pick_shift=(0., 0.)):
         x,y = self.start+self.offset[:2]
+        if pick_shift != (0., 0.):
+            x += pick_shift[0]
+            y += pick_shift[1]
         u,v = GOAL
         h,heading,(dx,dy) = self.grasp_geometry()
         stages = [
