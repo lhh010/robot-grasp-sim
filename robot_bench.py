@@ -105,15 +105,15 @@ class Trial:
         """Return (TCP height, world yaw, horizontal pre-grasp offset)."""
         return .021, self.yaw+self.offset[2], (0.,0.)
 
-    def plan(self):
+    def plan(self, *, hover=.159, pick_lift=.159, carry_s=1.5, place_clearance=.007):
         x,y = self.start+self.offset[:2]
         u,v = GOAL
         h,heading,(dx,dy) = self.grasp_geometry()
         stages = [
-            ("approach",(x+dx,y+dy,.159),1.6),("lower",(x,y,h),1.05),
-            ("close",(x,y,h),.82),("lift",(x,y,.159),1.15),
-            ("carry",(u,v,.159),1.5),("place",(u,v,h+.007),1.15),
-            ("release",(u,v,h+.007),.62),("retreat",(u,v,.159),.92)]
+            ("approach",(x+dx,y+dy,hover),1.6),("lower",(x,y,h),1.05),
+            ("close",(x,y,h),.82),("lift",(x,y,pick_lift),1.15),
+            ("carry",(u,v,.159),carry_s),("place",(u,v,h+place_clearance),1.15),
+            ("release",(u,v,h+place_clearance),.62),("retreat",(u,v,.159),.92)]
         q = np.array(self.config.home)
         previous = None
         for name,p,seconds in stages:

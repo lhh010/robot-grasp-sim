@@ -1,0 +1,162 @@
+[
+  {
+    "seed": 4500101,
+    "policy": "lower",
+    "reason": "collision",
+    "first_sustained_loss_of_both_fingers": {
+      "t_s": 5.146,
+      "finger_N": [
+        0.0,
+        0.0
+      ],
+      "object_in_jaw_frame_mm": [
+        -19.213595605112584,
+        -0.04142072536752408,
+        12.830805639811052
+      ],
+      "contacts": []
+    },
+    "first_loaded_object_desk": {
+      "t_s": 5.286,
+      "finger_N": [
+        0.0,
+        0.0
+      ],
+      "object_in_jaw_frame_mm": [
+        -28.00168024786664,
+        0.02106727724946104,
+        135.02750067628892
+      ],
+      "contacts": [
+        {
+          "kind": "desk",
+          "geoms": [
+            37,
+            1
+          ],
+          "bodies": [
+            "face1",
+            "world"
+          ],
+          "normal_N": 3.496597654901586,
+          "active": true,
+          "separation_m": -0.0009555453944073439
+        }
+      ]
+    },
+    "first_benchmark_collision": {
+      "t_s": 5.67,
+      "finger_N": [
+        0.0,
+        0.0
+      ],
+      "object_in_jaw_frame_mm": [
+        25.66118914489856,
+        84.45939707997925,
+        140.01163241594284
+      ],
+      "contacts": [
+        {
+          "kind": "desk",
+          "geoms": [
+            37,
+            1
+          ],
+          "bodies": [
+            "face1",
+            "world"
+          ],
+          "normal_N": 0.3336027643375938,
+          "active": true,
+          "separation_m": -0.0006642105269178432
+        },
+        {
+          "kind": "desk",
+          "geoms": [
+            37,
+            1
+          ],
+          "bodies": [
+            "face1",
+            "world"
+          ],
+          "normal_N": 0.3336027878341535,
+          "active": true,
+          "separation_m": -0.0006642106563980989
+        },
+        {
+          "kind": "collision",
+          "geoms": [
+            27,
+            29
+          ],
+          "bodies": [
+            "jaw_l",
+            "jaw_r"
+          ],
+          "normal_N": 0.05487816397166693,
+          "active": true,
+          "separation_m": -8.414910871917964e-05
+        },
+        {
+          "kind": "collision",
+          "geoms": [
+            27,
+            29
+          ],
+          "bodies": [
+            "jaw_l",
+            "jaw_r"
+          ],
+          "normal_N": 0.05487816397166693,
+          "active": true,
+          "separation_m": -8.414910871917964e-05
+        },
+        {
+          "kind": "collision",
+          "geoms": [
+            27,
+            29
+          ],
+          "bodies": [
+            "jaw_l",
+            "jaw_r"
+          ],
+          "normal_N": 0.054878163971667455,
+          "active": true,
+          "separation_m": -8.41491087191801e-05
+        },
+        {
+          "kind": "collision",
+          "geoms": [
+            27,
+            29
+          ],
+          "bodies": [
+            "jaw_l",
+            "jaw_r"
+          ],
+          "normal_N": 0.054878163971667455,
+          "active": true,
+          "separation_m": -8.41491087191801e-05
+        }
+      ]
+    }
+  },
+  {
+    "seed": 4500301,
+    "policy": "lower",
+    "reason": "pass",
+    "first_sustained_loss_of_both_fingers": null,
+    "first_loaded_object_desk": null,
+    "first_benchmark_collision": null
+  },
+  {
+    "seed": 4500101,
+    "policy": "bottle_adapted",
+    "reason": "pass",
+    "first_sustained_loss_of_both_fingers": null,
+    "first_loaded_object_desk": null,
+    "first_benchmark_collision": null
+  }
+]

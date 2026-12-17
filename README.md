@@ -26,6 +26,10 @@ py -3.12 -m venv .venv
 
 首次安装需要联网。默认打开 Panda、方块和规则控制，种子为 42。按 **G** 开始，再按 **G** 从头重播。按 **Esc** 退出。用 `grasp.py --classic` 可打开 v0.1 原版窗口。
 
+## v0.23 SO-101 低悬停可达性实验
+
+只在原轨迹的接近或抬升无法求解时，尝试较低的悬停与抬升高度。独立统计放置成功、碰撞、掉落和挤压损伤。默认轨迹不变。见[实验方法、回放与配对结果](experiments/hover_reachability/README.md)。
+
 ## v0.22 SO-101 防滑扰动对照
 
 用相同抓取轨迹和触发状态，对比夹爪有无实时防滑补力。[实验与复现方法](experiments/slip_stress/README.md) · [留出对照](experiments/slip_stress/scores.md)。该版本新增评测，不更换默认策略。
