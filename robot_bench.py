@@ -101,12 +101,16 @@ class Trial:
                     pick_xy_m=self.start+self.offset[:2],yaw_deg=self.yaw+self.offset[2],
                     goal_xy_m=GOAL.copy())
 
+    def grasp_geometry(self):
+        """Return (TCP height, world yaw, horizontal pre-grasp offset)."""
+        return .021, self.yaw+self.offset[2], (0.,0.)
+
     def plan(self):
         x,y = self.start+self.offset[:2]
         u,v = GOAL
-        h = .021
+        h,heading,(dx,dy) = self.grasp_geometry()
         stages = [
-            ("approach",(x,y,.159),1.6),("lower",(x,y,h),1.05),
+            ("approach",(x+dx,y+dy,.159),1.6),("lower",(x,y,h),1.05),
             ("close",(x,y,h),.82),("lift",(x,y,.159),1.15),
             ("carry",(u,v,.159),1.5),("place",(u,v,h+.007),1.15),
             ("release",(u,v,h+.007),.62),("retreat",(u,v,.159),.92)]
@@ -124,7 +128,7 @@ class Trial:
             else:
                 points = np.linspace(previous,p,30)[1:]
             for pt in points:
-                q = self.arm.solve(pt,self.yaw+self.offset[2],q)
+                q = self.arm.solve(pt,heading,q)
                 path.append(q)
             previous = p
             t = np.linspace(0,1,round(seconds/DT)+1)
@@ -159,6 +163,9 @@ class Trial:
         if self.phase in ("lift","carry") and h>.075 and min(self.force)>.01:
             self.bilateral = True
 
+    def closing_effort(self,grip,i):
+        return -grip*min(1.,(i+1)/180) if self.phase=="close" else -grip
+
     def run(self,grip=.435):
         reason = None
         try:
@@ -173,7 +180,7 @@ class Trial:
                 if self.phase in ("approach","lower","release","retreat"):
                     effort = 150*(.064-gap)
                 else:
-                    effort = -grip*min(1.,(i+1)/180) if self.phase=="close" else -grip
+                    effort = self.closing_effort(grip,i)
                 self.arm.step(q,qd,effort)
                 self.measure()
                 if self.damaged:

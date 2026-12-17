@@ -17,15 +17,32 @@ ROBOTS = tuple(ARMS)
 
 
 class Session:
-    def __init__(self,robot,item,seed):
-        self.mode,self.models = "rule",None
-        self.seed,self.noisy = seed,False
+    def __init__(self,robot,item,seed,continuous=False,mode="rule",noisy=False):
+        self.mode,self.models = mode,None
+        self.seed,self.noisy = seed,noisy
+        self.continuous = continuous
+        self.continuous_models = None
+        if continuous:
+            from continuous_transfer import OUT
+            with np.load(OUT/"actors.npz",allow_pickle=False) as f:
+                self.continuous_models = dict(f)
         self.paused,self.action = False,None
         self.switch(robot,item)
 
+    def modes(self):
+        if not self.continuous:
+            return MODES
+        return MODES + (("zero","adapt_5","adapt_15") if self.env.robot=="so101"
+                        else ("source_heldout",))
+
     def switch(self,robot,item):
-        trial = Trial(robot,item)
-        self.env = trial
+        if self.continuous:
+            from continuous_control import ContinuousTrial
+            self.env = ContinuousTrial(robot,item)
+        else:
+            self.env = Trial(robot,item)
+        if self.mode not in self.modes():
+            self.mode = "zero" if robot=="so101" else "source_heldout"
         self.reset()
 
     def reset(self):
@@ -33,6 +50,14 @@ class Session:
             self.action.close()
         self.action,self.paused = None,False
         self.env.reset(self.seed,self.noisy)
+        if self.mode not in MODES:
+            from continuous_control import decode
+            from continuous_transfer import context,infer
+            obs = self.env.observe()
+            ctx = context(self.env.robot,self.env.item,obs["pick_xy_m"],obs["yaw_deg"])
+            self.parameters = infer(ctx,self.continuous_models,self.mode)
+            self.grip = decode(self.parameters)[2]
+            return
         if self.mode!="rule" and self.models is None:
             self.models = load_models()
         self.grip = GRIPS[choose(self.env,self.mode,self.models)]
@@ -41,7 +66,15 @@ class Session:
         self.reset()
         grip = self.grip
         print(self.mode,grip,"N",flush=True)
-        self.action = self.env.run(grip)
+        if self.mode not in MODES:
+            self.action = self.env.run_policy(self.parameters)
+        else:
+            # Baselines use the exact v0.20 planner/controller even in the v0.21 viewer.
+            if self.continuous:
+                from continuous_control import decode,DEFAULT
+                self.env.action = decode(DEFAULT)
+                self.env.feedback = False
+            self.action = self.env.run(grip)
 
     def step(self):
         if self.action is not None and not self.paused:
@@ -92,7 +125,8 @@ class Window:
             s.switch(e.robot,ITEMS[i])
             self.load()
         elif key==glfw.KEY_P:
-            s.mode = MODES[(MODES.index(s.mode)+1)%len(MODES)]
+            modes = s.modes()
+            s.mode = modes[(modes.index(s.mode)+1)%len(modes)]
             s.reset()
         elif key==glfw.KEY_G:
             s.play()
@@ -163,7 +197,8 @@ class Window:
         label(w-56,h-48,44,">",glfw.KEY_RIGHT)
         status = "PAUSED" if s.paused else (e.score["reason"] if e.score else e.phase).upper()
         label(12,h-89,178,status,active=bool(e.score and e.score["success"]))
-        label(438,h-89,150,f"{s.grip:.3f} N")
+        grip = e.control if s.mode not in MODES and s.action else s.grip
+        label(438,h-89,150,f"{grip:.3f} N")
         label(w-302,h-89,290,f"E   {'Pose error' if s.noisy else 'Known pose'}   /   {s.seed}",glfw.KEY_E,s.noisy)
         label(194,h-89,240,f"P   {s.mode.upper()}",glfw.KEY_P,s.mode!="rule")
         label(12,12,145,"G   Replay" if e.score else "G   Start",glfw.KEY_G,True)
@@ -220,19 +255,21 @@ def smoke(ui,out):
             raise RuntimeError(f"Interrupted grasp for {name}")
 
 
-def show(robot="panda",item="cube",seed=42,hidden=False,out=None):
+def show(robot="panda",item="cube",seed=42,hidden=False,out=None,*,
+         continuous=False,mode="rule",noisy=False):
     if not glfw.init():
         raise RuntimeError("GLFW unavailable")
     ui = win = None
     try:
         glfw.window_hint(glfw.VISIBLE,not hidden)
-        win = glfw.create_window(1200,760,"Grasp Lab  /  v0.20",None,None)
+        version = "v0.21" if continuous else "v0.20"
+        win = glfw.create_window(1200,760,"Grasp Lab  /  "+version,None,None)
         if not win:
             raise RuntimeError("Cannot create OpenGL context")
         glfw.set_window_size_limits(win,1080,530,glfw.DONT_CARE,glfw.DONT_CARE)
         glfw.make_context_current(win)
         glfw.swap_interval(0 if hidden else 1)
-        ui = Window(win,Session(robot,item,seed))
+        ui = Window(win,Session(robot,item,seed,continuous,mode,noisy))
         if hidden:
             return smoke(ui,out)
         while not glfw.window_should_close(win):
@@ -256,5 +293,13 @@ if __name__=="__main__":
     p.add_argument("--seed",type=int,default=42)
     p.add_argument("--smoke",action="store_true")
     p.add_argument("--out",type=Path)
+    p.add_argument("--continuous",action="store_true")
+    p.add_argument("--mode",choices=MODES+("zero","adapt_5","adapt_15","source_heldout"),default="rule")
+    p.add_argument("--noisy",action="store_true")
     a = p.parse_args()
-    show(a.robot,a.item,a.seed,a.smoke,a.out)
+    allowed = ("zero","adapt_5","adapt_15") if a.robot=="so101" else ("source_heldout",)
+    if a.mode not in MODES and (not a.continuous or a.mode not in allowed):
+        p.error("Selected policy is not available for this robot (check --continuous).")
+    if a.smoke and (a.mode!="rule" or a.noisy):
+        p.error("The existing --smoke starts in --mode rule with known pose.")
+    show(a.robot,a.item,a.seed,a.smoke,a.out,continuous=a.continuous,mode=a.mode,noisy=a.noisy)
