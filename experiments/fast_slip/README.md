@@ -17,9 +17,9 @@ Report full pick-transfer-release, the original collision flag, damage, and load
 ## Run
 
 ```powershell
-python fast_slip.py --split development --workers 4 --out development.json
-python fast_slip.py --split holdout --workers 4 --out holdout.json
-python -m unittest test_fast_slip test_slip_stress
+python -m robot_grasp.so101.fast_slip --split development --workers 4 --out __pycache__/fast_slip/development.json
+python -m robot_grasp.so101.fast_slip --split holdout --workers 4 --out __pycache__/fast_slip/holdout.json
+python -m unittest tests.test_fast_slip tests.test_slip_stress
 ```
 
 ## Results on the frozen holdout

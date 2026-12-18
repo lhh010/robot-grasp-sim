@@ -13,7 +13,7 @@
 
 ## 学习任务
 
-[训练脚本](../../transfer_ppo.py)使用单步 PPO。每次抓取前，线性 softmax 策略根据物品类别、估计的平面位置和偏航、机械臂轴数、末端偏距、夹爪驱动数、底座增高量和类别与机构特征的交互项选择力度。可选指令为 0.310、0.370、0.435、0.500 N。指令和接触峰值力可能不同。共享模型在测试时分别选了 0、30、186、84 次。规则固定使用 0.435 N。四组均沿用[同一套逆运动学、轨迹、夹持力爬升和释放控制](../../robot_bench.py)。本轮只学习抓取力度，未学习逐帧关节动作，未接入 RGB-D 或连续触觉 PPO。
+[训练脚本](../../robot_grasp/robots/transfer_ppo.py)使用单步 PPO。每次抓取前，线性 softmax 策略根据物品类别、估计的平面位置和偏航、机械臂轴数、末端偏距、夹爪驱动数、底座增高量和类别与机构特征的交互项选择力度。可选指令为 0.310、0.370、0.435、0.500 N。指令和接触峰值力可能不同。共享模型在测试时分别选了 0、30、186、84 次。规则固定使用 0.435 N。四组均沿用[同一套逆运动学、轨迹、夹持力爬升和释放控制](../../robot_grasp/robots/robot_bench.py)。本轮只学习抓取力度，未学习逐帧关节动作，未接入 RGB-D 或连续触觉 PPO。
 
 * 训练种子 4200000 至 4200007。五台机械臂 × 五种物品 × 八个场景 × 四档力度，共 800 条[确定性仿真记录](train.json)。每次更新按当前策略为每个场景抽一个动作，仅用该动作的回报。缓存复用不会增加独立样本数。
 * 成功奖励 2，损伤扣 1，碰撞扣 0.25，另扣 0.15 × min(峰值牛顿数, 1) 和 0.1 × min(落点误差毫米数 / 35, 1)。线性价值基线，优势标准化，裁剪范围 0.8 至 1.2，每批 5 轮，共 100 批，随机种子 2020。
@@ -30,7 +30,7 @@ SO-101 共享策略通过 52/60，剩余 5 次逆解失败、3 次碰撞。留�
 
 在项目根目录的 PowerShell 中运行。已提交的权重可直接用于演示和测试。首次使用请先按[安装说明](../../README.md#windows-启动)准备项目环境。
 
-| transfer_ppo.py 参数 | 读取 | 写入本目录 |
+| robot_grasp/robots/transfer_ppo.py 参数 | 读取 | 写入本目录 |
 |---|---|---|
 | collect | MuJoCo 模型与训练种子 | train.json |
 | train | train.json | actors.npz |
@@ -41,15 +41,15 @@ SO-101 共享策略通过 52/60，剩余 5 次逆解失败、3 次碰撞。留�
 
 ~~~powershell
 # 直接核验仓库中的记录和权重
-.\.venv\Scripts\python.exe -m unittest test_robot_bench test_transfer_ppo
+.\.venv\Scripts\python.exe -m unittest tests.test_robot_bench tests.test_transfer_ppo
 # 仅用已提交权重运行留出评测
-.\.venv\Scripts\python.exe transfer_ppo.py test --workers 4
+.\.venv\Scripts\python.exe -m robot_grasp.robots.transfer_ppo test --workers 4
 # 从头采集、训练、评测
-.\.venv\Scripts\python.exe transfer_ppo.py all --workers 5
+.\.venv\Scripts\python.exe -m robot_grasp.robots.transfer_ppo all --workers 5
 # 打开交互演示
-.\.venv\Scripts\python.exe robot_view.py --robot so101 --item mug
+.\.venv\Scripts\python.exe -m robot_grasp.robots.robot_view --robot so101 --item mug
 # 隐藏窗口验证并更新五张截图
-.\.venv\Scripts\python.exe robot_view.py --smoke --item mug --out experiments/transfer
+.\.venv\Scripts\python.exe -m robot_grasp.robots.robot_view --smoke --item mug --out experiments/transfer
 ~~~
 
 演示按 1 至 5 切换机械臂，P 切换策略，E 切换定位误差，G 开始。可按[鸡蛋抓取示例](../../README.md#复现一次鸡蛋抓取)对照目标夹持力和实测接触峰值。

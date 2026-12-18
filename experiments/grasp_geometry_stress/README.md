@@ -12,9 +12,9 @@ The adjustment is a vertical offset plus a rotation about the world vertical rel
 - Collision, damage, and load-bearing desk contact during carry are tracked separately. Damage may cut short an otherwise comparable exposure. A fall in the count of desk hits is not an improvement if a policy did not reach the pulse.
 
 ```powershell
-python grasp_geometry_stress.py development --out repro
-python grasp_geometry_stress.py holdout --out repro
-python -m unittest test_grasp_geometry_stress test_fast_slip
+python -m robot_grasp.so101.grasp_geometry_stress development --out __pycache__/grasp_geometry_stress
+python -m robot_grasp.so101.grasp_geometry_stress holdout --out __pycache__/grasp_geometry_stress
+python -m unittest tests.test_grasp_geometry_stress tests.test_fast_slip
 ```
 
 ## Results

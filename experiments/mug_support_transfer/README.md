@@ -21,7 +21,7 @@ All columns share the same 12 [new fixture seeds](holdout.json). The sole body f
 A v0.27 paired replay illustrates the difference without being part of those metrics. Seed 4950104 center loaded the bottom while both fingers held it at 7.190 s, before scheduled opening at 7.270 s. The handle-side trial instead lost both fingers at 6.980 s during carry, registered jaw-to-jaw collision at 7.054 s, and the first loaded desk contact was an impact at 7.102 s. The later successful opening of the empty jaws did not constitute a controlled release.
 
 ```powershell
-python mug_support_transfer.py development --out repro
-python mug_support_transfer.py holdout --out repro
-python -m unittest test_mug_support_transfer test_upright_mug_trial test_mug_footprint
+python -m robot_grasp.so101.mug_support_transfer development --out __pycache__/mug_support_transfer
+python -m robot_grasp.so101.mug_support_transfer holdout --out __pycache__/mug_support_transfer
+python -m unittest tests.test_mug_support_transfer tests.test_upright_mug_trial tests.test_mug_footprint
 ```

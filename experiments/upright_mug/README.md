@@ -28,8 +28,8 @@ The four verified handle carries ended their carry phase tilted approximately 78
 ## Reproduce
 
 ```powershell
-python upright_mug_trial.py development --out repro
-python upright_mug_trial.py holdout --out repro
-python mug_upright_gate.py
-python -m unittest test_upright_mug_trial test_mug_footprint test_hover_reachability
+python -m robot_grasp.so101.upright_mug_trial development --out __pycache__/upright_mug
+python -m robot_grasp.so101.upright_mug_trial holdout --out __pycache__/upright_mug
+python -m robot_grasp.so101.mug_upright_gate
+python -m unittest tests.test_upright_mug_trial tests.test_mug_footprint tests.test_hover_reachability
 ```

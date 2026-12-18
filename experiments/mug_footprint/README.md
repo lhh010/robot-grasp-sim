@@ -15,7 +15,7 @@ Before handover, a contact is counted only if its constraint is active and it ca
 - Across both splits, every eligible trajectory still had body/body as its loaded footprint. No strong-dose follow-up was run for these candidates because none achieved a different stable grasp part. This is a limitation of translating this particular fixed-pitch grasp, not evidence that the arm or a real mug cannot be grasped by the handle. Next, compare a handle-aligned approach and a collision-checked retreat separately from a pure offset.
 
 ```powershell
-python mug_footprint.py --split pilot --out pilot.json
-python mug_footprint.py --split audit --out audit.json
-python -m unittest test_mug_footprint test_grasp_geometry_stress test_hover_reachability
+python -m robot_grasp.so101.mug_footprint --split pilot --out __pycache__/mug_footprint/pilot.json
+python -m robot_grasp.so101.mug_footprint --split audit --out __pycache__/mug_footprint/audit.json
+python -m unittest tests.test_mug_footprint tests.test_grasp_geometry_stress tests.test_hover_reachability
 ```

@@ -7,14 +7,14 @@
 Windows PowerShell 使用项目的 Python 3.12 虚拟环境。首次运行可按[安装说明](../README.md#windows-启动)准备依赖。
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m unittest -v test_fast_slip test_mug_support_transfer
+.\.venv\Scripts\python.exe -m unittest -v tests.test_fast_slip tests.test_mug_support_transfer
 .\.venv\Scripts\python.exe -m unittest -v
 ~~~
 
 Linux 或 macOS 可在已安装依赖的环境中用下列命令运行这两组无窗口测试。完整套件中的视觉测试另需可用的 OpenGL 环境。
 
 ~~~sh
-.venv/bin/python -m unittest -v test_fast_slip test_mug_support_transfer
+.venv/bin/python -m unittest -v tests.test_fast_slip tests.test_mug_support_transfer
 ~~~
 
 记录提交和运行环境有助于定位差异。以下命令假定当前 shell 已激活项目虚拟环境。
@@ -26,8 +26,8 @@ python -c "import platform,sys,numpy,mujoco; print(platform.platform(), platform
 
 ## 三类核验
 
-- **历史数据一致性**。[防滑测试](../test_fast_slip.py)按物品、种子、扰动力度对齐 v0.22 测试集和 v0.24 开发集的 learned 记录。两件物品、八个种子、三档力度共 48 对，逐字段精确比较，并检查缺失与重复。
-- **同一运行环境的轨迹一致性**。防滑测试对种子 4450103 重新运行 v0.22 和 v0.24 的基线。三档力度下，旧版输出的所有字段必须一致。另检查快速补力组和基线组触发前的状态摘要、扰动向量和动作。[支撑测试](../test_mug_support_transfer.py)在种子 4950104 上重放 v0.27 与 v0.28 的 159 mm 终点轨迹，中心和偏移 31 mm 两组分别比较动作、状态摘要、峰值力、时长、释放和任务结果。
+- **历史数据一致性**。[防滑测试](../tests/test_fast_slip.py)按物品、种子、扰动力度对齐 v0.22 测试集和 v0.24 开发集的 learned 记录。两件物品、八个种子、三档力度共 48 对，逐字段精确比较，并检查缺失与重复。
+- **同一运行环境的轨迹一致性**。防滑测试对种子 4450103 重新运行 v0.22 和 v0.24 的基线。三档力度下，旧版输出的所有字段必须一致。另检查快速补力组和基线组触发前的状态摘要、扰动向量和动作。[支撑测试](../tests/test_mug_support_transfer.py)在种子 4950104 上重放 v0.27 与 v0.28 的 159 mm 终点轨迹，中心和偏移 31 mm 两组分别比较动作、状态摘要、峰值力、时长、释放和任务结果。
 - **任务行为**。保留 0.65 N 下的防滑救回断言、杯身抓取的持续杯底支撑，以及杯把抓取先失去双指接触再撞桌的事件顺序。支撑测试还对照 v0.27 的归档种子、偏移、成功、直立放置和双指杯把接触标签。
 
 `prefix` 是扰动触发前仿真积分状态及部分控制器变量的原始字节哈希。任一浮点数的末位变化都可能使哈希不同。接触仿真中的差异还可能累积到足以改变阈值判定。跨环境比较应逐项检查任务成败、接触部位、损伤和碰撞，不能从哈希差异直接推断控制器发生了变化。同机精确比较失败仍应作为回归排查。
@@ -37,12 +37,12 @@ python -c "import platform,sys,numpy,mujoco; print(platform.platform(), platform
 以下命令使用已激活环境中的 Python。先运行开发集生成选择文件，再在同一输出目录运行对应留出集。v0.27 和 v0.28 使用不同目录，避免相互覆盖。命令会覆盖这些临时目录中同名的结果文件。
 
 ~~~sh
-python fast_slip.py --split holdout --workers 4 --out __pycache__/repro24/holdout.json
-python upright_mug_trial.py development --workers 4 --out __pycache__/repro27
-python upright_mug_trial.py holdout --workers 4 --out __pycache__/repro27
-python mug_upright_gate.py
-python mug_support_transfer.py development --workers 4 --out __pycache__/repro28
-python mug_support_transfer.py holdout --workers 4 --out __pycache__/repro28
+python -m robot_grasp.so101.fast_slip --split holdout --workers 4 --out __pycache__/repro24/holdout.json
+python -m robot_grasp.so101.upright_mug_trial development --workers 4 --out __pycache__/repro27
+python -m robot_grasp.so101.upright_mug_trial holdout --workers 4 --out __pycache__/repro27
+python -m robot_grasp.so101.mug_upright_gate
+python -m robot_grasp.so101.mug_support_transfer development --workers 4 --out __pycache__/repro28
+python -m robot_grasp.so101.mug_support_transfer holdout --workers 4 --out __pycache__/repro28
 ~~~
 
 配对时，v0.24 使用物品、种子、剂量及控制器模式。v0.27 使用种子、横移和抓取高度。v0.28 使用种子、横移和搬运终点高度。v0.25 和 v0.26 的独立步骤见[高度与方向扫描](grasp_geometry_stress/README.md)和[杯把接触验证](mug_footprint/README.md)。

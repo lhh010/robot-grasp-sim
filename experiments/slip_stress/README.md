@@ -16,9 +16,9 @@ v0.21 的普通场景中，开关防滑没有改变整轮抓取成功与否。�
 
 仓库根目录，使用项目 venv；无须 GPU：
 
-    .\.venv\Scripts\python.exe -m unittest test_slip_stress
-    .\.venv\Scripts\python.exe slip_stress.py all --workers 8 --out __pycache__/slip_stress
-    .\.venv\Scripts\python.exe slip_stress_report.py --out __pycache__/slip_stress
+    .\.venv\Scripts\python.exe -m unittest tests.test_slip_stress
+    .\.venv\Scripts\python.exe -m robot_grasp.so101.slip_stress all --workers 8 --out __pycache__/slip_stress
+    .\.venv\Scripts\python.exe -m robot_grasp.so101.slip_stress_report --out __pycache__/slip_stress
 
 ## 结论
 

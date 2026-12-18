@@ -42,15 +42,15 @@
 
 在仓库根目录、安装 requirements.txt 后运行：
 
-    .\.venv\Scripts\python.exe -m unittest test_robot_bench test_transfer_ppo test_continuous_transfer
-    .\.venv\Scripts\python.exe continuous_replay.py --robot so101 --item bottle --seed 4350101 --mode adapt_15 --trace __pycache__/so101-bottle.json
-    .\.venv\Scripts\python.exe continuous_replay.py --robot so101 --item bottle --seed 4350101 --mode transfer
-    .\.venv\Scripts\python.exe robot_view.py --continuous --robot so101 --item bottle --seed 4350101 --mode adapt_15 --noisy
+    .\.venv\Scripts\python.exe -m unittest tests.test_robot_bench tests.test_transfer_ppo tests.test_continuous_transfer
+    .\.venv\Scripts\python.exe -m robot_grasp.robots.continuous_replay --robot so101 --item bottle --seed 4350101 --mode adapt_15 --trace __pycache__/so101-bottle.json
+    .\.venv\Scripts\python.exe -m robot_grasp.robots.continuous_replay --robot so101 --item bottle --seed 4350101 --mode transfer
+    .\.venv\Scripts\python.exe -m robot_grasp.robots.robot_view --continuous --robot so101 --item bottle --seed 4350101 --mode adapt_15 --noisy
 
 窗口按 G 运行，P 切换 v0.20 和连续模式。老命令不加 --continuous 时保持原模式。训练和评测可生成到另一路径，不覆盖仓库记录：
 
     $env:OPENBLAS_NUM_THREADS = 1
-    .\.venv\Scripts\python.exe continuous_transfer.py all --workers 6 --out __pycache__/continuous-run
-    .\.venv\Scripts\python.exe continuous_report.py --out __pycache__/continuous-run
+    .\.venv\Scripts\python.exe -m robot_grasp.robots.continuous_transfer all --workers 6 --out __pycache__/continuous-run
+    .\.venv\Scripts\python.exe -m robot_grasp.robots.continuous_report --out __pycache__/continuous-run
 
 也可分别执行 collect、train、test、ablate。ablate 在已生成的 test.json 中追加仅关闭滑移反馈的控制组。训练不要求 GPU。底层接触行为可能随仿真版本、浮点或平台差异而改变，建议使用项目固定的 MuJoCo 版本。

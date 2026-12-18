@@ -20,10 +20,10 @@ The inherited collision flag excludes the object touching the desk. We retain th
 ## Reproduce
 
 ```powershell
-python hover_reachability.py --split development --workers 3 --out dev.json
-python hover_reachability.py --split holdout --workers 3 --out holdout.json
-python hover_contact_trace.py
-python -m unittest test_robot_bench test_transfer_ppo test_continuous_transfer test_slip_stress test_hover_reachability
+python -m robot_grasp.so101.hover_reachability --split development --workers 3 --out __pycache__/hover_reachability/dev.json
+python -m robot_grasp.so101.hover_reachability --split holdout --workers 3 --out __pycache__/hover_reachability/holdout.json
+python -m robot_grasp.so101.hover_contact_trace
+python -m unittest tests.test_robot_bench tests.test_transfer_ppo tests.test_continuous_transfer tests.test_slip_stress tests.test_hover_reachability
 ```
 
 ## Results
