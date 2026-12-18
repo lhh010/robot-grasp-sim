@@ -26,6 +26,10 @@ py -3.12 -m venv .venv
 
 首次安装需要联网。默认打开 Panda、方块和规则控制，种子为 42。按 **G** 开始，再按 **G** 从头重播。按 **Esc** 退出。用 `grasp.py --classic` 可打开 v0.1 原版窗口。
 
+## v0.28 SO-101 把手支撑放置排查
+
+区分持杯时的杯底支撑与脱夹后的撞桌。仅降低搬运终点未改善新场景的直立放置。[配对记录和代码](experiments/mug_support_transfer/README.md)。
+
 ## v0.27 SO-101 马克杯直立放置对照
 
 加入独立的杯底着桌和姿态判据。新场景里把手夹持可复现，但未通过完整直立放置。[判据、对照和复现代码](experiments/upright_mug/README.md)。

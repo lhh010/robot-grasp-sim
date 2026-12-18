@@ -106,7 +106,7 @@ class Trial:
         return .021, self.yaw+self.offset[2], (0.,0.)
 
     def plan(self, *, hover=.159, pick_lift=.159, carry_s=1.5, place_clearance=.007, pick_shift=(0., 0.),
-             close_s=.82, lift_s=1.15):
+             close_s=.82, lift_s=1.15, carry_height=.159):
         x,y = self.start+self.offset[:2]
         if pick_shift != (0., 0.):
             x += pick_shift[0]
@@ -116,7 +116,7 @@ class Trial:
         stages = [
             ("approach",(x+dx,y+dy,hover),1.6),("lower",(x,y,h),1.05),
             ("close",(x,y,h),close_s),("lift",(x,y,pick_lift),lift_s),
-            ("carry",(u,v,.159),carry_s),("place",(u,v,h+place_clearance),1.15),
+            ("carry",(u,v,carry_height),carry_s),("place",(u,v,h+place_clearance),1.15),
             ("release",(u,v,h+place_clearance),.62),("retreat",(u,v,.159),.92)]
         q = np.array(self.config.home)
         previous = None
