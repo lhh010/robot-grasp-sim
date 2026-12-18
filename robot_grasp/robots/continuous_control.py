@@ -29,7 +29,7 @@ class ContinuousTrial(Trial):
 
     def grasp_geometry(self):
         azimuth, h, _, _ = self.action
-        yaw = self.yaw+self.offset[2]
+        yaw = self.pick_pose()[1]
         # A bounded oblique descent correlated with the chosen yaw residual.
         # Pitch and roll remain fixed by the IK adapter (including 5-DOF SO-101).
         normal = np.deg2rad(yaw)
