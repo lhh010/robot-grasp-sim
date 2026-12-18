@@ -1,5 +1,7 @@
 # v0.27: transferable handle contact is not an upright placement
 
+[Cross-platform replay notes and Windows results](../REPRODUCIBILITY.md) · The figures below describe the archived runs.
+
 A no-disturbance SO-101 simulation with the project's parallel gripper, not stock SO-101 hardware. The category and noise-perturbed pose are available to the policy. Ground truth is recorded for the evaluator only. The default grasp plan and historical score are unchanged.
 
 ## Conditions and acceptance

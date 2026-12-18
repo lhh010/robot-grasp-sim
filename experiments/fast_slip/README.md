@@ -1,5 +1,7 @@
 # v0.24: fast slip correction under a controlled pulse
 
+[Cross-platform replay notes and Windows results](../REPRODUCIBILITY.md) · The figures below describe the archived runs.
+
 This opt-in SO-101 bench asks whether a small, fast correction helps the water bottle and mug, the two v0.22 categories with zero passes at 1 N in the original test set. It is not a new default policy or a hardware prescription. The base model and arm path are unchanged: the assay uses the original v0.22 stock path, not the v0.23 low-hover fallback.
 
 ## Comparison

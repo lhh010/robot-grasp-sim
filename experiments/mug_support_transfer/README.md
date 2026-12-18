@@ -1,5 +1,7 @@
 # v0.28: Does a lower transfer endpoint support a tilted mug before release?
 
+[Cross-platform replay notes and Windows results](../REPRODUCIBILITY.md) · The figures below describe the archived runs.
+
 This no-pulse diagnostic changes the **carry endpoint only** within the v0.27 +31 mm handle approach. Lowering the endpoint also changes the following descent's start. All paths retain their original timing, the learned closing controller, collision/damage limits, and release target. Nothing is attached to the gripper and the scene, fixture, and default behavior are unchanged. This is not a closed-loop support-seeking controller.
 
 The passive evaluator distinguishes desk contact while both fingers still carry normal force from desk contact after grip loss. A sustained support event requires both fingers above 0.015 N, tilt at most 15°, bottom normal force >0.05 N with at least 80% of loaded desk force, for 10 consecutive 2 ms samples. This is an additional event metric, not the post-release upright score. An impact is neither upright support nor successful placement. The policy does not read the privileged object/desk contacts.

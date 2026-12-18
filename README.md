@@ -1,8 +1,8 @@
-# 五机械臂桌面抓取仿真 · v0.20
+# 五机械臂桌面抓取仿真 · v0.28
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.28 的 SO-101 实验单独运行。
 
-[Windows 启动](#windows-启动) · [演示快捷键](#v020-五机械臂演示) · [配对实验与截图](experiments/transfer/README.md) · [模型来源及许可证](model/SOURCES.md) · [历史实验](#历史实验)
+[Windows 启动](#windows-启动) · [跨平台复现与回归测试](experiments/REPRODUCIBILITY.md) · [演示快捷键](#v020-五机械臂演示) · [配对实验与截图](experiments/transfer/README.md) · [模型来源及许可证](model/SOURCES.md) · [历史实验](#历史实验)
 
 | WidowX 250S | SO-101 + Parallel80 |
 |---|---|
@@ -44,7 +44,7 @@ py -3.12 -m venv .venv
 
 ## v0.24 SO-101 快速防滑对照
 
-在独立仿真中，0.65 N 扰动下马克杯完整放置由 11/20 增至 19/20；1 N 下两种物品仍未成功。实验不改变默认控制器。[方法、限制与配对结果](experiments/fast_slip/README.md)。
+在 0.65 N 扰动下，马克杯完整放置在归档实验中由 11/20 增至 19/20，在 [Windows 复跑](experiments/REPRODUCIBILITY.md#windows-复核记录)中由 12/20 增至 19/20。1 N 下两种物品仍未成功。实验不改变默认控制器。[方法、限制与配对结果](experiments/fast_slip/README.md)。
 
 ## v0.23 SO-101 低悬停可达性实验
 
