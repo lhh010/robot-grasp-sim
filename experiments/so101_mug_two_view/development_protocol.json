@@ -1,0 +1,182 @@
+{
+ "cameras": [
+  {
+   "frame": "world vertical; optical axis -Z",
+   "position_m": [
+    0.39,
+    -0.12,
+    0.26
+   ],
+   "fov_y_deg": 36.0,
+   "focal_px": 492.4293659480406,
+   "principal_px": 159.5,
+   "shape": [
+    320,
+    320
+   ]
+  },
+  {
+   "name": "so101_mug_oblique",
+   "position_m": [
+    0.435,
+    -0.12,
+    0.26
+   ],
+   "target_m": [
+    0.39,
+    -0.12,
+    0.02
+   ],
+   "fov_y_deg": 42.0
+  }
+ ],
+ "xy_limit_m": 0.003,
+ "radius_limit_m": 0.002,
+ "yaw_limit_deg": 12.0,
+ "seeds": [
+  5270100,
+  5270101,
+  5270102,
+  5270103
+ ],
+ "cases": [
+  {
+   "name": "clear",
+   "scene": {
+    "name": "clear",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "detached",
+   "scene": {
+    "name": "detached",
+    "handle": false,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     18,
+     0.04,
+     0.007,
+     0.004,
+     0.013
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "competing",
+   "scene": {
+    "name": "competing",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -72,
+     0.04,
+     0.007,
+     0.005,
+     0.012
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "compact",
+   "scene": {
+    "name": "compact",
+    "handle": true,
+    "handle_shape": [
+     0.82,
+     0.86,
+     0.9
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "wide_flat",
+   "scene": {
+    "name": "wide_flat",
+    "handle": true,
+    "handle_shape": [
+     1.24,
+     0.73,
+     1.07
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "primary_seam",
+   "scene": {
+    "name": "primary_seam",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": "primary"
+  },
+  {
+   "name": "shared_seam",
+   "scene": {
+    "name": "shared_seam",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": "both"
+  },
+  {
+   "name": "occluder",
+   "scene": {
+    "name": "occluder",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     0,
+     0.029,
+     0.007,
+     0.009,
+     0.006
+    ],
+    "missing": null
+   },
+   "missing": null
+  }
+ ]
+}

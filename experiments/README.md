@@ -4,6 +4,8 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.33–0.35 | 深度感知与缺测 | [杯型判定](so101_mug_depth_gate/) · [杯把关联](so101_handle_association/) · [双视角融合](so101_mug_two_view/) |
+| v0.29–0.32 | 杯沿接触与视觉抓取 | [杯沿](mug_rim_contact/) · [接触力](mug_rim_force/) · [脱夹预警](mug_retention_shadow/) · [深度规划](mug_rgbd_planning/) |
 | v0.27–0.28 | 杯把搬运与直立放置 | [姿态判定](upright_mug/) · [支撑放置](mug_support_transfer/) |
 | v0.24–0.26 | SO-101 防滑与抓姿 | [快速补力](fast_slip/) · [几何扫描](grasp_geometry_stress/) · [接触区域](mug_footprint/) |
 | v0.21–0.23 | 连续控制与迁移 | [少样本适配](continuous_transfer/) · [扰动](slip_stress/) · [可达性](hover_reachability/) |

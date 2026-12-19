@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v0.28
+# 五机械臂桌面抓取仿真 · v0.35
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.28 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.35 的 SO-101 实验单独运行。
 
 [Windows 启动](#windows-启动) · [跨平台复现与回归测试](experiments/REPRODUCIBILITY.md) · [演示快捷键](#v020-五机械臂演示) · [配对实验与截图](experiments/transfer/README.md) · [模型来源及许可证](model/SOURCES.md) · [历史实验](#历史实验)
 
@@ -37,6 +37,17 @@ py -3.12 -m venv .venv
 | [docs](docs) | 历史实验手册和目录迁移指南 |
 
 原有 `run.ps1` 和 `python grasp.py` 入口保持不变。其他脚本从根目录以模块方式启动，例如 `python -m robot_grasp.robots.robot_view --robot so101`。旧命令和分支迁移见[开发指南](docs/layout.md)。
+
+## v0.29–v0.35 SO-101 杯沿接触与深度视觉
+
+| 版本 | 实验 | 主要发现 |
+|---|---|---|
+| v0.35 | [双视角深度估计](experiments/so101_mug_two_view/README.md) | 108 个有把手场景中，主视角判对 60 个朝向，第二视角和融合各判对 72 个。融合在 24 个无把手场景中均未输出朝向。 |
+| v0.33–v0.34 | [杯口与杯腔判定](experiments/so101_mug_depth_gate/README.md) · [杯把关联](experiments/so101_handle_association/README.md) | 检查附近物体和深度缺测是否导致误认。证据不足时可只输出杯心。 |
+| v0.32 | [深度位姿驱动抓取](experiments/mug_rgbd_planning/README.md) | 已知尺寸、无遮挡的单杯场景中，深度组直立放置 12/12，模拟定位误差组 11/12。 |
+| v0.29–v0.31 | [杯沿接触](experiments/mug_rim_contact/README.md) · [接触力与摩擦](experiments/mug_rim_force/README.md) · [脱夹预警](experiments/mug_retention_shadow/README.md) | 分别记录双指接触、空中掉落与预警时机。预警只做观测，不干预夹爪。 |
+
+v0.33 至 v0.35 单独评测感知，朝向判对数不能当作抓取成功次数。所有实验均保留原有演示入口。
 
 ## v0.28 SO-101 把手支撑放置排查
 

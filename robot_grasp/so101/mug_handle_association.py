@@ -43,17 +43,19 @@ def connected_from(seed, mask, depth, max_step=DEPTH_STEP):
     return reached
 
 
-def estimate_associated(depth):
+def estimate_associated(depth, *, world_xyz=None, diagnostics=None):
     """Keep rim and XY evidence when there is not enough evidence for yaw."""
     depth = np.asarray(depth)
     if depth.shape != (PIXELS, PIXELS):
         raise ValueError("wrong depth resolution")
-    z = ORIGIN[2] - depth
-    mask = np.isfinite(z) & (z > .004) & (z < .085)
+    if world_xyz is not None and np.shape(world_xyz) != (*depth.shape, 3):
+        raise ValueError("wrong world point array shape")
+    z = ORIGIN[2] - depth if world_xyz is None else world_xyz[...,2]
+    mask = np.isfinite(depth) & np.isfinite(z) & (z > .004) & (z < .085)
     r, c = np.nonzero(mask)
     if len(r) < 350:
         raise NoEstimate("foreground area")
-    xy = backproject(c, r, depth[r, c])
+    xy = backproject(c, r, depth[r, c]) if world_xyz is None else world_xyz[r,c,:2]
     heights = z[r, c]
     top_idx = np.flatnonzero(heights >= np.quantile(heights, .99) - .0015)
     if len(top_idx) < 50:
@@ -62,6 +64,8 @@ def estimate_associated(depth):
     center = (np.quantile(top, .05, axis=0) + np.quantile(top, .95, axis=0)) / 2
     radii = np.linalg.norm(top - center, axis=1)
     radius = float(np.median(radii))
+    if diagnostics is not None:
+        diagnostics['rim_radius_mm'] = 1000*radius
     if not .010 <= radius <= .023:
         raise NoEstimate("rim radius")
     ring_idx = top_idx[(radii > .8 * radius) & (radii < 1.2 * radius)]
@@ -71,6 +75,8 @@ def estimate_associated(depth):
     if len(np.unique(sectors)) < 10:
         raise NoEstimate("rim coverage")
     dist = np.linalg.norm(offsets, axis=1)
+    if diagnostics is not None:
+        diagnostics['far_all'] = int((dist > 1.55*radius).sum())
     inside = heights[dist < .50 * radius]
     if len(inside) < 30 or np.median(inside) >= np.median(np.sort(heights)[-50:]) - .55 * radius:
         raise NoEstimate("insufficient measured cavity")
@@ -93,12 +99,17 @@ def estimate_associated(depth):
         count = int(component[r[ring_idx], c[ring_idx]].sum())
         if count > best_count:
             best, best_count = component, count
+    if diagnostics is not None:
+        diagnostics['rim_member_fraction'] = best_count/len(ring_idx)
     if best_count * 2 < len(ring_idx):
         return RimObservation(position, radius, None, "no coherent rim component")
     br, bc = np.nonzero(best)
     if min(br.min(), bc.min()) < 2 or max(br.max(), bc.max()) >= PIXELS - 2:
         return RimObservation(position, radius, None, "rim component truncated")
     outer = offsets[best[r, c] & (dist > 1.55 * radius)]
+    if diagnostics is not None:
+        diagnostics['far_linked'] = len(outer)
+        diagnostics['max_linked_radius_mm'] = float(1000*dist[best[r,c]].max())
     if len(outer) < 30:
         return RimObservation(position, radius, None, "no rim-linked handle")
     tip = np.mean(outer, axis=0)
