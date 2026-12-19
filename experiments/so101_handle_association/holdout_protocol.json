@@ -1,0 +1,154 @@
+{
+ "camera": {
+  "frame": "world vertical; optical axis -Z",
+  "position_m": [
+   0.39,
+   -0.12,
+   0.26
+  ],
+  "fov_y_deg": 36.0,
+  "focal_px": 492.4293659480406,
+  "principal_px": 159.5,
+  "shape": [
+   320,
+   320
+  ]
+ },
+ "depth_step_m": 0.008,
+ "cases": [
+  {
+   "name": "clear",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": null,
+   "missing": null
+  },
+  {
+   "name": "bare",
+   "handle": false,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": null,
+   "missing": null
+  },
+  {
+   "name": "detached",
+   "handle": false,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": [
+    18,
+    0.04,
+    0.007,
+    0.004,
+    0.013
+   ],
+   "missing": null
+  },
+  {
+   "name": "competing",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": [
+    -72,
+    0.04,
+    0.007,
+    0.005,
+    0.012
+   ],
+   "missing": null
+  },
+  {
+   "name": "projected_edge",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": [
+    68,
+    0.026,
+    0.006,
+    0.004,
+    0.012
+   ],
+   "missing": null
+  },
+  {
+   "name": "compact_handle",
+   "handle": true,
+   "handle_shape": [
+    0.82,
+    0.86,
+    0.9
+   ],
+   "neighbor": null,
+   "missing": null
+  },
+  {
+   "name": "wide_flat_handle",
+   "handle": true,
+   "handle_shape": [
+    1.24,
+    0.73,
+    1.07
+   ],
+   "neighbor": null,
+   "missing": null
+  },
+  {
+   "name": "random_missing",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": null,
+   "missing": "random"
+  },
+  {
+   "name": "seam",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": null,
+   "missing": "seam"
+  },
+  {
+   "name": "occluder",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": [
+    0,
+    0.029,
+    0.007,
+    0.009,
+    0.006
+   ],
+   "missing": null
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "camera": {
+  "frame": "world vertical; optical axis -Z",
+  "position_m": [
+   0.39,
+   -0.12,
+   0.26
+  ],
+  "fov_y_deg": 36.0,
+  "focal_px": 492.4293659480406,
+  "principal_px": 159.5,
+  "shape": [
+   320,
+   320
+  ]
+ },
+ "depth_step_m": 0.008,
+ "cases": [
+  {
+   "name": "clear",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": null,
+   "missing": null
+  },
+  {
+   "name": "bare",
+   "handle": false,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": null,
+   "missing": null
+  },
+  {
+   "name": "detached",
+   "handle": false,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": [
+    0,
+    0.037,
+    0.006,
+    0.0045,
+    0.012
+   ],
+   "missing": null
+  },
+  {
+   "name": "competing",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": [
+    -64,
+    0.037,
+    0.006,
+    0.0045,
+    0.012
+   ],
+   "missing": null
+  },
+  {
+   "name": "seam",
+   "handle": true,
+   "handle_shape": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "neighbor": null,
+   "missing": "seam"
+  }
+ ]
+}
