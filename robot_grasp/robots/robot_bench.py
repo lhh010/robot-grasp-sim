@@ -90,24 +90,29 @@ class Trial:
         self.force.fill(0.)
         self.collision = False
 
+    def pick_pose(self):
+        """Default benchmark estimate from a noisy fixture, not from a camera."""
+        return self.start+self.offset[:2], self.yaw+self.offset[2]
+
     def observe(self):
         """Common task-space signals, with joint arrays kept robot-specific."""
         rot = self.d.xmat[self.arm.hand].reshape(3,3)
+        xy,yaw = self.pick_pose()
         return dict(robot=self.robot,phase=self.phase,
                     tcp_m=self.d.xpos[self.arm.hand]+rot@self.arm.tcp,
                     orientation=rot@self.arm.frame.T@np.diag([1.,-1.,-1.]),
                     gap_m=self.arm.opening(),normal_N=self.force.copy(),
                     joints_rad=self.d.qpos[:self.arm.n].copy(),
-                    pick_xy_m=self.start+self.offset[:2],yaw_deg=self.yaw+self.offset[2],
+                    pick_xy_m=np.asarray(xy).copy(),yaw_deg=yaw,
                     goal_xy_m=GOAL.copy())
 
     def grasp_geometry(self):
         """Return (TCP height, world yaw, horizontal pre-grasp offset)."""
-        return .021, self.yaw+self.offset[2], (0.,0.)
+        return .021, self.pick_pose()[1], (0.,0.)
 
     def plan(self, *, hover=.159, pick_lift=.159, carry_s=1.5, place_clearance=.007, pick_shift=(0., 0.),
              close_s=.82, lift_s=1.15, carry_height=.159):
-        x,y = self.start+self.offset[:2]
+        x,y = self.pick_pose()[0]
         if pick_shift != (0., 0.):
             x += pick_shift[0]
             y += pick_shift[1]
