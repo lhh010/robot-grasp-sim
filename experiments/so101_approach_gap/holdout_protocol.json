@@ -1,0 +1,153 @@
+{
+ "cases": [
+  {
+   "name": "clear",
+   "scene": {
+    "name": "clear",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_tall",
+   "scene": {
+    "name": "left_tall",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -72,
+     0.045,
+     0.008,
+     0.005,
+     0.019
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_near_square",
+   "scene": {
+    "name": "left_near_square",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -78,
+     0.041,
+     0.006,
+     0.006,
+     0.016
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_near_square",
+   "scene": {
+    "name": "right_near_square",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     78,
+     0.041,
+     0.006,
+     0.006,
+     0.016
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_close_wide",
+   "scene": {
+    "name": "left_close_wide",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -82,
+     0.042,
+     0.008,
+     0.005,
+     0.0165
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_close_wide",
+   "scene": {
+    "name": "right_close_wide",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     82,
+     0.042,
+     0.008,
+     0.005,
+     0.0165
+    ],
+    "missing": null
+   },
+   "missing": null
+  }
+ ],
+ "seeds": [
+  5480400,
+  5480401,
+  5480402,
+  5480403,
+  5480404,
+  5480405,
+  5480406,
+  5480407,
+  5480408,
+  5480409,
+  5480410,
+  5480411
+ ],
+ "gaps_m": [
+  0.058,
+  0.052,
+  0.046
+ ],
+ "ramp_s": 0.42,
+ "cup_margin_mm": 1.0,
+ "box_margin_mm": 1.0,
+ "wrist_candidates_deg": [
+  0.0,
+  -5.0,
+  5.0,
+  -10.0,
+  10.0
+ ]
+}
