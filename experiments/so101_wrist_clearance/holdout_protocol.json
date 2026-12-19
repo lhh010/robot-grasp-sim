@@ -1,0 +1,140 @@
+{
+ "seeds": [
+  5390200,
+  5390201,
+  5390202,
+  5390203,
+  5390204,
+  5390205,
+  5390206,
+  5390207,
+  5390208,
+  5390209,
+  5390210,
+  5390211
+ ],
+ "cases": [
+  {
+   "name": "clear",
+   "scene": {
+    "name": "clear",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_near",
+   "scene": {
+    "name": "left_near",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -63,
+     0.043,
+     0.0075,
+     0.0045,
+     0.014
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_near",
+   "scene": {
+    "name": "right_near",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     63,
+     0.043,
+     0.0075,
+     0.0045,
+     0.014
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_tall",
+   "scene": {
+    "name": "left_tall",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -72,
+     0.045,
+     0.008,
+     0.005,
+     0.019
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_tall",
+   "scene": {
+    "name": "right_tall",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     72,
+     0.045,
+     0.008,
+     0.005,
+     0.019
+    ],
+    "missing": null
+   },
+   "missing": null
+  }
+ ],
+ "candidates_deg": [
+  0.0,
+  -5.0,
+  5.0,
+  -10.0,
+  10.0
+ ],
+ "threshold_mm": 1.0,
+ "static_gaps_m": [
+  0.064,
+  0.06,
+  0.056,
+  0.052,
+  0.048,
+  0.044,
+  0.04,
+  0.036
+ ],
+ "distance_cap_m": 0.07,
+ "obstacle": "MuJoCo box geometry oracle",
+ "pose": "frozen two-view depth",
+ "actor": "adapt_15",
+ "tool": "Parallel80"
+}

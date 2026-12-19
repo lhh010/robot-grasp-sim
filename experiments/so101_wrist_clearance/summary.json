@@ -1,0 +1,203 @@
+{
+  "all": {
+    "total": 60,
+    "valid": 60,
+    "camera_abstentions": 0,
+    "paired": {
+      "pass→pass": 35,
+      "fail→pass": 21,
+      "fail→fail": 4
+    },
+    "stock": {
+      "clean": 35,
+      "attempted": 60,
+      "neighbor_robot": 25,
+      "contact_other": 0,
+      "any_collision": 25,
+      "upright": 39,
+      "deltas": {
+        "0.0": 60
+      },
+      "abstentions": 0
+    },
+    "oracle": {
+      "clean": 56,
+      "attempted": 56,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 56,
+      "deltas": {
+        "0.0": 27,
+        "-5.0": 9,
+        "-10.0": 8,
+        "5.0": 12
+      },
+      "abstentions": 4
+    }
+  },
+  "clear": {
+    "total": 12,
+    "valid": 12,
+    "camera_abstentions": 0,
+    "paired": {
+      "pass→pass": 12
+    },
+    "stock": {
+      "clean": 12,
+      "attempted": 12,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 12,
+      "deltas": {
+        "0.0": 12
+      },
+      "abstentions": 0
+    },
+    "oracle": {
+      "clean": 12,
+      "attempted": 12,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 12,
+      "deltas": {
+        "0.0": 12
+      },
+      "abstentions": 0
+    }
+  },
+  "left_near": {
+    "total": 12,
+    "valid": 12,
+    "camera_abstentions": 0,
+    "paired": {
+      "fail→pass": 4,
+      "pass→pass": 8
+    },
+    "stock": {
+      "clean": 8,
+      "attempted": 12,
+      "neighbor_robot": 4,
+      "contact_other": 0,
+      "any_collision": 4,
+      "upright": 10,
+      "deltas": {
+        "0.0": 12
+      },
+      "abstentions": 0
+    },
+    "oracle": {
+      "clean": 12,
+      "attempted": 12,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 12,
+      "deltas": {
+        "-5.0": 9,
+        "0.0": 3
+      },
+      "abstentions": 0
+    }
+  },
+  "right_near": {
+    "total": 12,
+    "valid": 12,
+    "camera_abstentions": 0,
+    "paired": {
+      "pass→pass": 12
+    },
+    "stock": {
+      "clean": 12,
+      "attempted": 12,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 12,
+      "deltas": {
+        "0.0": 12
+      },
+      "abstentions": 0
+    },
+    "oracle": {
+      "clean": 12,
+      "attempted": 12,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 12,
+      "deltas": {
+        "0.0": 12
+      },
+      "abstentions": 0
+    }
+  },
+  "left_tall": {
+    "total": 12,
+    "valid": 12,
+    "camera_abstentions": 0,
+    "paired": {
+      "fail→fail": 4,
+      "fail→pass": 8
+    },
+    "stock": {
+      "clean": 0,
+      "attempted": 12,
+      "neighbor_robot": 12,
+      "contact_other": 0,
+      "any_collision": 12,
+      "upright": 0,
+      "deltas": {
+        "0.0": 12
+      },
+      "abstentions": 0
+    },
+    "oracle": {
+      "clean": 8,
+      "attempted": 8,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 8,
+      "deltas": {
+        "-10.0": 8
+      },
+      "abstentions": 4
+    }
+  },
+  "right_tall": {
+    "total": 12,
+    "valid": 12,
+    "camera_abstentions": 0,
+    "paired": {
+      "pass→pass": 3,
+      "fail→pass": 9
+    },
+    "stock": {
+      "clean": 3,
+      "attempted": 12,
+      "neighbor_robot": 9,
+      "contact_other": 0,
+      "any_collision": 9,
+      "upright": 5,
+      "deltas": {
+        "0.0": 12
+      },
+      "abstentions": 0
+    },
+    "oracle": {
+      "clean": 12,
+      "attempted": 12,
+      "neighbor_robot": 0,
+      "contact_other": 0,
+      "any_collision": 0,
+      "upright": 12,
+      "deltas": {
+        "5.0": 12
+      },
+      "abstentions": 0
+    }
+  }
+}
