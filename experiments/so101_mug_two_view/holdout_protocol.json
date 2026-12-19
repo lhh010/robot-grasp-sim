@@ -1,0 +1,241 @@
+{
+ "cameras": [
+  {
+   "frame": "world vertical; optical axis -Z",
+   "position_m": [
+    0.39,
+    -0.12,
+    0.26
+   ],
+   "fov_y_deg": 36.0,
+   "focal_px": 492.4293659480406,
+   "principal_px": 159.5,
+   "shape": [
+    320,
+    320
+   ]
+  },
+  {
+   "name": "so101_mug_oblique",
+   "position_m": [
+    0.435,
+    -0.12,
+    0.26
+   ],
+   "target_m": [
+    0.39,
+    -0.12,
+    0.02
+   ],
+   "fov_y_deg": 42.0
+  }
+ ],
+ "xy_limit_m": 0.003,
+ "radius_limit_m": 0.002,
+ "yaw_limit_deg": 12.0,
+ "seeds": [
+  5290100,
+  5290101,
+  5290102,
+  5290103,
+  5290104,
+  5290105,
+  5290106,
+  5290107,
+  5290108,
+  5290109,
+  5290110,
+  5290111
+ ],
+ "cases": [
+  {
+   "name": "clear",
+   "scene": {
+    "name": "clear",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "bare",
+   "scene": {
+    "name": "bare",
+    "handle": false,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "detached",
+   "scene": {
+    "name": "detached",
+    "handle": false,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -15,
+     0.043,
+     0.008,
+     0.0045,
+     0.014
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "competing",
+   "scene": {
+    "name": "competing",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -63,
+     0.043,
+     0.0075,
+     0.0045,
+     0.014
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "projected_edge",
+   "scene": {
+    "name": "projected_edge",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     64,
+     0.026,
+     0.006,
+     0.004,
+     0.013
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "compact_new",
+   "scene": {
+    "name": "compact_new",
+    "handle": true,
+    "handle_shape": [
+     0.78,
+     0.9,
+     0.94
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "wide_flat_new",
+   "scene": {
+    "name": "wide_flat_new",
+    "handle": true,
+    "handle_shape": [
+     1.27,
+     0.69,
+     1.01
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "independent_random",
+   "scene": {
+    "name": "independent_random",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": "independent"
+  },
+  {
+   "name": "primary_seam",
+   "scene": {
+    "name": "primary_seam",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": "primary"
+  },
+  {
+   "name": "shared_seam",
+   "scene": {
+    "name": "shared_seam",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": "both"
+  },
+  {
+   "name": "occluder",
+   "scene": {
+    "name": "occluder",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     0,
+     0.031,
+     0.007,
+     0.009,
+     0.006
+    ],
+    "missing": null
+   },
+   "missing": null
+  }
+ ]
+}
