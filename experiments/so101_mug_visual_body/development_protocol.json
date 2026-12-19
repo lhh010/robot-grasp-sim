@@ -1,0 +1,92 @@
+{
+ "seeds": [
+  5310100,
+  5310101
+ ],
+ "cases": [
+  {
+   "name": "clear",
+   "scene": {
+    "name": "clear",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "wide_flat",
+   "scene": {
+    "name": "wide_flat",
+    "handle": true,
+    "handle_shape": [
+     1.27,
+     0.69,
+     1.01
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "primary_seam",
+   "scene": {
+    "name": "primary_seam",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": "primary"
+  },
+  {
+   "name": "separate_neighbor",
+   "scene": {
+    "name": "separate_neighbor",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -63,
+     0.043,
+     0.0075,
+     0.0045,
+     0.014
+    ],
+    "missing": null
+   },
+   "missing": null
+  }
+ ],
+ "mode_order": [
+  "primary",
+  "secondary",
+  "fused",
+  "noisy_fixture"
+ ],
+ "geometry_control_modes": [
+  "fixed_zero",
+  "fixed_side_yaw"
+ ],
+ "geometry_control_cases": [
+  "primary_seam",
+  "wide_flat"
+ ],
+ "camera_base": "frozen v0.35",
+ "actor": "adapt_15",
+ "tool": "Parallel80",
+ "initial_min_mm": -0.1
+}
