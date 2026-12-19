@@ -1,0 +1,186 @@
+{
+ "seeds": [
+  5420300,
+  5420301,
+  5420302,
+  5420303
+ ],
+ "cases": [
+  {
+   "name": "clear",
+   "scene": {
+    "name": "clear",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_near",
+   "scene": {
+    "name": "left_near",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -63,
+     0.043,
+     0.0075,
+     0.0045,
+     0.014
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_near",
+   "scene": {
+    "name": "right_near",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     63,
+     0.043,
+     0.0075,
+     0.0045,
+     0.014
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_tall",
+   "scene": {
+    "name": "left_tall",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -72,
+     0.045,
+     0.008,
+     0.005,
+     0.019
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_tall",
+   "scene": {
+    "name": "right_tall",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     72,
+     0.045,
+     0.008,
+     0.005,
+     0.019
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "near_variant",
+   "scene": {
+    "name": "near_variant",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -78,
+     0.041,
+     0.006,
+     0.006,
+     0.016
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "tall_variant",
+   "scene": {
+    "name": "tall_variant",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     78,
+     0.047,
+     0.011,
+     0.004,
+     0.0195
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "lost_obstacle_view",
+   "scene": {
+    "name": "lost_obstacle_view",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     68,
+     0.046,
+     0.007,
+     0.005,
+     0.018
+    ],
+    "missing": null
+   },
+   "missing": null
+  }
+ ],
+ "cell_m": 0.00165,
+ "roi_m": 0.065,
+ "coverage_m": 0.045,
+ "padding_m": 0.00055,
+ "agreement_limit_m": 0.002,
+ "clearance_mm": 1.0,
+ "candidates_deg": [
+  0.0,
+  -5.0,
+  5.0,
+  -10.0,
+  10.0
+ ],
+ "fault": "opaque missing off-cup depth in second obstacle view only; shared cup estimate remains intact"
+}
