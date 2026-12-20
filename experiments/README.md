@@ -4,6 +4,9 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.48 | 马克杯动作单变量复现 | [名义夹力、首次损伤和碰撞](so101_mug_action_replay/) |
+| v0.47 | 固定预算采样 | [独立实验分支](https://github.com/lhh010/robot-grasp-sim/tree/v047-so101-fixture-budget) |
+| v0.46 | 可达性兜底 | [独立实验分支](https://github.com/lhh010/robot-grasp-sim/tree/v046-so101-ik-guard) |
 | v0.45 | 少样本角度修正 | [限幅修正与可达性结果](so101_yaw_residual/) |
 | v0.41–0.44 | 少样本跨臂迁移 | [更换训练样本](so101_support_draws/) · [训练场景覆盖](so101_fixture_coverage/) · [物品内位姿对照](so101_within_item_pose/) · [角度探测](so101_azimuth_support/) |
 | v0.38–0.40 | 近障碍抓取 | [双视角深度避障](so101_depth_obstacles/) · [接近开口](so101_approach_gap/) · [抓取点平移](so101_grasp_offset/) |
