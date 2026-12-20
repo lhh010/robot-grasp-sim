@@ -1,0 +1,34 @@
+zero success 52 collision 5 reasons {'pass': 52, 'collision': 3, 'damage': 5} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 4}
+adapt_cluster_0 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+scratch_cluster_0 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+adapt_cluster_1 success 54 collision 2 reasons {'pass': 54, 'damage': 4, 'collision': 2} item success {'cube': 12, 'ball': 12, 'bottle': 11, 'egg': 12, 'mug': 7}
+scratch_cluster_1 success 38 collision 6 reasons {'pass': 38, 'collision': 5, 'damage': 17} item success {'cube': 12, 'ball': 10, 'bottle': 2, 'egg': 3, 'mug': 11}
+adapt_cluster_2 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+scratch_cluster_2 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+adapt_mixed_0 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+scratch_mixed_0 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+adapt_mixed_1 success 58 collision 0 reasons {'pass': 58, 'damage': 2} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 10}
+scratch_mixed_1 success 43 collision 12 reasons {'pass': 43, 'collision': 12, 'IK': 4, 'damage': 1} item success {'cube': 12, 'ball': 10, 'bottle': 0, 'egg': 10, 'mug': 11}
+adapt_mixed_2 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+scratch_mixed_2 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+v020_rule success 56 collision 0 reasons {'pass': 56, 'damage': 4} item success {'cube': 12, 'ball': 11, 'bottle': 12, 'egg': 9, 'mug': 12}
+v020_transfer success 38 collision 19 reasons {'pass': 38, 'damage': 6, 'collision': 16} item success {'cube': 12, 'ball': 12, 'bottle': 2, 'egg': 12, 'mug': 0}
+v020_shared success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+family adapt cluster [60, 54, 60] range 6
+family adapt mixed [60, 58, 60] range 2
+pair mixed vs cluster adapt 0 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
+pair mixed vs cluster adapt 1 rescue 4 regress 0 delta and interval pp [6.67, 0.0, 15.0]
+pair mixed vs cluster adapt 2 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
+fixed-family mean mixed vs cluster adapt delta and interval pp [2.22, 0.0, 5.0]
+family scratch cluster [60, 38, 60] range 22
+family scratch mixed [60, 43, 60] range 17
+pair mixed vs cluster scratch 0 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
+pair mixed vs cluster scratch 1 rescue 10 regress 5 delta and interval pp [8.33, -6.67, 21.67]
+pair mixed vs cluster scratch 2 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
+fixed-family mean mixed vs cluster scratch delta and interval pp [2.78, -2.22, 7.22]
+matched transfer vs scratch cluster 0 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
+matched transfer vs scratch cluster 1 rescue 20 regress 4 delta and interval pp [26.67, 16.67, 36.67]
+matched transfer vs scratch cluster 2 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
+matched transfer vs scratch mixed 0 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
+matched transfer vs scratch mixed 1 rescue 17 regress 2 delta and interval pp [25.0, 13.33, 38.33]
+matched transfer vs scratch mixed 2 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0]
