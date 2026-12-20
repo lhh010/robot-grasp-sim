@@ -1,0 +1,143 @@
+{
+ "seeds": [
+  5450300,
+  5450301
+ ],
+ "cases": [
+  {
+   "name": "clear",
+   "scene": {
+    "name": "clear",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": null,
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_tall",
+   "scene": {
+    "name": "left_tall",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -72,
+     0.045,
+     0.008,
+     0.005,
+     0.019
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_near_square",
+   "scene": {
+    "name": "left_near_square",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -78,
+     0.041,
+     0.006,
+     0.006,
+     0.016
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_near_square",
+   "scene": {
+    "name": "right_near_square",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     78,
+     0.041,
+     0.006,
+     0.006,
+     0.016
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "left_close_wide",
+   "scene": {
+    "name": "left_close_wide",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     -82,
+     0.042,
+     0.008,
+     0.005,
+     0.0165
+    ],
+    "missing": null
+   },
+   "missing": null
+  },
+  {
+   "name": "right_close_wide",
+   "scene": {
+    "name": "right_close_wide",
+    "handle": true,
+    "handle_shape": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "neighbor": [
+     82,
+     0.042,
+     0.008,
+     0.005,
+     0.0165
+    ],
+    "missing": null
+   },
+   "missing": null
+  }
+ ],
+ "offsets_mm": [
+  3.0,
+  5.0,
+  7.0
+ ],
+ "wrist_deg": [
+  0.0,
+  -5.0,
+  5.0,
+  -10.0,
+  10.0
+ ],
+ "open_m": 0.064,
+ "minimum_mm": 1.0,
+ "cup_minimum_mm": 1.0
+}
