@@ -1,0 +1,30 @@
+zero 52 5 {'pass': 52, 'collision': 4, 'damage': 4} {'ball': 12, 'bottle': 10, 'cube': 12, 'egg': 12, 'mug': 6}
+adapt_15 58 1 {'pass': 58, 'damage': 2} {'ball': 12, 'bottle': 10, 'cube': 12, 'egg': 12, 'mug': 12}
+scratch_15 55 0 {'IK': 3, 'pass': 55, 'damage': 2} {'ball': 12, 'bottle': 10, 'cube': 11, 'egg': 11, 'mug': 11}
+adapt_5_4250100 57 2 {'pass': 57, 'damage': 2, 'collision': 1} {'ball': 12, 'bottle': 10, 'cube': 12, 'egg': 12, 'mug': 11}
+scratch_5_4250100 58 2 {'pass': 58, 'damage': 1, 'collision': 1} {'ball': 12, 'bottle': 11, 'cube': 12, 'egg': 12, 'mug': 11}
+adapt_5_4250101 54 4 {'pass': 54, 'collision': 4, 'damage': 2} {'ball': 12, 'bottle': 8, 'cube': 12, 'egg': 12, 'mug': 10}
+scratch_5_4250101 43 6 {'pass': 43, 'placement': 1, 'damage': 9, 'collision': 6, 'IK': 1} {'ball': 12, 'bottle': 6, 'cube': 11, 'egg': 2, 'mug': 12}
+adapt_5_4250102 56 0 {'pass': 56, 'IK': 2, 'damage': 2} {'ball': 11, 'bottle': 10, 'cube': 12, 'egg': 11, 'mug': 12}
+scratch_5_4250102 54 0 {'IK': 5, 'pass': 54, 'damage': 1} {'ball': 11, 'bottle': 11, 'cube': 11, 'egg': 11, 'mug': 10}
+v020_rule 56 2 {'pass': 56, 'collision': 2, 'damage': 2} {'ball': 12, 'bottle': 10, 'cube': 12, 'egg': 11, 'mug': 11}
+v020_transfer 38 16 {'pass': 38, 'collision': 14, 'damage': 8} {'ball': 12, 'bottle': 2, 'cube': 12, 'egg': 12, 'mug': 0}
+v020_shared 58 1 {'pass': 58, 'damage': 2} {'ball': 12, 'bottle': 10, 'cube': 12, 'egg': 12, 'mug': 12}
+paired adapt_5_4250100 scratch_5_4250100 (0, 1, -1.67, (-5.0, 0.0))
+paired adapt_5_4250100 zero (5, 0, 8.33, (3.33, 13.33))
+paired adapt_5_4250100 v020_rule (1, 0, 1.67, (0.0, 5.0))
+paired adapt_5_4250100 v020_transfer (19, 0, 31.67, (25.0, 38.33))
+paired adapt_5_4250100 v020_shared (0, 1, -1.67, (-5.0, 0.0))
+paired adapt_5_4250101 scratch_5_4250101 (13, 2, 18.33, (10.0, 26.67))
+paired adapt_5_4250101 zero (4, 2, 3.33, (-3.33, 10.0))
+paired adapt_5_4250101 v020_rule (1, 3, -3.33, (-8.33, 0.0))
+paired adapt_5_4250101 v020_transfer (16, 0, 26.67, (18.33, 35.0))
+paired adapt_5_4250101 v020_shared (0, 4, -6.67, (-15.0, 0.0))
+paired adapt_5_4250102 scratch_5_4250102 (4, 2, 3.33, (-6.67, 16.67))
+paired adapt_5_4250102 zero (6, 2, 6.67, (0.0, 13.33))
+paired adapt_5_4250102 v020_rule (2, 2, 0.0, (-8.33, 6.67))
+paired adapt_5_4250102 v020_transfer (20, 2, 30.0, (21.67, 36.67))
+paired adapt_5_4250102 v020_shared (0, 2, -3.33, (-10.0, 0.0))
+paired zero v020_transfer (14, 0, 23.33, (16.67, 30.0))
+paired adapt_15 scratch_15 (3, 0, 5.0, (0.0, 15.0))
+paired adapt_15 v020_rule (2, 0, 3.33, (0.0, 8.33))
