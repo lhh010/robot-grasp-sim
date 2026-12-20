@@ -1,0 +1,20 @@
+zero success 51 collision 3 reasons {'pass': 51, 'damage': 7, 'collision': 2} item success {'cube': 12, 'ball': 12, 'bottle': 10, 'egg': 11, 'mug': 6}
+archived_pose_0 success 59 collision 1 reasons {'pass': 59, 'collision': 1} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 11}
+archived_pose_1 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+archived_pose_2 success 50 collision 1 reasons {'pass': 50, 'IK': 4, 'damage': 5, 'collision': 1} item success {'cube': 12, 'ball': 11, 'bottle': 9, 'egg': 11, 'mug': 7}
+yaw_pose_0 success 52 collision 3 reasons {'pass': 52, 'damage': 5, 'collision': 3} item success {'cube': 12, 'ball': 12, 'bottle': 10, 'egg': 11, 'mug': 7}
+yaw_nopose_0 success 51 collision 3 reasons {'pass': 51, 'damage': 7, 'collision': 2} item success {'cube': 12, 'ball': 12, 'bottle': 10, 'egg': 11, 'mug': 6}
+yaw_pose_1 success 50 collision 2 reasons {'pass': 50, 'damage': 8, 'collision': 2} item success {'cube': 12, 'ball': 12, 'bottle': 9, 'egg': 11, 'mug': 6}
+yaw_nopose_1 success 50 collision 2 reasons {'pass': 50, 'damage': 8, 'collision': 2} item success {'cube': 12, 'ball': 12, 'bottle': 9, 'egg': 11, 'mug': 6}
+yaw_pose_2 success 52 collision 1 reasons {'pass': 52, 'IK': 1, 'damage': 6, 'collision': 1} item success {'cube': 12, 'ball': 11, 'bottle': 9, 'egg': 11, 'mug': 9}
+yaw_nopose_2 success 52 collision 2 reasons {'pass': 52, 'IK': 1, 'damage': 6, 'collision': 1} item success {'cube': 12, 'ball': 11, 'bottle': 9, 'egg': 11, 'mug': 9}
+v020_rule success 56 collision 0 reasons {'pass': 56, 'damage': 4} item success {'cube': 12, 'ball': 12, 'bottle': 11, 'egg': 10, 'mug': 11}
+v020_transfer success 37 collision 16 reasons {'pass': 37, 'collision': 16, 'damage': 7} item success {'cube': 12, 'ball': 12, 'bottle': 1, 'egg': 12, 'mug': 0}
+v020_shared success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+paired full vs no local pose 0 rescue 1 regress 0 delta and interval pp [1.67, 0.0, 5.0] median absolute command deltas (deg, mm, N, N) [0.1075, 0.0021, 0.0001, 0.0001]
+new support vs old triplets (different actions) 0 rescue 0 regress 7 delta and interval pp [-11.67, -23.33, -1.67]
+paired full vs no local pose 1 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.1631, 0.0032, 0.0001, 0.0002]
+new support vs old triplets (different actions) 1 rescue 0 regress 10 delta and interval pp [-16.67, -28.33, -6.67]
+paired full vs no local pose 2 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.2779, 0.0054, 0.0002, 0.0004]
+new support vs old triplets (different actions) 2 rescue 5 regress 3 delta and interval pp [3.33, -8.33, 16.67]
+fixed-draw mean full vs no local pose delta and interval pp [0.56, 0.0, 1.67]
