@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.38–0.40 | 近障碍抓取 | [双视角深度避障](so101_depth_obstacles/) · [接近开口](so101_approach_gap/) · [抓取点平移](so101_grasp_offset/) |
 | v0.36–0.37 | 杯身放置与腕角避碰 | [视觉抓取](so101_mug_visual_body/) · [已知障碍几何](so101_wrist_clearance/) |
 | v0.33–0.35 | 深度感知与缺测 | [杯型判定](so101_mug_depth_gate/) · [杯把关联](so101_handle_association/) · [双视角融合](so101_mug_two_view/) |
 | v0.29–0.32 | 杯沿接触与视觉抓取 | [杯沿](mug_rim_contact/) · [接触力](mug_rim_force/) · [脱夹预警](mug_retention_shadow/) · [深度规划](mug_rgbd_planning/) |

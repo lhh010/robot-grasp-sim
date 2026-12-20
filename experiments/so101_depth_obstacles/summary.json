@@ -1,0 +1,467 @@
+{
+  "all": {
+    "total": 96,
+    "valid": 96,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "empty": 12,
+      "box": 71,
+      "unknown_disagreement": 13
+    },
+    "modes": {
+      "stock": {
+        "clean": 49,
+        "attempted": 96,
+        "obstacle_hits": 47,
+        "any_collision": 47,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 49,
+          "collision": 34,
+          "damage": 13
+        }
+      },
+      "oracle": {
+        "clean": 80,
+        "attempted": 80,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 16,
+        "reasons": {
+          "pass": 80,
+          "no clear reachable candidate": 16
+        }
+      },
+      "optical": {
+        "clean": 63,
+        "attempted": 63,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 33,
+        "reasons": {
+          "pass": 63,
+          "no clear reachable candidate": 20,
+          "unknown_disagreement": 13
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "clean→clean": 37,
+      "not clean→clean": 26,
+      "not clean→not clean": 21,
+      "clean→not clean": 12
+    },
+    "detected_truth_box": 71,
+    "false_clear": 0,
+    "false_box": 0,
+    "box_center_median_mm": 0.014738109088646728,
+    "box_center_max_mm": 0.20546771990021304,
+    "largest_truth_corner_outside_fit_mm": 0.0,
+    "bounded_all_truth_corners": 71
+  },
+  "clear": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "empty": 12
+    },
+    "modes": {
+      "stock": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "oracle": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "optical": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "clean→clean": 12
+    },
+    "detected_truth_box": 0,
+    "false_clear": 0,
+    "false_box": 0
+  },
+  "left_near": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "box": 12
+    },
+    "modes": {
+      "stock": {
+        "clean": 11,
+        "attempted": 12,
+        "obstacle_hits": 1,
+        "any_collision": 1,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 11,
+          "collision": 1
+        }
+      },
+      "oracle": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "optical": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "clean→clean": 11,
+      "not clean→clean": 1
+    },
+    "detected_truth_box": 12,
+    "false_clear": 0,
+    "false_box": 0,
+    "box_center_median_mm": 0.013378385222805347,
+    "box_center_max_mm": 0.07213352410435143,
+    "largest_truth_corner_outside_fit_mm": 0.0,
+    "bounded_all_truth_corners": 12
+  },
+  "right_near": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "box": 12
+    },
+    "modes": {
+      "stock": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "oracle": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "optical": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "clean→clean": 12
+    },
+    "detected_truth_box": 12,
+    "false_clear": 0,
+    "false_box": 0,
+    "box_center_median_mm": 0.03273793755776169,
+    "box_center_max_mm": 0.20546771990021304,
+    "largest_truth_corner_outside_fit_mm": 0.0,
+    "bounded_all_truth_corners": 12
+  },
+  "left_tall": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "box": 12
+    },
+    "modes": {
+      "stock": {
+        "clean": 0,
+        "attempted": 12,
+        "obstacle_hits": 12,
+        "any_collision": 12,
+        "abstentions": 0,
+        "reasons": {
+          "damage": 10,
+          "collision": 2
+        }
+      },
+      "oracle": {
+        "clean": 8,
+        "attempted": 8,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 4,
+        "reasons": {
+          "no clear reachable candidate": 4,
+          "pass": 8
+        }
+      },
+      "optical": {
+        "clean": 4,
+        "attempted": 4,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 8,
+        "reasons": {
+          "no clear reachable candidate": 8,
+          "pass": 4
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "not clean→not clean": 8,
+      "not clean→clean": 4
+    },
+    "detected_truth_box": 12,
+    "false_clear": 0,
+    "false_box": 0,
+    "box_center_median_mm": 0.014441551844694029,
+    "box_center_max_mm": 0.097820223943065,
+    "largest_truth_corner_outside_fit_mm": 0.0,
+    "bounded_all_truth_corners": 12
+  },
+  "right_tall": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "box": 12
+    },
+    "modes": {
+      "stock": {
+        "clean": 2,
+        "attempted": 12,
+        "obstacle_hits": 10,
+        "any_collision": 10,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 2,
+          "collision": 10
+        }
+      },
+      "oracle": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "optical": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "clean→clean": 2,
+      "not clean→clean": 10
+    },
+    "detected_truth_box": 12,
+    "false_clear": 0,
+    "false_box": 0,
+    "box_center_median_mm": 0.01817381809268972,
+    "box_center_max_mm": 0.088887742651254,
+    "largest_truth_corner_outside_fit_mm": 0.0,
+    "bounded_all_truth_corners": 12
+  },
+  "near_variant": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "box": 12
+    },
+    "modes": {
+      "stock": {
+        "clean": 0,
+        "attempted": 12,
+        "obstacle_hits": 12,
+        "any_collision": 12,
+        "abstentions": 0,
+        "reasons": {
+          "collision": 11,
+          "damage": 1
+        }
+      },
+      "oracle": {
+        "clean": 0,
+        "attempted": 0,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 12,
+        "reasons": {
+          "no clear reachable candidate": 12
+        }
+      },
+      "optical": {
+        "clean": 0,
+        "attempted": 0,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 12,
+        "reasons": {
+          "no clear reachable candidate": 12
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "not clean→not clean": 12
+    },
+    "detected_truth_box": 12,
+    "false_clear": 0,
+    "false_box": 0,
+    "box_center_median_mm": 0.01406743416683247,
+    "box_center_max_mm": 0.07965860087949976,
+    "largest_truth_corner_outside_fit_mm": 0.0,
+    "bounded_all_truth_corners": 12
+  },
+  "tall_variant": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "box": 11,
+      "unknown_disagreement": 1
+    },
+    "modes": {
+      "stock": {
+        "clean": 0,
+        "attempted": 12,
+        "obstacle_hits": 12,
+        "any_collision": 12,
+        "abstentions": 0,
+        "reasons": {
+          "collision": 10,
+          "damage": 2
+        }
+      },
+      "oracle": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "optical": {
+        "clean": 11,
+        "attempted": 11,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 1,
+        "reasons": {
+          "pass": 11,
+          "unknown_disagreement": 1
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "not clean→clean": 11,
+      "not clean→not clean": 1
+    },
+    "detected_truth_box": 11,
+    "false_clear": 0,
+    "false_box": 0,
+    "box_center_median_mm": 0.013420903031618544,
+    "box_center_max_mm": 0.12336877598831113,
+    "largest_truth_corner_outside_fit_mm": 0.0,
+    "bounded_all_truth_corners": 11
+  },
+  "lost_obstacle_view": {
+    "total": 12,
+    "valid": 12,
+    "cup_abstentions": 0,
+    "optical_status": {
+      "unknown_disagreement": 12
+    },
+    "modes": {
+      "stock": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "oracle": {
+        "clean": 12,
+        "attempted": 12,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 0,
+        "reasons": {
+          "pass": 12
+        }
+      },
+      "optical": {
+        "clean": 0,
+        "attempted": 0,
+        "obstacle_hits": 0,
+        "any_collision": 0,
+        "abstentions": 12,
+        "reasons": {
+          "unknown_disagreement": 12
+        }
+      }
+    },
+    "paired_optical_vs_stock": {
+      "clean→not clean": 12
+    },
+    "detected_truth_box": 0,
+    "false_clear": 0,
+    "false_box": 0
+  }
+}
