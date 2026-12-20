@@ -1,0 +1,49 @@
+zero success 50 collision 4 reason {'pass': 50, 'damage': 9, 'collision': 1}
+archived_pose_0 success 58 collision 2 reason {'pass': 58, 'collision': 2}
+archived_pose_1 success 59 collision 1 reason {'pass': 59, 'collision': 1}
+archived_pose_2 success 49 collision 2 reason {'pass': 49, 'damage': 5, 'collision': 2, 'IK': 4}
+yaw_pose_0 success 51 collision 2 reason {'pass': 51, 'damage': 7, 'collision': 2}
+yaw_nopose_0 success 52 collision 2 reason {'pass': 52, 'damage': 6, 'collision': 2}
+yaw_pose_1 success 50 collision 2 reason {'pass': 50, 'damage': 8, 'collision': 2}
+yaw_nopose_1 success 47 collision 1 reason {'pass': 47, 'damage': 12, 'collision': 1}
+yaw_pose_2 success 51 collision 3 reason {'pass': 51, 'damage': 6, 'collision': 3}
+yaw_nopose_2 success 50 collision 3 reason {'pass': 50, 'damage': 7, 'collision': 3}
+bounded_0 success 51 collision 2 reason {'pass': 51, 'damage': 7, 'collision': 2}
+bounded_1 success 52 collision 1 reason {'pass': 52, 'damage': 7, 'collision': 1}
+bounded_2 success 51 collision 2 reason {'pass': 51, 'IK': 2, 'damage': 5, 'collision': 2}
+v020_rule success 53 collision 1 reason {'pass': 53, 'damage': 7}
+v020_transfer success 37 collision 18 reason {'pass': 37, 'collision': 16, 'damage': 7}
+v020_shared success 60 collision 0 reason {'pass': 60}
+draw 0 vs no-local-pose
+success added 1 removed 2 delta and fixture interval pp [-1.67, -6.67, 3.33] changed [((5570100, 'mug'), 1), ((5570102, 'mug'), -1), ((5570111, 'mug'), -1)]
+collision added 0 removed 0 delta and fixture interval pp [0.0, 0.0, 0.0] changed []
+damage added 2 removed 1 delta and fixture interval pp [1.67, -3.33, 6.67] changed [((5570100, 'mug'), -1), ((5570102, 'mug'), 1), ((5570111, 'mug'), 1)]
+IK added 0 removed 0 delta and fixture interval pp [0.0, 0.0, 0.0] changed []
+headings clamped 26 caps 0 action bounds 0 median abs delta deg 1.5803
+cube success 12 12 collision 0 0
+ball success 12 12 collision 0 0
+bottle success 11 11 collision 0 0
+egg success 11 11 collision 0 0
+mug success 6 5 collision 2 2
+draw 1 vs no-local-pose
+success added 5 removed 0 delta and fixture interval pp [8.33, 3.33, 13.33] changed [((5570100, 'bottle'), 1), ((5570101, 'mug'), 1), ((5570108, 'bottle'), 1), ((5570109, 'egg'), 1), ((5570111, 'mug'), 1)]
+collision added 0 removed 0 delta and fixture interval pp [0.0, 0.0, 0.0] changed []
+damage added 0 removed 5 delta and fixture interval pp [-8.33, -13.33, -3.33] changed [((5570100, 'bottle'), -1), ((5570101, 'mug'), -1), ((5570108, 'bottle'), -1), ((5570109, 'egg'), -1), ((5570111, 'mug'), -1)]
+IK added 0 removed 0 delta and fixture interval pp [0.0, 0.0, 0.0] changed []
+headings clamped 30 caps 43 action bounds 0 median abs delta deg 4.0
+cube success 12 12 collision 0 0
+ball success 12 12 collision 0 0
+bottle success 10 12 collision 0 0
+egg success 10 11 collision 0 0
+mug success 3 5 collision 1 1
+draw 2 vs no-local-pose
+success added 5 removed 4 delta and fixture interval pp [1.67, -10.0, 13.33] changed [((5570100, 'bottle'), 1), ((5570100, 'mug'), 1), ((5570101, 'ball'), -1), ((5570101, 'egg'), -1), ((5570103, 'mug'), -1), ((5570106, 'mug'), 1), ((5570107, 'mug'), -1), ((5570108, 'bottle'), 1), ((5570109, 'egg'), 1)]
+collision added 0 removed 1 delta and fixture interval pp [-1.67, -5.0, 0.0] changed [((5570100, 'mug'), -1)]
+damage added 2 removed 4 delta and fixture interval pp [-3.33, -10.0, 5.0] changed [((5570100, 'bottle'), -1), ((5570103, 'mug'), 1), ((5570106, 'mug'), -1), ((5570107, 'mug'), 1), ((5570108, 'bottle'), -1), ((5570109, 'egg'), -1)]
+IK added 2 removed 0 delta and fixture interval pp [3.33, 0.0, 10.0] changed [((5570101, 'ball'), 1), ((5570101, 'egg'), 1)]
+headings clamped 24 caps 40 action bounds 0 median abs delta deg 4.0
+cube success 12 12 collision 0 0
+ball success 12 11 collision 0 0
+bottle success 10 12 collision 0 0
+egg success 10 10 collision 0 0
+mug success 6 6 collision 3 2
