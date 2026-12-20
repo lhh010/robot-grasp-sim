@@ -1,0 +1,27 @@
+zero success 50 collision 3 reasons {'pass': 50, 'damage': 8, 'collision': 2} item success {'cube': 12, 'ball': 12, 'bottle': 11, 'egg': 12, 'mug': 3}
+transfer_pose_0 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+transfer_nopose_0 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+scratch_pose_0 success 59 collision 0 reasons {'pass': 59, 'damage': 1} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 11}
+scratch_nopose_0 success 59 collision 0 reasons {'pass': 59, 'damage': 1} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 11}
+transfer_mixed6_0 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+transfer_pose_1 success 59 collision 0 reasons {'pass': 59, 'damage': 1} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 11}
+transfer_nopose_1 success 59 collision 0 reasons {'pass': 59, 'damage': 1} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 11}
+scratch_pose_1 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+scratch_nopose_1 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+transfer_mixed6_1 success 58 collision 0 reasons {'pass': 58, 'damage': 2} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 10}
+transfer_pose_2 success 55 collision 1 reasons {'pass': 55, 'damage': 5} item success {'cube': 12, 'ball': 12, 'bottle': 11, 'egg': 12, 'mug': 8}
+transfer_nopose_2 success 55 collision 0 reasons {'pass': 55, 'damage': 5} item success {'cube': 12, 'ball': 12, 'bottle': 11, 'egg': 12, 'mug': 8}
+scratch_pose_2 success 43 collision 12 reasons {'pass': 43, 'collision': 12, 'placement': 1, 'damage': 4} item success {'cube': 10, 'ball': 12, 'bottle': 0, 'egg': 12, 'mug': 9}
+scratch_nopose_2 success 43 collision 13 reasons {'pass': 43, 'collision': 13, 'placement': 1, 'damage': 3} item success {'cube': 10, 'ball': 12, 'bottle': 0, 'egg': 12, 'mug': 9}
+transfer_mixed6_2 success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+v020_rule success 56 collision 0 reasons {'pass': 56, 'damage': 4} item success {'cube': 12, 'ball': 12, 'bottle': 11, 'egg': 10, 'mug': 11}
+v020_transfer success 36 collision 19 reasons {'pass': 36, 'damage': 5, 'collision': 19} item success {'cube': 12, 'ball': 12, 'bottle': 0, 'egg': 12, 'mug': 0}
+v020_shared success 60 collision 0 reasons {'pass': 60} item success {'cube': 12, 'ball': 12, 'bottle': 12, 'egg': 12, 'mug': 12}
+paired full vs no local pose transfer 0 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.1196, 0.0351, 0.0007, 0.0004]
+paired full vs no local pose transfer 1 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.0585, 0.0234, 0.0008, 0.0]
+paired full vs no local pose transfer 2 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.1617, 0.0321, 0.0007, 0.0015]
+fixed-draw mean full vs no local pose transfer delta and interval pp [0.0, 0.0, 0.0]
+paired full vs no local pose scratch 0 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.1536, 0.1122, 0.0016, 0.0004]
+paired full vs no local pose scratch 1 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.0617, 0.0544, 0.0018, 0.0]
+paired full vs no local pose scratch 2 rescue 0 regress 0 delta and interval pp [0.0, 0.0, 0.0] median absolute command deltas (deg, mm, N, N) [0.0, 0.1197, 0.0015, 0.0021]
+fixed-draw mean full vs no local pose scratch delta and interval pp [0.0, 0.0, 0.0]
