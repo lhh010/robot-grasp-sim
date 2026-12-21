@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.54 | 脱夹后臂与夹爪解耦 | [只卸力与停臂配对](so101_jaw_only_unload/) |
 | v0.45 | 少样本角度修正 | [限幅修正与可达性结果](so101_yaw_residual/) |
 | v0.41–0.44 | 少样本跨臂迁移 | [更换训练样本](so101_support_draws/) · [训练场景覆盖](so101_fixture_coverage/) · [物品内位姿对照](so101_within_item_pose/) · [角度探测](so101_azimuth_support/) |
 | v0.38–0.40 | 近障碍抓取 | [双视角深度避障](so101_depth_obstacles/) · [接近开口](so101_approach_gap/) · [抓取点平移](so101_grasp_offset/) |
