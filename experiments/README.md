@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.57 | 混合搬运扰动与预警 | [双时点、三档扰动和无扰动配对](so101_mixed_pulse/) |
 | v0.54 | 脱夹后臂与夹爪解耦 | [只卸力与停臂配对](so101_jaw_only_unload/) |
 | v0.52–0.53 | 脱夹预警与介入 | [触觉影子报警](so101_mug_loss_shadow/) · [停臂与卸力](so101_mug_loss_stop/) |
 | v0.49–0.51 | 马克杯持稳与接触力 | [夹力下限](so101_mug_force_window/) · [末段卸力](so101_mug_late_unload/) · [接触时序](so101_mug_contact_chronology/) |
