@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.54 | 脱夹后臂与夹爪解耦 | [只卸力与停臂配对](so101_jaw_only_unload/) |
 | v0.52–0.53 | 脱夹预警与介入 | [触觉影子报警](so101_mug_loss_shadow/) · [停臂与卸力](so101_mug_loss_stop/) |
 | v0.49–0.51 | 马克杯持稳与接触力 | [夹力下限](so101_mug_force_window/) · [末段卸力](so101_mug_late_unload/) · [接触时序](so101_mug_contact_chronology/) |
 | v0.46–0.48 | 可达性与采样对照 | [逆运动学回退](so101_yaw_ik_guard/) · [训练预算](so101_fixture_budget/) · [动作复现](so101_mug_action_replay/) |
