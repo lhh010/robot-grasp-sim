@@ -1,0 +1,1183 @@
+{
+ "rule": {
+  "n": 24,
+  "strict": 20,
+  "targets": 4,
+  "profiles": {
+   "ideal": {
+    "load": {
+     "all_phases": 4,
+     "any_phase": 4,
+     "per_phase": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       70,
+       110
+      ],
+      "collision": [
+       788,
+       806
+      ],
+      "damage": [
+       576,
+       656
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 9,
+     "early_any": 4,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay20": {
+    "load": {
+     "all_phases": 4,
+     "any_phase": 4,
+     "per_phase": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       50,
+       90
+      ],
+      "collision": [
+       768,
+       786
+      ],
+      "damage": [
+       556,
+       636
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 9,
+     "early_any": 4,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay40": {
+    "load": {
+     "all_phases": 4,
+     "any_phase": 4,
+     "per_phase": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       30,
+       70
+      ],
+      "collision": [
+       748,
+       766
+      ],
+      "damage": [
+       536,
+       616
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 9,
+     "early_any": 4,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay60": {
+    "load": {
+     "all_phases": 4,
+     "any_phase": 4,
+     "per_phase": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       10,
+       50
+      ],
+      "collision": [
+       728,
+       746
+      ],
+      "damage": [
+       516,
+       596
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 9,
+     "early_any": 4,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "miss20": {
+    "load": {
+     "all_phases": 4,
+     "any_phase": 4,
+     "per_phase": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       28,
+       70
+      ],
+      "collision": [
+       740,
+       758
+      ],
+      "damage": [
+       556,
+       606
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   }
+  }
+ },
+ "actor": {
+  "n": 24,
+  "strict": 11,
+  "targets": 10,
+  "profiles": {
+   "ideal": {
+    "load": {
+     "all_phases": 10,
+     "any_phase": 10,
+     "per_phase": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       48,
+       112
+      ],
+      "collision": [
+       836,
+       938
+      ],
+      "damage": [
+       386,
+       1218
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 11,
+     "early_any": 10,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay20": {
+    "load": {
+     "all_phases": 10,
+     "any_phase": 10,
+     "per_phase": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       28,
+       92
+      ],
+      "collision": [
+       816,
+       918
+      ],
+      "damage": [
+       366,
+       1198
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 11,
+     "early_any": 10,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay40": {
+    "load": {
+     "all_phases": 10,
+     "any_phase": 10,
+     "per_phase": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       8,
+       72
+      ],
+      "collision": [
+       796,
+       898
+      ],
+      "damage": [
+       346,
+       1178
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 11,
+     "early_any": 10,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay60": {
+    "load": {
+     "all_phases": 7,
+     "any_phase": 10,
+     "per_phase": [
+      9,
+      9,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      7,
+      9
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       2,
+       52
+      ],
+      "collision": [
+       776,
+       878
+      ],
+      "damage": [
+       326,
+       1158
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 11,
+     "early_any": 10,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "miss20": {
+    "load": {
+     "all_phases": 10,
+     "any_phase": 10,
+     "per_phase": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 1,
+     "lead_ms": {
+      "desk": [
+       20,
+       88
+      ],
+      "collision": [
+       816,
+       918
+      ],
+      "damage": [
+       366,
+       1198
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   }
+  }
+ },
+ "floor44": {
+  "n": 24,
+  "strict": 21,
+  "targets": 3,
+  "profiles": {
+   "ideal": {
+    "load": {
+     "all_phases": 3,
+     "any_phase": 3,
+     "per_phase": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       64,
+       136
+      ],
+      "collision": [
+       740,
+       804
+      ],
+      "damage": [
+       508,
+       638
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 14,
+     "early_any": 3,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay20": {
+    "load": {
+     "all_phases": 3,
+     "any_phase": 3,
+     "per_phase": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       44,
+       116
+      ],
+      "collision": [
+       720,
+       784
+      ],
+      "damage": [
+       488,
+       618
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 1,
+     "per_phase": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "false_any": 14,
+     "early_any": 3,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       130,
+       140
+      ],
+      "collision": [
+       798,
+       808
+      ],
+      "damage": null
+     }
+    }
+   },
+   "delay40": {
+    "load": {
+     "all_phases": 3,
+     "any_phase": 3,
+     "per_phase": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       24,
+       96
+      ],
+      "collision": [
+       700,
+       764
+      ],
+      "damage": [
+       468,
+       598
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 1,
+     "any_phase": 1,
+     "per_phase": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "false_any": 14,
+     "early_any": 2,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       110,
+       128
+      ],
+      "collision": [
+       778,
+       796
+      ],
+      "damage": null
+     }
+    }
+   },
+   "delay60": {
+    "load": {
+     "all_phases": 3,
+     "any_phase": 3,
+     "per_phase": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       4,
+       76
+      ],
+      "collision": [
+       680,
+       744
+      ],
+      "damage": [
+       448,
+       578
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 1,
+     "any_phase": 1,
+     "per_phase": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "false_any": 14,
+     "early_any": 2,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       90,
+       108
+      ],
+      "collision": [
+       758,
+       776
+      ],
+      "damage": null
+     }
+    }
+   },
+   "miss20": {
+    "load": {
+     "all_phases": 3,
+     "any_phase": 3,
+     "per_phase": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": [
+       40,
+       90
+      ],
+      "collision": [
+       720,
+       758
+      ],
+      "damage": [
+       484,
+       604
+      ]
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   }
+  }
+ },
+ "floor46": {
+  "n": 24,
+  "strict": 23,
+  "targets": 0,
+  "profiles": {
+   "ideal": {
+    "load": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 14,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay20": {
+    "load": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 14,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay40": {
+    "load": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 14,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "delay60": {
+    "load": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 14,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   },
+   "miss20": {
+    "load": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    },
+    "gap": {
+     "all_phases": 0,
+     "any_phase": 0,
+     "per_phase": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "false_any": 0,
+     "early_any": 0,
+     "unarmed_any": 0,
+     "lead_ms": {
+      "desk": null,
+      "collision": null,
+      "damage": null
+     }
+    }
+   }
+  }
+ }
+}
