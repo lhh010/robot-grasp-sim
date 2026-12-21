@@ -1,0 +1,624 @@
+{
+ "dev": {
+  "mug": {
+   "rule": {
+    "n": 6,
+    "passed": 5,
+    "damage": 1,
+    "collision": 0,
+    "ik": 0,
+    "rescued": [
+     5601001,
+     5601004,
+     5601005
+    ],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   },
+   "zero": {
+    "n": 6,
+    "passed": 3,
+    "damage": 2,
+    "collision": 2,
+    "ik": 0,
+    "rescued": [
+     5601004
+    ],
+    "lost": [],
+    "damage_stage": {
+     "place": 1,
+     "release": 1
+    },
+    "collision_stage": {
+     "carry": 1,
+     "place": 1
+    }
+   },
+   "probe": {
+    "n": 6,
+    "passed": 6,
+    "damage": 0,
+    "collision": 0,
+    "ik": 0,
+    "rescued": [
+     5601001,
+     5601003,
+     5601004,
+     5601005
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "actor": {
+    "n": 6,
+    "passed": 2,
+    "damage": 1,
+    "collision": 3,
+    "ik": 0,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {
+     "place": 2,
+     "carry": 1
+    }
+   },
+   "actor_open": {
+    "n": 6,
+    "passed": 1,
+    "damage": 2,
+    "collision": 3,
+    "ik": 0,
+    "rescued": [],
+    "lost": [
+     5601000
+    ],
+    "damage_stage": {
+     "place": 2
+    },
+    "collision_stage": {
+     "place": 1,
+     "carry": 2
+    }
+   },
+   "probe_open": {
+    "n": 6,
+    "passed": 6,
+    "damage": 0,
+    "collision": 0,
+    "ik": 0,
+    "rescued": [
+     5601001,
+     5601003,
+     5601004,
+     5601005
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "rule_replay": {
+    "n": 6,
+    "passed": 5,
+    "damage": 1,
+    "collision": 0,
+    "ik": 0,
+    "rescued": [
+     5601001,
+     5601004,
+     5601005
+    ],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   },
+   "swap_yaw": {
+    "n": 6,
+    "passed": 2,
+    "damage": 3,
+    "collision": 2,
+    "ik": 0,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 2,
+     "release": 1
+    },
+    "collision_stage": {
+     "carry": 1,
+     "place": 1
+    }
+   },
+   "swap_height": {
+    "n": 6,
+    "passed": 2,
+    "damage": 1,
+    "collision": 3,
+    "ik": 0,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {
+     "place": 2,
+     "carry": 1
+    }
+   },
+   "swap_nominal": {
+    "n": 6,
+    "passed": 6,
+    "damage": 0,
+    "collision": 0,
+    "ik": 0,
+    "rescued": [
+     5601001,
+     5601003,
+     5601004,
+     5601005
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "swap_slip": {
+    "n": 6,
+    "passed": 4,
+    "damage": 1,
+    "collision": 1,
+    "ik": 0,
+    "rescued": [
+     5601001,
+     5601004
+    ],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {
+     "place": 1
+    }
+   },
+   "swap_geometry": {
+    "n": 6,
+    "passed": 2,
+    "damage": 3,
+    "collision": 2,
+    "ik": 0,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 2,
+     "release": 1
+    },
+    "collision_stage": {
+     "carry": 1,
+     "place": 1
+    }
+   },
+   "swap_effort": {
+    "n": 6,
+    "passed": 6,
+    "damage": 0,
+    "collision": 0,
+    "ik": 0,
+    "rescued": [
+     5601001,
+     5601003,
+     5601004,
+     5601005
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   }
+  }
+ },
+ "test": {
+  "cube": {
+   "rule": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "zero": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "probe": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   }
+  },
+  "ball": {
+   "rule": {
+    "n": 12,
+    "passed": 10,
+    "damage": 1,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   },
+   "zero": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [
+     5600101
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "probe": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [
+     5600101
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   }
+  },
+  "bottle": {
+   "rule": {
+    "n": 12,
+    "passed": 10,
+    "damage": 0,
+    "collision": 1,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {
+     "place": 1
+    }
+   },
+   "zero": {
+    "n": 12,
+    "passed": 10,
+    "damage": 1,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   },
+   "probe": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [
+     5600110
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   }
+  },
+  "egg": {
+   "rule": {
+    "n": 12,
+    "passed": 10,
+    "damage": 1,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   },
+   "zero": {
+    "n": 12,
+    "passed": 10,
+    "damage": 1,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   },
+   "probe": {
+    "n": 12,
+    "passed": 10,
+    "damage": 1,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   }
+  },
+  "mug": {
+   "rule": {
+    "n": 12,
+    "passed": 10,
+    "damage": 0,
+    "collision": 1,
+    "ik": 1,
+    "rescued": [
+     5600100,
+     5600101,
+     5600104,
+     5600105,
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {
+     "place": 1
+    }
+   },
+   "zero": {
+    "n": 12,
+    "passed": 6,
+    "damage": 3,
+    "collision": 2,
+    "ik": 1,
+    "rescued": [
+     5600104,
+     5600111
+    ],
+    "lost": [
+     5600103
+    ],
+    "damage_stage": {
+     "place": 3
+    },
+    "collision_stage": {
+     "carry": 2
+    }
+   },
+   "probe": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [
+     5600100,
+     5600101,
+     5600104,
+     5600105,
+     5600110,
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "actor": {
+    "n": 12,
+    "passed": 5,
+    "damage": 4,
+    "collision": 2,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 4
+    },
+    "collision_stage": {
+     "carry": 2
+    }
+   },
+   "actor_open": {
+    "n": 12,
+    "passed": 2,
+    "damage": 5,
+    "collision": 4,
+    "ik": 1,
+    "rescued": [],
+    "lost": [
+     5600103,
+     5600106,
+     5600109
+    ],
+    "damage_stage": {
+     "place": 5
+    },
+    "collision_stage": {
+     "carry": 3,
+     "place": 1
+    }
+   },
+   "probe_open": {
+    "n": 12,
+    "passed": 10,
+    "damage": 1,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [
+     5600100,
+     5600101,
+     5600104,
+     5600105,
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {
+     "place": 1
+    },
+    "collision_stage": {}
+   },
+   "rule_replay": {
+    "n": 12,
+    "passed": 10,
+    "damage": 0,
+    "collision": 1,
+    "ik": 1,
+    "rescued": [
+     5600100,
+     5600101,
+     5600104,
+     5600105,
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {
+     "place": 1
+    }
+   },
+   "swap_yaw": {
+    "n": 12,
+    "passed": 6,
+    "damage": 2,
+    "collision": 3,
+    "ik": 1,
+    "rescued": [
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {
+     "place": 2
+    },
+    "collision_stage": {
+     "place": 1,
+     "carry": 2
+    }
+   },
+   "swap_height": {
+    "n": 12,
+    "passed": 5,
+    "damage": 4,
+    "collision": 2,
+    "ik": 1,
+    "rescued": [],
+    "lost": [],
+    "damage_stage": {
+     "place": 4
+    },
+    "collision_stage": {
+     "carry": 2
+    }
+   },
+   "swap_nominal": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [
+     5600100,
+     5600101,
+     5600104,
+     5600105,
+     5600110,
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   },
+   "swap_slip": {
+    "n": 12,
+    "passed": 7,
+    "damage": 3,
+    "collision": 1,
+    "ik": 1,
+    "rescued": [
+     5600104,
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {
+     "place": 3
+    },
+    "collision_stage": {
+     "carry": 1
+    }
+   },
+   "swap_geometry": {
+    "n": 12,
+    "passed": 5,
+    "damage": 4,
+    "collision": 2,
+    "ik": 1,
+    "rescued": [
+     5600111
+    ],
+    "lost": [
+     5600109
+    ],
+    "damage_stage": {
+     "place": 4
+    },
+    "collision_stage": {
+     "place": 1,
+     "carry": 1
+    }
+   },
+   "swap_effort": {
+    "n": 12,
+    "passed": 11,
+    "damage": 0,
+    "collision": 0,
+    "ik": 1,
+    "rescued": [
+     5600100,
+     5600101,
+     5600104,
+     5600105,
+     5600110,
+     5600111
+    ],
+    "lost": [],
+    "damage_stage": {},
+    "collision_stage": {}
+   }
+  }
+ }
+}
