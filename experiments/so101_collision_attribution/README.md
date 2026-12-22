@@ -41,7 +41,7 @@ $env:OPENBLAS_NUM_THREADS = "1"
 旧失败完整回放需要本地能引用 v0.60 commit：
 
 ~~~powershell
-git fetch origin v060-so101-terminal-yaw
+if ((git rev-parse --is-shallow-repository) -eq 'true') { git fetch --unshallow origin main } else { git fetch origin main }
 .\.venv\Scripts\python.exe -m experiments.so101_collision_attribution.historical_flags --workers 4 --out tmp/v061-old-flags
 ~~~
 

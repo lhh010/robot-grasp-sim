@@ -42,7 +42,7 @@ $env:OPENBLAS_NUM_THREADS = "1"
 完整克隆合并后的主线已包含 v0.61 提交。历史回放需要该提交，缺少时先执行下方 fetch。另见[合并后的 Windows 复核](../REPRODUCIBILITY.md)。
 
 ~~~powershell
-git fetch origin v061-so101-collision-attribution
+if ((git rev-parse --is-shallow-repository) -eq 'true') { git fetch --unshallow origin main } else { git fetch origin main }
 .\.venv\Scripts\python.exe -m experiments.so101_retention_chronology.historical --workers 4 --out tmp/v062-old
 ~~~
 

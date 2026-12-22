@@ -1,6 +1,6 @@
 # v0.30: SO-101 cup-rim support and toe-friction probe
 
-The [v0.29 run](https://github.com/lhh010/robot-grasp-sim/tree/v029-so101-rim-contact)
+The [v0.29 run](../mug_rim_contact/)
 showed that confirming contact near the rim did not imply a completed placement.
 This paired MuJoCo comparison tests whether higher toe sliding friction alone
 prevents airborne loss. It follows the reorganized project layout and ports only
