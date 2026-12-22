@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.61 | 腕角扩展碰撞归因 | [同轨迹、原判分与受力几何对](so101_collision_attribution/) |
 | v0.59 | 同轨迹障碍几何替换 | [光学拟合、预检和实际接触](so101_box_geometry_swap/) |
 | v0.56–0.58 | 失持预警与搬运扰动 | [载荷、开口与滑移](so101_preloss_shadow/) · [混合扰动](so101_mixed_pulse/) · [方向对照](so101_pulse_direction/) |
 | v0.55 | 分阶段高度回退 | [悬停与抬升](so101_stage_height/) |
