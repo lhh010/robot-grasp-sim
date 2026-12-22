@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.64 | 单变量接触高度 | [固定腕角、夹力与完整路径对照](so101_pick_height/) |
 | v0.60–0.62 | 腕角扩展与杯身持稳 | [终端腕角](so101_terminal_yaw/) · [碰撞归因](so101_collision_attribution/) · [失持时序](so101_retention_chronology/) |
 | v0.59 | 同轨迹障碍几何替换 | [光学拟合、预检和实际接触](so101_box_geometry_swap/) |
 | v0.56–0.58 | 失持预警与搬运扰动 | [载荷、开口与滑移](so101_preloss_shadow/) · [混合扰动](so101_mixed_pulse/) · [方向对照](so101_pulse_direction/) |
