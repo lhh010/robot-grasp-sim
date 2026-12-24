@@ -1,0 +1,6122 @@
+{
+ "split": "dev",
+ "integrity": {
+  "matched_phases": 160,
+  "archive_parity": 4800
+ },
+ "gate": true,
+ "profiles": {
+  "ideal": [
+   0,
+   "none"
+  ],
+  "delay20": [
+   10,
+   "none"
+  ],
+  "delay40": [
+   20,
+   "none"
+  ],
+  "delay60": [
+   30,
+   "none"
+  ],
+  "miss20": [
+   10,
+   "periodic"
+  ],
+  "burst20": [
+   10,
+   "burst"
+  ],
+  "stagger20": [
+   10,
+   "stagger"
+  ]
+ },
+ "all": {
+  "n": 16,
+  "strict": 12,
+  "unique_seeds": 4,
+  "targets": {
+   "desk": 3,
+   "jaw": 1,
+   "collision": 1,
+   "damage": 2
+  },
+  "profiles": {
+   "ideal": {
+    "transport": {
+     "acquired": 30093,
+     "eligible": 30093,
+     "late": 0,
+     "left_absent": 0,
+     "right_absent": 0,
+     "both_absent": 0,
+     "either_absent": 0,
+     "pairs": 30093
+    },
+    "load": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 3,
+      "any_phase": 3,
+      "phase_hits": 30,
+      "per_phase": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "lead_ms": [
+       54,
+       96
+      ]
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       908,
+       926
+      ]
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       908,
+       926
+      ]
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       458,
+       566
+      ]
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0,
+     "unarmed_any": 0
+    },
+    "gap": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "strict_false_any": 10,
+     "strict_false_phases": 100,
+     "preloss_any": 3
+    }
+   },
+   "delay20": {
+    "transport": {
+     "acquired": 30093,
+     "eligible": 29933,
+     "late": 160,
+     "left_absent": 0,
+     "right_absent": 0,
+     "both_absent": 0,
+     "either_absent": 0,
+     "pairs": 29933
+    },
+    "load": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 3,
+      "any_phase": 3,
+      "phase_hits": 30,
+      "per_phase": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "lead_ms": [
+       34,
+       76
+      ]
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       888,
+       906
+      ]
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       888,
+       906
+      ]
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       438,
+       546
+      ]
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0,
+     "unarmed_any": 0
+    },
+    "gap": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "strict_false_any": 10,
+     "strict_false_phases": 100,
+     "preloss_any": 3
+    }
+   },
+   "delay40": {
+    "transport": {
+     "acquired": 30093,
+     "eligible": 29773,
+     "late": 320,
+     "left_absent": 0,
+     "right_absent": 0,
+     "both_absent": 0,
+     "either_absent": 0,
+     "pairs": 29773
+    },
+    "load": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 3,
+      "any_phase": 3,
+      "phase_hits": 30,
+      "per_phase": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "lead_ms": [
+       14,
+       56
+      ]
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       868,
+       886
+      ]
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       868,
+       886
+      ]
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       418,
+       526
+      ]
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0,
+     "unarmed_any": 0
+    },
+    "gap": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "strict_false_any": 10,
+     "strict_false_phases": 100,
+     "preloss_any": 3
+    }
+   },
+   "delay60": {
+    "transport": {
+     "acquired": 30093,
+     "eligible": 29613,
+     "late": 480,
+     "left_absent": 0,
+     "right_absent": 0,
+     "both_absent": 0,
+     "either_absent": 0,
+     "pairs": 29613
+    },
+    "load": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 2,
+      "any_phase": 3,
+      "phase_hits": 26,
+      "per_phase": [
+       3,
+       2,
+       2,
+       2,
+       2,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "lead_ms": [
+       2,
+       36
+      ]
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       848,
+       866
+      ]
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       848,
+       866
+      ]
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       398,
+       506
+      ]
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0,
+     "unarmed_any": 0
+    },
+    "gap": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "strict_false_any": 10,
+     "strict_false_phases": 100,
+     "preloss_any": 3
+    }
+   },
+   "miss20": {
+    "transport": {
+     "acquired": 30093,
+     "eligible": 29933,
+     "late": 160,
+     "left_absent": 6020,
+     "right_absent": 6020,
+     "both_absent": 6020,
+     "either_absent": 6020,
+     "pairs": 23913
+    },
+    "load": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 2,
+      "any_phase": 3,
+      "phase_hits": 26,
+      "per_phase": [
+       3,
+       2,
+       2,
+       2,
+       2,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "lead_ms": [
+       2,
+       68
+      ]
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       858,
+       876
+      ]
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       858,
+       876
+      ]
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       398,
+       546
+      ]
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0,
+     "unarmed_any": 0
+    },
+    "gap": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0
+    }
+   },
+   "burst20": {
+    "transport": {
+     "acquired": 30093,
+     "eligible": 29933,
+     "late": 160,
+     "left_absent": 6020,
+     "right_absent": 6020,
+     "both_absent": 6020,
+     "either_absent": 6020,
+     "pairs": 23913
+    },
+    "load": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 3,
+      "any_phase": 3,
+      "phase_hits": 30,
+      "per_phase": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "lead_ms": [
+       34,
+       76
+      ]
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       888,
+       906
+      ]
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       888,
+       906
+      ]
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       438,
+       546
+      ]
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0,
+     "unarmed_any": 0
+    },
+    "gap": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 0,
+      "any_phase": 0,
+      "phase_hits": 0,
+      "per_phase": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "lead_ms": null
+     },
+     "strict_false_any": 9,
+     "strict_false_phases": 81,
+     "preloss_any": 3
+    }
+   },
+   "stagger20": {
+    "transport": {
+     "acquired": 30093,
+     "eligible": 29933,
+     "late": 160,
+     "left_absent": 6020,
+     "right_absent": 6020,
+     "both_absent": 0,
+     "either_absent": 12040,
+     "pairs": 17893
+    },
+    "load": {
+     "desk": {
+      "targets": 3,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       50,
+       76
+      ]
+     },
+     "jaw": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       888,
+       906
+      ]
+     },
+     "collision": {
+      "targets": 1,
+      "all_phases": 1,
+      "any_phase": 1,
+      "phase_hits": 10,
+      "per_phase": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "lead_ms": [
+       888,
+       906
+      ]
+     },
+     "damage": {
+      "targets": 2,
+      "all_phases": 2,
+      "any_phase": 2,
+      "phase_hits": 20,
+      "per_phase": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "lead_ms": [
+       356,
+       546
+      ]
+     },
+     "strict_false_any": 0,
+     "strict_false_phases": 0,
+     "preloss_any": 0,
+     "unarmed_any": 0
+    }
+   }
+  },
+  "periodic_to_burst_phase_pairs": {
+   "desk": {
+    "assigned": 30,
+    "gain": 4,
+    "loss": 0,
+    "both": 26,
+    "neither": 0
+   },
+   "jaw": {
+    "assigned": 10,
+    "gain": 0,
+    "loss": 0,
+    "both": 10,
+    "neither": 0
+   },
+   "collision": {
+    "assigned": 10,
+    "gain": 0,
+    "loss": 0,
+    "both": 10,
+    "neither": 0
+   },
+   "damage": {
+    "assigned": 20,
+    "gain": 0,
+    "loss": 0,
+    "both": 20,
+    "neither": 0
+   }
+  }
+ },
+ "by_mode": {
+  "rule": {
+   "n": 4,
+   "strict": 3,
+   "unique_seeds": 4,
+   "targets": {
+    "desk": 1,
+    "jaw": 0,
+    "collision": 0,
+    "damage": 1
+   },
+   "profiles": {
+    "ideal": {
+     "transport": {
+      "acquired": 7448,
+      "eligible": 7448,
+      "late": 0,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7448
+     },
+     "load": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        54,
+        72
+       ]
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        458,
+        476
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 1
+     }
+    },
+    "delay20": {
+     "transport": {
+      "acquired": 7448,
+      "eligible": 7408,
+      "late": 40,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7408
+     },
+     "load": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        34,
+        52
+       ]
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        438,
+        456
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 1
+     }
+    },
+    "delay40": {
+     "transport": {
+      "acquired": 7448,
+      "eligible": 7368,
+      "late": 80,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7368
+     },
+     "load": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        14,
+        32
+       ]
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        418,
+        436
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 1
+     }
+    },
+    "delay60": {
+     "transport": {
+      "acquired": 7448,
+      "eligible": 7328,
+      "late": 120,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7328
+     },
+     "load": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 1,
+       "phase_hits": 6,
+       "per_phase": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        2,
+        12
+       ]
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        398,
+        416
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 1
+     }
+    },
+    "miss20": {
+     "transport": {
+      "acquired": 7448,
+      "eligible": 7408,
+      "late": 40,
+      "left_absent": 1490,
+      "right_absent": 1490,
+      "both_absent": 1490,
+      "either_absent": 1490,
+      "pairs": 5918
+     },
+     "load": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 1,
+       "phase_hits": 6,
+       "per_phase": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        2,
+        52
+       ]
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        398,
+        456
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0
+     }
+    },
+    "burst20": {
+     "transport": {
+      "acquired": 7448,
+      "eligible": 7408,
+      "late": 40,
+      "left_absent": 1490,
+      "right_absent": 1490,
+      "both_absent": 1490,
+      "either_absent": 1490,
+      "pairs": 5918
+     },
+     "load": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        34,
+        52
+       ]
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        438,
+        456
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 2,
+      "strict_false_phases": 20,
+      "preloss_any": 1
+     }
+    },
+    "stagger20": {
+     "transport": {
+      "acquired": 7448,
+      "eligible": 7408,
+      "late": 40,
+      "left_absent": 1490,
+      "right_absent": 1490,
+      "both_absent": 0,
+      "either_absent": 2980,
+      "pairs": 4428
+     },
+     "load": {
+      "desk": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        356,
+        374
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     }
+    }
+   },
+   "periodic_to_burst_phase_pairs": {
+    "desk": {
+     "assigned": 10,
+     "gain": 4,
+     "loss": 0,
+     "both": 6,
+     "neither": 0
+    },
+    "jaw": {},
+    "collision": {},
+    "damage": {
+     "assigned": 10,
+     "gain": 0,
+     "loss": 0,
+     "both": 10,
+     "neither": 0
+    }
+   }
+  },
+  "actor": {
+   "n": 4,
+   "strict": 1,
+   "unique_seeds": 4,
+   "targets": {
+    "desk": 2,
+    "jaw": 1,
+    "collision": 1,
+    "damage": 1
+   },
+   "profiles": {
+    "ideal": {
+     "transport": {
+      "acquired": 7445,
+      "eligible": 7445,
+      "late": 0,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7445
+     },
+     "load": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 2,
+       "any_phase": 2,
+       "phase_hits": 20,
+       "per_phase": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "lead_ms": [
+        70,
+        96
+       ]
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        908,
+        926
+       ]
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        908,
+        926
+       ]
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        548,
+        566
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 1,
+      "strict_false_phases": 10,
+      "preloss_any": 2
+     }
+    },
+    "delay20": {
+     "transport": {
+      "acquired": 7445,
+      "eligible": 7405,
+      "late": 40,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7405
+     },
+     "load": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 2,
+       "any_phase": 2,
+       "phase_hits": 20,
+       "per_phase": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "lead_ms": [
+        50,
+        76
+       ]
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        888,
+        906
+       ]
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        888,
+        906
+       ]
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        528,
+        546
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 1,
+      "strict_false_phases": 10,
+      "preloss_any": 2
+     }
+    },
+    "delay40": {
+     "transport": {
+      "acquired": 7445,
+      "eligible": 7365,
+      "late": 80,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7365
+     },
+     "load": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 2,
+       "any_phase": 2,
+       "phase_hits": 20,
+       "per_phase": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "lead_ms": [
+        30,
+        56
+       ]
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        868,
+        886
+       ]
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        868,
+        886
+       ]
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        508,
+        526
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 1,
+      "strict_false_phases": 10,
+      "preloss_any": 2
+     }
+    },
+    "delay60": {
+     "transport": {
+      "acquired": 7445,
+      "eligible": 7325,
+      "late": 120,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7325
+     },
+     "load": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 2,
+       "any_phase": 2,
+       "phase_hits": 20,
+       "per_phase": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "lead_ms": [
+        10,
+        36
+       ]
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        848,
+        866
+       ]
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        848,
+        866
+       ]
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        488,
+        506
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 1,
+      "strict_false_phases": 10,
+      "preloss_any": 2
+     }
+    },
+    "miss20": {
+     "transport": {
+      "acquired": 7445,
+      "eligible": 7405,
+      "late": 40,
+      "left_absent": 1490,
+      "right_absent": 1490,
+      "both_absent": 1490,
+      "either_absent": 1490,
+      "pairs": 5915
+     },
+     "load": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 2,
+       "any_phase": 2,
+       "phase_hits": 20,
+       "per_phase": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "lead_ms": [
+        10,
+        68
+       ]
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        858,
+        876
+       ]
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        858,
+        876
+       ]
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        488,
+        546
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0
+     }
+    },
+    "burst20": {
+     "transport": {
+      "acquired": 7445,
+      "eligible": 7405,
+      "late": 40,
+      "left_absent": 1490,
+      "right_absent": 1490,
+      "both_absent": 1490,
+      "either_absent": 1490,
+      "pairs": 5915
+     },
+     "load": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 2,
+       "any_phase": 2,
+       "phase_hits": 20,
+       "per_phase": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "lead_ms": [
+        50,
+        76
+       ]
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        888,
+        906
+       ]
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        888,
+        906
+       ]
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        528,
+        546
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 1,
+      "strict_false_phases": 10,
+      "preloss_any": 2
+     }
+    },
+    "stagger20": {
+     "transport": {
+      "acquired": 7445,
+      "eligible": 7405,
+      "late": 40,
+      "left_absent": 1490,
+      "right_absent": 1490,
+      "both_absent": 0,
+      "either_absent": 2980,
+      "pairs": 4425
+     },
+     "load": {
+      "desk": {
+       "targets": 2,
+       "all_phases": 2,
+       "any_phase": 2,
+       "phase_hits": 20,
+       "per_phase": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "lead_ms": [
+        50,
+        76
+       ]
+      },
+      "jaw": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        888,
+        906
+       ]
+      },
+      "collision": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        888,
+        906
+       ]
+      },
+      "damage": {
+       "targets": 1,
+       "all_phases": 1,
+       "any_phase": 1,
+       "phase_hits": 10,
+       "per_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "lead_ms": [
+        528,
+        546
+       ]
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     }
+    }
+   },
+   "periodic_to_burst_phase_pairs": {
+    "desk": {
+     "assigned": 20,
+     "gain": 0,
+     "loss": 0,
+     "both": 20,
+     "neither": 0
+    },
+    "jaw": {
+     "assigned": 10,
+     "gain": 0,
+     "loss": 0,
+     "both": 10,
+     "neither": 0
+    },
+    "collision": {
+     "assigned": 10,
+     "gain": 0,
+     "loss": 0,
+     "both": 10,
+     "neither": 0
+    },
+    "damage": {
+     "assigned": 10,
+     "gain": 0,
+     "loss": 0,
+     "both": 10,
+     "neither": 0
+    }
+   }
+  },
+  "floor44": {
+   "n": 4,
+   "strict": 4,
+   "unique_seeds": 4,
+   "targets": {
+    "desk": 0,
+    "jaw": 0,
+    "collision": 0,
+    "damage": 0
+   },
+   "profiles": {
+    "ideal": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7600,
+      "late": 0,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7600
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "delay20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7560
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "delay40": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7520,
+      "late": 80,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7520
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "delay60": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7480,
+      "late": 120,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7480
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "miss20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 1520,
+      "right_absent": 1520,
+      "both_absent": 1520,
+      "either_absent": 1520,
+      "pairs": 6040
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0
+     }
+    },
+    "burst20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 1520,
+      "right_absent": 1520,
+      "both_absent": 1520,
+      "either_absent": 1520,
+      "pairs": 6040
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 28,
+      "preloss_any": 0
+     }
+    },
+    "stagger20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 1520,
+      "right_absent": 1520,
+      "both_absent": 0,
+      "either_absent": 3040,
+      "pairs": 4520
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     }
+    }
+   },
+   "periodic_to_burst_phase_pairs": {
+    "desk": {},
+    "jaw": {},
+    "collision": {},
+    "damage": {}
+   }
+  },
+  "floor46": {
+   "n": 4,
+   "strict": 4,
+   "unique_seeds": 4,
+   "targets": {
+    "desk": 0,
+    "jaw": 0,
+    "collision": 0,
+    "damage": 0
+   },
+   "profiles": {
+    "ideal": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7600,
+      "late": 0,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7600
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "delay20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7560
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "delay40": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7520,
+      "late": 80,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7520
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "delay60": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7480,
+      "late": 120,
+      "left_absent": 0,
+      "right_absent": 0,
+      "both_absent": 0,
+      "either_absent": 0,
+      "pairs": 7480
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 30,
+      "preloss_any": 0
+     }
+    },
+    "miss20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 1520,
+      "right_absent": 1520,
+      "both_absent": 1520,
+      "either_absent": 1520,
+      "pairs": 6040
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0
+     }
+    },
+    "burst20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 1520,
+      "right_absent": 1520,
+      "both_absent": 1520,
+      "either_absent": 1520,
+      "pairs": 6040
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     },
+     "gap": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 3,
+      "strict_false_phases": 23,
+      "preloss_any": 0
+     }
+    },
+    "stagger20": {
+     "transport": {
+      "acquired": 7600,
+      "eligible": 7560,
+      "late": 40,
+      "left_absent": 1520,
+      "right_absent": 1520,
+      "both_absent": 0,
+      "either_absent": 3040,
+      "pairs": 4520
+     },
+     "load": {
+      "desk": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "jaw": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "collision": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "damage": {
+       "targets": 0,
+       "all_phases": 0,
+       "any_phase": 0,
+       "phase_hits": 0,
+       "per_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "lead_ms": null
+      },
+      "strict_false_any": 0,
+      "strict_false_phases": 0,
+      "preloss_any": 0,
+      "unarmed_any": 0
+     }
+    }
+   },
+   "periodic_to_burst_phase_pairs": {
+    "desk": {},
+    "jaw": {},
+    "collision": {},
+    "damage": {}
+   }
+  }
+ }
+}
