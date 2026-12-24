@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v0.65
+# 五机械臂桌面抓取仿真 · v0.71
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.65 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.71 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)**　自动化 bot 每轮开始前请先读取路线图，核对当前优先项与在研分支，按对应实验协议推进并回填结果。
 
@@ -39,6 +39,12 @@ py -3.12 -m venv .venv
 | [docs](docs) | 历史实验手册和目录迁移指南 |
 
 原有 `run.ps1` 和 `python grasp.py` 入口保持不变。其他脚本从根目录以模块方式启动，例如 `python -m robot_grasp.robots.robot_view --robot so101`。旧命令和分支迁移见[开发指南](docs/layout.md)。
+
+## v0.66–v0.71 SO-101 重新观察与障碍漏检
+
+[抬升返回时序](experiments/so101_lift_return/) 的两种偏移方案在开发集均成功 15/20，出现新增互碰，保持原控制器。[静止重新观察](experiments/so101_fresh_observation/) 能恢复瞬时丢失的深度帧。恢复后若只放行[原候选路线](experiments/so101_recovery_route/)，留出集成功 26/60，拒绝 34 次，未发生碰撞或损伤。放行扩展路线时成功 47/60，但有 7 次碰撞、4 次损伤。
+
+[双视角局部孔洞](experiments/so101_local_depth_holes/) 可能让两个相机同时漏掉邻盒。[共同缺失比例超过 2% 时拒绝空场判断](experiments/so101_empty_visibility/) 能挡住原测试里的误空，但在[更小的孔洞](experiments/so101_visibility_spatial/)下仍会漏检。后三项只评估感知，未接入机械臂执行。
 
 ## v0.63–v0.65 SO-101 杯身接触与持稳
 

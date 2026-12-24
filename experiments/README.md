@@ -4,6 +4,12 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.71 | 冻结可见性门槛的空间复核 | [小孔、错位及残余误空](so101_visibility_spatial/) |
+| v0.70 | 双目共同缺失与空场准入 | [冻结门槛及独立留出](so101_empty_visibility/) |
+| v0.69 | 双视角局部深度孔洞 | [漏检、拒绝与等面积对照](so101_local_depth_holes/) |
+| v0.68 | 恢复后的路线级授权 | [独立留出与完整复现](so101_recovery_route/) |
+| v0.67 | 一次静止重观察 | [新鲜帧与执行授权](so101_fresh_observation/) |
+| v0.66 | 抬升横向返回曲线 | [接触一致性与冻结开发否决](so101_lift_return/) |
 | v0.63–0.65 | 杯身接触与持稳 | [失持前接触](so101_preloss_footprint/) · [抓取高度](so101_pick_height/) · [横向偏移](so101_transverse_contact/) |
 | v0.60–0.62 | 腕角扩展与杯身持稳 | [终端腕角](so101_terminal_yaw/) · [碰撞归因](so101_collision_attribution/) · [失持时序](so101_retention_chronology/) |
 | v0.59 | 同轨迹障碍几何替换 | [光学拟合、预检和实际接触](so101_box_geometry_swap/) |
