@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.72 | 重叠局部可见性（未通过独立验证） | [开发与留出配对](so101_visibility_windows/) |
 | v0.63–0.65 | 杯身接触与持稳 | [失持前接触](so101_preloss_footprint/) · [抓取高度](so101_pick_height/) · [横向偏移](so101_transverse_contact/) |
 | v0.60–0.62 | 腕角扩展与杯身持稳 | [终端腕角](so101_terminal_yaw/) · [碰撞归因](so101_collision_attribution/) · [失持时序](so101_retention_chronology/) |
 | v0.59 | 同轨迹障碍几何替换 | [光学拟合、预检和实际接触](so101_box_geometry_swap/) |
