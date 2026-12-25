@@ -2,7 +2,9 @@
 
 用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.79 的 SO-101 实验单独运行。
 
-**[研发路线图与自动化任务入口](docs/ROADMAP.md)**　自动化 bot 每轮开始前请先读取路线图，核对当前优先项与在研分支，按对应实验协议推进并回填结果。
+**[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
+
+自动化 bot 每轮开始前请先读取路线图，核对当前优先项与在研分支，按对应实验协议推进并回填结果。
 
 [Windows 启动](#windows-启动) · [跨平台复现与回归测试](experiments/REPRODUCIBILITY.md) · [演示快捷键](#v020-五机械臂演示) · [配对实验与截图](experiments/transfer/README.md) · [模型来源及许可证](model/SOURCES.md) · [历史实验](#历史实验)
 
