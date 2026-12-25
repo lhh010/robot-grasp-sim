@@ -4,6 +4,13 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v0.79 | 新低箱宽度与失载时序（只观测） | [复现、开发与独立留出](so101_novel_retention/) |
+| v0.78 | R5 工具相关抓取高度与物理抓取 | [双臂留出与窄低箱失败](novel_height_pick/) |
+| v0.77 | R5 双臂深度候选映射 | [低物体高度与关节路径](novel_arm_preflight/) |
+| v0.76 | R5 物品身份留出与无类别深度候选 | [宽度与缺测对照](novel_depth_proposals/) |
+| v0.75 | R5 新物品支撑相对评分 | [物理对照与双臂旧基线一致性](novel_support/) |
+| v0.74 | 同量丢包与双侧观测 | [触觉传输影子回放](so101_tactile_transport/) |
+| v0.73 | 原始深度来源与有限填补 | [配对回放](so101_depth_provenance/) |
 | v0.72 | 重叠局部可见性（未通过独立验证） | [开发与留出配对](so101_visibility_windows/) |
 | v0.71 | 冻结可见性门槛的空间复核 | [小孔、错位及残余误空](so101_visibility_spatial/) |
 | v0.70 | 双目共同缺失与空场准入 | [冻结门槛及独立留出](so101_empty_visibility/) |

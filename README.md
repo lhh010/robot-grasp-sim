@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v0.72
+# 五机械臂桌面抓取仿真 · v0.79
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.72 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.79 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)**　自动化 bot 每轮开始前请先读取路线图，核对当前优先项与在研分支，按对应实验协议推进并回填结果。
 
@@ -39,6 +39,12 @@ py -3.12 -m venv .venv
 | [docs](docs) | 历史实验手册和目录迁移指南 |
 
 原有 `run.ps1` 和 `python grasp.py` 入口保持不变。其他脚本从根目录以模块方式启动，例如 `python -m robot_grasp.robots.robot_view --robot so101`。旧命令和分支迁移见[开发指南](docs/layout.md)。
+
+## v0.73–v0.79 深度与触觉可靠性、新物品抓取
+
+[原始深度掩码](experiments/so101_depth_provenance/) 能识别背景填补掩盖的缺测。[触觉传输回放](experiments/so101_tactile_transport/) 对比了延迟和不同丢包模式，两项均未改动默认控制。
+
+新物品实验从[支撑评分](experiments/novel_support/)、[深度抓取候选](experiments/novel_depth_proposals/)和[双臂预检](experiments/novel_arm_preflight/)推进到物理抓取。采用[工具高度下限](experiments/novel_height_pick/)后，Panda 和 SO-101 在同一组留出箱体上各成功 48/60。另一次 [SO-101 窄低箱实验](experiments/so101_novel_retention/)中，60 次全部抬起，47 次完成严格放置。下一步将用新物品比较高度与夹力组合。
 
 ## v0.66–v0.72 SO-101 重新观察与障碍漏检
 
