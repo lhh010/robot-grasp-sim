@@ -101,9 +101,9 @@ def summarize(rows,split):
         for k in sorted({r["input"]["identity"] for r in rows})})
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--split",choices=DIMS,required=True)
+def run_cli(description,splits,collect,summarize):
+    parser = argparse.ArgumentParser(description=description)
+    parser.add_argument("--split",choices=splits,required=True)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--collect",action="store_true")
     mode.add_argument("--read",type=Path)
@@ -116,6 +116,10 @@ def main():
     report = summarize(p.cal.load(args.read or args.out),args.split)
     (args.out/"summary.json").write_text(json.dumps(report,sort_keys=True,indent=2,allow_nan=False)+"\n",
                                          encoding="utf8",newline="\n")
+
+
+def main():
+    run_cli(__doc__,DIMS,collect,summarize)
 
 
 if __name__=="__main__":
