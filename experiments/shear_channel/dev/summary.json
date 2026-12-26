@@ -1,0 +1,1736 @@
+{
+  "all": {
+    "modes": {
+      "fallback": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_count": 22,
+        "high_load": 0,
+        "high_seconds": 81.4,
+        "lift": 32,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 32
+      },
+      "high": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_count": 32,
+        "high_load": 0,
+        "high_seconds": 147.84,
+        "lift": 32,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 32
+      },
+      "learned": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_count": 22,
+        "high_load": 0,
+        "high_seconds": 81.4,
+        "lift": 32,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 32
+      },
+      "low": {
+        "collision": 8,
+        "finger_desk": 0,
+        "high_count": 0,
+        "high_load": 3,
+        "high_seconds": 0.0,
+        "lift": 32,
+        "reject": 0,
+        "release_failure": 3,
+        "strict": 24
+      },
+      "noisy": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_count": 22,
+        "high_load": 0,
+        "high_seconds": 81.4,
+        "lift": 32,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 32
+      },
+      "shear": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_count": 17,
+        "high_load": 0,
+        "high_seconds": 62.9,
+        "lift": 32,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 32
+      }
+    },
+    "n": 32,
+    "paired": {
+      "fallback": {
+        "collision": {
+          "new": 0,
+          "removed": 0
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_count": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 0
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 0
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "high": {
+        "collision": {
+          "new": 0,
+          "removed": 0
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_count": {
+          "new": 0,
+          "removed": 10
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 0
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 0
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "low": {
+        "collision": {
+          "new": 0,
+          "removed": 8
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_count": {
+          "new": 22,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 3
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 3
+        },
+        "strict": {
+          "new": 8,
+          "removed": 0
+        }
+      },
+      "noisy": {
+        "collision": {
+          "new": 0,
+          "removed": 0
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_count": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 0
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 0
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "shear": {
+        "collision": {
+          "new": 0,
+          "removed": 0
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_count": {
+          "new": 5,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 0
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 0
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      }
+    }
+  },
+  "available": {
+    "0": {
+      "n": 0
+    },
+    "1": {
+      "n": 0
+    },
+    "2": {
+      "modes": {
+        "fallback": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "high": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 12,
+          "high_load": 0,
+          "high_seconds": 55.44,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "learned": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "low": {
+          "collision": 3,
+          "finger_desk": 0,
+          "high_count": 0,
+          "high_load": 2,
+          "high_seconds": 0.0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 2,
+          "strict": 9
+        },
+        "noisy": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "shear": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 6,
+          "high_load": 0,
+          "high_seconds": 22.2,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        }
+      },
+      "n": 12,
+      "paired": {
+        "fallback": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "high": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 4
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "low": {
+          "collision": {
+            "new": 0,
+            "removed": 3
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 8,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 2
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 2
+          },
+          "strict": {
+            "new": 3,
+            "removed": 0
+          }
+        },
+        "noisy": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shear": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 2,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "3": {
+      "modes": {
+        "fallback": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 14,
+          "high_load": 0,
+          "high_seconds": 51.800000000000004,
+          "lift": 20,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 20
+        },
+        "high": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 20,
+          "high_load": 0,
+          "high_seconds": 92.4,
+          "lift": 20,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 20
+        },
+        "learned": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 14,
+          "high_load": 0,
+          "high_seconds": 51.800000000000004,
+          "lift": 20,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 20
+        },
+        "low": {
+          "collision": 5,
+          "finger_desk": 0,
+          "high_count": 0,
+          "high_load": 1,
+          "high_seconds": 0.0,
+          "lift": 20,
+          "reject": 0,
+          "release_failure": 1,
+          "strict": 15
+        },
+        "noisy": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 14,
+          "high_load": 0,
+          "high_seconds": 51.800000000000004,
+          "lift": 20,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 20
+        },
+        "shear": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 11,
+          "high_load": 0,
+          "high_seconds": 40.7,
+          "lift": 20,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 20
+        }
+      },
+      "n": 20,
+      "paired": {
+        "fallback": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "high": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 6
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "low": {
+          "collision": {
+            "new": 0,
+            "removed": 5
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 14,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 5,
+            "removed": 0
+          }
+        },
+        "noisy": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shear": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    }
+  },
+  "by_physics": {
+    "100g_mu1.0": {
+      "modes": {
+        "fallback": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "high": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 36.96,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "learned": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "low": {
+          "collision": 8,
+          "finger_desk": 0,
+          "high_count": 0,
+          "high_load": 3,
+          "high_seconds": 0.0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 3,
+          "strict": 0
+        },
+        "noisy": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "shear": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        }
+      },
+      "n": 8,
+      "paired": {
+        "fallback": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "high": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "low": {
+          "collision": {
+            "new": 0,
+            "removed": 8
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 8,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 3
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 3
+          },
+          "strict": {
+            "new": 8,
+            "removed": 0
+          }
+        },
+        "noisy": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shear": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "100g_mu1.6": {
+      "modes": {
+        "fallback": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "high": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 36.96,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "learned": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "low": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 0,
+          "high_load": 0,
+          "high_seconds": 0.0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "noisy": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "shear": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 29.6,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        }
+      },
+      "n": 8,
+      "paired": {
+        "fallback": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "high": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "low": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 8,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "noisy": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shear": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "50g_mu1.0": {
+      "modes": {
+        "fallback": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 3,
+          "high_load": 0,
+          "high_seconds": 11.1,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "high": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 36.96,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "learned": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 3,
+          "high_load": 0,
+          "high_seconds": 11.1,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "low": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 0,
+          "high_load": 0,
+          "high_seconds": 0.0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "noisy": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 3,
+          "high_load": 0,
+          "high_seconds": 11.1,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "shear": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 0,
+          "high_load": 0,
+          "high_seconds": 0.0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        }
+      },
+      "n": 8,
+      "paired": {
+        "fallback": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "high": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 5
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "low": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "noisy": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shear": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "50g_mu1.6": {
+      "modes": {
+        "fallback": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 3,
+          "high_load": 0,
+          "high_seconds": 11.1,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "high": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 8,
+          "high_load": 0,
+          "high_seconds": 36.96,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "learned": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 3,
+          "high_load": 0,
+          "high_seconds": 11.1,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "low": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 0,
+          "high_load": 0,
+          "high_seconds": 0.0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "noisy": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 3,
+          "high_load": 0,
+          "high_seconds": 11.1,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "shear": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_count": 1,
+          "high_load": 0,
+          "high_seconds": 3.7,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        }
+      },
+      "n": 8,
+      "paired": {
+        "fallback": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "high": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 5
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "low": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "noisy": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shear": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_count": {
+            "new": 2,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    }
+  },
+  "learned_minus_baseline": {
+    "fallback": [
+      0.0,
+      0.0
+    ],
+    "high": [
+      0.0,
+      0.0
+    ],
+    "low": [
+      0.25,
+      0.25
+    ],
+    "noisy": [
+      0.0,
+      0.0
+    ],
+    "shear": [
+      0.0,
+      0.0
+    ]
+  },
+  "model_sha256": "5936ec8fe5a42fe7d556dd1a30c102793ad293f78591a6f8baf9611b4caf9c16"
+}

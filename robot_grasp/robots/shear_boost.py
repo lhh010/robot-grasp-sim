@@ -52,24 +52,31 @@ class ShearTrial(p.PhysicalTrial):
         sample = super().contact_sample(phase)
         if phase=="lift" and self.count[phase] in (10,20,30,40,50):
             self.shear.append(pad_shear(self.m,self.d,self.pad))
-            if self.count[phase]==50 and self.mode=="shear" and boost(self.shear):
+            if self.count[phase]==50 and self.should_boost():
                 self.nominal = HIGH
         return sample
 
+    def should_boost(self):
+        return self.mode=="shear" and boost(self.shear)
+
 
 def block(job):
+    collect_block(job,DIMS,SEEDS,ShearTrial,MODES)
+
+
+def collect_block(job,dims,seeds,trial_type,modes):
     split,i,j,out = job
     vision = p.pick.vision
-    item = vision.Fixture(f"{split}_{i}","box",DIMS[split][i])
+    item = vision.Fixture(f"{split}_{i}","box",dims[split][i])
     m = vision.scene(item)
     p.pick.physics(m,m.geom("desk").id,m.geom("shape").id)
     d = mj.MjData(m)
-    trial = ShearTrial("so101",item)
+    trial = trial_type("so101",item)
     rows = []
     with mj.Renderer(m,height=vision.PIXELS,width=vision.PIXELS) as renderer:
-        for s in SEEDS[split][j:j+2]:
+        for s in seeds[split][j:j+2]:
             obs = p.pick.observed_fixture(item,s,m,d,renderer)
-            rows.append(dict(input=obs,arms={"so101":p.run_arm(trial,obs,grips=MODES)}))
+            rows.append(dict(input=obs,arms={"so101":p.run_arm(trial,obs,grips=modes)}))
     raw = json.dumps(rows,sort_keys=True,allow_nan=False,separators=(",",":")).encode()
     (out/f"{item.key}-{j:02}.json.gz").write_bytes(gzip.compress(raw,mtime=0))
 
@@ -102,18 +109,18 @@ def validate(rows,split):
                 raise ValueError("no-op changed trajectory")
 
 
-def describe(groups):
+def describe(groups,modes=MODES):
     out = {}
     scores = {}
-    for mode,col in zip(MODES,zip(*groups)):
+    for mode,col in zip(modes,zip(*groups)):
         flags = scores[mode] = list(map(p.flags,col))
         counts = {k:sum(x[k] for x in flags) for k in flags[0]}
         counts["high_count"] = sum(r["high_steps"]>0 for r in col if r)
         counts["high_seconds"] = sum(r["high_steps"] for r in col if r)*p.pick.bench.DT
         out[mode] = counts
     paired = {}
-    for baseline in MODES[:2]:
-        pairs = list(zip(scores[baseline],scores["shear"]))
+    for baseline in modes[:-1]:
+        pairs = list(zip(scores[baseline],scores[modes[-1]]))
         paired[baseline] = {k:dict(new=sum(b[k] and not a[k] for a,b in pairs),
                                    removed=sum(a[k] and not b[k] for a,b in pairs)) for k in pairs[0][0]}
     return dict(n=len(groups),modes=out,paired=paired)
