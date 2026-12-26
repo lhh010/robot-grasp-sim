@@ -1,0 +1,192 @@
+{
+  "comparisons": {
+    "early75_to_early85": {
+      "delta": 0.5,
+      "interval": [
+        0.125,
+        0.875
+      ],
+      "paired": {
+        "collision": {
+          "new": 0,
+          "removed": 3
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 4
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 4
+        },
+        "strict": {
+          "new": 4,
+          "removed": 0
+        }
+      }
+    },
+    "late75_to_early75": {
+      "delta": -0.25,
+      "interval": [
+        -0.5,
+        0.0
+      ],
+      "paired": {
+        "collision": {
+          "new": 1,
+          "removed": 0
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 2,
+          "removed": 0
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 2,
+          "removed": 0
+        },
+        "strict": {
+          "new": 0,
+          "removed": 2
+        }
+      }
+    },
+    "late75_to_late85": {
+      "delta": 0.25,
+      "interval": [
+        0.0,
+        0.5
+      ],
+      "paired": {
+        "collision": {
+          "new": 0,
+          "removed": 2
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 2
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 2
+        },
+        "strict": {
+          "new": 2,
+          "removed": 0
+        }
+      }
+    },
+    "late85_to_early85": {
+      "delta": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "paired": {
+        "collision": {
+          "new": 0,
+          "removed": 0
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 0
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 0
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      }
+    }
+  },
+  "modes": {
+    "early75": {
+      "collision": 3,
+      "finger_desk": 0,
+      "high_load": 4,
+      "lift": 8,
+      "reject": 0,
+      "release_failure": 4,
+      "strict": 4
+    },
+    "early85": {
+      "collision": 0,
+      "finger_desk": 0,
+      "high_load": 0,
+      "lift": 8,
+      "reject": 0,
+      "release_failure": 0,
+      "strict": 8
+    },
+    "late75": {
+      "collision": 2,
+      "finger_desk": 0,
+      "high_load": 2,
+      "lift": 8,
+      "reject": 0,
+      "release_failure": 2,
+      "strict": 6
+    },
+    "late85": {
+      "collision": 0,
+      "finger_desk": 0,
+      "high_load": 0,
+      "lift": 8,
+      "reject": 0,
+      "release_failure": 0,
+      "strict": 8
+    }
+  },
+  "n": 8,
+  "oracle": 8
+}
