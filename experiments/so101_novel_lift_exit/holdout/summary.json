@@ -1,0 +1,5120 @@
+{
+  "by_identity": {
+    "holdout_0": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 12
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 8
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 8
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "before_desk": 12
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 11
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 888,
+          "sampled": 5280,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 11
+          }
+        }
+      },
+      "n": 12,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 8
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 8
+          },
+          "strict": {
+            "new": 11,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 11
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 7
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 7
+          },
+          "strict": {
+            "new": 11,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 12,
+          "alarms": 12,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 12,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5876481518786526,
+          "placement": 7,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0,
+          "support_after_loss": 12
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 12,
+          "collision": 12,
+          "high_load": 8,
+          "lift": 12,
+          "loss": 12,
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 28.07722158171357,
+          "placement": 0,
+          "release": 4,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0,
+          "support_after_loss": 12
+        },
+        "quintic_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 1,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.7137010824275523,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 12,
+          "loss": 1,
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 18.503330958743554,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11,
+          "support_after_loss": 1
+        },
+        "quintic_stress_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 1,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.7137010824275523,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11,
+          "support_after_loss": 1
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 12,
+          "loss": 1,
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 18.503330958743554,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11,
+          "support_after_loss": 1
+        }
+      }
+    },
+    "holdout_1": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 3
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "before_desk": 3,
+            "no_target_quiet": 9
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 888,
+          "sampled": 5280,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        }
+      },
+      "n": 12,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 3
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 3,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 3
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 3,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 3,
+          "alarms": 3,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 3,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 1.0254950055939163,
+          "placement": 10,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 9,
+          "support_after_loss": 3
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 3,
+          "collision": 3,
+          "high_load": 1,
+          "lift": 12,
+          "loss": 3,
+          "mutual": 3,
+          "n": 12,
+          "peak_N": 19.53498703848196,
+          "placement": 9,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 9,
+          "support_after_loss": 3
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.597550698778048,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.597550698778048,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.597550698778048,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.597550698778048,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "holdout_2": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 888,
+          "sampled": 5280,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        }
+      },
+      "n": 12,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 1.0748151865024638,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 1.0748151865024638,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5966037856552225,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5966037856552225,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5966037856552225,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5966037856552225,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "holdout_3": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 888,
+          "sampled": 5280,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        }
+      },
+      "n": 12,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.7127632470566428,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.7127632470566428,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5879635055778043,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5879635055778043,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5879635055778043,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5879635055778043,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "holdout_4": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 5292,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 888,
+          "sampled": 5280,
+          "timing": {
+            "no_target_quiet": 12
+          }
+        }
+      },
+      "n": 12,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5864877472401858,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5864877472401858,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5946300010477913,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5946300010477913,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5946300010477913,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 12,
+          "loss": 0,
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5946300010477913,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12,
+          "support_after_loss": 0
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "5980100": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.758615428063783,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 17.186974177177554,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5931560430994752,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5931560430994752,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5931560430994752,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5931560430994752,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980101": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 2
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 2,
+            "no_target_quiet": 3
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 2,
+          "alarms": 2,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 2,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6708675217526375,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3,
+          "support_after_loss": 2
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 2,
+          "collision": 2,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 2,
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 18.973298050749506,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3,
+          "support_after_loss": 2
+        },
+        "quintic_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.7137010824275523,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.503330958743554,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_stress_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.7137010824275523,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.503330958743554,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        }
+      }
+    },
+    "5980102": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.685960969721571,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 15.13501992705557,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.586407099921041,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.586407099921041,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.586407099921041,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.586407099921041,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980103": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 2
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 2,
+            "no_target_quiet": 3
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 2,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 2,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 2,
+          "alarms": 2,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 2,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 1.0748151865024638,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3,
+          "support_after_loss": 2
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 2,
+          "collision": 2,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 2,
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.0748151865024638,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3,
+          "support_after_loss": 2
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5983838091838727,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5983838091838727,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5983838091838727,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5983838091838727,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980104": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.7532765025708925,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.7532765025708925,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5925605229100184,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5925605229100184,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5925605229100184,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5925605229100184,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980105": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6673751443408213,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 16.136895764673866,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5966037856552225,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5966037856552225,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5966037856552225,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5966037856552225,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980106": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5864877472401858,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 28.07722158171357,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5946300010477913,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5946300010477913,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5946300010477913,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5946300010477913,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980107": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5827277487149685,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 17.681446094509738,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5784243125161741,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5784243125161741,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5784243125161741,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5784243125161741,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980108": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5842207111386468,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.06042327776402,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5738563844365904,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5738563844365904,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5738563844365904,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5738563844365904,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980109": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 2
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 2,
+            "no_target_quiet": 3
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 2,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 2,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 2,
+          "alarms": 2,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 2,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.7127632470566428,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3,
+          "support_after_loss": 2
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 2,
+          "collision": 2,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 2,
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 19.53498703848196,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3,
+          "support_after_loss": 2
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6562689165913229,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6562689165913229,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6562689165913229,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6562689165913229,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980110": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 1
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 1
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.7472503150203911,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 1,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 15.386150209743908,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5942194004291101,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5942194004291101,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5942194004291101,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.5942194004291101,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    },
+    "5980111": {
+      "groups": {
+        "baseline_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 1
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "before_desk": 1,
+            "no_target_quiet": 4
+          }
+        },
+        "quintic_nominal": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 0,
+          "sampled": 2205,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        },
+        "quintic_stress": {
+          "comparison": {
+            "collision": {
+              "new": 0,
+              "removed": 0
+            },
+            "false_abort": 0,
+            "high_load": {
+              "new": 0,
+              "removed": 0
+            },
+            "release_failure": {
+              "new": 0,
+              "removed": 0
+            },
+            "strict": {
+              "new": 0,
+              "removed": 0
+            }
+          },
+          "dropped": 370,
+          "sampled": 2200,
+          "timing": {
+            "no_target_quiet": 5
+          }
+        }
+      },
+      "n": 5,
+      "quintic_vs_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "shadow": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "false_abort": 0,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline_nominal_both": {
+          "aborts": 1,
+          "alarms": 1,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 1.0254950055939163,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "baseline_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 1,
+          "collision": 1,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 1,
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 1.0254950055939163,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4,
+          "support_after_loss": 1
+        },
+        "quintic_nominal_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6748818444619196,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_nominal_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6748818444619196,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_both": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6748818444619196,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        },
+        "quintic_stress_shadow": {
+          "aborts": 0,
+          "alarms": 0,
+          "collision": 0,
+          "high_load": 0,
+          "lift": 5,
+          "loss": 0,
+          "mutual": 0,
+          "n": 5,
+          "peak_N": 0.6748818444619196,
+          "placement": 5,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 5,
+          "support_after_loss": 0
+        }
+      }
+    }
+  },
+  "chronology": [
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 66,
+        "before_desk_ms": 78,
+        "before_mutual_ms": 390,
+        "classification": "before_desk",
+        "command_step": 3151,
+        "desk_step": 3190,
+        "loss_step": 3118,
+        "mutual_step": 3346
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980100
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 74,
+        "before_desk_ms": 64,
+        "before_mutual_ms": 380,
+        "classification": "before_desk",
+        "command_step": 3171,
+        "desk_step": 3203,
+        "loss_step": 3134,
+        "mutual_step": 3361
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "after_loss_ms": 72,
+        "before_desk_ms": 42,
+        "before_mutual_ms": 378,
+        "classification": "before_desk",
+        "command_step": 3271,
+        "desk_step": 3292,
+        "loss_step": 3235,
+        "mutual_step": 3460
+      },
+      "quintic_stress": {
+        "after_loss_ms": 102,
+        "before_desk_ms": 12,
+        "before_mutual_ms": 348,
+        "classification": "before_desk",
+        "command_step": 3286,
+        "desk_step": 3292,
+        "loss_step": 3235,
+        "mutual_step": 3460
+      },
+      "seed": 5980101
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 80,
+        "before_desk_ms": 64,
+        "before_mutual_ms": 364,
+        "classification": "before_desk",
+        "command_step": 3151,
+        "desk_step": 3183,
+        "loss_step": 3111,
+        "mutual_step": 3333
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980102
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 72,
+        "before_desk_ms": 82,
+        "before_mutual_ms": 352,
+        "classification": "before_desk",
+        "command_step": 2331,
+        "desk_step": 2372,
+        "loss_step": 2295,
+        "mutual_step": 2507
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980103
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 68,
+        "before_desk_ms": 80,
+        "before_mutual_ms": 366,
+        "classification": "before_desk",
+        "command_step": 2351,
+        "desk_step": 2391,
+        "loss_step": 2317,
+        "mutual_step": 2534
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980104
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 70,
+        "before_desk_ms": 56,
+        "before_mutual_ms": 362,
+        "classification": "before_desk",
+        "command_step": 3231,
+        "desk_step": 3259,
+        "loss_step": 3196,
+        "mutual_step": 3412
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980105
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 62,
+        "before_desk_ms": 70,
+        "before_mutual_ms": 378,
+        "classification": "before_desk",
+        "command_step": 3181,
+        "desk_step": 3216,
+        "loss_step": 3150,
+        "mutual_step": 3370
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980106
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 70,
+        "before_desk_ms": 74,
+        "before_mutual_ms": 378,
+        "classification": "before_desk",
+        "command_step": 3141,
+        "desk_step": 3178,
+        "loss_step": 3106,
+        "mutual_step": 3330
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980107
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 76,
+        "before_desk_ms": 66,
+        "before_mutual_ms": 370,
+        "classification": "before_desk",
+        "command_step": 3161,
+        "desk_step": 3194,
+        "loss_step": 3123,
+        "mutual_step": 3346
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980108
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 72,
+        "before_desk_ms": 80,
+        "before_mutual_ms": 358,
+        "classification": "before_desk",
+        "command_step": 2341,
+        "desk_step": 2381,
+        "loss_step": 2305,
+        "mutual_step": 2520
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980109
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 64,
+        "before_desk_ms": 84,
+        "before_mutual_ms": 382,
+        "classification": "before_desk",
+        "command_step": 3131,
+        "desk_step": 3173,
+        "loss_step": 3099,
+        "mutual_step": 3322
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980110
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 72,
+        "before_desk_ms": 74,
+        "before_mutual_ms": 356,
+        "classification": "before_desk",
+        "command_step": 2351,
+        "desk_step": 2388,
+        "loss_step": 2315,
+        "mutual_step": 2529
+      },
+      "identity": "holdout_0",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980111
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980100
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 62,
+        "before_desk_ms": 84,
+        "before_mutual_ms": 398,
+        "classification": "before_desk",
+        "command_step": 2341,
+        "desk_step": 2383,
+        "loss_step": 2310,
+        "mutual_step": 2540
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980101
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980102
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 72,
+        "before_desk_ms": 76,
+        "before_mutual_ms": 386,
+        "classification": "before_desk",
+        "command_step": 2321,
+        "desk_step": 2359,
+        "loss_step": 2285,
+        "mutual_step": 2514
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980103
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980104
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980105
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980106
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980107
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980108
+    },
+    {
+      "baseline_nominal": {
+        "after_loss_ms": 70,
+        "before_desk_ms": 68,
+        "before_mutual_ms": 426,
+        "classification": "before_desk",
+        "command_step": 3161,
+        "desk_step": 3195,
+        "loss_step": 3126,
+        "mutual_step": 3374
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980109
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980110
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_1",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980111
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980100
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980101
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980102
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980103
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980104
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980105
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980106
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980107
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980108
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980109
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980110
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_2",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980111
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980100
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980101
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980102
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980103
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980104
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980105
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980106
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980107
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980108
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980109
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980110
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_3",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980111
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980100
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980101
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980102
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980103
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980104
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980105
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980106
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980107
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980108
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980109
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980110
+    },
+    {
+      "baseline_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "identity": "holdout_4",
+      "quintic_nominal": {
+        "classification": "no_target_quiet"
+      },
+      "quintic_stress": {
+        "classification": "no_target_quiet"
+      },
+      "seed": 5980111
+    }
+  ],
+  "groups": {
+    "baseline_nominal": {
+      "comparison": {
+        "collision": {
+          "new": 0,
+          "removed": 15
+        },
+        "false_abort": 0,
+        "high_load": {
+          "new": 0,
+          "removed": 9
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 9
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "dropped": 0,
+      "sampled": 26460,
+      "timing": {
+        "before_desk": 15,
+        "no_target_quiet": 45
+      }
+    },
+    "quintic_nominal": {
+      "comparison": {
+        "collision": {
+          "new": 0,
+          "removed": 1
+        },
+        "false_abort": 0,
+        "high_load": {
+          "new": 0,
+          "removed": 1
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 1
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "dropped": 0,
+      "sampled": 26460,
+      "timing": {
+        "before_desk": 1,
+        "no_target_quiet": 59
+      }
+    },
+    "quintic_stress": {
+      "comparison": {
+        "collision": {
+          "new": 0,
+          "removed": 1
+        },
+        "false_abort": 0,
+        "high_load": {
+          "new": 0,
+          "removed": 1
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 1
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "dropped": 4440,
+      "sampled": 26400,
+      "timing": {
+        "before_desk": 1,
+        "no_target_quiet": 59
+      }
+    }
+  },
+  "n": 60,
+  "quintic_vs_baseline": {
+    "both": {
+      "collision": {
+        "new": 0,
+        "removed": 15
+      },
+      "false_abort": 0,
+      "high_load": {
+        "new": 0,
+        "removed": 9
+      },
+      "release_failure": {
+        "new": 0,
+        "removed": 9
+      },
+      "strict": {
+        "new": 14,
+        "removed": 0
+      }
+    },
+    "shadow": {
+      "collision": {
+        "new": 0,
+        "removed": 14
+      },
+      "false_abort": 0,
+      "high_load": {
+        "new": 0,
+        "removed": 8
+      },
+      "release_failure": {
+        "new": 0,
+        "removed": 8
+      },
+      "strict": {
+        "new": 14,
+        "removed": 0
+      }
+    }
+  },
+  "split": "holdout",
+  "totals": {
+    "baseline_nominal_both": {
+      "aborts": 15,
+      "alarms": 15,
+      "collision": 0,
+      "high_load": 0,
+      "lift": 60,
+      "loss": 15,
+      "mutual": 0,
+      "n": 60,
+      "peak_N": 1.0748151865024638,
+      "placement": 53,
+      "release": 60,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 45,
+      "support_after_loss": 15
+    },
+    "baseline_nominal_shadow": {
+      "aborts": 0,
+      "alarms": 15,
+      "collision": 15,
+      "high_load": 9,
+      "lift": 60,
+      "loss": 15,
+      "mutual": 15,
+      "n": 60,
+      "peak_N": 28.07722158171357,
+      "placement": 45,
+      "release": 51,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 45,
+      "support_after_loss": 15
+    },
+    "quintic_nominal_both": {
+      "aborts": 1,
+      "alarms": 1,
+      "collision": 0,
+      "high_load": 0,
+      "lift": 60,
+      "loss": 1,
+      "mutual": 0,
+      "n": 60,
+      "peak_N": 0.7137010824275523,
+      "placement": 60,
+      "release": 60,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 59,
+      "support_after_loss": 1
+    },
+    "quintic_nominal_shadow": {
+      "aborts": 0,
+      "alarms": 1,
+      "collision": 1,
+      "high_load": 1,
+      "lift": 60,
+      "loss": 1,
+      "mutual": 1,
+      "n": 60,
+      "peak_N": 18.503330958743554,
+      "placement": 59,
+      "release": 59,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 59,
+      "support_after_loss": 1
+    },
+    "quintic_stress_both": {
+      "aborts": 1,
+      "alarms": 1,
+      "collision": 0,
+      "high_load": 0,
+      "lift": 60,
+      "loss": 1,
+      "mutual": 0,
+      "n": 60,
+      "peak_N": 0.7137010824275523,
+      "placement": 60,
+      "release": 60,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 59,
+      "support_after_loss": 1
+    },
+    "quintic_stress_shadow": {
+      "aborts": 0,
+      "alarms": 1,
+      "collision": 1,
+      "high_load": 1,
+      "lift": 60,
+      "loss": 1,
+      "mutual": 1,
+      "n": 60,
+      "peak_N": 18.503330958743554,
+      "placement": 59,
+      "release": 59,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 59,
+      "support_after_loss": 1
+    }
+  }
+}
