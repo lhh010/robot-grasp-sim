@@ -1,0 +1,35 @@
+test_saved_policy_and_pairs (tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs) ... FAIL
+
+======================================================================
+FAIL: test_saved_policy_and_pairs (tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./g82-pristine/tests/test_mug_thread.py", line 55, in test_saved_policy_and_pairs
+    np.testing.assert_allclose(model[key],weights[key],atol=1e-7)
+  File "./mj41-runtime/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "./mj41-runtime/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=1e-07, atol=1e-07
+
+Mismatched elements: 55 / 120 (45.8%)
+First 5 mismatches are at indices:
+ [65]: 0.8736117532206714 (ACTUAL), 0.8736121014231166 (DESIRED)
+ [66]: 0.8738102583282861 (ACTUAL), 0.8738116467259162 (DESIRED)
+ [67]: 0.8730694728363166 (ACTUAL), 0.8730731997959655 (DESIRED)
+ [68]: 0.8727116897903141 (ACTUAL), 0.8727206671346588 (DESIRED)
+ [69]: 0.8726263710825632 (ACTUAL), 0.8726413238070234 (DESIRED)
+Max absolute difference among violations: 0.00401751
+Max relative difference among violations: 0.0046046
+ ACTUAL: array([-0.532391, -0.475433, -0.40258 , -0.325194, -0.243311, -0.153654,
+       -0.061702,  0.027063,  0.102386,  0.169455,  0.238124,  0.308509,
+        0.371428,  0.431217,  0.494916,  0.548753,  0.588898,  0.630255,...
+ DESIRED: array([-0.532391, -0.475433, -0.40258 , -0.325194, -0.243311, -0.153654,
+       -0.061702,  0.027063,  0.102386,  0.169455,  0.238124,  0.308509,
+        0.371428,  0.431217,  0.494916,  0.548753,  0.588898,  0.630255,...
+
+----------------------------------------------------------------------
+Ran 1 test in 0.375s
+
+FAILED (failures=1)

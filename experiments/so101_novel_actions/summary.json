@@ -1,0 +1,1843 @@
+{
+  "dev": {
+    "actions": {
+      "0": {
+        "collision": 0,
+        "lift": 12,
+        "loss": 0,
+        "mutual": 0,
+        "n": 12,
+        "peak_N": 0.8751133783454774,
+        "placement": 12,
+        "release": 12,
+        "simulated_duration_s": 105.72,
+        "statuses": {
+          "executed": 12
+        },
+        "strict": 12,
+        "support_after_loss": 0,
+        "support_before_release": 2
+      },
+      "1": {
+        "collision": 2,
+        "lift": 12,
+        "loss": 2,
+        "mutual": 2,
+        "n": 12,
+        "peak_N": 1.3230079549475993,
+        "placement": 10,
+        "release": 12,
+        "simulated_duration_s": 105.72,
+        "statuses": {
+          "executed": 12
+        },
+        "strict": 10,
+        "support_after_loss": 2,
+        "support_before_release": 5
+      },
+      "2": {
+        "collision": 0,
+        "lift": 12,
+        "loss": 0,
+        "mutual": 0,
+        "n": 12,
+        "peak_N": 0.5916565890303371,
+        "placement": 12,
+        "release": 12,
+        "simulated_duration_s": 105.72,
+        "statuses": {
+          "executed": 12
+        },
+        "strict": 12,
+        "support_after_loss": 0,
+        "support_before_release": 0
+      },
+      "3": {
+        "collision": 0,
+        "lift": 12,
+        "loss": 0,
+        "mutual": 0,
+        "n": 12,
+        "peak_N": 0.7539800875496483,
+        "placement": 12,
+        "release": 12,
+        "simulated_duration_s": 105.72,
+        "statuses": {
+          "executed": 12
+        },
+        "strict": 12,
+        "support_after_loss": 0,
+        "support_before_release": 2
+      }
+    },
+    "actions_vs_baseline": {
+      "0": {
+        "new_collision": 0,
+        "regressed": 0,
+        "removed_collision": 0,
+        "rescued": 0
+      },
+      "1": {
+        "new_collision": 2,
+        "regressed": 2,
+        "removed_collision": 0,
+        "rescued": 0
+      },
+      "2": {
+        "new_collision": 0,
+        "regressed": 0,
+        "removed_collision": 0,
+        "rescued": 0
+      },
+      "3": {
+        "new_collision": 0,
+        "regressed": 0,
+        "removed_collision": 0,
+        "rescued": 0
+      }
+    },
+    "best_fixed_train": 3,
+    "brier_weighted": [
+      0.054407781117146566,
+      0.054407781117146566
+    ],
+    "by_identity": {
+      "dev_0": {
+        "0": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.8751133783454774,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "1": {
+          "collision": 1,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.8751943594897235,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 2
+        },
+        "2": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.574818860111986,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "3": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.6938574041766287,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.6938574041766287,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        }
+      },
+      "dev_1": {
+        "0": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5492372218736717,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "1": {
+          "collision": 1,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.6439541916807554,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 2
+        },
+        "2": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5771275338792068,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "3": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.7539800875496483,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.7539800875496483,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        }
+      },
+      "dev_2": {
+        "0": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5555692069150613,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "1": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 1.3230079549475993,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "2": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5877685321492545,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "3": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.6851591199977682,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.6851591199977682,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        }
+      },
+      "dev_3": {
+        "0": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5504383273764797,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "1": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.556793443966311,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "2": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5916565890303371,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "3": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5905436429979196,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 3,
+          "n": 3,
+          "peak_N": 0.5905436429979196,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 3
+          },
+          "strict": 3
+        }
+      }
+    },
+    "decisions": [
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_0",
+        "probabilities": [
+          [
+            0.6920295620322457,
+            0.30797043796775425
+          ],
+          [
+            0.6566086223402574,
+            0.34339137765974254
+          ],
+          [
+            0.8262336844581291,
+            0.173766315541871
+          ],
+          [
+            0.8590838909100242,
+            0.1409161090899758
+          ]
+        ],
+        "seed": 5922000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_0",
+        "probabilities": [
+          [
+            0.6457932060863008,
+            0.3542067939136992
+          ],
+          [
+            0.6082667234028566,
+            0.39173327659714335
+          ],
+          [
+            0.7941102142019119,
+            0.2058897857980881
+          ],
+          [
+            0.8319146913142788,
+            0.1680853086857212
+          ]
+        ],
+        "seed": 5922001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_0",
+        "probabilities": [
+          [
+            0.6543048013711859,
+            0.34569519862881415
+          ],
+          [
+            0.6170290403742994,
+            0.3829709596257006
+          ],
+          [
+            0.8001848520224244,
+            0.19981514797757557
+          ],
+          [
+            0.8370355310854154,
+            0.16296446891458455
+          ]
+        ],
+        "seed": 5922002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_1",
+        "probabilities": [
+          [
+            0.9004472059110445,
+            0.09955279408895547
+          ],
+          [
+            0.9107814879705682,
+            0.08921851202943182
+          ],
+          [
+            0.9411657425019925,
+            0.0588342574980075
+          ],
+          [
+            0.9645435272055897,
+            0.03545647279441031
+          ]
+        ],
+        "seed": 5922000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_1",
+        "probabilities": [
+          [
+            0.8804102550911215,
+            0.11958974490887854
+          ],
+          [
+            0.8927534363987256,
+            0.10724656360127434
+          ],
+          [
+            0.92863740889169,
+            0.07136259110831003
+          ],
+          [
+            0.956841019282813,
+            0.04315898071718707
+          ]
+        ],
+        "seed": 5922001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_1",
+        "probabilities": [
+          [
+            0.8848004566488521,
+            0.11519954335114797
+          ],
+          [
+            0.8967115233648508,
+            0.10328847663514917
+          ],
+          [
+            0.931401939072816,
+            0.06859806092718404
+          ],
+          [
+            0.9585479331780377,
+            0.04145206682196241
+          ]
+        ],
+        "seed": 5922002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_2",
+        "probabilities": [
+          [
+            0.7604918112150988,
+            0.2395081887849013
+          ],
+          [
+            0.7470128017935251,
+            0.252987198206475
+          ],
+          [
+            0.8708500062903252,
+            0.1291499937096748
+          ],
+          [
+            0.9042879933452187,
+            0.09571200665478125
+          ]
+        ],
+        "seed": 5922000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_2",
+        "probabilities": [
+          [
+            0.719080779001203,
+            0.280919220998797
+          ],
+          [
+            0.7041252662702339,
+            0.2958747337297662
+          ],
+          [
+            0.844631610625608,
+            0.15536838937439193
+          ],
+          [
+            0.8839273188656751,
+            0.11607268113432487
+          ]
+        ],
+        "seed": 5922001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_2",
+        "probabilities": [
+          [
+            0.7267888689060528,
+            0.27321113109394735
+          ],
+          [
+            0.7119218853352242,
+            0.2880781146647759
+          ],
+          [
+            0.8496453554000629,
+            0.15035464459993714
+          ],
+          [
+            0.8877648578126428,
+            0.11223514218735728
+          ]
+        ],
+        "seed": 5922002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_3",
+        "probabilities": [
+          [
+            0.967695591088104,
+            0.03230440891189599
+          ],
+          [
+            0.9740110162937119,
+            0.025988983706288177
+          ],
+          [
+            0.9779086795239159,
+            0.02209132047608418
+          ],
+          [
+            0.9858155744722916,
+            0.014184425527708383
+          ]
+        ],
+        "seed": 5922000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_3",
+        "probabilities": [
+          [
+            0.9608251012761826,
+            0.03917489872381752
+          ],
+          [
+            0.9684648577967685,
+            0.03153514220323148
+          ],
+          [
+            0.9731381851531161,
+            0.026861814846883943
+          ],
+          [
+            0.9827362355450571,
+            0.01726376445494291
+          ]
+        ],
+        "seed": 5922001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "dev_3",
+        "probabilities": [
+          [
+            0.9623342892892556,
+            0.03766571071074444
+          ],
+          [
+            0.9696920981936694,
+            0.030307901806330508
+          ],
+          [
+            0.9741842995811933,
+            0.025815700418806688
+          ],
+          [
+            0.9834166426594242,
+            0.016583357340575828
+          ]
+        ],
+        "seed": 5922002,
+        "status": "executed",
+        "success": true
+      }
+    ],
+    "grid_ceiling": 12,
+    "height_collapsed": 0,
+    "n": 12,
+    "selected": {
+      "collision": 0,
+      "lift": 12,
+      "loss": 0,
+      "mutual": 0,
+      "n": 12,
+      "peak_N": 0.7539800875496483,
+      "placement": 12,
+      "release": 12,
+      "simulated_duration_s": 105.72,
+      "statuses": {
+        "executed": 12
+      },
+      "strict": 12,
+      "support_after_loss": 0,
+      "support_before_release": 2
+    },
+    "selected_counts": {
+      "3": 12
+    },
+    "selected_vs_baseline": {
+      "new_collision": 0,
+      "regressed": 0,
+      "removed_collision": 0,
+      "rescued": 0
+    },
+    "selected_vs_fixed": {
+      "new_collision": 0,
+      "regressed": 0,
+      "removed_collision": 0,
+      "rescued": 0
+    }
+  },
+  "train": {
+    "actions": {
+      "0": {
+        "collision": 6,
+        "lift": 24,
+        "loss": 6,
+        "mutual": 6,
+        "n": 24,
+        "peak_N": 18.21159323916442,
+        "placement": 18,
+        "release": 20,
+        "simulated_duration_s": 211.44,
+        "statuses": {
+          "executed": 24
+        },
+        "strict": 18,
+        "support_after_loss": 6,
+        "support_before_release": 8
+      },
+      "1": {
+        "collision": 6,
+        "lift": 24,
+        "loss": 6,
+        "mutual": 6,
+        "n": 24,
+        "peak_N": 18.92355562941094,
+        "placement": 18,
+        "release": 20,
+        "simulated_duration_s": 211.44,
+        "statuses": {
+          "executed": 24
+        },
+        "strict": 18,
+        "support_after_loss": 6,
+        "support_before_release": 8
+      },
+      "2": {
+        "collision": 2,
+        "lift": 24,
+        "loss": 2,
+        "mutual": 2,
+        "n": 24,
+        "peak_N": 16.845114281181207,
+        "placement": 22,
+        "release": 23,
+        "simulated_duration_s": 211.44,
+        "statuses": {
+          "executed": 24
+        },
+        "strict": 22,
+        "support_after_loss": 2,
+        "support_before_release": 2
+      },
+      "3": {
+        "collision": 0,
+        "lift": 24,
+        "loss": 0,
+        "mutual": 0,
+        "n": 24,
+        "peak_N": 0.6715025402864605,
+        "placement": 24,
+        "release": 24,
+        "simulated_duration_s": 211.44,
+        "statuses": {
+          "executed": 24
+        },
+        "strict": 24,
+        "support_after_loss": 0,
+        "support_before_release": 0
+      }
+    },
+    "actions_vs_baseline": {
+      "0": {
+        "new_collision": 0,
+        "regressed": 0,
+        "removed_collision": 0,
+        "rescued": 0
+      },
+      "1": {
+        "new_collision": 0,
+        "regressed": 0,
+        "removed_collision": 0,
+        "rescued": 0
+      },
+      "2": {
+        "new_collision": 0,
+        "regressed": 0,
+        "removed_collision": 4,
+        "rescued": 4
+      },
+      "3": {
+        "new_collision": 0,
+        "regressed": 0,
+        "removed_collision": 6,
+        "rescued": 6
+      }
+    },
+    "best_fixed_train": 3,
+    "brier_weighted": [
+      0.06898604035952333,
+      0.06898604035952333
+    ],
+    "by_identity": {
+      "train_0": {
+        "0": {
+          "collision": 4,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 16.56274514285554,
+          "placement": 0,
+          "release": 2,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 0
+        },
+        "1": {
+          "collision": 4,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 17.52563152643361,
+          "placement": 0,
+          "release": 1,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 0
+        },
+        "2": {
+          "collision": 2,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 16.845114281181207,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "3": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5765288821720538,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5765288821720538,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      },
+      "train_1": {
+        "0": {
+          "collision": 2,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 18.21159323916442,
+          "placement": 2,
+          "release": 2,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "1": {
+          "collision": 2,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 18.92355562941094,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "2": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5890016366066524,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "3": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.6269714171716876,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.6269714171716876,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      },
+      "train_2": {
+        "0": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5769594202334306,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "1": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5798908984653157,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "2": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5767301024995062,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "3": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5852494732643377,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5852494732643377,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      },
+      "train_3": {
+        "0": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.6561710471427911,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "1": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.6909931432135237,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "2": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5829063781196757,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "3": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.6715025402864605,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.6715025402864605,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      },
+      "train_4": {
+        "0": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.6640741193638666,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "1": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5491750818546725,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "2": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5835799436437127,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "3": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5836102987463077,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5836102987463077,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      },
+      "train_5": {
+        "0": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5469082640655456,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "1": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5469082640655456,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "2": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5935960126689406,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "3": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5935960126689406,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "selected": {
+          "collision": 0,
+          "lift": 4,
+          "n": 4,
+          "peak_N": 0.5935960126689406,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      }
+    },
+    "decisions": [
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_0",
+        "probabilities": [
+          [
+            0.5458192404061115,
+            0.45418075959388854
+          ],
+          [
+            0.4864078453198414,
+            0.5135921546801586
+          ],
+          [
+            0.7286489593470591,
+            0.27135104065294086
+          ],
+          [
+            0.7612504448945459,
+            0.23874955510545423
+          ]
+        ],
+        "seed": 5921000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_0",
+        "probabilities": [
+          [
+            0.5623312733068695,
+            0.4376687266931306
+          ],
+          [
+            0.5041185175009035,
+            0.4958814824990965
+          ],
+          [
+            0.7414233516286448,
+            0.2585766483713551
+          ],
+          [
+            0.7736729886377157,
+            0.22632701136228436
+          ]
+        ],
+        "seed": 5921001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_0",
+        "probabilities": [
+          [
+            0.560529025515035,
+            0.439470974484965
+          ],
+          [
+            0.5014874813112367,
+            0.4985125186887634
+          ],
+          [
+            0.7402070552253913,
+            0.2597929447746086
+          ],
+          [
+            0.7719982091260346,
+            0.22800179087396547
+          ]
+        ],
+        "seed": 5921002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_0",
+        "probabilities": [
+          [
+            0.6195111267548367,
+            0.3804888732451634
+          ],
+          [
+            0.5623032506648775,
+            0.4376967493351225
+          ],
+          [
+            0.7843309930499411,
+            0.21566900695005878
+          ],
+          [
+            0.8121544828066087,
+            0.1878455171933913
+          ]
+        ],
+        "seed": 5921003,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_1",
+        "probabilities": [
+          [
+            0.6679907991131822,
+            0.33200920088681785
+          ],
+          [
+            0.6436786290268389,
+            0.35632137097316097
+          ],
+          [
+            0.8072381555926066,
+            0.19276184440739344
+          ],
+          [
+            0.8499694209364902,
+            0.15003057906350975
+          ]
+        ],
+        "seed": 5921000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_1",
+        "probabilities": [
+          [
+            0.6812855370369354,
+            0.3187144629630646
+          ],
+          [
+            0.6580805402317905,
+            0.3419194597682095
+          ],
+          [
+            0.816359316775369,
+            0.183640683224631
+          ],
+          [
+            0.8577690708700223,
+            0.14223092912997773
+          ]
+        ],
+        "seed": 5921001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_1",
+        "probabilities": [
+          [
+            0.6826344826984885,
+            0.31736551730151163
+          ],
+          [
+            0.6592147228717564,
+            0.3407852771282436
+          ],
+          [
+            0.817343792535444,
+            0.182656207464556
+          ],
+          [
+            0.8584272903783886,
+            0.1415727096216113
+          ]
+        ],
+        "seed": 5921002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_1",
+        "probabilities": [
+          [
+            0.7319589109715886,
+            0.26804108902841145
+          ],
+          [
+            0.7102870415207294,
+            0.2897129584792706
+          ],
+          [
+            0.8503888604454983,
+            0.1496111395545016
+          ],
+          [
+            0.8849120659927118,
+            0.11508793400728809
+          ]
+        ],
+        "seed": 5921003,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_2",
+        "probabilities": [
+          [
+            0.7942134830425158,
+            0.2057865169574842
+          ],
+          [
+            0.7980401436299195,
+            0.20195985637008051
+          ],
+          [
+            0.8820881527346298,
+            0.11791184726537018
+          ],
+          [
+            0.9202592611075895,
+            0.07974073889241061
+          ]
+        ],
+        "seed": 5921000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_2",
+        "probabilities": [
+          [
+            0.8047666226325652,
+            0.19523337736743476
+          ],
+          [
+            0.8089908245645077,
+            0.19100917543549226
+          ],
+          [
+            0.8886586921190235,
+            0.1113413078809764
+          ],
+          [
+            0.9251289266827862,
+            0.0748710733172138
+          ]
+        ],
+        "seed": 5921001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_2",
+        "probabilities": [
+          [
+            0.8044964782397581,
+            0.1955035217602418
+          ],
+          [
+            0.8084502006046479,
+            0.19154979939535213
+          ],
+          [
+            0.8885426148119745,
+            0.11145738518802552
+          ],
+          [
+            0.9249244072585027,
+            0.07507559274149737
+          ]
+        ],
+        "seed": 5921002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_2",
+        "probabilities": [
+          [
+            0.8382677523708147,
+            0.16173224762918526
+          ],
+          [
+            0.8413526385121873,
+            0.15864736148781272
+          ],
+          [
+            0.9094909678576512,
+            0.0905090321423489
+          ],
+          [
+            0.9393637666772443,
+            0.06063623332275576
+          ]
+        ],
+        "seed": 5921003,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_3",
+        "probabilities": [
+          [
+            0.8655516611894465,
+            0.13444833881055362
+          ],
+          [
+            0.8825501513667099,
+            0.11744984863329024
+          ],
+          [
+            0.9207737698797127,
+            0.07922623012028737
+          ],
+          [
+            0.9533570299112524,
+            0.04664297008874775
+          ]
+        ],
+        "seed": 5921000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_3",
+        "probabilities": [
+          [
+            0.8717583632852847,
+            0.1282416367147153
+          ],
+          [
+            0.8881620813163784,
+            0.11183791868362152
+          ],
+          [
+            0.9246340389263519,
+            0.07536596107364825
+          ],
+          [
+            0.9557437413477161,
+            0.044256258652283824
+          ]
+        ],
+        "seed": 5921001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_3",
+        "probabilities": [
+          [
+            0.8727390879598654,
+            0.1272609120401345
+          ],
+          [
+            0.8890449111932244,
+            0.11095508880677557
+          ],
+          [
+            0.9252425774644367,
+            0.07475742253556324
+          ],
+          [
+            0.9561179359853567,
+            0.04388206401464327
+          ]
+        ],
+        "seed": 5921002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_3",
+        "probabilities": [
+          [
+            0.8968658645445196,
+            0.10313413545548047
+          ],
+          [
+            0.9103554422900078,
+            0.08964455770999231
+          ],
+          [
+            0.9401076353935963,
+            0.0598923646064037
+          ],
+          [
+            0.9650578847244572,
+            0.03494211527554288
+          ]
+        ],
+        "seed": 5921003,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_4",
+        "probabilities": [
+          [
+            0.9324146000735036,
+            0.06758539992649634
+          ],
+          [
+            0.9494632694610384,
+            0.050536730538961495
+          ],
+          [
+            0.9571401245022815,
+            0.042859875497718594
+          ],
+          [
+            0.9786425894773618,
+            0.02135741052263819
+          ]
+        ],
+        "seed": 5921000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_4",
+        "probabilities": [
+          [
+            0.9354356206140768,
+            0.06456437938592328
+          ],
+          [
+            0.9517395214744306,
+            0.04826047852556938
+          ],
+          [
+            0.9591102137864058,
+            0.04088978621359411
+          ],
+          [
+            0.9796357076163216,
+            0.020364292383678394
+          ]
+        ],
+        "seed": 5921001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_4",
+        "probabilities": [
+          [
+            0.9358717515576732,
+            0.06412824844232674
+          ],
+          [
+            0.9521042646051943,
+            0.04789573539480576
+          ],
+          [
+            0.9593846776085249,
+            0.04061532239147519
+          ],
+          [
+            0.9797896779783813,
+            0.020210322021618717
+          ]
+        ],
+        "seed": 5921002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 3,
+        "collision": false,
+        "identity": "train_4",
+        "probabilities": [
+          [
+            0.9489748908783011,
+            0.051025109121698935
+          ],
+          [
+            0.9620328718239738,
+            0.03796712817602619
+          ],
+          [
+            0.9678465427843373,
+            0.03215345721566266
+          ],
+          [
+            0.9840741881595495,
+            0.015925811840450495
+          ]
+        ],
+        "seed": 5921003,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 2,
+        "collision": false,
+        "identity": "train_5",
+        "probabilities": [
+          [
+            0.9714328142043529,
+            0.028567185795647033
+          ],
+          [
+            0.9714328142043529,
+            0.028567185795647033
+          ],
+          [
+            0.9786327008331204,
+            0.02136729916687971
+          ],
+          [
+            0.9786327008331204,
+            0.02136729916687971
+          ]
+        ],
+        "seed": 5921000,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 2,
+        "collision": false,
+        "identity": "train_5",
+        "probabilities": [
+          [
+            0.9727178560252993,
+            0.027282143974700714
+          ],
+          [
+            0.9727178560252993,
+            0.027282143974700714
+          ],
+          [
+            0.9796101341380445,
+            0.020389865861955393
+          ],
+          [
+            0.9796101341380445,
+            0.020389865861955393
+          ]
+        ],
+        "seed": 5921001,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 2,
+        "collision": false,
+        "identity": "train_5",
+        "probabilities": [
+          [
+            0.9728770050667775,
+            0.027122994933222365
+          ],
+          [
+            0.9728770050667775,
+            0.027122994933222365
+          ],
+          [
+            0.9797291616473994,
+            0.02027083835260048
+          ],
+          [
+            0.9797291616473994,
+            0.02027083835260048
+          ]
+        ],
+        "seed": 5921002,
+        "status": "executed",
+        "success": true
+      },
+      {
+        "action": 2,
+        "collision": false,
+        "identity": "train_5",
+        "probabilities": [
+          [
+            0.9787021478972402,
+            0.021297852102759862
+          ],
+          [
+            0.9787021478972402,
+            0.021297852102759862
+          ],
+          [
+            0.9841027442513975,
+            0.015897255748602474
+          ],
+          [
+            0.9841027442513975,
+            0.015897255748602474
+          ]
+        ],
+        "seed": 5921003,
+        "status": "executed",
+        "success": true
+      }
+    ],
+    "grid_ceiling": 24,
+    "height_collapsed": 4,
+    "n": 24,
+    "selected": {
+      "collision": 0,
+      "lift": 24,
+      "loss": 0,
+      "mutual": 0,
+      "n": 24,
+      "peak_N": 0.6715025402864605,
+      "placement": 24,
+      "release": 24,
+      "simulated_duration_s": 211.44,
+      "statuses": {
+        "executed": 24
+      },
+      "strict": 24,
+      "support_after_loss": 0,
+      "support_before_release": 0
+    },
+    "selected_counts": {
+      "2": 4,
+      "3": 20
+    },
+    "selected_vs_baseline": {
+      "new_collision": 0,
+      "regressed": 0,
+      "removed_collision": 6,
+      "rescued": 6
+    },
+    "selected_vs_fixed": {
+      "new_collision": 0,
+      "regressed": 0,
+      "removed_collision": 0,
+      "rescued": 0
+    }
+  }
+}

@@ -1,6 +1,28 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v0.79。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v0.83。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v0.80–v0.83 合并复核
+
+Windows 全量回归按模块分四组运行，共 352 项通过。无窗口物理复跑包含 v0.80、v0.82、v0.83 全部开发场景和 v0.81 的首个留出箱体（12 个种子）。共 200 次执行，逐条抬起、释放、碰撞和严格成功判定均与归档一致。其余留出场景通过归档复算核对。
+
+- v0.80 在 Windows 项目虚拟环境用归档的训练、开发数据重新拟合。系数最大绝对差 4.45×10⁻¹⁶ 以内，汇总仅概率与加权 Brier 分数有舍入差异。v0.81 的冻结权重与 v0.80 发布文件逐字节一致，复核时保留原文件。
+- v0.81 的 60 个留出初态重算动作完全一致，最大概率差约 1.11×10⁻¹⁶。复核允许概率绝对误差 1e-15，相对容差为零。权重文件、动作分配、有效动作与概率矩阵形状仍严格核对。留出汇总与归档一致。
+- v0.82 和 v0.83 的开发、留出汇总均由原始记录重算一致。v0.83 额外按仿真时长核对全部预期采样时刻，包括已送达、计划丢弃和结束时尚未送达的包。退出后仍计抓取失败。
+
+在仓库根目录执行以下命令。v0.82 留出复核使用开发集复算选出的退出模式。
+
+```powershell
+$env:OPENBLAS_NUM_THREADS = "1"
+$py = ".\.venv\Scripts\python.exe"
+$out = "__pycache__/r5-review"
+& $py -m robot_grasp.so101.novel_actions --fit-from experiments/so101_novel_actions --out "$out/actions"
+& $py -m robot_grasp.so101.novel_frozen --read experiments/so101_novel_frozen/holdout --out "$out/frozen"
+foreach ($split in 'dev','holdout') {
+    & $py -m robot_grasp.so101.novel_exit --split $split --read "experiments/so101_novel_exit/$split" --dev-summary "$out/exit/dev/summary.json" --out "$out/exit/$split"
+    & $py -m robot_grasp.so101.novel_transport --split $split --read "experiments/so101_novel_transport/$split" --out "$out/transport/$split"
+}
+```
 
 ## v0.73–v0.79 合并复核
 
