@@ -1,0 +1,4291 @@
+{
+  "all": {
+    "boost_only": 8,
+    "both_fail": 6,
+    "low_only": 0,
+    "modes": {
+      "always": {
+        "boost": 1.0,
+        "collision": 0.08333333333333333,
+        "decision_loss": 0.0,
+        "finger_desk": 0.0,
+        "high_load": 0.125,
+        "lift": 1.0,
+        "reject": 0.0,
+        "release_failure": 0.125,
+        "strict": 0.875
+      },
+      "fallback": {
+        "boost": 0.9007568359375,
+        "collision": 0.08516438802083333,
+        "decision_loss": 0.0027262369791666665,
+        "finger_desk": 0.0,
+        "high_load": 0.12862141927083334,
+        "lift": 1.0,
+        "reject": 0.0,
+        "release_failure": 0.12772623697916666,
+        "strict": 0.8722737630208334
+      },
+      "learned": {
+        "boost": 0.9420979817708334,
+        "collision": 0.08695475260416667,
+        "decision_loss": 0.0033365885416666665,
+        "finger_desk": 0.0,
+        "high_load": 0.12613932291666666,
+        "lift": 1.0,
+        "reject": 0.0,
+        "release_failure": 0.12548828125,
+        "strict": 0.8716634114583334
+      },
+      "low": {
+        "boost": 0.0,
+        "collision": 0.2708333333333333,
+        "decision_loss": 0.16666666666666666,
+        "finger_desk": 0.0,
+        "high_load": 0.14583333333333334,
+        "lift": 1.0,
+        "reject": 0.0,
+        "release_failure": 0.125,
+        "strict": 0.7083333333333334
+      },
+      "noisy": {
+        "boost": 0.8836669921875,
+        "collision": 0.08841959635416667,
+        "decision_loss": 0.005574544270833333,
+        "finger_desk": 0.0,
+        "high_load": 0.12898763020833334,
+        "lift": 1.0,
+        "reject": 0.0,
+        "release_failure": 0.12772623697916666,
+        "strict": 0.8694254557291666
+      },
+      "shear": {
+        "boost": 1.0,
+        "collision": 0.08333333333333333,
+        "decision_loss": 0.0,
+        "finger_desk": 0.0,
+        "high_load": 0.125,
+        "lift": 1.0,
+        "reject": 0.0,
+        "release_failure": 0.125,
+        "strict": 0.875
+      }
+    },
+    "n": 48,
+    "oracle": 42,
+    "reject": 0
+  },
+  "by_physics": {
+    "110g_mu1.0": {
+      "boost_only": 2,
+      "both_fail": 6,
+      "low_only": 0,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.5,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.75,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.75,
+          "strict": 0.25
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.5,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.75,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.75,
+          "strict": 0.25
+        },
+        "learned": {
+          "boost": 0.98291015625,
+          "collision": 0.508544921875,
+          "decision_loss": 0.003662109375,
+          "finger_desk": 0.0,
+          "high_load": 0.736572265625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.736572265625,
+          "strict": 0.246337890625
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 0.25,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.98291015625,
+          "collision": 0.508544921875,
+          "decision_loss": 0.003662109375,
+          "finger_desk": 0.0,
+          "high_load": 0.736572265625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.736572265625,
+          "strict": 0.246337890625
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.5,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.75,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.75,
+          "strict": 0.25
+        }
+      },
+      "n": 8,
+      "oracle": 2,
+      "reject": 0
+    },
+    "110g_mu1.3": {
+      "boost_only": 1,
+      "both_fail": 0,
+      "low_only": 0,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98291015625,
+          "collision": 0.00244140625,
+          "decision_loss": 0.00244140625,
+          "finger_desk": 0.0,
+          "high_load": 0.00244140625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.00244140625,
+          "strict": 0.99755859375
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.125,
+          "decision_loss": 0.125,
+          "finger_desk": 0.0,
+          "high_load": 0.125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.125,
+          "strict": 0.875
+        },
+        "noisy": {
+          "boost": 0.98291015625,
+          "collision": 0.00244140625,
+          "decision_loss": 0.00244140625,
+          "finger_desk": 0.0,
+          "high_load": 0.00244140625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.00244140625,
+          "strict": 0.99755859375
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "n": 8,
+      "oracle": 8,
+      "reject": 0
+    },
+    "75g_mu1.0": {
+      "boost_only": 0,
+      "both_fail": 0,
+      "low_only": 0,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.734130859375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.86669921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.717041015625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "n": 8,
+      "oracle": 8,
+      "reject": 0
+    },
+    "75g_mu1.3": {
+      "boost_only": 0,
+      "both_fail": 0,
+      "low_only": 0,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.735595703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.86669921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.718505859375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "n": 8,
+      "oracle": 8,
+      "reject": 0
+    },
+    "90g_mu1.0": {
+      "boost_only": 5,
+      "both_fail": 0,
+      "low_only": 0,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.968017578125,
+          "collision": 0.010986328125,
+          "decision_loss": 0.016357421875,
+          "finger_desk": 0.0,
+          "high_load": 0.021728515625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.016357421875,
+          "strict": 0.983642578125
+        },
+        "learned": {
+          "boost": 0.976806640625,
+          "collision": 0.0107421875,
+          "decision_loss": 0.013916015625,
+          "finger_desk": 0.0,
+          "high_load": 0.017822265625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.013916015625,
+          "strict": 0.986083984375
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.5,
+          "decision_loss": 0.625,
+          "finger_desk": 0.0,
+          "high_load": 0.75,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.625,
+          "strict": 0.375
+        },
+        "noisy": {
+          "boost": 0.950927734375,
+          "collision": 0.01953125,
+          "decision_loss": 0.02734375,
+          "finger_desk": 0.0,
+          "high_load": 0.034912109375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.02734375,
+          "strict": 0.97265625
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "n": 8,
+      "oracle": 8,
+      "reject": 0
+    },
+    "90g_mu1.3": {
+      "boost_only": 0,
+      "both_fail": 0,
+      "low_only": 0,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.966796875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.9765625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.94970703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "n": 8,
+      "oracle": 8,
+      "reject": 0
+    }
+  },
+  "draws_per_case": 512,
+  "learned_minus_fallback": {
+    "delta": -0.0006103515625,
+    "interval": [
+      -0.0017903645833333335,
+      0.0005696614583333333
+    ]
+  },
+  "model_sha256": "5936ec8fe5a42fe7d556dd1a30c102793ad293f78591a6f8baf9611b4caf9c16",
+  "records": [
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.71875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.853515625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.69921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.71875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.853515625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.69921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.95703125,
+          "collision": 0.0,
+          "decision_loss": 0.04296875,
+          "finger_desk": 0.0,
+          "high_load": 0.04296875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.04296875,
+          "strict": 0.95703125
+        },
+        "learned": {
+          "boost": 0.974609375,
+          "collision": 0.0,
+          "decision_loss": 0.025390625,
+          "finger_desk": 0.0,
+          "high_load": 0.025390625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.025390625,
+          "strict": 0.974609375
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.9375,
+          "collision": 0.0,
+          "decision_loss": 0.0625,
+          "finger_desk": 0.0,
+          "high_load": 0.0625,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0625,
+          "strict": 0.9375
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.95703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.974609375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.9375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": true,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.01953125,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.98046875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.98046875,
+          "strict": 0.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.98046875,
+          "collision": 0.01953125,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.98046875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.98046875,
+          "strict": 0.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        }
+      },
+      "oracle": false,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.98046875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.68359375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.87109375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.669921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.68359375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.87109375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.669921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.970703125,
+          "collision": 0.029296875,
+          "decision_loss": 0.029296875,
+          "finger_desk": 0.0,
+          "high_load": 0.029296875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.029296875,
+          "strict": 0.970703125
+        },
+        "learned": {
+          "boost": 0.978515625,
+          "collision": 0.021484375,
+          "decision_loss": 0.021484375,
+          "finger_desk": 0.0,
+          "high_load": 0.021484375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.021484375,
+          "strict": 0.978515625
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.95703125,
+          "collision": 0.04296875,
+          "decision_loss": 0.04296875,
+          "finger_desk": 0.0,
+          "high_load": 0.04296875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.04296875,
+          "strict": 0.95703125
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.970703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.978515625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.95703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": true,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "learned": {
+          "boost": 0.986328125,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.986328125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.986328125,
+          "strict": 0.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.986328125,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.986328125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.986328125,
+          "strict": 0.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        }
+      },
+      "oracle": false,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.986328125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.986328125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.802734375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.89453125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.783203125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.80859375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.892578125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.7890625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.986328125,
+          "collision": 0.013671875,
+          "decision_loss": 0.013671875,
+          "finger_desk": 0.0,
+          "high_load": 0.013671875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.013671875,
+          "strict": 0.986328125
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.01953125,
+          "decision_loss": 0.01953125,
+          "finger_desk": 0.0,
+          "high_load": 0.01953125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.01953125,
+          "strict": 0.98046875
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.966796875,
+          "collision": 0.033203125,
+          "decision_loss": 0.033203125,
+          "finger_desk": 0.0,
+          "high_load": 0.033203125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.033203125,
+          "strict": 0.966796875
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.974609375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.978515625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.955078125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": true,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.98046875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.98046875,
+          "strict": 0.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.98046875,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.98046875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.98046875,
+          "strict": 0.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        }
+      },
+      "oracle": false,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.01953125,
+          "decision_loss": 0.01953125,
+          "finger_desk": 0.0,
+          "high_load": 0.01953125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.01953125,
+          "strict": 0.98046875
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.98046875,
+          "collision": 0.01953125,
+          "decision_loss": 0.01953125,
+          "finger_desk": 0.0,
+          "high_load": 0.01953125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.01953125,
+          "strict": 0.98046875
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.830078125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.91796875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.8203125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.833984375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.919921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.82421875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.982421875,
+          "collision": 0.017578125,
+          "decision_loss": 0.017578125,
+          "finger_desk": 0.0,
+          "high_load": 0.017578125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.017578125,
+          "strict": 0.982421875
+        },
+        "learned": {
+          "boost": 0.986328125,
+          "collision": 0.013671875,
+          "decision_loss": 0.013671875,
+          "finger_desk": 0.0,
+          "high_load": 0.013671875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.013671875,
+          "strict": 0.986328125
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.97265625,
+          "collision": 0.02734375,
+          "decision_loss": 0.02734375,
+          "finger_desk": 0.0,
+          "high_load": 0.02734375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.02734375,
+          "strict": 0.97265625
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.984375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.986328125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.974609375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": true,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "learned": {
+          "boost": 0.990234375,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.990234375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.990234375,
+          "strict": 0.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.990234375,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.990234375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.990234375,
+          "strict": 0.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        }
+      },
+      "oracle": false,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_0",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.990234375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.990234375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.69140625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.826171875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.6796875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.69140625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.826171875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.6796875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.953125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.94140625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.953125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.94140625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98828125,
+          "collision": 0.01171875,
+          "decision_loss": 0.01171875,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.98828125
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.98828125,
+          "collision": 0.01171875,
+          "decision_loss": 0.01171875,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.98828125
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98828125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.98828125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051000
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.712890625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.845703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.693359375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.712890625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.845703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.693359375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.96484375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.9765625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.9453125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.96484375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.9765625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.9453125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": true,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.01953125,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.98046875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.98046875,
+          "strict": 0.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.98046875,
+          "collision": 0.01953125,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.98046875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.98046875,
+          "strict": 0.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        }
+      },
+      "oracle": false,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.98046875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.98046875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051001
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.71875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.869140625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.693359375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.71875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.869140625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.693359375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.97265625,
+          "collision": 0.02734375,
+          "decision_loss": 0.02734375,
+          "finger_desk": 0.0,
+          "high_load": 0.02734375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.02734375,
+          "strict": 0.97265625
+        },
+        "learned": {
+          "boost": 0.96875,
+          "collision": 0.03125,
+          "decision_loss": 0.03125,
+          "finger_desk": 0.0,
+          "high_load": 0.03125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.03125,
+          "strict": 0.96875
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.947265625,
+          "collision": 0.052734375,
+          "decision_loss": 0.052734375,
+          "finger_desk": 0.0,
+          "high_load": 0.052734375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.052734375,
+          "strict": 0.947265625
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.97265625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.96875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.947265625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": true,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        },
+        "learned": {
+          "boost": 0.974609375,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.974609375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.974609375,
+          "strict": 0.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.974609375,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.974609375,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.974609375,
+          "strict": 0.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 1.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 1.0,
+          "strict": 0.0
+        }
+      },
+      "oracle": false,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.974609375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.974609375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051002
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.71484375,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.85546875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.697265625,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.0",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.716796875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.85546875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.69921875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "75g_mu1.3",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.95703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.04296875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.96875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.03125,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 1.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.939453125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.060546875,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.0",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 0.95703125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.96875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.939453125,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "90g_mu1.3",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": true,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.982421875,
+          "collision": 0.017578125,
+          "decision_loss": 0.017578125,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.982421875
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 1.0,
+          "decision_loss": 1.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.0
+        },
+        "noisy": {
+          "boost": 0.982421875,
+          "collision": 0.017578125,
+          "decision_loss": 0.017578125,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 0.982421875
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.0",
+      "reject": false,
+      "seed": 6051003
+    },
+    {
+      "boost_only": false,
+      "both_fail": false,
+      "identity": "dev_1",
+      "low_only": false,
+      "modes": {
+        "always": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "fallback": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "learned": {
+          "boost": 0.982421875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "low": {
+          "boost": 0.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "noisy": {
+          "boost": 0.982421875,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        },
+        "shear": {
+          "boost": 1.0,
+          "collision": 0.0,
+          "decision_loss": 0.0,
+          "finger_desk": 0.0,
+          "high_load": 0.0,
+          "lift": 1.0,
+          "reject": 0.0,
+          "release_failure": 0.0,
+          "strict": 1.0
+        }
+      },
+      "oracle": true,
+      "physics": "110g_mu1.3",
+      "reject": false,
+      "seed": 6051003
+    }
+  ]
+}
