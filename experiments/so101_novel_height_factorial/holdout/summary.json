@@ -1,0 +1,5937 @@
+{
+  "assigned": 300,
+  "by_identity": {
+    "holdout_0": {
+      "assigned": 60,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 6
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 6
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 6
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 6
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 6
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 6
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 60,
+      "executed": 60,
+      "n": 12,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 105.71999999999534,
+          "high_load": 8,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 3,
+            "place": 8
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 26.196203581739493,
+          "placement": 0,
+          "release": 4,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 105.71999999999534,
+          "high_load": 2,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 2,
+            "lift": 8,
+            "place": 2
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 19.36762995887534,
+          "placement": 0,
+          "release": 10,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 105.71999999999534,
+          "high_load": 2,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 2,
+            "lift": 8,
+            "place": 2
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 17.563862635518163,
+          "placement": 0,
+          "release": 10,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 105.71999999999534,
+          "high_load": 8,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 3,
+            "place": 8
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 27.40467909765333,
+          "placement": 0,
+          "release": 4,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 105.71999999999534,
+          "high_load": 2,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 2,
+            "lift": 8,
+            "place": 2
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 16.657009283669815,
+          "placement": 0,
+          "release": 10,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 6
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 6
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 6
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 6
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 6
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 6
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "holdout_1": {
+      "assigned": 60,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      },
+      "effective": 60,
+      "executed": 60,
+      "n": 12,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 9
+          },
+          "collision": 3,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 3
+          },
+          "mutual": 3,
+          "n": 12,
+          "peak_N": 0.7127343098045612,
+          "placement": 9,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 9
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 4,
+            "no_confirmed_loss": 8
+          },
+          "collision": 4,
+          "duration_s": 105.71999999999534,
+          "high_load": 3,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 1,
+            "place": 3
+          },
+          "mutual": 4,
+          "n": 12,
+          "peak_N": 30.67828402862268,
+          "placement": 8,
+          "release": 9,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 8
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 4,
+            "no_confirmed_loss": 8
+          },
+          "collision": 4,
+          "duration_s": 105.71999999999534,
+          "high_load": 3,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 1,
+            "place": 3
+          },
+          "mutual": 4,
+          "n": 12,
+          "peak_N": 28.47518007063811,
+          "placement": 8,
+          "release": 9,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 8
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 9
+          },
+          "collision": 3,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 3
+          },
+          "mutual": 3,
+          "n": 12,
+          "peak_N": 1.2306494126244532,
+          "placement": 9,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 9
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 4,
+            "no_confirmed_loss": 8
+          },
+          "collision": 4,
+          "duration_s": 105.71999999999534,
+          "high_load": 3,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 1,
+            "place": 3
+          },
+          "mutual": 4,
+          "n": 12,
+          "peak_N": 26.480112622116486,
+          "placement": 8,
+          "release": 9,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 8
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      }
+    },
+    "holdout_2": {
+      "assigned": 60,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        }
+      },
+      "effective": 60,
+      "executed": 60,
+      "n": 12,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 0.7307878362523099,
+          "placement": 11,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 1,
+          "lift": 12,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 19.617754599491754,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 1,
+          "lift": 12,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 18.3112454103518,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 0.9194695239925116,
+          "placement": 11,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 1,
+          "lift": 12,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 17.543662121677635,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        }
+      }
+    },
+    "holdout_3": {
+      "assigned": 60,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      },
+      "effective": 60,
+      "executed": 60,
+      "n": 12,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.717970559666818,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 1,
+          "lift": 12,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 20.270735033042833,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 1,
+          "lift": 12,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 19.970455526362233,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        },
+        "lower_dest": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 1.0276374345108086,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 11
+          },
+          "collision": 1,
+          "duration_s": 105.71999999999534,
+          "high_load": 1,
+          "lift": 12,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 12,
+          "peak_N": 19.965062504296043,
+          "placement": 11,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 11
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      }
+    },
+    "holdout_4": {
+      "assigned": 60,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 60,
+      "executed": 60,
+      "n": 12,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5891822773574635,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "both": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5853892599798548,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "higher_pick": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5853892599798548,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "lower_dest": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5891822773574635,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "old_coupled13": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5853892599798548,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 12,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "5950100": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 26.196203581739493,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 19.36762995887534,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 17.563862635518163,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 27.40467909765333,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 16.657009283669815,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950101": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 17.185566525434503,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.9574245184412622,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.6900765314626901,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 19.170047864988728,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.620857638737121,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950102": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.22136619713161,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 19.51441194642558,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 18.32618020016349,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 19.99804637255079,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.285375221011524,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      }
+    },
+    "5950103": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 2
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 0.7307878362523099,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 2,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 20.233257796065537,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 2,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 19.377815869281417,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 2
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 0.9194695239925116,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 2,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 18.87376331975338,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      }
+    },
+    "5950104": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 3
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.7127343098045612,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 2,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 30.67828402862268,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 2,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 28.47518007063811,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 3
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.7127343098045612,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 2,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 26.480112622116486,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 1,
+            "removed": 1
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 1
+          }
+        }
+      }
+    },
+    "5950105": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 16.445695397464117,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 1.0439420999339113,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.7935307182208946,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.531747277267424,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.7151319549273097,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950106": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.5878965735308777,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 1.1098916706106192,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.6849413591667255,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 1.0255953358567784,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.6218830030554283,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950107": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 15.182634134202534,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.458469278141788,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 15.52239082555889,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.061294237146225,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 14.480638356271669,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950108": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 15.578811914847392,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 1.0048823596877638,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.7251270743017518,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 17.885989439400106,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.6696871093026127,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950109": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 15.968200892621962,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.9595755536347621,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.6501720521774264,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.24061775596232,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.5852600964389787,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950110": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 15.695306976057942,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 1.0217727494926692,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.7393531680483374,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "place": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 18.02061830278916,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.6780136341660974,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "5950111": {
+      "assigned": 25,
+      "contrasts": {
+        "baseline->higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "effective": 25,
+      "executed": 25,
+      "n": 5,
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 2
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 0.6825212749594551,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.353324775641535,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "higher_pick": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.1091655864839591,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lower_dest": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 2
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.0276374345108086,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "old_coupled13": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.0852916608340517,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        }
+      },
+      "versus_baseline": {
+        "both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "higher_pick": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lower_dest": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "old_coupled13": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "effective_different": 5,
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "baseline->higher_pick": {
+      "collision": {
+        "new": 3,
+        "removed": 1
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 5,
+        "removed": 6
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 5,
+        "removed": 6
+      },
+      "strict": {
+        "new": 1,
+        "removed": 3
+      }
+    },
+    "baseline->lower_dest": {
+      "collision": {
+        "new": 0,
+        "removed": 0
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 0,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 0,
+        "removed": 0
+      },
+      "strict": {
+        "new": 0,
+        "removed": 0
+      }
+    },
+    "baseline->old_coupled13": {
+      "collision": {
+        "new": 3,
+        "removed": 1
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 5,
+        "removed": 6
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 5,
+        "removed": 6
+      },
+      "strict": {
+        "new": 1,
+        "removed": 3
+      }
+    },
+    "higher_pick->both": {
+      "collision": {
+        "new": 0,
+        "removed": 0
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 0,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 0,
+        "removed": 0
+      },
+      "strict": {
+        "new": 0,
+        "removed": 0
+      }
+    },
+    "lower_dest->both": {
+      "collision": {
+        "new": 3,
+        "removed": 1
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 5,
+        "removed": 6
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 5,
+        "removed": 6
+      },
+      "strict": {
+        "new": 1,
+        "removed": 3
+      }
+    }
+  },
+  "effective": 300,
+  "executed": 300,
+  "n": 60,
+  "selected": null,
+  "split": "holdout",
+  "totals": {
+    "baseline": {
+      "chronology": {
+        "loss_before_support": 16,
+        "no_confirmed_loss": 44
+      },
+      "collision": 16,
+      "duration_s": 528.5999999999767,
+      "high_load": 8,
+      "lift": 60,
+      "loss_phase": {
+        "carry": 1,
+        "lift": 7,
+        "place": 8
+      },
+      "mutual": 16,
+      "n": 60,
+      "peak_N": 26.196203581739493,
+      "placement": 44,
+      "release": 52,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 44
+    },
+    "both": {
+      "chronology": {
+        "loss_before_support": 18,
+        "no_confirmed_loss": 42
+      },
+      "collision": 18,
+      "duration_s": 528.5999999999767,
+      "high_load": 7,
+      "lift": 60,
+      "loss_phase": {
+        "carry": 3,
+        "lift": 8,
+        "place": 7
+      },
+      "mutual": 18,
+      "n": 60,
+      "peak_N": 30.67828402862268,
+      "placement": 42,
+      "release": 53,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 42
+    },
+    "higher_pick": {
+      "chronology": {
+        "loss_before_support": 18,
+        "no_confirmed_loss": 42
+      },
+      "collision": 18,
+      "duration_s": 528.5999999999767,
+      "high_load": 7,
+      "lift": 60,
+      "loss_phase": {
+        "carry": 3,
+        "lift": 8,
+        "place": 7
+      },
+      "mutual": 18,
+      "n": 60,
+      "peak_N": 28.47518007063811,
+      "placement": 42,
+      "release": 53,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 42
+    },
+    "lower_dest": {
+      "chronology": {
+        "loss_before_support": 16,
+        "no_confirmed_loss": 44
+      },
+      "collision": 16,
+      "duration_s": 528.5999999999767,
+      "high_load": 8,
+      "lift": 60,
+      "loss_phase": {
+        "carry": 1,
+        "lift": 7,
+        "place": 8
+      },
+      "mutual": 16,
+      "n": 60,
+      "peak_N": 27.40467909765333,
+      "placement": 44,
+      "release": 52,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 44
+    },
+    "old_coupled13": {
+      "chronology": {
+        "loss_before_support": 18,
+        "no_confirmed_loss": 42
+      },
+      "collision": 18,
+      "duration_s": 528.5999999999767,
+      "high_load": 7,
+      "lift": 60,
+      "loss_phase": {
+        "carry": 3,
+        "lift": 8,
+        "place": 7
+      },
+      "mutual": 18,
+      "n": 60,
+      "peak_N": 26.480112622116486,
+      "placement": 42,
+      "release": 53,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 42
+    }
+  },
+  "versus_baseline": {
+    "both": {
+      "collision": {
+        "new": 3,
+        "removed": 1
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 5,
+        "removed": 6
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 5,
+        "removed": 6
+      },
+      "strict": {
+        "new": 1,
+        "removed": 3
+      }
+    },
+    "higher_pick": {
+      "collision": {
+        "new": 3,
+        "removed": 1
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 5,
+        "removed": 6
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 5,
+        "removed": 6
+      },
+      "strict": {
+        "new": 1,
+        "removed": 3
+      }
+    },
+    "lower_dest": {
+      "collision": {
+        "new": 0,
+        "removed": 0
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 0,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 0,
+        "removed": 0
+      },
+      "strict": {
+        "new": 0,
+        "removed": 0
+      }
+    },
+    "old_coupled13": {
+      "collision": {
+        "new": 3,
+        "removed": 1
+      },
+      "effective_different": 60,
+      "high_load": {
+        "new": 5,
+        "removed": 6
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 5,
+        "removed": 6
+      },
+      "strict": {
+        "new": 1,
+        "removed": 3
+      }
+    }
+  }
+}

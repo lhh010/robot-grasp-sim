@@ -1,0 +1,395 @@
+test_fresh_seeds_disjoint_from_training_and_recent_holdouts (tests.test_azimuth_support.AzimuthSupportTests.test_fresh_seeds_disjoint_from_training_and_recent_holdouts) ... ok
+test_identical_yaw_contrast_non_azimuth_commands_fixed (tests.test_azimuth_support.AzimuthSupportTests.test_identical_yaw_contrast_non_azimuth_commands_fixed) ... ok
+test_original_source_is_frozen_and_ablated_features_are_zero (tests.test_azimuth_support.AzimuthSupportTests.test_original_source_is_frozen_and_ablated_features_are_zero) ... ok
+test_probes_reject_duplicates_and_incomplete_data (tests.test_azimuth_support.AzimuthSupportTests.test_probes_reject_duplicates_and_incomplete_data) ... ok
+test_three_draws_two_poses_per_object_at_equal_budget (tests.test_azimuth_support.AzimuthSupportTests.test_three_draws_two_poses_per_object_at_equal_budget) ... ok
+test_candidate_digest_includes_trajectory_and_stage (tests.test_box_geometry_swap.BoxSwapTests.test_candidate_digest_includes_trajectory_and_stage) ... ok
+test_rejected_isnt_eligible (tests.test_box_geometry_swap.BoxSwapTests.test_rejected_isnt_eligible) ... ok
+test_same_gate_independent_selections (tests.test_box_geometry_swap.BoxSwapTests.test_same_gate_independent_selections) ... ok
+test_truth_geometry_copy_and_matching_pairs (tests.test_box_geometry_swap.BoxSwapTests.test_truth_geometry_copy_and_matching_pairs) ... ok
+test_unpadding_keeps_center_and_heading (tests.test_box_geometry_swap.BoxSwapTests.test_unpadding_keeps_center_and_heading) ... ok
+test_feedback_replay (tests.test_carry.CarryTest.test_feedback_replay) ... ok
+test_isolated_effects_and_conserved_mass (tests.test_carry.CarryTest.test_isolated_effects_and_conserved_mass) ... ok
+test_zero_correction_matches_frozen_ppo (tests.test_carry.CarryTest.test_zero_correction_matches_frozen_ppo) ... ok
+test_blocked_sweep_is_skipped (tests.test_clutter.PlanningTest.test_blocked_sweep_is_skipped) ... ok
+test_depth_occupancy (tests.test_clutter.PlanningTest.test_depth_occupancy) ... ok
+test_random_layouts (tests.test_clutter.PlanningTest.test_random_layouts) ... ok
+test_retry_penalty_and_limit (tests.test_clutter.PlanningTest.test_retry_penalty_and_limit) ... ok
+test_recover_without_scene_reset (tests.test_clutter.SortTest.test_recover_without_scene_reset) ... ok
+test_distinguish_force_and_activity (tests.test_collision_attribution.ContactAuditTests.test_distinguish_force_and_activity) ... ok
+test_exact_legacy_rules (tests.test_collision_attribution.ContactAuditTests.test_exact_legacy_rules) ... ok
+test_replay_holdout_disjoint (tests.test_collision_attribution.ContactAuditTests.test_replay_holdout_disjoint) ... ok
+test_summary_requires_full_cohort (tests.test_collision_attribution.ContactAuditTests.test_summary_requires_full_cohort) ... ok
+test_exact_baseline_with_disabled_feedback (tests.test_continuous_transfer.ContinuousTests.test_exact_baseline_with_disabled_feedback) ... ok
+test_headless_viewer (tests.test_continuous_transfer.ContinuousTests.test_headless_viewer) ... adapt_15 0.4919667342615549 N
+{'robot': 'so101', 'item': 'bottle', 'seed': 4350101, 'start': [0.3862167728462234, -0.10217749366294775], 'yaw': -29.270339552799097, 'success': True, 'reason': 'pass', 'stage': 'retreat', 'peak_N': 0.5648, 'peak_mm': 152.55, 'compression_mm': 3.558, 'error_mm': 7.94, 'bilateral': True, 'released': True, 'collision': False, 'seconds': 8.81, 'pose_error_m_deg': [-0.0010472210306536956, 0.004495455639866518, -6.247806024171972], 'action': [0.1750743762754369, 0.3754767302080499, 0.2663894521796241, -0.4254206093404256], 'command': {'yaw_offset_deg': 3.501487525508738, 'grasp_height_m': 0.02437929057187245, 'nominal_N': 0.4919667342615549, 'slip_gain_N': 0.0517121451593617}, 'feedback': True, 'force_updates': 232, 'slip_updates': 128, 'max_slip_m_s': 0.035055, 'effort_range_N': [0.0027, 0.5437]}
+ok
+test_policy_rebuild_and_paired_counts (tests.test_continuous_transfer.ContinuousTests.test_policy_rebuild_and_paired_counts) ... ok
+test_splits_and_action_bounds (tests.test_continuous_transfer.ContinuousTests.test_splits_and_action_bounds) ... ok
+test_equal_processed_frame_raw_mask_controls_guard (tests.test_depth_provenance.ProvenanceTests.test_equal_processed_frame_raw_mask_controls_guard) ... ok
+test_incomplete_cohort_rejected (tests.test_depth_provenance.ProvenanceTests.test_incomplete_cohort_rejected) ... ok
+test_no_return_before_deprojection (tests.test_depth_provenance.ProvenanceTests.test_no_return_before_deprojection) ... ok
+test_projected_background_fill_is_on_pixel_ray (tests.test_depth_provenance.ProvenanceTests.test_projected_background_fill_is_on_pixel_ray) ... ok
+test_raw_sidecar_only_measured (tests.test_depth_provenance.ProvenanceTests.test_raw_sidecar_only_measured) ... ok
+test_unreachable_background_stays_missing (tests.test_depth_provenance.ProvenanceTests.test_unreachable_background_stays_missing) ... ok
+test_gae_terminal (tests.test_elastic.PPOTest.test_gae_terminal) ... ok
+test_rewarded_direction (tests.test_elastic.PPOTest.test_rewarded_direction) ... ok
+test_compact_policy (tests.test_elastic.SpringTest.test_compact_policy) ... ok
+test_contact_compresses_then_rebounds (tests.test_elastic.SpringTest.test_contact_compresses_then_rebounds) ... ok
+test_matched_checkpoint_is_full_replay (tests.test_elastic.SpringTest.test_matched_checkpoint_is_full_replay) ... ok
+test_calibration_matters_and_seed_split (tests.test_empty_visibility.EmptyVisibilityTests.test_calibration_matters_and_seed_split) ... ok
+test_disjoint_invalid_pixels_have_no_joint_missing (tests.test_empty_visibility.EmptyVisibilityTests.test_disjoint_invalid_pixels_have_no_joint_missing) ... ok
+test_grid_annulus_and_z (tests.test_empty_visibility.EmptyVisibilityTests.test_grid_annulus_and_z) ... ok
+test_guard_only_empty_and_no_observable_fails_closed (tests.test_empty_visibility.EmptyVisibilityTests.test_guard_only_empty_and_no_observable_fails_closed) ... ok
+test_same_invalid_pixels_only_joint_missing (tests.test_empty_visibility.EmptyVisibilityTests.test_same_invalid_pixels_only_joint_missing) ... ok
+test_household (tests.test_exploration.ExplorationTest.test_household) ... ok
+test_matched_training (tests.test_exploration.ExplorationTest.test_matched_training) ... ok
+test_physical_choices (tests.test_exploration.ExplorationTest.test_physical_choices) ... ok
+test_archived_baselines (tests.test_fast_slip.FastSlipTests.test_archived_baselines) ... ok
+test_identical_baseline_and_prefix (tests.test_fast_slip.FastSlipTests.test_identical_baseline_and_prefix) ... mug 3
+ok
+test_seeds_frozen_and_disjoint (tests.test_fast_slip.FastSlipTests.test_seeds_frozen_and_disjoint) ... ok
+test_archive_validation_and_json_safe_fits (tests.test_fixture_budget.FixtureBudgetTests.test_archive_validation_and_json_safe_fits) ... ok
+test_fit_centers_by_item_then_omits_whole_fixture (tests.test_fixture_budget.FixtureBudgetTests.test_fit_centers_by_item_then_omits_whole_fixture) ... ok
+test_fixed_budget_and_matched_anchors (tests.test_fixture_budget.FixtureBudgetTests.test_fixed_budget_and_matched_anchors) ... ok
+test_aliases_pose_terms_when_each_item_has_one_pose (tests.test_fixture_coverage.FixtureCoverageTests.test_aliases_pose_terms_when_each_item_has_one_pose) ... ok
+test_clustered_first_group_matches_archived_strategy (tests.test_fixture_coverage.FixtureCoverageTests.test_clustered_first_group_matches_archived_strategy) ... ok
+test_duplicate_support_action_is_rejected (tests.test_fixture_coverage.FixtureCoverageTests.test_duplicate_support_action_is_rejected) ... ok
+test_families_have_balanced_identical_data (tests.test_fixture_coverage.FixtureCoverageTests.test_families_have_balanced_identical_data) ... ok
+test_new_test_fixture_keys_disjoint (tests.test_fixture_coverage.FixtureCoverageTests.test_new_test_fixture_keys_disjoint) ... ok
+test_decision_refuses_stale_before_motion (tests.test_fresh_observation.FreshObservationTests.test_decision_refuses_stale_before_motion) ... ok
+test_equal_capture_ticks_still_refused (tests.test_fresh_observation.FreshObservationTests.test_equal_capture_ticks_still_refused) ... ok
+test_mixed_stale_and_duplicate (tests.test_fresh_observation.FreshObservationTests.test_mixed_stale_and_duplicate) ... ok
+test_new_identical_observations (tests.test_fresh_observation.FreshObservationTests.test_new_identical_observations) ... ok
+test_seed_cohort (tests.test_fresh_observation.FreshObservationTests.test_seed_cohort) ... ok
+test_stationary_retry_with_real_frames (tests.test_fresh_observation.FreshObservationTests.test_stationary_retry_with_real_frames) ... ok
+test_valid_no_retry (tests.test_fresh_observation.FreshObservationTests.test_valid_no_retry) ... ok
+test_lock_abstains_if_no_tested_offset_succeeds (tests.test_grasp_geometry_stress.GeometryStressTests.test_lock_abstains_if_no_tested_offset_succeeds) ... ok
+test_zero_shift_matches_existing_controller (tests.test_grasp_geometry_stress.GeometryStressTests.test_zero_shift_matches_existing_controller) ... ok
+test_depth_only_candidates_and_axis (tests.test_household_learning.HouseholdLearningTests.test_depth_only_candidates_and_axis) ... ok
+test_empty_view_does_not_invent_grasp (tests.test_household_learning.HouseholdLearningTests.test_empty_view_does_not_invent_grasp) ... ok
+test_normalized_shape_removes_uniform_scale (tests.test_household_learning.HouseholdLearningTests.test_normalized_shape_removes_uniform_scale) ... ok
+test_prototypes_and_splits (tests.test_household_learning.HouseholdLearningTests.test_prototypes_and_splits) ... ok
+test_already_reachable_scene_is_unchanged (tests.test_hover_reachability.HoverReachabilityTests.test_already_reachable_scene_is_unchanged) ... ok
+test_known_bottle_failure_and_recovery (tests.test_hover_reachability.HoverReachabilityTests.test_known_bottle_failure_and_recovery) ... ok
+test_split_is_disjoint (tests.test_hover_reachability.HoverReachabilityTests.test_split_is_disjoint) ... ok
+test_before_alert_prefix_and_events_must_match (tests.test_jaw_only_unload.JawOnlyTests.test_before_alert_prefix_and_events_must_match) ... ok
+test_distinct_arm_same_jaw (tests.test_jaw_only_unload.JawOnlyTests.test_distinct_arm_same_jaw) ... ok
+test_no_alert_no_effect (tests.test_jaw_only_unload.JawOnlyTests.test_no_alert_no_effect) ... ok
+test_old_diagnostics_not_in_test (tests.test_jaw_only_unload.JawOnlyTests.test_old_diagnostics_not_in_test) ... ok
+test_only_jaw_must_preserve_arm_path (tests.test_jaw_only_unload.JawOnlyTests.test_only_jaw_must_preserve_arm_path) ... ok
+test_paired_interval_has_direction_and_counts (tests.test_jaw_only_unload.JawOnlyTests.test_paired_interval_has_direction_and_counts) ... ok
+test_choose_before_blockage (tests.test_joint.JointTest.test_choose_before_blockage) ... ok
+test_execute_joint_policy (tests.test_joint.JointTest.test_execute_joint_policy) ... ok
+test_limits (tests.test_joint.JointTest.test_limits) ... ok
+test_update_favors_rewarded_action (tests.test_joint.JointTest.test_update_favors_rewarded_action) ... ok
+test_force_extremes_and_recovery (tests.test_lab.ManipulationTest.test_force_extremes_and_recovery) ... ok
+test_probe_before_decision (tests.test_lab.ManipulationTest.test_probe_before_decision) ... ok
+test_rotation (tests.test_lab.ManipulationTest.test_rotation) ... ok
+test_bundled_paths (tests.test_layout.LayoutTests.test_bundled_paths) ... ok
+test_package_imports (tests.test_layout.LayoutTests.test_package_imports) ... ok
+test_fraction (tests.test_lift_return.LiftReturnTests.test_fraction) ... ok
+test_motion (tests.test_lift_return.LiftReturnTests.test_motion) ... ok
+test_seed_gate (tests.test_lift_return.LiftReturnTests.test_seed_gate) ... ok
+test_both_view_projection_uses_calibration (tests.test_local_depth_holes.LocalDepthHoleTests.test_both_view_projection_uses_calibration) ... ok
+test_box_pixel_truth_only_and_table_excluded (tests.test_local_depth_holes.LocalDepthHoleTests.test_box_pixel_truth_only_and_table_excluded) ... ok
+test_even_square_and_border (tests.test_local_depth_holes.LocalDepthHoleTests.test_even_square_and_border) ... ok
+test_missing_cups_cannot_admit_holdout (tests.test_local_depth_holes.LocalDepthHoleTests.test_missing_cups_cannot_admit_holdout) ... ok
+test_missing_mode_or_duplicate_camera (tests.test_local_depth_holes.LocalDepthHoleTests.test_missing_mode_or_duplicate_camera) ... ok
+test_protrusion_orientation_and_truth_labels (tests.test_local_depth_holes.LocalDepthHoleTests.test_protrusion_orientation_and_truth_labels) ... ok
+test_relevant_ray_membership_without_measured_depth (tests.test_local_depth_holes.LocalDepthHoleTests.test_relevant_ray_membership_without_measured_depth) ... ok
+test_seed_cohort (tests.test_local_depth_holes.LocalDepthHoleTests.test_seed_cohort) ... ok
+test_exact_start_duration_and_phase_isolation (tests.test_mixed_pulse.MixedPulseTests.test_exact_start_duration_and_phase_isolation) ... ok
+test_factorial_cannot_drop_a_row (tests.test_mixed_pulse.MixedPulseTests.test_factorial_cannot_drop_a_row) ... ok
+test_pre_pulse_chance_alert_not_credited_since_pulse (tests.test_mixed_pulse.MixedPulseTests.test_pre_pulse_chance_alert_not_credited_since_pulse) ... ok
+test_pulse_ends_at_leaving_carry (tests.test_mixed_pulse.MixedPulseTests.test_pulse_ends_at_leaving_carry) ... ok
+test_zero_reproduces_unperturbed_reference (tests.test_mixed_pulse.MixedPulseTests.test_zero_reproduces_unperturbed_reference) ... ok
+test_frozen_splits_are_new (tests.test_mug_action_replay.MugActionReplayTests.test_frozen_splits_are_new) ... ok
+test_measure_observer_keeps_exact_stock_score (tests.test_mug_action_replay.MugActionReplayTests.test_measure_observer_keeps_exact_stock_score) ... ok
+test_single_and_grouped_swaps_do_not_modify_input (tests.test_mug_action_replay.MugActionReplayTests.test_single_and_grouped_swaps_do_not_modify_input) ... ok
+test_v020_replayed_without_continuous_feedback (tests.test_mug_action_replay.MugActionReplayTests.test_v020_replayed_without_continuous_feedback) ... ok
+test_bigger_feasible_gap_is_preferred (tests.test_mug_approach_gap.ApproachGapTests.test_bigger_feasible_gap_is_preferred) ... ok
+test_command_is_smooth_bounded_and_no_change_at_start (tests.test_mug_approach_gap.ApproachGapTests.test_command_is_smooth_bounded_and_no_change_at_start) ... ok
+test_cup_or_box_clearance_can_reject_every_route (tests.test_mug_approach_gap.ApproachGapTests.test_cup_or_box_clearance_can_reject_every_route) ... ok
+test_scratch_mug_pose_is_camera_pose_not_hidden_fixture (tests.test_mug_approach_gap.ApproachGapTests.test_scratch_mug_pose_is_camera_pose_not_hidden_fixture) ... ok
+test_archived_damage_censors_one_side (tests.test_mug_contact_chronology.ContactChronologyTests.test_archived_damage_censors_one_side) ... ok
+test_censored_single_sample_is_not_confirmed (tests.test_mug_contact_chronology.ContactChronologyTests.test_censored_single_sample_is_not_confirmed) ... ok
+test_observer_matches_native_outcome_on_same_platform (tests.test_mug_contact_chronology.ContactChronologyTests.test_observer_matches_native_outcome_on_same_platform) ... ok
+test_transitions_recovery_release_are_distinct (tests.test_mug_contact_chronology.ContactChronologyTests.test_transitions_recovery_release_are_distinct) ... ok
+test_closed_lookalike_rejected_even_when_legacy_estimates (tests.test_mug_depth_gate.MugDepthGate.test_closed_lookalike_rejected_even_when_legacy_estimates) ... ok
+test_open_handleless_control_and_invalid_depth (tests.test_mug_depth_gate.MugDepthGate.test_open_handleless_control_and_invalid_depth) ... ok
+test_open_mug_position_and_direction (tests.test_mug_depth_gate.MugDepthGate.test_open_mug_position_and_direction) ... ok
+test_scaled_geometry_and_disjoint_fixtures (tests.test_mug_depth_gate.MugDepthGate.test_scaled_geometry_and_disjoint_fixtures) ... ok
+test_isolated_rotated_tabletop_box (tests.test_mug_depth_obstacles.DepthObstacleTests.test_isolated_rotated_tabletop_box) ... ok
+test_scratch_obstacle_built_from_fit (tests.test_mug_depth_obstacles.DepthObstacleTests.test_scratch_obstacle_built_from_fit) ... ok
+test_sparse_or_linear_fragments_do_not_make_boxes (tests.test_mug_depth_obstacles.DepthObstacleTests.test_sparse_or_linear_fragments_do_not_make_boxes) ... ok
+test_two_view_consistency_uses_geometry_not_parameter_order (tests.test_mug_depth_obstacles.DepthObstacleTests.test_two_view_consistency_uses_geometry_not_parameter_order) ... ok
+test_unknown_is_not_empty (tests.test_mug_depth_obstacles.DepthObstacleTests.test_unknown_is_not_empty) ... ok
+test_mixed_does_not_count_as_handle (tests.test_mug_direction.DirectionTests.test_mixed_does_not_count_as_handle) ... ok
+test_paired_controls (tests.test_mug_direction.DirectionTests.test_paired_controls) ... ok
+test_refit_and_replay (tests.test_mug_direction.DirectionTests.test_refit_and_replay) ... ok
+test_tactile_cap (tests.test_mug_direction.DirectionTests.test_tactile_cap) ... ok
+test_extra_joints_are_not_jaws (tests.test_mug_flex.FlexTests.test_extra_joints_are_not_jaws) ... ok
+test_ppo_records_match_saved_model (tests.test_mug_flex.FlexTests.test_ppo_records_match_saved_model) ... ok
+test_preview_and_return_spring (tests.test_mug_flex.FlexTests.test_preview_and_return_spring) ... ok
+test_relief_is_bounded_and_limited_to_placement (tests.test_mug_flex.FlexTests.test_relief_is_bounded_and_limited_to_placement) ... ok
+test_rewards_do_not_reward_early_loss (tests.test_mug_flex.FlexTests.test_rewards_do_not_reward_early_loss) ... ok
+test_sequential_physical_decisions (tests.test_mug_flex.FlexTests.test_sequential_physical_decisions) ... ok
+test_center_retains_the_original_trace (tests.test_mug_footprint.MugFootprintTests.test_center_retains_the_original_trace) ... ok
+test_contact_label_is_impulse_not_a_touch (tests.test_mug_footprint.MugFootprintTests.test_contact_label_is_impulse_not_a_touch) ... ok
+test_translates_actual_pick_not_release (tests.test_mug_footprint.MugFootprintTests.test_translates_actual_pick_not_release) ... ok
+test_gate_rejects_side_lying_legacy_pose (tests.test_mug_force_window.MugForceWindowTests.test_gate_rejects_side_lying_legacy_pose) ... ok
+test_nominal_floor_preserves_other_coordinates_and_never_lowers (tests.test_mug_force_window.MugForceWindowTests.test_nominal_floor_preserves_other_coordinates_and_never_lowers) ... ok
+test_select_only_clean_dev_gain_and_choose_lower_tie (tests.test_mug_force_window.MugForceWindowTests.test_select_only_clean_dev_gain_and_choose_lower_tie) ... ok
+test_upright_and_retention_observer_does_not_change_score (tests.test_mug_force_window.MugForceWindowTests.test_upright_and_retention_observer_does_not_change_score) ... ok
+test_fixed_observation_and_place_with_translated_lower (tests.test_mug_grasp_offset.OffsetTests.test_fixed_observation_and_place_with_translated_lower) ... ok
+test_offset_uses_camera_relative_direction (tests.test_mug_grasp_offset.OffsetTests.test_offset_uses_camera_relative_direction) ... ok
+test_out_of_bounds_rejected (tests.test_mug_grasp_offset.OffsetTests.test_out_of_bounds_rejected) ... ok
+test_label_follows_actual_contact (tests.test_mug_grasp_samples.MugSamplesTest.test_label_follows_actual_contact) ... ok
+test_named_handle_geometries_exist (tests.test_mug_grasp_samples.MugSamplesTest.test_named_handle_geometries_exist) ... ok
+test_placement_does_not_imply_region_success (tests.test_mug_grasp_samples.MugSamplesTest.test_placement_does_not_imply_region_success) ... ok
+test_projected_pose_and_wrist_compensation (tests.test_mug_grasp_samples.MugSamplesTest.test_projected_pose_and_wrist_compensation) ... ok
+test_connected_from_no_diagonal_or_depth_jump (tests.test_mug_handle_association.HandleAssociation.test_connected_from_no_diagonal_or_depth_jump) ... ok
+test_detached_control_has_center_but_no_yaw (tests.test_mug_handle_association.HandleAssociation.test_detached_control_has_center_but_no_yaw) ... ok
+test_fresh_holdout_pose_seeds (tests.test_mug_handle_association.HandleAssociation.test_fresh_holdout_pose_seeds) ... ok
+test_genuine_has_yaw_but_seam_dropout_only_center (tests.test_mug_handle_association.HandleAssociation.test_genuine_has_yaw_but_seam_dropout_only_center) ... ok
+test_action_pair_only_differs_during_late_place (tests.test_mug_late_unload.LateUnloadTests.test_action_pair_only_differs_during_late_place) ... ok
+test_phase_starts_on_feedback_tick (tests.test_mug_late_unload.LateUnloadTests.test_phase_starts_on_feedback_tick) ... ok
+test_gap_path_has_no_dependency_on_force_mask (tests.test_mug_loss_shadow.LossShadowTests.test_gap_path_has_no_dependency_on_force_mask) ... ok
+test_missing_breaks_consecutive_low (tests.test_mug_loss_shadow.LossShadowTests.test_missing_breaks_consecutive_low) ... ok
+test_shadow_observer_leaves_stock_execution_unchanged (tests.test_mug_loss_shadow.LossShadowTests.test_shadow_observer_leaves_stock_execution_unchanged) ... ok
+test_two_observed_bilateral_then_two_both_low (tests.test_mug_loss_shadow.LossShadowTests.test_two_observed_bilateral_then_two_both_low) ... ok
+test_detector_agrees_with_shadow_on_delay (tests.test_mug_loss_stop.LossStopTests.test_detector_agrees_with_shadow_on_delay) ... ok
+test_never_arm_after_place_starts (tests.test_mug_loss_stop.LossStopTests.test_never_arm_after_place_starts) ... ok
+test_transient_and_single_jaw_do_not_count (tests.test_mug_loss_stop.LossStopTests.test_transient_and_single_jaw_do_not_count) ... ok
+test_unload_bounded_and_does_not_reverse (tests.test_mug_loss_stop.LossStopTests.test_unload_bounded_and_does_not_reverse) ... ok
+test_causal_threshold_uses_only_past_window (tests.test_mug_retention_shadow.ShadowWarnings.test_causal_threshold_uses_only_past_window) ... ok
+test_shadow_replay_retains_body_and_rim_outcome (tests.test_mug_retention_shadow.ShadowWarnings.test_shadow_replay_retains_body_and_rim_outcome) ... ok
+test_threshold_never_trained_on_holdout_split (tests.test_mug_retention_shadow.ShadowWarnings.test_threshold_never_trained_on_holdout_split) ... ok
+test_cam_captures_synchronized_metric_depth (tests.test_mug_rgbd_planning.CameraPlanning.test_cam_captures_synchronized_metric_depth) ... ok
+test_fixture_pose_cannot_change_bound_visual_commands (tests.test_mug_rgbd_planning.CameraPlanning.test_fixture_pose_cannot_change_bound_visual_commands) ... ok
+test_ik_targets_follow_supplied_position_and_heading (tests.test_mug_rgbd_planning.CameraPlanning.test_ik_targets_follow_supplied_position_and_heading) ... ok
+test_optical_coordinates_and_no_foreground (tests.test_mug_rgbd_planning.CameraPlanning.test_optical_coordinates_and_no_foreground) ... ok
+test_body_and_rim_labels_and_event_order (tests.test_mug_rim_contact.RimContactTest.test_body_and_rim_labels_and_event_order) ... ok
+test_bottom_and_handle_not_rim (tests.test_mug_rim_contact.RimContactTest.test_bottom_and_handle_not_rim) ... ok
+test_loaded_contact_is_not_just_touch_or_alternating (tests.test_mug_rim_contact.RimContactTest.test_loaded_contact_is_not_just_touch_or_alternating) ... ok
+test_loaded_upper_band_on_both_fingers (tests.test_mug_rim_contact.RimContactTest.test_loaded_upper_band_on_both_fingers) ... ok
+test_real_planner_places_at_pick_plus_clearance (tests.test_mug_rim_contact.RimContactTest.test_real_planner_places_at_pick_plus_clearance) ... ok
+test_sparse_window_cannot_verify (tests.test_mug_rim_contact.RimContactTest.test_sparse_window_cannot_verify) ... ok
+test_cone_includes_rolling_and_handles_frictionless_contacts (tests.test_mug_rim_force.MugForceTest.test_cone_includes_rolling_and_handles_frictionless_contacts) ... ok
+test_model_changes_only_toe_sliding_coefficients (tests.test_mug_rim_force.MugForceTest.test_model_changes_only_toe_sliding_coefficients) ... ok
+test_paired_probe_resolves_overrides_and_records_active_contact (tests.test_mug_rim_force.MugForceTest.test_paired_probe_resolves_overrides_and_records_active_contact) ... ok
+test_projection_uses_signed_contact_order (tests.test_mug_rim_force.MugForceTest.test_projection_uses_signed_contact_order) ... ok
+test_reference_replays_and_support_order (tests.test_mug_support_transfer.SupportTransferTests.test_reference_replays_and_support_order) ... ok
+test_extension_is_optional_and_physical (tests.test_mug_thread.ThreadingTests.test_extension_is_optional_and_physical) ... ok
+test_mask (tests.test_mug_thread.ThreadingTests.test_mask) ... ok
+test_return_needs_safe_release (tests.test_mug_thread.ThreadingTests.test_return_needs_safe_release) ... ok
+test_saved_policy_and_pairs (tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs) ... FAIL
+test_swept_collision_rejects_before_execution (tests.test_mug_thread.ThreadingTests.test_swept_collision_rejects_before_execution) ... ok
+test_secondary_only_needs_associated_center_and_radius (tests.test_mug_two_view.TwoView.test_secondary_only_needs_associated_center_and_radius) ... ok
+test_separate_seeds_and_retained_legacy_overhead_path (tests.test_mug_two_view.TwoView.test_separate_seeds_and_retained_legacy_overhead_path) ... ok
+test_world_rotation_and_reconstructed_markers (tests.test_mug_two_view.TwoView.test_world_rotation_and_reconstructed_markers) ... ok
+test_yaw_agreement_wrap_and_conflict (tests.test_mug_two_view.TwoView.test_yaw_agreement_wrap_and_conflict) ... ok
+test_center_only_abstention_and_shared_geometry_input (tests.test_mug_visual_body.VisualBody.test_center_only_abstention_and_shared_geometry_input) ... ok
+test_fixed_plan_uses_bound_pose_without_hidden_yaw_or_action_offset (tests.test_mug_visual_body.VisualBody.test_fixed_plan_uses_bound_pose_without_hidden_yaw_or_action_offset) ... ok
+test_fixture_excludes_initial_cup_neighbor_penetration (tests.test_mug_visual_body.VisualBody.test_fixture_excludes_initial_cup_neighbor_penetration) ... ok
+test_abstains_on_ik_missing_or_low_clearance (tests.test_mug_wrist_clearance.ClearanceTests.test_abstains_on_ik_missing_or_low_clearance) ... ok
+test_changes_wrist_only (tests.test_mug_wrist_clearance.ClearanceTests.test_changes_wrist_only) ... ok
+test_no_box_keeps_stock_without_ik_preflight (tests.test_mug_wrist_clearance.ClearanceTests.test_no_box_keeps_stock_without_ik_preflight) ... ok
+test_retains_feasible_stock (tests.test_mug_wrist_clearance.ClearanceTests.test_retains_feasible_stock) ... ok
+test_uses_both_signs_and_bounded_smallest_change (tests.test_mug_wrist_clearance.ClearanceTests.test_uses_both_signs_and_bounded_smallest_change) ... ok
+test_baseline_same_runtime_exact (tests.test_novel_actions.NovelActionTests.test_baseline_same_runtime_exact) ... ok
+test_effective_height_and_identical_features (tests.test_novel_actions.NovelActionTests.test_effective_height_and_identical_features) ... ok
+test_fit_and_action_ceiling (tests.test_novel_actions.NovelActionTests.test_fit_and_action_ceiling) ... ok
+test_observation_only (tests.test_novel_actions.NovelActionTests.test_observation_only) ... ok
+test_split_is_disjoint (tests.test_novel_actions.NovelActionTests.test_split_is_disjoint) ... ok
+test_actual_stock_joint_prefix (tests.test_novel_arm_preflight.NovelArmPreflightTests.test_actual_stock_joint_prefix) ... ok
+test_compiled_pad_witness (tests.test_novel_arm_preflight.NovelArmPreflightTests.test_compiled_pad_witness) ... ok
+test_identity_splits (tests.test_novel_arm_preflight.NovelArmPreflightTests.test_identity_splits) ... ok
+test_refused_slots (tests.test_novel_arm_preflight.NovelArmPreflightTests.test_refused_slots) ... ok
+test_depth_rejects (tests.test_novel_depth_proposals.NovelDepthTests.test_depth_rejects) ... ok
+test_disjoint_identities (tests.test_novel_depth_proposals.NovelDepthTests.test_disjoint_identities) ... ok
+test_portable_replay_preserves_decisions_and_digest (tests.test_novel_depth_proposals.NovelDepthTests.test_portable_replay_preserves_decisions_and_digest) ... ok
+test_render_shape_and_negative (tests.test_novel_depth_proposals.NovelDepthTests.test_render_shape_and_negative) ... ok
+test_width_no_clipping (tests.test_novel_depth_proposals.NovelDepthTests.test_width_no_clipping) ... ok
+test_delayed_samples_and_trigger (tests.test_novel_exit.NovelExitTests.test_delayed_samples_and_trigger) ... ok
+test_no_new_alarm_during_release (tests.test_novel_exit.NovelExitTests.test_no_new_alarm_during_release) ... ok
+test_rate_limited_open (tests.test_novel_exit.NovelExitTests.test_rate_limited_open) ... ok
+test_shadow_same_runtime (tests.test_novel_exit.NovelExitTests.test_shadow_same_runtime) ... ok
+test_splits_and_gate (tests.test_novel_exit.NovelExitTests.test_splits_and_gate) ... ok
+test_frozen_weights_and_tamper (tests.test_novel_frozen.NovelFrozenTests.test_frozen_weights_and_tamper) ... ok
+test_identity_and_seed_disjoint (tests.test_novel_frozen.NovelFrozenTests.test_identity_and_seed_disjoint) ... ok
+test_policy_no_truth_and_equivalence (tests.test_novel_frozen.NovelFrozenTests.test_policy_no_truth_and_equivalence) ... ok
+test_real_duplicate_effective_action (tests.test_novel_frozen.NovelFrozenTests.test_real_duplicate_effective_action) ... ok
+test_roundoff_keeps_exact_roles_and_shape (tests.test_novel_frozen.NovelFrozenTests.test_roundoff_keeps_exact_roles_and_shape) ... ok
+test_bottom_geometry (tests.test_novel_height_factorial.HeightFactorialTests.test_bottom_geometry) ... ok
+test_factorial_and_aliases (tests.test_novel_height_factorial.HeightFactorialTests.test_factorial_and_aliases) ... ok
+test_loss_ordering (tests.test_novel_height_factorial.HeightFactorialTests.test_loss_ordering) ... ok
+test_splits (tests.test_novel_height_factorial.HeightFactorialTests.test_splits) ... ok
+test_stock_runtime_parity (tests.test_novel_height_factorial.HeightFactorialTests.test_stock_runtime_parity) ... ok
+test_floor_and_overlap (tests.test_novel_height_pick.NovelHeightTests.test_floor_and_overlap) ... ok
+test_relative_lift (tests.test_novel_height_pick.NovelHeightTests.test_relative_lift) ... ok
+test_release_independent_of_opening (tests.test_novel_height_pick.NovelHeightTests.test_release_independent_of_opening) ... ok
+test_split (tests.test_novel_height_pick.NovelHeightTests.test_split) ... ok
+test_cohort_identity_split (tests.test_novel_retention.NovelRetentionTests.test_cohort_identity_split) ... ok
+test_incomplete_historical_replay (tests.test_novel_retention.NovelRetentionTests.test_incomplete_historical_replay) ... ok
+test_moving_jaw_two_clocks (tests.test_novel_retention.NovelRetentionTests.test_moving_jaw_two_clocks) ... ok
+test_normal_projection_is_order_invariant (tests.test_novel_retention.NovelRetentionTests.test_normal_projection_is_order_invariant) ... ok
+test_controls (tests.test_novel_support.NovelSupportTests.test_controls) ... ok
+test_cross_arm_parity (tests.test_novel_support.NovelSupportTests.test_cross_arm_parity) ... ok
+test_full_dwell_and_released (tests.test_novel_support.NovelSupportTests.test_full_dwell_and_released) ... ok
+test_projected_height (tests.test_novel_support.NovelSupportTests.test_projected_height) ... ok
+test_split (tests.test_novel_support.NovelSupportTests.test_split) ... ok
+test_gap_not_zero_or_contiguous (tests.test_novel_transport.TransportTests.test_gap_not_zero_or_contiguous) ... ok
+test_nominal_legacy_parity (tests.test_novel_transport.TransportTests.test_nominal_legacy_parity) ... ok
+test_packet_manifest (tests.test_novel_transport.TransportTests.test_packet_manifest) ... ok
+test_release_gate (tests.test_novel_transport.TransportTests.test_release_gate) ... ok
+test_stress_transport_ticks (tests.test_novel_transport.TransportTests.test_stress_transport_ticks) ... ok
+test_timing_boundaries (tests.test_novel_transport.TransportTests.test_timing_boundaries) ... ok
+test_fixed_single_delta_and_preserved_phases (tests.test_pick_height.PickHeightTests.test_fixed_single_delta_and_preserved_phases) ... ok
+test_missing_cohort (tests.test_pick_height.PickHeightTests.test_missing_cohort) ... ok
+test_stage_exact_junction (tests.test_pick_height.PickHeightTests.test_stage_exact_junction) ... ok
+test_stock_interpolation_ends_and_stops (tests.test_pick_height.PickHeightTests.test_stock_interpolation_ends_and_stops) ... ok
+test_loss_requires_confirm_before_desk_and_uses_onset (tests.test_preloss_footprint.PrelossFootprintTests.test_loss_requires_confirm_before_desk_and_uses_onset) ... ok
+test_missing_and_quantization (tests.test_preloss_footprint.PrelossFootprintTests.test_missing_and_quantization) ... ok
+test_other_only_same_offset_and_prechecked (tests.test_preloss_footprint.PrelossFootprintTests.test_other_only_same_offset_and_prechecked) ... ok
+test_reject_incomplete (tests.test_preloss_footprint.PrelossFootprintTests.test_reject_incomplete) ... ok
+test_sensor_packet_null_not_zero (tests.test_preloss_footprint.PrelossFootprintTests.test_sensor_packet_null_not_zero) ... ok
+test_alerts_before_cutoff_do_not_use_future (tests.test_preloss_shadow.PrelossTests.test_alerts_before_cutoff_do_not_use_future) ... ok
+test_capture_reset_keeps_the_stock_fixture (tests.test_preloss_shadow.PrelossTests.test_capture_reset_keeps_the_stock_fixture) ... ok
+test_delay_and_phase_and_missing_packet_at_end (tests.test_preloss_shadow.PrelossTests.test_delay_and_phase_and_missing_packet_at_end) ... ok
+test_delivered_lead_uses_boundaries_and_loss_onset (tests.test_preloss_shadow.PrelossTests.test_delivered_lead_uses_boundaries_and_loss_onset) ... ok
+test_invalid_slip_breaks_two_sample_streak (tests.test_preloss_shadow.PrelossTests.test_invalid_slip_breaks_two_sample_streak) ... ok
+test_packet_mask_exact_and_slip_validity (tests.test_preloss_shadow.PrelossTests.test_packet_mask_exact_and_slip_validity) ... ok
+test_all_rows_required (tests.test_pulse_direction.DirectionTests.test_all_rows_required) ... ok
+test_pre_pulse_alarm_and_loss_not_counted_as_causal_warning (tests.test_pulse_direction.DirectionTests.test_pre_pulse_alarm_and_loss_not_counted_as_causal_warning) ... ok
+test_pulse_leaving_carry_leaves_no_force (tests.test_pulse_direction.DirectionTests.test_pulse_leaving_carry_leaves_no_force) ... ok
+test_sign_axis_no_torque_and_exact_duration (tests.test_pulse_direction.DirectionTests.test_sign_axis_no_torque_and_exact_duration) ... ok
+test_zero_matches_unperturbed_reference (tests.test_pulse_direction.DirectionTests.test_zero_matches_unperturbed_reference) ... ok
+test_push_and_rescan (tests.test_push.PushPlanningTest.test_push_and_rescan) ... ok
+test_robust_opening (tests.test_push.PushPlanningTest.test_robust_opening) ... ok
+test_skip_unnecessary_and_unsafe_pushes (tests.test_push.PushPlanningTest.test_skip_unnecessary_and_unsafe_pushes) ... ok
+test_direct_empty_permitted_only_inside_lane (tests.test_recovery_route.RecoveryRouteTests.test_direct_empty_permitted_only_inside_lane) ... ok
+test_extra_cannot_leak_into_recovered_lane (tests.test_recovery_route.RecoveryRouteTests.test_extra_cannot_leak_into_recovered_lane) ... ok
+test_no_fault_and_unrestricted_keep_extra (tests.test_recovery_route.RecoveryRouteTests.test_no_fault_and_unrestricted_keep_extra) ... ok
+test_persistent_no_motion_and_seed_cohort (tests.test_recovery_route.RecoveryRouteTests.test_persistent_no_motion_and_seed_cohort) ... ok
+test_recovered_no_original_bypasses_extra_and_cannot_actuate (tests.test_recovery_route.RecoveryRouteTests.test_recovered_no_original_bypasses_extra_and_cannot_actuate) ... ok
+test_masks_and_threshold (tests.test_retention_chronology.RetentionChronologyTests.test_masks_and_threshold) ... ok
+test_missing_cohort_rejected (tests.test_retention_chronology.RetentionChronologyTests.test_missing_cohort_rejected) ... ok
+test_onset_and_confirmation_differ (tests.test_retention_chronology.RetentionChronologyTests.test_onset_and_confirmation_differ) ... ok
+test_transient_and_censoring (tests.test_retention_chronology.RetentionChronologyTests.test_transient_and_censoring) ... ok
+test_controls (tests.test_risk.CameraTest.test_controls) ... ok
+test_models (tests.test_risk.RiskTest.test_models) ... ok
+test_prices (tests.test_risk.RiskTest.test_prices) ... ok
+test_rescan_and_probe (tests.test_risk.RiskTest.test_rescan_and_probe) ... ok
+test_each_arm_executes_contact_grasp (tests.test_robot_bench.ArmTests.test_each_arm_executes_contact_grasp) ... ok
+test_matched_scenes (tests.test_robot_bench.ArmTests.test_matched_scenes) ... ok
+test_switch_cancels_motion_and_keeps_scene (tests.test_robot_bench.ArmTests.test_switch_cancels_motion_and_keeps_scene) ... rule 0.435 N
+ok
+test_causal_and_nonnegative (tests.test_sensors.BusTests.test_causal_and_nonnegative) ... ok
+test_latency_and_reset (tests.test_sensors.BusTests.test_latency_and_reset) ... ok
+test_seed_matches_before_filter (tests.test_sensors.BusTests.test_seed_matches_before_filter) ... ok
+test_training_seeds_rejected (tests.test_sensors.BusTests.test_training_seeds_rejected) ... ok
+test_clean_is_original_policy (tests.test_sensors.PairedTests.test_clean_is_original_policy) ... ok
+test_no_future_leak (tests.test_sensors.PairedTests.test_no_future_leak) ... ok
+test_robust_replay (tests.test_sensors.PairedTests.test_robust_replay) ... ok
+test_prefix_and_zero_control (tests.test_slip_stress.SlipStressTests.test_prefix_and_zero_control) ... ok
+test_stored_pairs (tests.test_slip_stress.SlipStressTests.test_stored_pairs) ... ok
+test_both_uses_highest_possible_complete_plan (tests.test_stage_height.StageHeightTests.test_both_uses_highest_possible_complete_plan) ... ok
+test_disjoint_edge_quotas_and_no_physics (tests.test_stage_height.StageHeightTests.test_disjoint_edge_quotas_and_no_physics) ... ok
+test_lift_only_never_falls_through_to_lower_hover (tests.test_stage_height.StageHeightTests.test_lift_only_never_falls_through_to_lower_hover) ... ok
+test_noneligible_failure_does_not_replan (tests.test_stage_height.StageHeightTests.test_noneligible_failure_does_not_replan) ... ok
+test_plan_hash_covers_stage_and_command_series (tests.test_stage_height.StageHeightTests.test_plan_hash_covers_stage_and_command_series) ... ok
+test_preserves_stock_when_valid (tests.test_stage_height.StageHeightTests.test_preserves_stock_when_valid) ... ok
+test_archived_paired_rollouts_are_complete (tests.test_support_draws.SupportDrawTests.test_archived_paired_rollouts_are_complete) ... ok
+test_duplicate_support_action_rejected (tests.test_support_draws.SupportDrawTests.test_duplicate_support_action_rejected) ... ok
+test_fresh_seed_blocks_not_used_in_earlier_splits (tests.test_support_draws.SupportDrawTests.test_fresh_seed_blocks_not_used_in_earlier_splits) ... ok
+test_incomplete_support_draw_rejected (tests.test_support_draws.SupportDrawTests.test_incomplete_support_draw_rejected) ... ok
+test_missing_benchmark_rows_rejected (tests.test_support_draws.SupportDrawTests.test_missing_benchmark_rows_rejected) ... ok
+test_original_first_draw_and_ninety_attempt_actors_match (tests.test_support_draws.SupportDrawTests.test_original_first_draw_and_ninety_attempt_actors_match) ... ok
+test_scratch_does_not_depend_on_source_weights (tests.test_support_draws.SupportDrawTests.test_scratch_does_not_depend_on_source_weights) ... ok
+test_arrival_before_end_and_legacy_parity (tests.test_tactile_transport.TransportTests.test_arrival_before_end_and_legacy_parity) ... ok
+test_equal_count_can_have_different_alarm (tests.test_tactile_transport.TransportTests.test_equal_count_can_have_different_alarm) ... ok
+test_joint_vs_stagger_counts_and_partial_block (tests.test_tactile_transport.TransportTests.test_joint_vs_stagger_counts_and_partial_block) ... ok
+test_leads_strict_and_no_missing_targets (tests.test_tactile_transport.TransportTests.test_leads_strict_and_no_missing_targets) ... ok
+test_observer_preserves_exact_stock (tests.test_tactile_transport.TransportTests.test_observer_preserves_exact_stock) ... ok
+test_union_and_no_cached_evidence (tests.test_tactile_transport.TransportTests.test_union_and_no_cached_evidence) ... ok
+test_extra_zero_requires_cup_gate (tests.test_terminal_yaw.TerminalTests.test_extra_zero_requires_cup_gate) ... ok
+test_preserve_old_rank_and_no_missing_path (tests.test_terminal_yaw.TerminalTests.test_preserve_old_rank_and_no_missing_path) ... ok
+test_static_scan_noncontaminating_and_matches_old (tests.test_terminal_yaw.TerminalTests.test_static_scan_noncontaminating_and_matches_old) ... ok
+test_terminal_collision_cannot_pass (tests.test_terminal_yaw.TerminalTests.test_terminal_collision_cannot_pass) ... ok
+test_limit_prevents_closure (tests.test_touch.TouchTest.test_limit_prevents_closure) ... ok
+test_matched_forecasts (tests.test_touch.TouchTest.test_matched_forecasts) ... ok
+test_physical_contact (tests.test_touch.TouchTest.test_physical_contact) ... ok
+test_signals_only (tests.test_touch.TouchTest.test_signals_only) ... ok
+test_paired_evaluation (tests.test_transfer_ppo.TransferTest.test_paired_evaluation) ... ok
+test_refit_and_leave_one_out (tests.test_transfer_ppo.TransferTest.test_refit_and_leave_one_out) ... ok
+test_axis_and_sign (tests.test_transverse_contact.TransverseContactTests.test_axis_and_sign) ... ok
+test_cohort (tests.test_transverse_contact.TransverseContactTests.test_cohort) ... ok
+test_frozen_dev_rejects_new_collision_despite_net_gain (tests.test_transverse_contact.TransverseContactTests.test_frozen_dev_rejects_new_collision_despite_net_gain) ... ok
+test_measurement_gate (tests.test_transverse_contact.TransverseContactTests.test_measurement_gate) ... ok
+test_body_grasp_provides_clean_upright_reference (tests.test_upright_mug_trial.UprightMugTests.test_body_grasp_provides_clean_upright_reference) ... ok
+test_side_rest_passes_legacy_pose_only_but_not_upright_gate (tests.test_upright_mug_trial.UprightMugTests.test_side_rest_passes_legacy_pose_only_but_not_upright_gate) ... ok
+test_frozen_manifest (tests.test_visibility_spatial.VisibilitySpatialTests.test_frozen_manifest) ... ok
+test_guard_nonempty_fit_exact (tests.test_visibility_spatial.VisibilitySpatialTests.test_guard_nonempty_fit_exact) ... ok
+test_outcome_distinction (tests.test_visibility_spatial.VisibilitySpatialTests.test_outcome_distinction) ... ok
+test_direct_enumeration (tests.test_visibility_windows.WindowTests.test_direct_enumeration) ... ok
+test_global_parity (tests.test_visibility_windows.WindowTests.test_global_parity) ... ok
+test_overlapping_recovers_corner (tests.test_visibility_windows.WindowTests.test_overlapping_recovers_corner) ... ok
+test_support_and_exclusion (tests.test_visibility_windows.WindowTests.test_support_and_exclusion) ... ok
+test_unsupported_and_guard_invariance (tests.test_visibility_windows.WindowTests.test_unsupported_and_guard_invariance) ... ok
+test_zero_missing_no_joint (tests.test_visibility_windows.WindowTests.test_zero_missing_no_joint) ... ok
+test_blank_frame_fails_closed (tests.test_vision.VisualTests.test_blank_frame_fails_closed) ... ok
+test_camera_changes_only_observation (tests.test_vision.VisualTests.test_camera_changes_only_observation) ... ok
+test_command_does_not_query_truth (tests.test_vision.VisualTests.test_command_does_not_query_truth) ... ok
+test_three_shapes_with_glare (tests.test_vision.VisualTests.test_three_shapes_with_glare) ... ok
+test_fixed_design_matches_reward_blind_preregistration (tests.test_within_item_pose.WithinItemPoseTests.test_fixed_design_matches_reward_blind_preregistration) ... ok
+test_new_evaluation_fixtures_are_disjoint (tests.test_within_item_pose.WithinItemPoseTests.test_new_evaluation_fixtures_are_disjoint) ... ok
+test_pose_interactions_add_two_rank_directions (tests.test_within_item_pose.WithinItemPoseTests.test_pose_interactions_add_two_rank_directions) ... ok
+test_same_frozen_source_and_zero_padded_ablation (tests.test_within_item_pose.WithinItemPoseTests.test_same_frozen_source_and_zero_padded_ablation) ... ok
+test_support_validation_rejects_duplicate_action (tests.test_within_item_pose.WithinItemPoseTests.test_support_validation_rejects_duplicate_action) ... ok
+test_validation_rejects_invalid_centering_group (tests.test_within_item_pose.WithinItemPoseTests.test_validation_rejects_invalid_centering_group) ... ok
+test_expected_preexisting_ik_pair_is_detected (tests.test_yaw_ik_guard.GuardTests.test_expected_preexisting_ik_pair_is_detected) ... ok
+test_holdout_is_disjoint (tests.test_yaw_ik_guard.GuardTests.test_holdout_is_disjoint) ... ok
+test_real_preflight_does_not_move_physics_data (tests.test_yaw_ik_guard.GuardTests.test_real_preflight_does_not_move_physics_data) ... ok
+test_router_does_not_reach_past_ik (tests.test_yaw_ik_guard.GuardTests.test_router_does_not_reach_past_ik) ... ok
+test_unrelated_value_error_is_not_caught (tests.test_yaw_ik_guard.GuardTests.test_unrelated_value_error_is_not_caught) ... ok
+test_clips_heading_preserves_other_axes_and_caps_yaw (tests.test_yaw_residual.YawResidualTests.test_clips_heading_preserves_other_axes_and_caps_yaw) ... ok
+test_disjoint_new_holdout (tests.test_yaw_residual.YawResidualTests.test_disjoint_new_holdout) ... ok
+test_exact_zero_beta_is_identity (tests.test_yaw_residual.YawResidualTests.test_exact_zero_beta_is_identity) ... ok
+test_frozen_fit_matches_independent_slope_calculation (tests.test_yaw_residual.YawResidualTests.test_frozen_fit_matches_independent_slope_calculation) ... ok
+test_hard_action_bounds_cannot_be_exceeded (tests.test_yaw_residual.YawResidualTests.test_hard_action_bounds_cannot_be_exceeded) ... ok
+
+======================================================================
+FAIL: test_saved_policy_and_pairs (tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./grasp84/tests/test_mug_thread.py", line 55, in test_saved_policy_and_pairs
+    np.testing.assert_allclose(model[key],weights[key],atol=1e-7)
+  File "./mj41-runtime/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "./mj41-runtime/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=1e-07, atol=1e-07
+
+Mismatched elements: 55 / 120 (45.8%)
+First 5 mismatches are at indices:
+ [65]: 0.8736117532206714 (ACTUAL), 0.8736121014231166 (DESIRED)
+ [66]: 0.8738102583282861 (ACTUAL), 0.8738116467259162 (DESIRED)
+ [67]: 0.8730694728363166 (ACTUAL), 0.8730731997959655 (DESIRED)
+ [68]: 0.8727116897903141 (ACTUAL), 0.8727206671346588 (DESIRED)
+ [69]: 0.8726263710825632 (ACTUAL), 0.8726413238070234 (DESIRED)
+Max absolute difference among violations: 0.00401751
+Max relative difference among violations: 0.0046046
+ ACTUAL: array([-0.532391, -0.475433, -0.40258 , -0.325194, -0.243311, -0.153654,
+       -0.061702,  0.027063,  0.102386,  0.169455,  0.238124,  0.308509,
+        0.371428,  0.431217,  0.494916,  0.548753,  0.588898,  0.630255,...
+ DESIRED: array([-0.532391, -0.475433, -0.40258 , -0.325194, -0.243311, -0.153654,
+       -0.061702,  0.027063,  0.102386,  0.169455,  0.238124,  0.308509,
+        0.371428,  0.431217,  0.494916,  0.548753,  0.588898,  0.630255,...
+
+----------------------------------------------------------------------
+Ran 357 tests in 481.902s
+
+FAILED (failures=1)
