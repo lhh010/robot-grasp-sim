@@ -1,0 +1,2738 @@
+{
+  "admission_disagreement": {
+    "blend": 0,
+    "quintic": 0
+  },
+  "assigned": 48,
+  "by_identity": {
+    "dev_0": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "high_load": {
+            "new": 2,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 0
+          },
+          "strict": {
+            "new": 2,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 2,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3199352245278138,
+              0.8702923618119458
+            ],
+            "carry": [
+              0.27164332987405143,
+              24.72530753594468
+            ],
+            "close": [
+              0.0015543290030191402,
+              0.8023535973464443
+            ],
+            "lift": [
+              0.20194873717266912,
+              23.376441913732208
+            ],
+            "lift_early": [
+              0.10979542120256863,
+              1.1431798523500138
+            ],
+            "lift_later": [
+              0.20194873717266912,
+              23.376441913732208
+            ],
+            "lower": [
+              0.22756698457830768,
+              24.76323584179948
+            ],
+            "place": [
+              0.19943514951572103,
+              23.74806792709708
+            ],
+            "release": [
+              0.0011702749093494972,
+              0.637092597339204
+            ],
+            "retreat": [
+              0.24121137564224698,
+              25.015714391104133
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 4
+          },
+          "collision": 4,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.4290254473888764,
+            27.64304285865493
+          ],
+          "lift_joint_target_peak": [
+            2.371204144638289,
+            883.4850072263652
+          ],
+          "loss_phase": {
+            "lift": 4
+          },
+          "max_rise_range_mm": [
+            124.58811055066145,
+            129.08412335387825
+          ],
+          "mutual": 4,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.5916229292563125,
+          "placement": 0,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 0
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3199352245278138,
+              0.8702923618119458
+            ],
+            "carry": [
+              0.2719739263059093,
+              24.372049205676383
+            ],
+            "close": [
+              0.0015543290030191402,
+              0.8023535973464443
+            ],
+            "lift": [
+              0.22890626906878267,
+              24.39388766632989
+            ],
+            "lift_early": [
+              0.09392031555586981,
+              0.8974323854110969
+            ],
+            "lift_later": [
+              0.22890626906878267,
+              24.39388766632989
+            ],
+            "lower": [
+              0.22756698457830768,
+              24.76323584179948
+            ],
+            "place": [
+              0.19947232925068403,
+              23.71392743779506
+            ],
+            "release": [
+              0.01942132558165619,
+              0.6370710084611201
+            ],
+            "retreat": [
+              0.2411113928054946,
+              25.040874536785847
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 4
+          },
+          "collision": 4,
+          "duration_s": 35.239999999998446,
+          "high_load": 3,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.6076527278561237,
+            34.093320064210175
+          ],
+          "lift_joint_target_peak": [
+            2.8099207776617896,
+            1079.763507100838
+          ],
+          "loss_phase": {
+            "lift": 1,
+            "place": 3
+          },
+          "max_rise_range_mm": [
+            127.98692158425251,
+            136.270575118014
+          ],
+          "mutual": 4,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 16.88938183988854,
+          "placement": 0,
+          "release": 1,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 0
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3199352245278138,
+              0.8702923618119458
+            ],
+            "carry": [
+              0.27195812325232116,
+              24.380170132510003
+            ],
+            "close": [
+              0.0015543290030191402,
+              0.8023535973464443
+            ],
+            "lift": [
+              0.2539728862506889,
+              24.865166722592203
+            ],
+            "lift_early": [
+              0.07834011787290228,
+              1.039157770270113
+            ],
+            "lift_later": [
+              0.2539728862506889,
+              24.865166722592203
+            ],
+            "lower": [
+              0.22756698457830768,
+              24.76323584179948
+            ],
+            "place": [
+              0.19939656126619834,
+              23.63435932303652
+            ],
+            "release": [
+              0.0214694752463434,
+              1.842099814134398
+            ],
+            "retreat": [
+              0.24120905855529015,
+              25.00997366891641
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 2
+          },
+          "collision": 2,
+          "duration_s": 35.239999999998446,
+          "high_load": 2,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.78628000832326,
+            38.44374123196381
+          ],
+          "lift_joint_target_peak": [
+            3.184497765341132,
+            1200.7086398958534
+          ],
+          "loss_phase": {
+            "place": 2
+          },
+          "max_rise_range_mm": [
+            134.08634247659555,
+            138.55968887020003
+          ],
+          "mutual": 2,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 27.760544053274792,
+          "placement": 2,
+          "release": 2,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        }
+      }
+    },
+    "dev_1": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 3
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 3
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 3
+          },
+          "strict": {
+            "new": 3,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 4
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 3
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 3
+          },
+          "strict": {
+            "new": 4,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 4,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.32002898458812296,
+              0.8714668518241582
+            ],
+            "carry": [
+              0.2721823785707492,
+              24.378283422219337
+            ],
+            "close": [
+              0.0015541615148658035,
+              0.8023519132551786
+            ],
+            "lift": [
+              0.2019717351359591,
+              23.38397938435291
+            ],
+            "lift_early": [
+              0.10983297892012155,
+              1.1569684517124368
+            ],
+            "lift_later": [
+              0.2019717351359591,
+              23.38397938435291
+            ],
+            "lower": [
+              0.22756694161333835,
+              24.761167157706097
+            ],
+            "place": [
+              0.19939856797579433,
+              23.717710595014648
+            ],
+            "release": [
+              0.02035543520971658,
+              0.6370709936890928
+            ],
+            "retreat": [
+              0.24109077439497067,
+              25.042420712607388
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 4
+          },
+          "collision": 4,
+          "duration_s": 35.239999999998446,
+          "high_load": 3,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.4286580035360874,
+            27.641181864990205
+          ],
+          "lift_joint_target_peak": [
+            2.3711695726735815,
+            883.0665939258823
+          ],
+          "loss_phase": {
+            "lift": 1,
+            "place": 3
+          },
+          "max_rise_range_mm": [
+            130.51829546240387,
+            136.13817391605036
+          ],
+          "mutual": 4,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 17.222105976597604,
+          "placement": 0,
+          "release": 1,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 0
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.32002898458812296,
+              0.8714668518241582
+            ],
+            "carry": [
+              0.2721788814921616,
+              24.391802431928603
+            ],
+            "close": [
+              0.0015541615148658035,
+              0.8023519132551786
+            ],
+            "lift": [
+              0.2289175764185787,
+              24.557863217537296
+            ],
+            "lift_early": [
+              0.09381031714444175,
+              0.9772147063656716
+            ],
+            "lift_later": [
+              0.2289175764185787,
+              24.557863217537296
+            ],
+            "lower": [
+              0.22756694161333835,
+              24.761167157706097
+            ],
+            "place": [
+              0.19937086083371366,
+              23.45945481514884
+            ],
+            "release": [
+              0.020060497111188662,
+              0.636711138973468
+            ],
+            "retreat": [
+              0.2412110537185817,
+              25.014872449799224
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 3
+          },
+          "collision": 1,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.607239353753176,
+            34.0893107444451
+          ],
+          "lift_joint_target_peak": [
+            2.8098985188237666,
+            1079.304128194406
+          ],
+          "loss_phase": {
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            134.11843598960843,
+            140.3722201752677
+          ],
+          "mutual": 1,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 25.238310487624712,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 3
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.32002898458812296,
+              0.8714668518241582
+            ],
+            "carry": [
+              0.2721762821802344,
+              24.40251195783229
+            ],
+            "close": [
+              0.0015541615148658035,
+              0.8023519132551786
+            ],
+            "lift": [
+              0.2538140475257354,
+              24.919613657332693
+            ],
+            "lift_early": [
+              0.07825525300376271,
+              1.0189967512162912
+            ],
+            "lift_later": [
+              0.2538140475257354,
+              24.919613657332693
+            ],
+            "lower": [
+              0.22756694161333835,
+              24.761167157706097
+            ],
+            "place": [
+              0.19449425492841008,
+              14.953726509556164
+            ],
+            "release": [
+              0.0014242935710530834,
+              0.6367735889412013
+            ],
+            "retreat": [
+              0.2412108126068115,
+              25.014275111756984
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.7858207039702645,
+            38.43772313213978
+          ],
+          "lift_joint_target_peak": [
+            3.1844485552215,
+            1200.5210500998508
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            142.46882505759402,
+            145.7824534616264
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.5788459040208436,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      }
+    },
+    "dev_2": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 4,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.31996894608288573,
+              0.8712933310552585
+            ],
+            "carry": [
+              0.2721265806569126,
+              24.390285464324414
+            ],
+            "close": [
+              0.0015544515157527626,
+              0.8023547815396253
+            ],
+            "lift": [
+              0.2019894872053507,
+              23.4339061991206
+            ],
+            "lift_early": [
+              0.10983856543084719,
+              1.0098206514585049
+            ],
+            "lift_later": [
+              0.2019894872053507,
+              23.4339061991206
+            ],
+            "lower": [
+              0.22756689659288237,
+              24.76463944592552
+            ],
+            "place": [
+              0.19449188415209598,
+              14.949252795439547
+            ],
+            "release": [
+              0.0014249881362096697,
+              0.63683894065668
+            ],
+            "retreat": [
+              0.2412122239980155,
+              25.01777921541748
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.4292882713506927,
+            27.64437737326486
+          ],
+          "lift_joint_target_peak": [
+            2.3711350312325408,
+            883.7845009568474
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            138.23913172191453,
+            142.19676575722835
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.5830085178550096,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.31996894608288573,
+              0.8712933310552585
+            ],
+            "carry": [
+              0.27212438428333185,
+              24.399800309526338
+            ],
+            "close": [
+              0.0015544515157527626,
+              0.8023547815396253
+            ],
+            "lift": [
+              0.22892278231760813,
+              24.475110271927367
+            ],
+            "lift_early": [
+              0.09386280887218858,
+              0.806455189321222
+            ],
+            "lift_later": [
+              0.22892278231760813,
+              24.475110271927367
+            ],
+            "lower": [
+              0.22756689659288237,
+              24.76463944592552
+            ],
+            "place": [
+              0.1944952988661508,
+              14.955143032913742
+            ],
+            "release": [
+              0.0014238075750997593,
+              0.6369338647828413
+            ],
+            "retreat": [
+              0.24121218289732702,
+              25.01767739259829
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.6079484046473969,
+            34.09619211697245
+          ],
+          "lift_joint_target_peak": [
+            2.8098762867838354,
+            1080.0923108748584
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            142.8918268241635,
+            144.5284538068842
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.584086200722544,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.31996894608288573,
+              0.8712933310552585
+            ],
+            "carry": [
+              0.2721337527915133,
+              24.406683370216715
+            ],
+            "close": [
+              0.0015544515157527626,
+              0.8023547815396253
+            ],
+            "lift": [
+              0.2540828814116636,
+              24.930568943212833
+            ],
+            "lift_early": [
+              0.07826115354270635,
+              1.0297554049754967
+            ],
+            "lift_later": [
+              0.2540828814116636,
+              24.930568943212833
+            ],
+            "lower": [
+              0.22756689659288237,
+              24.76463944592552
+            ],
+            "place": [
+              0.19449295525466567,
+              14.959997214059904
+            ],
+            "release": [
+              0.001424385849964982,
+              0.6367251964331881
+            ],
+            "retreat": [
+              0.24121167300611643,
+              25.016414186482297
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.786608537944212,
+            38.448050919070994
+          ],
+          "lift_joint_target_peak": [
+            3.184399387361467,
+            1200.8429770969665
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            145.8661977772231,
+            148.34275659514483
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.5779384111141739,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      }
+    },
+    "dev_3": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 4,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3199395192730466,
+              0.8691170411434398
+            ],
+            "carry": [
+              0.27217264894137444,
+              24.41255628409954
+            ],
+            "close": [
+              0.0015544421516820756,
+              0.8023559120005298
+            ],
+            "lift": [
+              0.20201097878521615,
+              23.459255484245496
+            ],
+            "lift_early": [
+              0.10984716562710198,
+              1.0333949708820243
+            ],
+            "lift_later": [
+              0.20201097878521615,
+              23.459255484245496
+            ],
+            "lower": [
+              0.2275656465773618,
+              24.766985222537187
+            ],
+            "place": [
+              0.1944908029591022,
+              14.964890603653743
+            ],
+            "release": [
+              0.0014240161432086053,
+              0.6368649709562805
+            ],
+            "retreat": [
+              0.24121357239858035,
+              25.02109767142807
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.4294003653648746,
+            27.644947400068396
+          ],
+          "lift_joint_target_peak": [
+            2.370377510795912,
+            883.91228847998
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            143.41698632603135,
+            148.67973531230805
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.679693987342428,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3199395192730466,
+              0.8691170411434398
+            ],
+            "carry": [
+              0.27217192805747675,
+              24.415217330838676
+            ],
+            "close": [
+              0.0015544421516820756,
+              0.8023559120005298
+            ],
+            "lift": [
+              0.22893149038953392,
+              24.497060148203694
+            ],
+            "lift_early": [
+              0.09385688613620055,
+              0.8159433006947472
+            ],
+            "lift_later": [
+              0.22893149038953392,
+              24.497060148203694
+            ],
+            "lower": [
+              0.2275656465773618,
+              24.766985222537187
+            ],
+            "place": [
+              0.1944879949771662,
+              14.96784873403256
+            ],
+            "release": [
+              0.0014244492915807814,
+              0.6367261476644098
+            ],
+            "retreat": [
+              0.24121303668699862,
+              25.0197705173258
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.6080745103428384,
+            34.097418127487785
+          ],
+          "lift_joint_target_peak": [
+            2.8093905356819935,
+            1080.2326011743469
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            147.69578751997324,
+            150.0966236701411
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.5741694153980885,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3199395192730466,
+              0.8691170411434398
+            ],
+            "carry": [
+              0.2721712383719787,
+              24.414550345997522
+            ],
+            "close": [
+              0.0015544421516820756,
+              0.8023559120005298
+            ],
+            "lift": [
+              0.25378100146388927,
+              24.950255326641827
+            ],
+            "lift_early": [
+              0.07827101746921043,
+              1.0313386248275749
+            ],
+            "lift_later": [
+              0.25378100146388927,
+              24.950255326641827
+            ],
+            "lower": [
+              0.2275656465773618,
+              24.766985222537187
+            ],
+            "place": [
+              0.19448654443287536,
+              14.967893572421199
+            ],
+            "release": [
+              0.0014247568155396704,
+              0.6367794554296375
+            ],
+            "retreat": [
+              0.2412123075143249,
+              25.01796407652796
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.7867486553208023,
+            38.44989028187196
+          ],
+          "lift_joint_target_peak": [
+            3.1833207959753307,
+            1200.900311909947
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            148.52154606575746,
+            151.50848588185238
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.5796458638938417,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "5971000": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 3,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.2992225909409406,
+              0.8054621109455543
+            ],
+            "carry": [
+              0.26024606773119746,
+              20.271541286943535
+            ],
+            "close": [
+              0.0015360525467247954,
+              0.8019648737981613
+            ],
+            "lift": [
+              0.19787789902566075,
+              23.459255484245496
+            ],
+            "lift_early": [
+              0.10983159913566222,
+              1.1569684517124368
+            ],
+            "lift_later": [
+              0.19787789902566075,
+              23.459255484245496
+            ],
+            "lower": [
+              0.22756698457830768,
+              24.41346299237756
+            ],
+            "place": [
+              0.19937723984429254,
+              23.424838717157556
+            ],
+            "release": [
+              0.0013971291585862132,
+              0.6370710084502362
+            ],
+            "retreat": [
+              0.2405430829074009,
+              24.628743575046784
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 2
+          },
+          "collision": 2,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.3435026004640083,
+            27.4028312131358
+          ],
+          "lift_joint_target_peak": [
+            2.371204144638289,
+            860.4954894401994
+          ],
+          "loss_phase": {
+            "lift": 2
+          },
+          "max_rise_range_mm": [
+            129.08412335387825,
+            143.41698632603135
+          ],
+          "mutual": 2,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.679693987342428,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.2992225909409406,
+              0.8054621109455543
+            ],
+            "carry": [
+              0.2602564501066615,
+              20.27771981529833
+            ],
+            "close": [
+              0.0015360525467247954,
+              0.8019648737981613
+            ],
+            "lift": [
+              0.22890674647827944,
+              24.557863217537296
+            ],
+            "lift_early": [
+              0.09392031555586981,
+              0.8083475496461171
+            ],
+            "lift_later": [
+              0.22890674647827944,
+              24.557863217537296
+            ],
+            "lower": [
+              0.22756698457830768,
+              24.41346299237756
+            ],
+            "place": [
+              0.19937723984432065,
+              23.45945481514884
+            ],
+            "release": [
+              0.020060497111188662,
+              0.6370710084611201
+            ],
+            "retreat": [
+              0.24054247803242007,
+              24.627205917754253
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 2
+          },
+          "collision": 2,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.5111694371642281,
+            33.36056340529081
+          ],
+          "lift_joint_target_peak": [
+            2.8099207776617896,
+            1029.558597852684
+          ],
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            127.98692158425251,
+            147.69578751997324
+          ],
+          "mutual": 2,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 25.238310487624712,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.2992225909409406,
+              0.8054621109455543
+            ],
+            "carry": [
+              0.2602504180426762,
+              20.277723090911152
+            ],
+            "close": [
+              0.0015360525467247954,
+              0.8019648737981613
+            ],
+            "lift": [
+              0.2539728862506889,
+              24.950255326641827
+            ],
+            "lift_early": [
+              0.07834011787290228,
+              0.9891738248069857
+            ],
+            "lift_later": [
+              0.2539728862506889,
+              24.950255326641827
+            ],
+            "lower": [
+              0.22756698457830768,
+              24.41346299237756
+            ],
+            "place": [
+              0.19938717709336898,
+              23.427018168459654
+            ],
+            "release": [
+              0.0214694752463434,
+              1.842099814134398
+            ],
+            "retreat": [
+              0.2405425381820965,
+              24.653913635757828
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 3
+          },
+          "collision": 1,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.6791622405094575,
+            37.24588743096724
+          ],
+          "lift_joint_target_peak": [
+            3.184497765341132,
+            1163.3875805939913
+          ],
+          "loss_phase": {
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            134.08634247659555,
+            148.52154606575746
+          ],
+          "mutual": 1,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 27.760544053274792,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 3
+        }
+      }
+    },
+    "5971001": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 3,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3086181088478004,
+              0.8210893628118614
+            ],
+            "carry": [
+              0.2492525166980668,
+              19.551947155390945
+            ],
+            "close": [
+              0.0015544515157527626,
+              0.8023559120005298
+            ],
+            "lift": [
+              0.20201097878521615,
+              23.1269267214806
+            ],
+            "lift_early": [
+              0.10984716562710198,
+              1.1431798523500138
+            ],
+            "lift_later": [
+              0.20201097878521615,
+              23.1269267214806
+            ],
+            "lower": [
+              0.22628690061979792,
+              24.766985222537187
+            ],
+            "place": [
+              0.1994209843154781,
+              23.657411334312286
+            ],
+            "release": [
+              0.02035543520971658,
+              0.6370869937786955
+            ],
+            "retreat": [
+              0.24115826056510928,
+              24.914453045493794
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 2
+          },
+          "collision": 2,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.4294003653648746,
+            27.644947400068396
+          ],
+          "lift_joint_target_peak": [
+            2.32916315460302,
+            883.91228847998
+          ],
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            126.2645296756997,
+            148.42186641752392
+          ],
+          "mutual": 2,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 17.141032601955253,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3086181088478004,
+              0.8210893628118614
+            ],
+            "carry": [
+              0.24924008262969255,
+              19.547595572299326
+            ],
+            "close": [
+              0.0015544515157527626,
+              0.8023559120005298
+            ],
+            "lift": [
+              0.22714680537667467,
+              24.3189364159466
+            ],
+            "lift_early": [
+              0.09384030543680223,
+              0.9772147063656716
+            ],
+            "lift_later": [
+              0.22714680537667467,
+              24.3189364159466
+            ],
+            "lower": [
+              0.22628690061979792,
+              24.766985222537187
+            ],
+            "place": [
+              0.19939670535525766,
+              23.634464766233734
+            ],
+            "release": [
+              0.01942132558165619,
+              0.6369338647828413
+            ],
+            "retreat": [
+              0.24115803773727426,
+              24.914823567349885
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 3
+          },
+          "collision": 1,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.6080745103428384,
+            34.097418127487785
+          ],
+          "lift_joint_target_peak": [
+            2.7960781973410396,
+            1080.2326011743469
+          ],
+          "loss_phase": {
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            136.270575118014,
+            149.9944997967893
+          ],
+          "mutual": 1,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 16.88938183988854,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 3
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.3086181088478004,
+              0.8210893628118614
+            ],
+            "carry": [
+              0.24925610917889607,
+              19.55249865090978
+            ],
+            "close": [
+              0.0015544515157527626,
+              0.8023559120005298
+            ],
+            "lift": [
+              0.2460317997158088,
+              24.15684257371646
+            ],
+            "lift_early": [
+              0.07830537185179041,
+              1.039157770270113
+            ],
+            "lift_later": [
+              0.2460317997158088,
+              24.15684257371646
+            ],
+            "lower": [
+              0.22628690061979792,
+              24.766985222537187
+            ],
+            "place": [
+              0.19939656126619834,
+              23.63435932303652
+            ],
+            "release": [
+              0.019412432878193574,
+              0.6366852239984381
+            ],
+            "retreat": [
+              0.2411587483197309,
+              24.9144893179456
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 3
+          },
+          "collision": 1,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.7867486553208023,
+            38.44989028187196
+          ],
+          "lift_joint_target_peak": [
+            3.122446759378422,
+            1200.900311909947
+          ],
+          "loss_phase": {
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            136.2762147972302,
+            151.50848588185238
+          ],
+          "mutual": 1,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 16.874227058970654,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 3
+        }
+      }
+    },
+    "5971002": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 2,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 4,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.32002898458812296,
+              0.8714668518241582
+            ],
+            "carry": [
+              0.2721823785707492,
+              24.72530753594468
+            ],
+            "close": [
+              0.0015305991828726921,
+              0.8019904690390806
+            ],
+            "lift": [
+              0.19792031447045377,
+              22.548995525898803
+            ],
+            "lift_early": [
+              0.1098311894861371,
+              1.0548961030401003
+            ],
+            "lift_later": [
+              0.19792031447045377,
+              22.548995525898803
+            ],
+            "lower": [
+              0.22696345057174264,
+              24.196974397318616
+            ],
+            "place": [
+              0.19943514951572103,
+              23.74806792709708
+            ],
+            "release": [
+              0.018210866027041844,
+              0.6370912253129432
+            ],
+            "retreat": [
+              0.24121357239858035,
+              25.042420712607388
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 2
+          },
+          "collision": 2,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.3571891985859619,
+            27.40317141018689
+          ],
+          "lift_joint_target_peak": [
+            2.3608239871648893,
+            859.4415273001642
+          ],
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            127.28053427496472,
+            148.67973531230805
+          ],
+          "mutual": 2,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 16.229211127313615,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.32002898458812296,
+              0.8714668518241582
+            ],
+            "carry": [
+              0.2721788814921616,
+              24.415217330838676
+            ],
+            "close": [
+              0.0015305991828726921,
+              0.8019904690390806
+            ],
+            "lift": [
+              0.2285246587624961,
+              23.714747215793874
+            ],
+            "lift_early": [
+              0.09384800766445667,
+              0.8345366616638978
+            ],
+            "lift_later": [
+              0.2285246587624961,
+              23.714747215793874
+            ],
+            "lower": [
+              0.22696345057174264,
+              24.196974397318616
+            ],
+            "place": [
+              0.19939256333770192,
+              23.71392743779506
+            ],
+            "release": [
+              0.017533121061868016,
+              0.636711138973468
+            ],
+            "retreat": [
+              0.24121303668699862,
+              25.040874536785847
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 3
+          },
+          "collision": 1,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.526611348151019,
+            33.43455985145572
+          ],
+          "lift_joint_target_peak": [
+            2.8036050067733465,
+            1025.5239362534362
+          ],
+          "loss_phase": {
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            135.46605398174236,
+            150.0966236701411
+          ],
+          "mutual": 1,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 15.943591928166477,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 3
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.32002898458812296,
+              0.8714668518241582
+            ],
+            "carry": [
+              0.2721762821802344,
+              24.414550345997522
+            ],
+            "close": [
+              0.0015305991828726921,
+              0.8019904690390806
+            ],
+            "lift": [
+              0.2540828814116636,
+              24.118625772414003
+            ],
+            "lift_early": [
+              0.07823897029698673,
+              0.9430292662300674
+            ],
+            "lift_later": [
+              0.2540828814116636,
+              24.118625772414003
+            ],
+            "lower": [
+              0.22696345057174264,
+              24.196974397318616
+            ],
+            "place": [
+              0.19449425492841008,
+              14.967893572421199
+            ],
+            "release": [
+              0.0014246813329921385,
+              0.6378633566132988
+            ],
+            "retreat": [
+              0.2412123075143249,
+              25.01796407652796
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.6963207888580634,
+            37.390143724710946
+          ],
+          "lift_joint_target_peak": [
+            3.1696612753275843,
+            1167.8783191818031
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            138.3255792164464,
+            150.39570122001234
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.6344204567629155,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      }
+    },
+    "5971003": {
+      "admission_disagreement": {
+        "blend": 0,
+        "quintic": 0
+      },
+      "assigned": 12,
+      "contrasts": {
+        "blend": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 1,
+            "removed": 0
+          }
+        },
+        "quintic": {
+          "collision": {
+            "new": 0,
+            "removed": 2
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "no_scored_lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 2,
+            "removed": 0
+          }
+        }
+      },
+      "executed": 12,
+      "hindsight_success": 4,
+      "n": 4,
+      "totals": {
+        "baseline": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.2975151851328833,
+              0.787575587911197
+            ],
+            "carry": [
+              0.24457376668105066,
+              20.011785846440095
+            ],
+            "close": [
+              0.0015311384222399663,
+              0.802067353909945
+            ],
+            "lift": [
+              0.19753348729266965,
+              22.66094686334302
+            ],
+            "lift_early": [
+              0.10983410776583057,
+              1.072813160109282
+            ],
+            "lift_later": [
+              0.19753348729266965,
+              22.66094686334302
+            ],
+            "lower": [
+              0.22612537026778906,
+              24.300559626925494
+            ],
+            "place": [
+              0.19942405792131726,
+              23.680185369180585
+            ],
+            "release": [
+              0.01930779222578781,
+              0.637092597339204
+            ],
+            "retreat": [
+              0.24117124009774585,
+              24.946951674296223
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 2
+          },
+          "collision": 2,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.3720079351586811,
+            27.42345959926007
+          ],
+          "lift_joint_target_peak": [
+            2.3507970663162734,
+            858.8483268703455
+          ],
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            124.58811055066145,
+            146.4481375779146
+          ],
+          "mutual": 2,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 17.222105976597604,
+          "placement": 2,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 2
+        },
+        "blend": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.2975151851328833,
+              0.787575587911197
+            ],
+            "carry": [
+              0.24457671823360036,
+              20.01411855006607
+            ],
+            "close": [
+              0.0015311384222399663,
+              0.802067353909945
+            ],
+            "lift": [
+              0.22893149038953392,
+              23.791000272597028
+            ],
+            "lift_early": [
+              0.09384642420543486,
+              0.8473149784880025
+            ],
+            "lift_later": [
+              0.22893149038953392,
+              23.791000272597028
+            ],
+            "lower": [
+              0.22612537026778906,
+              24.300559626925494
+            ],
+            "place": [
+              0.19947232925068403,
+              23.645075191447084
+            ],
+            "release": [
+              0.01838594322435455,
+              0.6367288857779163
+            ],
+            "retreat": [
+              0.24117120506171252,
+              24.94629971070944
+            ]
+          },
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 3
+          },
+          "collision": 1,
+          "duration_s": 35.239999999998446,
+          "high_load": 1,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.5432799537078434,
+            33.53625456342657
+          ],
+          "lift_joint_target_peak": [
+            2.7984488898864512,
+            1021.6517096598154
+          ],
+          "loss_phase": {
+            "place": 1
+          },
+          "max_rise_range_mm": [
+            133.96811414120344,
+            148.531707877287
+          ],
+          "mutual": 1,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 16.576307942020787,
+          "placement": 3,
+          "release": 3,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 3
+        },
+        "quintic": {
+          "actual_tcp_peak": {
+            "approach": [
+              0.2975151851328833,
+              0.787575587911197
+            ],
+            "carry": [
+              0.2446145924163055,
+              20.013795383023915
+            ],
+            "close": [
+              0.0015311384222399663,
+              0.802067353909945
+            ],
+            "lift": [
+              0.2502429765430398,
+              23.668175498854257
+            ],
+            "lift_early": [
+              0.07824580947925017,
+              0.9589687857763677
+            ],
+            "lift_later": [
+              0.2502429765430398,
+              23.668175498854257
+            ],
+            "lower": [
+              0.22612537026778906,
+              24.300559626925494
+            ],
+            "place": [
+              0.19448523872643306,
+              14.77315672890198
+            ],
+            "release": [
+              0.0014640411303997194,
+              0.6367422874091818
+            ],
+            "retreat": [
+              0.24117054515623781,
+              24.92514325110159
+            ]
+          },
+          "chronology": {
+            "no_confirmed_loss": 4
+          },
+          "collision": 0,
+          "duration_s": 35.239999999998446,
+          "high_load": 0,
+          "lift": 4,
+          "lift_categories": {
+            "scored_lift": 4
+          },
+          "lift_joint_reference_peak": [
+            1.7148424002436657,
+            37.56942002183794
+          ],
+          "lift_joint_target_peak": [
+            3.155171727471234,
+            1173.4618493924597
+          ],
+          "loss_phase": {},
+          "max_rise_range_mm": [
+            138.55968887020003,
+            149.05007391315135
+          ],
+          "mutual": 0,
+          "n": 4,
+          "no_lift_rise_mm": [],
+          "peak_N": 0.5785284550012229,
+          "placement": 4,
+          "release": 4,
+          "statuses": {
+            "executed": 4
+          },
+          "strict": 4
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "blend": {
+      "collision": {
+        "new": 0,
+        "removed": 3
+      },
+      "high_load": {
+        "new": 4,
+        "removed": 3
+      },
+      "no_scored_lift": {
+        "new": 0,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 4,
+        "removed": 3
+      },
+      "strict": {
+        "new": 3,
+        "removed": 0
+      }
+    },
+    "quintic": {
+      "collision": {
+        "new": 0,
+        "removed": 6
+      },
+      "high_load": {
+        "new": 2,
+        "removed": 3
+      },
+      "no_scored_lift": {
+        "new": 0,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 2,
+        "removed": 3
+      },
+      "strict": {
+        "new": 6,
+        "removed": 0
+      }
+    }
+  },
+  "executed": 48,
+  "hindsight_success": 14,
+  "n": 16,
+  "selected": null,
+  "split": "dev",
+  "totals": {
+    "baseline": {
+      "actual_tcp_peak": {
+        "approach": [
+          0.32002898458812296,
+          0.8714668518241582
+        ],
+        "carry": [
+          0.2721823785707492,
+          24.72530753594468
+        ],
+        "close": [
+          0.0015544515157527626,
+          0.8023559120005298
+        ],
+        "lift": [
+          0.20201097878521615,
+          23.459255484245496
+        ],
+        "lift_early": [
+          0.10984716562710198,
+          1.1569684517124368
+        ],
+        "lift_later": [
+          0.20201097878521615,
+          23.459255484245496
+        ],
+        "lower": [
+          0.22756698457830768,
+          24.766985222537187
+        ],
+        "place": [
+          0.19943514951572103,
+          23.74806792709708
+        ],
+        "release": [
+          0.02035543520971658,
+          0.637092597339204
+        ],
+        "retreat": [
+          0.24121357239858035,
+          25.042420712607388
+        ]
+      },
+      "chronology": {
+        "loss_before_support": 8,
+        "no_confirmed_loss": 8
+      },
+      "collision": 8,
+      "duration_s": 140.95999999999378,
+      "high_load": 3,
+      "lift": 16,
+      "lift_categories": {
+        "scored_lift": 16
+      },
+      "lift_joint_reference_peak": [
+        1.4294003653648746,
+        27.644947400068396
+      ],
+      "lift_joint_target_peak": [
+        2.371204144638289,
+        883.91228847998
+      ],
+      "loss_phase": {
+        "lift": 5,
+        "place": 3
+      },
+      "max_rise_range_mm": [
+        124.58811055066145,
+        148.67973531230805
+      ],
+      "mutual": 8,
+      "n": 16,
+      "no_lift_rise_mm": [],
+      "peak_N": 17.222105976597604,
+      "placement": 8,
+      "release": 13,
+      "statuses": {
+        "executed": 16
+      },
+      "strict": 8
+    },
+    "blend": {
+      "actual_tcp_peak": {
+        "approach": [
+          0.32002898458812296,
+          0.8714668518241582
+        ],
+        "carry": [
+          0.2721788814921616,
+          24.415217330838676
+        ],
+        "close": [
+          0.0015544515157527626,
+          0.8023559120005298
+        ],
+        "lift": [
+          0.22893149038953392,
+          24.557863217537296
+        ],
+        "lift_early": [
+          0.09392031555586981,
+          0.9772147063656716
+        ],
+        "lift_later": [
+          0.22893149038953392,
+          24.557863217537296
+        ],
+        "lower": [
+          0.22756698457830768,
+          24.766985222537187
+        ],
+        "place": [
+          0.19947232925068403,
+          23.71392743779506
+        ],
+        "release": [
+          0.020060497111188662,
+          0.6370710084611201
+        ],
+        "retreat": [
+          0.24121303668699862,
+          25.040874536785847
+        ]
+      },
+      "chronology": {
+        "loss_before_support": 5,
+        "no_confirmed_loss": 11
+      },
+      "collision": 5,
+      "duration_s": 140.95999999999378,
+      "high_load": 4,
+      "lift": 16,
+      "lift_categories": {
+        "scored_lift": 16
+      },
+      "lift_joint_reference_peak": [
+        1.6080745103428384,
+        34.097418127487785
+      ],
+      "lift_joint_target_peak": [
+        2.8099207776617896,
+        1080.2326011743469
+      ],
+      "loss_phase": {
+        "lift": 1,
+        "place": 4
+      },
+      "max_rise_range_mm": [
+        127.98692158425251,
+        150.0966236701411
+      ],
+      "mutual": 5,
+      "n": 16,
+      "no_lift_rise_mm": [],
+      "peak_N": 25.238310487624712,
+      "placement": 11,
+      "release": 12,
+      "statuses": {
+        "executed": 16
+      },
+      "strict": 11
+    },
+    "quintic": {
+      "actual_tcp_peak": {
+        "approach": [
+          0.32002898458812296,
+          0.8714668518241582
+        ],
+        "carry": [
+          0.2721762821802344,
+          24.414550345997522
+        ],
+        "close": [
+          0.0015544515157527626,
+          0.8023559120005298
+        ],
+        "lift": [
+          0.2540828814116636,
+          24.950255326641827
+        ],
+        "lift_early": [
+          0.07834011787290228,
+          1.039157770270113
+        ],
+        "lift_later": [
+          0.2540828814116636,
+          24.950255326641827
+        ],
+        "lower": [
+          0.22756698457830768,
+          24.766985222537187
+        ],
+        "place": [
+          0.19939656126619834,
+          23.63435932303652
+        ],
+        "release": [
+          0.0214694752463434,
+          1.842099814134398
+        ],
+        "retreat": [
+          0.2412123075143249,
+          25.01796407652796
+        ]
+      },
+      "chronology": {
+        "loss_before_support": 2,
+        "no_confirmed_loss": 14
+      },
+      "collision": 2,
+      "duration_s": 140.95999999999378,
+      "high_load": 2,
+      "lift": 16,
+      "lift_categories": {
+        "scored_lift": 16
+      },
+      "lift_joint_reference_peak": [
+        1.7867486553208023,
+        38.44989028187196
+      ],
+      "lift_joint_target_peak": [
+        3.184497765341132,
+        1200.900311909947
+      ],
+      "loss_phase": {
+        "place": 2
+      },
+      "max_rise_range_mm": [
+        134.08634247659555,
+        151.50848588185238
+      ],
+      "mutual": 2,
+      "n": 16,
+      "no_lift_rise_mm": [],
+      "peak_N": 27.760544053274792,
+      "placement": 14,
+      "release": 14,
+      "statuses": {
+        "executed": 16
+      },
+      "strict": 14
+    }
+  }
+}

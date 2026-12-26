@@ -111,7 +111,7 @@ class Trial:
         return .021, self.pick_pose()[1], (0.,0.)
 
     def plan(self, *, hover=.159, pick_lift=.159, carry_s=1.5, place_clearance=.007, pick_shift=(0., 0.),
-             close_s=.82, lift_s=1.15, carry_height=.159):
+             close_s=.82, lift_s=1.15, carry_height=.159, lift_progress=None):
         x,y = self.pick_pose()[0]
         if pick_shift != (0., 0.):
             x += pick_shift[0]
@@ -141,7 +141,15 @@ class Trial:
                 path.append(q)
             previous = p
             t = np.linspace(0,1,round(seconds/DT)+1)
-            s = (len(path)-1)*t*t*(3-2*t)
+            if name == "lift" and lift_progress is not None:
+                progress = np.asarray(lift_progress(t), dtype=float)
+                if (progress.shape != t.shape or not np.all(np.isfinite(progress)) or
+                        progress[0] != 0. or progress[-1] != 1. or
+                        np.any(np.diff(progress) < 0.)):
+                    raise ValueError("invalid lift progress")
+                s = (len(path)-1)*progress
+            else:
+                s = (len(path)-1)*t*t*(3-2*t)
             k = np.minimum(s.astype(int),len(path)-2)
             path = np.array(path)
             yield name,path[k]+(s-k)[:,None]*(path[k+1]-path[k])
