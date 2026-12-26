@@ -1,0 +1,4049 @@
+{
+  "by_identity": {
+    "holdout_0": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 12
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 0.582603755554727,
+          "placement": 0,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "both": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 12,
+          "duration_s": 99.35999999999322,
+          "high_load": 0,
+          "lift": 0,
+          "loss_phase": {},
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 0.41249814251361183,
+          "placement": 0,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 102.11999999999414,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 12
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 0.582603755554727,
+          "placement": 0,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "lift": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 12,
+          "duration_s": 102.95999999999441,
+          "high_load": 0,
+          "lift": 0,
+          "loss_phase": {},
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 0.41249814251361183,
+          "placement": 0,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        }
+      }
+    },
+    "holdout_1": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 5
+          },
+          "mutual": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 5
+          },
+          "strict": {
+            "new": 0,
+            "removed": 3
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 3
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 5
+          },
+          "mutual": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 5
+          },
+          "strict": {
+            "new": 0,
+            "removed": 3
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 8
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 8
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 9,
+            "no_confirmed_loss": 3
+          },
+          "collision": 9,
+          "duration_s": 105.71999999999534,
+          "high_load": 5,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 3,
+            "lift": 1,
+            "place": 5
+          },
+          "mutual": 9,
+          "n": 12,
+          "peak_N": 18.21156736512667,
+          "placement": 3,
+          "release": 7,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 99.35999999999322,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 12
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 0.6102136255074821,
+          "placement": 0,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 102.11999999999414,
+          "high_load": 8,
+          "lift": 12,
+          "loss_phase": {
+            "carry": 3,
+            "lift": 1,
+            "place": 8
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 18.885241518588533,
+          "placement": 0,
+          "release": 4,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 12
+          },
+          "collision": 12,
+          "duration_s": 102.95999999999441,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 12
+          },
+          "mutual": 12,
+          "n": 12,
+          "peak_N": 0.6102136255074821,
+          "placement": 0,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 0
+        }
+      }
+    },
+    "holdout_2": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 8,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 7,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 8,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 7,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 8
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 5,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 4,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 5,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 4,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 5
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 7,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 7,
+            "removed": 2
+          },
+          "mutual": {
+            "new": 7,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 7,
+            "removed": 2
+          },
+          "strict": {
+            "new": 0,
+            "removed": 7
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 3,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 3,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 3,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 3
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 9
+          },
+          "collision": 3,
+          "duration_s": 105.71999999999534,
+          "high_load": 1,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 2,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 12,
+          "peak_N": 19.41577222829188,
+          "placement": 9,
+          "release": 11,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 9
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 8,
+            "no_confirmed_loss": 4
+          },
+          "collision": 11,
+          "duration_s": 99.35999999999322,
+          "high_load": 7,
+          "lift": 9,
+          "loss_phase": {
+            "lift": 1,
+            "place": 7
+          },
+          "mutual": 11,
+          "n": 12,
+          "peak_N": 19.467161538892082,
+          "placement": 1,
+          "release": 5,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 1
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 4,
+            "no_confirmed_loss": 8
+          },
+          "collision": 4,
+          "duration_s": 102.11999999999414,
+          "high_load": 2,
+          "lift": 12,
+          "loss_phase": {
+            "lift": 2,
+            "place": 2
+          },
+          "mutual": 4,
+          "n": 12,
+          "peak_N": 19.199145803488886,
+          "placement": 8,
+          "release": 10,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 8
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 5,
+            "no_confirmed_loss": 7
+          },
+          "collision": 8,
+          "duration_s": 102.95999999999441,
+          "high_load": 4,
+          "lift": 9,
+          "loss_phase": {
+            "lift": 1,
+            "place": 4
+          },
+          "mutual": 8,
+          "n": 12,
+          "peak_N": 19.501225846498397,
+          "placement": 4,
+          "release": 8,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 4
+        }
+      }
+    },
+    "holdout_3": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.7296201158301228,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "both": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 99.35999999999322,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 1.1166013082598873,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "carry": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 102.11999999999414,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.7296201158301228,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "lift": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 102.95999999999441,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.9081111739512323,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        }
+      }
+    },
+    "holdout_4": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 105.71999999999534,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5929672372868764,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "both": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 99.35999999999322,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5929672372868764,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "carry": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 102.11999999999414,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5929672372868764,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        },
+        "lift": {
+          "chronology": {
+            "no_confirmed_loss": 12
+          },
+          "collision": 0,
+          "duration_s": 102.95999999999441,
+          "high_load": 0,
+          "lift": 12,
+          "loss_phase": {},
+          "mutual": 0,
+          "n": 12,
+          "peak_N": 0.5929672372868764,
+          "placement": 12,
+          "release": 12,
+          "statuses": {
+            "executed": 12
+          },
+          "strict": 12
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "5960100": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 2,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 2
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.8512288874714293,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 18.082117571780984,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.34792486903477,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 2,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 0.9924836109000805,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        }
+      }
+    },
+    "5960101": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 3
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8081172827784857,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 0,
+          "lift": 3,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8362815720007766,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 42.54999999999755,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 3
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8081172827784857,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 3,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8362815720007766,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960102": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.67909117993962,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 19.293546969143634,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.73588015651795,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 18.675978353807796,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960103": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.315999857096276,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 18.71926744356029,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.6194538588707,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 18.89438860421422,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960104": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 2,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 2
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 2,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 2
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.8296757339750053,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 19.467161538892082,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.91027395099594,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 19.501225846498397,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960105": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 16.505724612278822,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 17.65957867378928,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 16.439145806543706,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 17.145521019235172,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960106": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.37137587299452,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 17.927207254945095,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 17.041761870862846,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 2,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.0910547139365445,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        }
+      }
+    },
+    "5960107": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 2,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 2,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 2
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 1,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 1,
+          "n": 5,
+          "peak_N": 0.9403836448982152,
+          "placement": 4,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 4
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 1,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 17.535979292664724,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 16.211557187549435,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 2,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 0.907321770664239,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        }
+      }
+    },
+    "5960108": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 1,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 1,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 1,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 1
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.1957311132208952,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 0,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 1.1166013082598873,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 18.895018745786352,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.9081111739512323,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960109": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8069601474857002,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 0,
+          "lift": 3,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.7903911545946298,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 42.54999999999755,
+          "high_load": 0,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 2
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8069601474857002,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 3,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.7903911545946298,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960110": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 19.41577222829188,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 3,
+          "duration_s": 41.39999999999717,
+          "high_load": 0,
+          "lift": 3,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8243869042824555,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 3,
+            "no_confirmed_loss": 2
+          },
+          "collision": 3,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "carry": 1,
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 19.199145803488886,
+          "placement": 2,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 3,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 3,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 3,
+          "n": 5,
+          "peak_N": 0.8243869042824555,
+          "placement": 2,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 2
+        }
+      }
+    },
+    "5960111": {
+      "contrasts": {
+        "baseline->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->carry": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline->lift": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "carry->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "lift->both": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "mutual": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        }
+      },
+      "totals": {
+        "baseline": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 44.04999999999806,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 18.21156736512667,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "both": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 2,
+          "duration_s": 41.39999999999717,
+          "high_load": 0,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.18308525857886,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "carry": {
+          "chronology": {
+            "loss_before_support": 2,
+            "no_confirmed_loss": 3
+          },
+          "collision": 2,
+          "duration_s": 42.54999999999755,
+          "high_load": 1,
+          "lift": 5,
+          "loss_phase": {
+            "lift": 1,
+            "place": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 18.885241518588533,
+          "placement": 3,
+          "release": 4,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        },
+        "lift": {
+          "chronology": {
+            "loss_before_support": 1,
+            "no_confirmed_loss": 4
+          },
+          "collision": 2,
+          "duration_s": 42.899999999997675,
+          "high_load": 0,
+          "lift": 4,
+          "loss_phase": {
+            "lift": 1
+          },
+          "mutual": 2,
+          "n": 5,
+          "peak_N": 1.1385285265697855,
+          "placement": 3,
+          "release": 5,
+          "statuses": {
+            "executed": 5
+          },
+          "strict": 3
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "baseline->both": {
+      "collision": {
+        "new": 11,
+        "removed": 0
+      },
+      "high_load": {
+        "new": 7,
+        "removed": 6
+      },
+      "mutual": {
+        "new": 11,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 7,
+        "removed": 6
+      },
+      "strict": {
+        "new": 0,
+        "removed": 11
+      }
+    },
+    "baseline->carry": {
+      "collision": {
+        "new": 4,
+        "removed": 0
+      },
+      "high_load": {
+        "new": 4,
+        "removed": 0
+      },
+      "mutual": {
+        "new": 4,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 4,
+        "removed": 0
+      },
+      "strict": {
+        "new": 0,
+        "removed": 4
+      }
+    },
+    "baseline->lift": {
+      "collision": {
+        "new": 8,
+        "removed": 0
+      },
+      "high_load": {
+        "new": 4,
+        "removed": 6
+      },
+      "mutual": {
+        "new": 8,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 4,
+        "removed": 6
+      },
+      "strict": {
+        "new": 0,
+        "removed": 8
+      }
+    },
+    "carry->both": {
+      "collision": {
+        "new": 7,
+        "removed": 0
+      },
+      "high_load": {
+        "new": 7,
+        "removed": 10
+      },
+      "mutual": {
+        "new": 7,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 7,
+        "removed": 10
+      },
+      "strict": {
+        "new": 0,
+        "removed": 7
+      }
+    },
+    "lift->both": {
+      "collision": {
+        "new": 3,
+        "removed": 0
+      },
+      "high_load": {
+        "new": 3,
+        "removed": 0
+      },
+      "mutual": {
+        "new": 3,
+        "removed": 0
+      },
+      "reject": {
+        "new": 0,
+        "removed": 0
+      },
+      "release_failure": {
+        "new": 3,
+        "removed": 0
+      },
+      "strict": {
+        "new": 0,
+        "removed": 3
+      }
+    }
+  },
+  "selected": null,
+  "totals": {
+    "baseline": {
+      "chronology": {
+        "loss_before_support": 24,
+        "no_confirmed_loss": 36
+      },
+      "collision": 24,
+      "duration_s": 528.5999999999767,
+      "high_load": 6,
+      "lift": 60,
+      "loss_phase": {
+        "carry": 3,
+        "lift": 15,
+        "place": 6
+      },
+      "mutual": 24,
+      "n": 60,
+      "peak_N": 19.41577222829188,
+      "placement": 36,
+      "release": 54,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 36
+    },
+    "both": {
+      "chronology": {
+        "loss_before_support": 20,
+        "no_confirmed_loss": 40
+      },
+      "collision": 35,
+      "duration_s": 496.7999999999661,
+      "high_load": 7,
+      "lift": 45,
+      "loss_phase": {
+        "lift": 13,
+        "place": 7
+      },
+      "mutual": 35,
+      "n": 60,
+      "peak_N": 19.467161538892082,
+      "placement": 25,
+      "release": 53,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 25
+    },
+    "carry": {
+      "chronology": {
+        "loss_before_support": 28,
+        "no_confirmed_loss": 32
+      },
+      "collision": 28,
+      "duration_s": 510.5999999999707,
+      "high_load": 10,
+      "lift": 60,
+      "loss_phase": {
+        "carry": 3,
+        "lift": 15,
+        "place": 10
+      },
+      "mutual": 28,
+      "n": 60,
+      "peak_N": 19.199145803488886,
+      "placement": 32,
+      "release": 50,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 32
+    },
+    "lift": {
+      "chronology": {
+        "loss_before_support": 17,
+        "no_confirmed_loss": 43
+      },
+      "collision": 32,
+      "duration_s": 514.7999999999721,
+      "high_load": 4,
+      "lift": 45,
+      "loss_phase": {
+        "lift": 13,
+        "place": 4
+      },
+      "mutual": 32,
+      "n": 60,
+      "peak_N": 19.501225846498397,
+      "placement": 28,
+      "release": 56,
+      "statuses": {
+        "executed": 60
+      },
+      "strict": 28
+    }
+  }
+}
