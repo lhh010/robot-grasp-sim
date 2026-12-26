@@ -1,0 +1,1045 @@
+{
+  "all": {
+    "modes": {
+      "baseline_0.6": {
+        "collision": 60,
+        "finger_desk": 0,
+        "first_collision": {
+          "carry": 29,
+          "place": 31
+        },
+        "high_load": 37,
+        "lift": 60,
+        "reject": 0,
+        "release_failure": 38,
+        "strict": 0
+      },
+      "baseline_0.75": {
+        "collision": 0,
+        "finger_desk": 0,
+        "first_collision": {},
+        "high_load": 0,
+        "lift": 60,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 60
+      },
+      "quintic_0.6": {
+        "collision": 59,
+        "finger_desk": 0,
+        "first_collision": {
+          "carry": 24,
+          "place": 35
+        },
+        "high_load": 40,
+        "lift": 60,
+        "reject": 0,
+        "release_failure": 40,
+        "strict": 0
+      },
+      "quintic_0.75": {
+        "collision": 0,
+        "finger_desk": 0,
+        "first_collision": {},
+        "high_load": 0,
+        "lift": 60,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 60
+      }
+    },
+    "n": 60,
+    "oracle": 60,
+    "paired": {
+      "baseline_0.6_to_baseline_0.75": {
+        "collision": {
+          "new": 0,
+          "removed": 60
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 37
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 38
+        },
+        "strict": {
+          "new": 60,
+          "removed": 0
+        }
+      },
+      "baseline_0.6_to_quintic_0.6": {
+        "collision": {
+          "new": 0,
+          "removed": 1
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 9,
+          "removed": 6
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 8,
+          "removed": 6
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "baseline_0.75_to_quintic_0.75": {
+        "collision": {
+          "new": 0,
+          "removed": 0
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 0
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 0
+        },
+        "strict": {
+          "new": 0,
+          "removed": 0
+        }
+      },
+      "quintic_0.6_to_quintic_0.75": {
+        "collision": {
+          "new": 0,
+          "removed": 59
+        },
+        "finger_desk": {
+          "new": 0,
+          "removed": 0
+        },
+        "high_load": {
+          "new": 0,
+          "removed": 40
+        },
+        "lift": {
+          "new": 0,
+          "removed": 0
+        },
+        "reject": {
+          "new": 0,
+          "removed": 0
+        },
+        "release_failure": {
+          "new": 0,
+          "removed": 40
+        },
+        "strict": {
+          "new": 60,
+          "removed": 0
+        }
+      }
+    }
+  },
+  "by_identity": {
+    "holdout_0": {
+      "modes": {
+        "baseline_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 12
+          },
+          "high_load": 1,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 1,
+          "strict": 0
+        },
+        "baseline_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "quintic_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 11,
+            "place": 1
+          },
+          "high_load": 3,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 3,
+          "strict": 0
+        },
+        "quintic_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        }
+      },
+      "n": 12,
+      "oracle": 12,
+      "paired": {
+        "baseline_0.6_to_baseline_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 1
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 1
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        },
+        "baseline_0.6_to_quintic_0.6": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 3,
+            "removed": 1
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 3,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline_0.75_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic_0.6_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 3
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 3
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "holdout_1": {
+      "modes": {
+        "baseline_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 8,
+            "place": 4
+          },
+          "high_load": 6,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 6,
+          "strict": 0
+        },
+        "baseline_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "quintic_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 7,
+            "place": 5
+          },
+          "high_load": 7,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 7,
+          "strict": 0
+        },
+        "quintic_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        }
+      },
+      "n": 12,
+      "oracle": 12,
+      "paired": {
+        "baseline_0.6_to_baseline_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 6
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 6
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        },
+        "baseline_0.6_to_quintic_0.6": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 2,
+            "removed": 1
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 1
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline_0.75_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic_0.6_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 7
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 7
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "holdout_2": {
+      "modes": {
+        "baseline_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 7,
+            "place": 5
+          },
+          "high_load": 8,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 9,
+          "strict": 0
+        },
+        "baseline_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "quintic_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 4,
+            "place": 8
+          },
+          "high_load": 8,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 8,
+          "strict": 0
+        },
+        "quintic_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        }
+      },
+      "n": 12,
+      "oracle": 12,
+      "paired": {
+        "baseline_0.6_to_baseline_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 8
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 9
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        },
+        "baseline_0.6_to_quintic_0.6": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 2,
+            "removed": 2
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 1,
+            "removed": 2
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline_0.75_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic_0.6_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 8
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 8
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "holdout_3": {
+      "modes": {
+        "baseline_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 2,
+            "place": 10
+          },
+          "high_load": 10,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 10,
+          "strict": 0
+        },
+        "baseline_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "quintic_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "carry": 2,
+            "place": 10
+          },
+          "high_load": 10,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 10,
+          "strict": 0
+        },
+        "quintic_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        }
+      },
+      "n": 12,
+      "oracle": 12,
+      "paired": {
+        "baseline_0.6_to_baseline_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 10
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 10
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        },
+        "baseline_0.6_to_quintic_0.6": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 2,
+            "removed": 2
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 2,
+            "removed": 2
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline_0.75_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic_0.6_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 10
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 10
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        }
+      }
+    },
+    "holdout_4": {
+      "modes": {
+        "baseline_0.6": {
+          "collision": 12,
+          "finger_desk": 0,
+          "first_collision": {
+            "place": 12
+          },
+          "high_load": 12,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 12,
+          "strict": 0
+        },
+        "baseline_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        },
+        "quintic_0.6": {
+          "collision": 11,
+          "finger_desk": 0,
+          "first_collision": {
+            "place": 11
+          },
+          "high_load": 12,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 12,
+          "strict": 0
+        },
+        "quintic_0.75": {
+          "collision": 0,
+          "finger_desk": 0,
+          "first_collision": {},
+          "high_load": 0,
+          "lift": 12,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 12
+        }
+      },
+      "n": 12,
+      "oracle": 12,
+      "paired": {
+        "baseline_0.6_to_baseline_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 12
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 12
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 12
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        },
+        "baseline_0.6_to_quintic_0.6": {
+          "collision": {
+            "new": 0,
+            "removed": 1
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "baseline_0.75_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 0
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 0
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 0
+          },
+          "strict": {
+            "new": 0,
+            "removed": 0
+          }
+        },
+        "quintic_0.6_to_quintic_0.75": {
+          "collision": {
+            "new": 0,
+            "removed": 11
+          },
+          "finger_desk": {
+            "new": 0,
+            "removed": 0
+          },
+          "high_load": {
+            "new": 0,
+            "removed": 12
+          },
+          "lift": {
+            "new": 0,
+            "removed": 0
+          },
+          "reject": {
+            "new": 0,
+            "removed": 0
+          },
+          "release_failure": {
+            "new": 0,
+            "removed": 12
+          },
+          "strict": {
+            "new": 12,
+            "removed": 0
+          }
+        }
+      }
+    }
+  }
+}

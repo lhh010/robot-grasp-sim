@@ -67,7 +67,7 @@ class PhysicalTrial(cal.Calibration):
         return sample
 
 
-def run_arm(e,obs):
+def run_arm(e,obs,*,physics=PHYSICS,grips=GRIPS):
     e.reset_observation(obs)
     p = obs["candidate"]
     if p is None:
@@ -78,10 +78,10 @@ def run_arm(e,obs):
     paths,gate = e.plan_gate(dict(p,tcp_z_guess_m=h))
     values = {}
     if gate["status"]=="admitted":
-        for name,(mass,mu) in PHYSICS.items():
+        for name,(mass,mu) in physics.items():
             e.configure(mass,mu)
             group = []
-            for grip in GRIPS:
+            for grip in grips:
                 run = e.measure_grip(obs,paths,grip)
                 run.update(contacts=dict(e.contacts),mixed=e.mixed,
                            mass=float(e.m.body_mass[e.body]),inertia=e.m.body_inertia[e.body].tolist())
@@ -124,12 +124,12 @@ def validate(rows,split):
     validate_pairs(rows,expected)
 
 
-def validate_pairs(rows,expected):
+def validate_pairs(rows,expected,*,arms=cal.ARMS,physics=PHYSICS,grips=GRIPS):
     keys = [(r["input"]["identity"],r["input"]["seed"]) for r in rows]
     if set(keys)!=set(expected) or len(keys)!=len(expected):
         raise ValueError("incomplete physical cohort")
     for key,row in zip(keys,rows):
-        if tuple(row["input"]["dimensions_mm"])!=expected[key] or set(row["arms"])!=set(cal.ARMS):
+        if tuple(row["input"]["dimensions_mm"])!=expected[key] or set(row["arms"])!=set(arms):
             raise ValueError("identity mismatch")
         size = np.square(np.array(expected[key])/1000)
         for arm,a in row["arms"].items():
@@ -137,12 +137,12 @@ def validate_pairs(rows,expected):
                 if a["values"] or a["status"] not in ("ik_reject","geometry_reject","overlap_reject","no_candidate"):
                     raise ValueError("invalid rejection")
                 continue
-            if set(a["values"])!=set(PHYSICS) or not a["path_hash"]:
+            if set(a["values"])!=set(physics) or not a["path_hash"]:
                 raise ValueError("missing arm comparison")
             initial = set()
-            for name,(mass,mu) in PHYSICS.items():
+            for name,(mass,mu) in physics.items():
                 runs = a["values"][name]
-                if tuple(r["grip"] for r in runs)!=GRIPS:
+                if tuple(r["grip"] for r in runs)!=grips:
                     raise ValueError("invalid grip pair")
                 for r in runs:
                     initial.add(r["initial"])
