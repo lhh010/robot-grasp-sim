@@ -6,6 +6,13 @@ from robot_grasp.so101 import edge_independent as a
 
 
 class EdgeIndependentTests(unittest.TestCase):
+    def test_projected_width_tolerance_keeps_decisions_exact(self):
+        x=dict(raw_span_m=.05,width_pass=True,yaw_deg=10.)
+        self.assertTrue(a.same_plan_fields(x,dict(x,raw_span_m=.05+1e-16),a.SPAN_FIELDS))
+        for patch in (dict(width_pass=False),dict(yaw_deg=10.+1e-14),
+                      dict(raw_span_m=.051),dict(raw_span_m=float("nan"))):
+            self.assertFalse(a.same_plan_fields(x,dict(x,**patch),a.SPAN_FIELDS))
+
     def test_disjoint_design(self):
         self.assertFalse(set(a.DIMS["dev"]) & set(a.DIMS["holdout"]))
         self.assertFalse(set(a.SEEDS["dev"]) & set(a.SEEDS["holdout"]))

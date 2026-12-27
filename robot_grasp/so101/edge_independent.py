@@ -37,7 +37,7 @@ def sha(x):
     return hashlib.sha256(x.tobytes()).hexdigest()
 
 
-def observe_plan(frames):
+def observe_plan(frames,proposal=e.proposal):
     observer=r.Observer("fusion")
     for i,f in enumerate(frames):
         observer.observe(f)
@@ -51,7 +51,7 @@ def observe_plan(frames):
     if len(frames)!=3:
         raise ValueError("fallback only at full budget")
     image,resets=e.fuse(frames)
-    edge=dict(candidate=e.proposal(image),frame=2,image=image,resets=[False,*resets])
+    edge=dict(candidate=proposal(image),frame=2,image=image,resets=[False,*resets])
     return strict,edge
 
 
@@ -83,10 +83,10 @@ def freshness(plan,frames,clean):
                 mismatch_pixels=int((r.valid(image)&(np.abs(image-truth)>.001)).sum()))
 
 
-def describe_plan(plan,frames,clean):
+def describe_plan(plan,frames,clean,proposal=e.proposal):
     i=plan["frame"]
     c=plan["candidate"]
-    ref=e.proposal(clean[i])
+    ref=proposal(clean[i])
     error=live.divergence(c,ref)
     h=abs(c["tcp_z_guess_m"]-ref["tcp_z_guess_m"]) if c and ref else None
     return dict(candidate=c,frame=i,resets=plan["resets"],depth_sha256=sha(plan["image"]),
@@ -130,6 +130,12 @@ def stress_masks(a,b,case):
 def stress_eval(images):
     a=images["base"]
     results={}
+    cache={}
+    def proposal(image):
+        key=sha(image)
+        if key not in cache:
+            cache[key]=e.proposal(image)
+        return cache[key]
     for case in STRESS:
         key=("xy05" if case=="visible_xy05" else "xy2" if "xy2" in case else
              "z2" if "z2" in case else "bias2" if case=="bias2" else "base")
@@ -142,8 +148,8 @@ def stress_eval(images):
             clean=[a,truth,truth]
             frames=[np.where(ma,a,0.).astype("<f4"),np.where(mb,x,0.).astype("<f4")]
             frames.append(frames[1].copy())
-            plans=observe_plan(frames)
-            results[case+"_"+setting]={mode:describe_plan(plan,frames,clean) for mode,plan in zip(VIS,plans)}
+            plans=observe_plan(frames,proposal)
+            results[case+"_"+setting]={mode:describe_plan(plan,frames,clean,proposal) for mode,plan in zip(VIS,plans)}
     return results
 
 
@@ -211,6 +217,44 @@ def collect(split,out,workers):
         list(pool.map(block,jobs))
 
 
+def same_input(saved,replayed):
+    # Check positions, orientations and gate outcomes exactly. The measured
+    # spans are diagnostics in this fixed-opening experiment.
+    return (saved.keys()==replayed.keys()
+            and q.matches_archive(replayed["observation"],saved["observation"])
+            and same_plan_fields(saved["candidate"],replayed["candidate"],SPAN_FIELDS)
+            and all(saved[k]==replayed[k] for k in saved if k not in ("observation","candidate")))
+
+
+SPAN_FIELDS=("raw_span_m","pixel_expanded_span_m","requested_open_m")
+
+
+def same_plan_fields(a,b,allowed):
+    if a==b:
+        return True
+    if not isinstance(a,dict) or not isinstance(b,dict) or a.keys()!=b.keys():
+        return False
+    return all(x==b[k] or (k in allowed and isinstance(x,float) and isinstance(b[k],float)
+                           and np.isclose(x,b[k],atol=1e-14,rtol=0)) for k,x in a.items())
+
+
+def same_plan(saved,replay):
+    # Only numeric diagnostics and projected distances can vary across builds.
+    # Never relax trigger outcomes, hashes, pose, acceptance, or timestamps.
+    if saved==replay:
+        return True
+    if not same_plan_fields(saved["candidate"],replay["candidate"],SPAN_FIELDS):
+        return False
+    if not same_plan_fields(saved["error"],replay["error"],("width_m",)):
+        return False
+    return dict(saved,candidate=replay["candidate"],error=replay["error"])==replay
+
+
+def check_plans(saved,replay):
+    if saved.keys()!=replay.keys() or not all(same_plan(saved[k],v) for k,v in replay.items()):
+        raise ValueError("observation plan mismatch")
+
+
 def validate(rows,split,shape):
     expected={(f"{split}_{i}",seed):dims for i,dims in enumerate(DIMS[split]) for seed in SEEDS[split]}
     keys={(name,seed,key) for name,seed in expected for key in s.PHYSICS}
@@ -223,16 +267,19 @@ def validate(rows,split,shape):
         assert tuple(obs["dimensions_mm"])==expected[obs["identity"],obs["seed"]]
         frames,clean=frames_of(obs,row["exposures"],row["case"],i)
         strict,edge=observe_plan(frames)
-        assert strict["candidate"]==obs["candidate"] and sha(strict["image"])==obs["depth_sha256"]
+        if (not same_plan_fields(obs["candidate"],strict["candidate"],SPAN_FIELDS)
+                or sha(strict["image"])!=obs["depth_sha256"]):
+            raise ValueError("strict fusion replay mismatch")
         assert obs["qpos"]==row["exposures"][strict["frame"]]["qpos"]
-        assert row["vision"]=={mode:describe_plan(plan,frames,clean) for mode,plan in zip(VIS,(strict,edge))}
+        check_plans(row["vision"],{mode:describe_plan(plan,frames,clean) for mode,plan in zip(VIS,(strict,edge))})
         assert set(row["lanes"])==({"strict","clean"} if strict["candidate"] is not None else {"strict","edge","clean"})
         actions={}
         executions=0
         for mode,lane in row["lanes"].items():
             k=obs["identity"],obs["seed"]
             plan=strict if mode=="strict" else edge if mode=="edge" else dict(candidate=e.proposal(clean[strict["frame"]]),frame=strict["frame"],image=clean[strict["frame"]])
-            assert lane["input"]==input_for(obs,plan,row["exposures"])
+            if not same_input(lane["input"],input_for(obs,plan,row["exposures"])):
+                raise ValueError("recorded lane differs from depth and decision state")
             assert lane["physics"]==key
             p.validate_pairs([lane],{k:expected[k]},arms=("so101",),physics={key:s.PHYSICS[key]},
                              grips=(.60,) if mode=="clean" else (.60,.60),shape=shape)
@@ -253,7 +300,11 @@ def validate(rows,split,shape):
         if st:
             images={k:decode(v) for k,v in st["images"].items()}
             assert sha(images["base"])==sha(clean[-1])
-            assert st["results"]==stress_eval(images)
+            replay=stress_eval(images)
+            if st["results"].keys()!=replay.keys():
+                raise ValueError("missing stress conditions")
+            for name,plans in replay.items():
+                check_plans(st["results"][name],plans)
         records.append(dict(identity=obs["identity"],seed=obs["seed"],physics=key,case=row["case"],
                             vision=row["vision"],actions=actions,executions=executions,stress=st["results"] if st else None))
     return records
