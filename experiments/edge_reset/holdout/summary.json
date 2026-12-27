@@ -1,0 +1,92 @@
+{
+  "box": {
+    "by_case": {
+      "clean": 0,
+      "permanent": 0,
+      "sparse": 0,
+      "strips": 0,
+      "transient": 0
+    },
+    "false_accept": 0,
+    "motion": {
+      "accepted": 0,
+      "false_accept": 0,
+      "reset": 180
+    },
+    "n": 180,
+    "policies": {
+      "boost100": {
+        "added": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 0,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 0
+        },
+        "after": 141,
+        "before": 141
+      },
+      "combined": {
+        "added": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 0,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 0
+        },
+        "after": 141,
+        "before": 141
+      }
+    },
+    "recovered": 0
+  },
+  "cylinder": {
+    "by_case": {
+      "clean": 0,
+      "permanent": 0,
+      "sparse": 9,
+      "strips": 12,
+      "transient": 0
+    },
+    "false_accept": 0,
+    "motion": {
+      "accepted": 0,
+      "false_accept": 0,
+      "reset": 180
+    },
+    "n": 180,
+    "policies": {
+      "boost100": {
+        "added": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 21,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 21
+        },
+        "after": 137,
+        "before": 116
+      },
+      "combined": {
+        "added": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 21,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 21
+        },
+        "after": 137,
+        "before": 116
+      }
+    },
+    "recovered": 21
+  }
+}
