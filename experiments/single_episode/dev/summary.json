@@ -1,0 +1,120 @@
+{
+  "box": {
+    "blocked": {
+      "extra": 6,
+      "false_accept": 0,
+      "mean_wait_ms": 85.0,
+      "n": 8,
+      "policies": {
+        "boost100": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 2,
+          "reject": 6,
+          "release_failure": 0,
+          "strict": 2
+        },
+        "combined": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 2,
+          "reject": 6,
+          "release_failure": 0,
+          "strict": 2
+        }
+      }
+    },
+    "clear": {
+      "extra": 6,
+      "false_accept": 0,
+      "mean_wait_ms": 85.0,
+      "n": 8,
+      "policies": {
+        "boost100": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "combined": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        }
+      }
+    },
+    "delta": -0.75,
+    "interval": [
+      -1.0,
+      -0.5
+    ]
+  },
+  "cylinder": {
+    "blocked": {
+      "extra": 5,
+      "false_accept": 0,
+      "mean_wait_ms": 76.5,
+      "n": 8,
+      "policies": {
+        "boost100": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 3,
+          "reject": 5,
+          "release_failure": 0,
+          "strict": 3
+        },
+        "combined": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 3,
+          "reject": 5,
+          "release_failure": 0,
+          "strict": 3
+        }
+      }
+    },
+    "clear": {
+      "extra": 5,
+      "false_accept": 0,
+      "mean_wait_ms": 76.5,
+      "n": 8,
+      "policies": {
+        "boost100": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        },
+        "combined": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 8,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 8
+        }
+      }
+    },
+    "delta": -0.625,
+    "interval": [
+      -1.0,
+      -0.25
+    ]
+  }
+}

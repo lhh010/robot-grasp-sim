@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.8
+# 五机械臂桌面抓取仿真 · v1.0-alpha.9
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.8 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.9 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -41,6 +41,16 @@ py -3.12 -m venv .venv
 | [docs](docs) | 历史实验手册和目录迁移指南 |
 
 原有 `run.ps1` 和 `python grasp.py` 入口保持不变。其他脚本从根目录以模块方式启动，例如 `python -m robot_grasp.robots.robot_view --robot so101`。旧命令和分支迁移见[开发指南](docs/layout.md)。
+
+## v1.0-alpha.9 单物体无窗口统一入口
+
+```powershell
+& .\.venv\Scripts\python.exe -m robot_grasp.so101.single_episode --shape box --case strips --out __pycache__/demo
+```
+
+加上 `--blocked` 可模拟第四帧继续缺测。使用 `--verify __pycache__/demo/episode.json.gz` 复核原记录。
+
+[实验报告](experiments/single_episode/)　SO-101 支持自定义方箱和圆柱、模拟深度缺测并复核单次抓放。120 个配对初态中有 98 个需要补拍，第四帧仍缺测时全部停止，另外 22 个无需补拍。
 
 ## v1.0-alpha.8 当前帧接触区域核验
 

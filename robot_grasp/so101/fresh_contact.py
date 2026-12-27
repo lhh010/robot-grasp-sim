@@ -74,7 +74,7 @@ def execute(trial,obs,key,plan,exposure,policies):
     return dict(input=inp,arms={"so101":arm},physics=key)
 
 
-def static_case(item,seed,i,key,case,model,data,renderer,trial):
+def static_case(item,seed,i,key,case,model,data,renderer,trial,*,blocked=False):
     obs,exposures,_ = live.observe(item,seed,i,case,model,data,renderer)
     frames,clean = a.frames_of(obs,exposures,case,i)
     _,old = a.observe_plan(frames)
@@ -84,7 +84,7 @@ def static_case(item,seed,i,key,case,model,data,renderer,trial):
     if now is None:
         image = step(model,data,renderer,17*(4-len(exposures)))
         extra = frame(image,data)
-        observed = r.masked(image,"permanent",3,None) if case=="permanent" else image
+        observed = r.masked(image,"permanent",3,None) if case=="permanent" or blocked else image
         final = retry(observed)
         reference = e.proposal(image)
         state = extra
@@ -177,12 +177,13 @@ def verify_state(result,plan,state):
         raise ValueError("preflight mismatch")
 
 
-def verify_vision(row,split):
+def verify_vision(row,split,*,blocked=False):
     result = row["result"]
     obs = result["input"]
     idx = int(obs["identity"].split("_")[-1])
-    assigned = live.CASES[(idx+SEEDS[split].index(obs["seed"]))%len(live.CASES)]
-    if row["case"]!=assigned:
+    assigned = (row["case"] if split is None else
+                live.CASES[(idx+SEEDS[split].index(obs["seed"]))%len(live.CASES)])
+    if assigned not in live.CASES or row["case"]!=assigned:
         raise ValueError("wrong depth sequence")
     frames,clean = a.frames_of(obs,row["frames"],assigned,idx)
     _,old = a.observe_plan(frames)
@@ -195,7 +196,7 @@ def verify_vision(row,split):
     if current is None:
         state = row["extra"]
         image = a.decode(state["depth"])
-        current = retry(r.masked(image,assigned,3,None) if assigned=="permanent" else image)
+        current = retry(r.masked(image,"permanent",3,None) if assigned=="permanent" or blocked else image)
         ref = e.proposal(image)
     else:
         state = row["frames"][j]
