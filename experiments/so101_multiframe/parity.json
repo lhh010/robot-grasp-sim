@@ -1,0 +1,184 @@
+[
+  {
+    "action": "low",
+    "draw": 0,
+    "identity": "holdout_0",
+    "physics": "50g_mu1.6",
+    "policy": "shear",
+    "seed": 6100100,
+    "trace": [
+      {
+        "boost": false,
+        "packets": [
+          null,
+          0.6069865619683598,
+          0.6995637580017842
+        ],
+        "risk": null,
+        "step": 50
+      },
+      {
+        "boost": false,
+        "packets": [
+          null,
+          0.6069865619683598,
+          0.6995637580017842,
+          null,
+          null,
+          0.45559128041039176,
+          0.5206423012291379
+        ],
+        "risk": 0.01281996838711582,
+        "step": 90
+      }
+    ],
+    "trajectory": "5842ad0ce7d760a0cbb1e2ada9b93d84ad5efe6685e723ce8bd7257f9296ab41"
+  },
+  {
+    "action": "boost100",
+    "draw": 17,
+    "identity": "holdout_0",
+    "physics": "50g_mu1.6",
+    "policy": "shear",
+    "seed": 6100100,
+    "trace": [
+      {
+        "boost": true,
+        "packets": [
+          0.6923617042301936,
+          0.8174188435939114,
+          null
+        ],
+        "risk": null,
+        "step": 50
+      }
+    ],
+    "trajectory": "2a09364a29b99f9d233064cecff48248f43b4ebbd5925d3e0a76d97d7b81e2dd"
+  },
+  {
+    "action": "boost180",
+    "draw": 18,
+    "identity": "holdout_0",
+    "physics": "50g_mu1.6",
+    "policy": "shear",
+    "seed": 6100100,
+    "trace": [
+      {
+        "boost": false,
+        "packets": [
+          0.6617063989933811,
+          null,
+          0.7842328423519356
+        ],
+        "risk": null,
+        "step": 50
+      },
+      {
+        "boost": true,
+        "packets": [
+          0.6617063989933811,
+          null,
+          0.7842328423519356,
+          null,
+          0.47149934623054834,
+          null,
+          0.7694335671091316
+        ],
+        "risk": 0.02884313560437511,
+        "step": 90
+      }
+    ],
+    "trajectory": "e9a1e46fb73408662216394871d2985c61c7e389e96e588019267497edc76507"
+  },
+  {
+    "action": "low",
+    "draw": 1,
+    "identity": "holdout_0",
+    "physics": "50g_mu1.6",
+    "policy": "combined",
+    "seed": 6100100,
+    "trace": [
+      {
+        "boost": false,
+        "packets": [
+          0.33455972168304604,
+          null,
+          0.4176661664578126
+        ],
+        "risk": null,
+        "step": 50
+      },
+      {
+        "boost": false,
+        "packets": [
+          0.33455972168304604,
+          null,
+          0.4176661664578126,
+          0.5240194487882575,
+          null,
+          0.4970577780770222,
+          0.4712616815604191
+        ],
+        "risk": 0.004496209090545275,
+        "step": 90
+      }
+    ],
+    "trajectory": "5842ad0ce7d760a0cbb1e2ada9b93d84ad5efe6685e723ce8bd7257f9296ab41"
+  },
+  {
+    "action": "boost100",
+    "draw": 17,
+    "identity": "holdout_0",
+    "physics": "50g_mu1.6",
+    "policy": "combined",
+    "seed": 6100100,
+    "trace": [
+      {
+        "boost": true,
+        "packets": [
+          0.6923617042301936,
+          0.8174188435939114,
+          null
+        ],
+        "risk": null,
+        "step": 50
+      }
+    ],
+    "trajectory": "2a09364a29b99f9d233064cecff48248f43b4ebbd5925d3e0a76d97d7b81e2dd"
+  },
+  {
+    "action": "boost180",
+    "draw": 0,
+    "identity": "holdout_0",
+    "physics": "50g_mu1.6",
+    "policy": "combined",
+    "seed": 6100100,
+    "trace": [
+      {
+        "boost": false,
+        "packets": [
+          null,
+          0.6069865619683598,
+          0.6995637580017842
+        ],
+        "risk": null,
+        "step": 50
+      },
+      {
+        "boost": true,
+        "packets": [
+          null,
+          0.6069865619683598,
+          0.6995637580017842,
+          null,
+          null,
+          0.45559128041039176,
+          0.5206423012291379
+        ],
+        "risk": 0.011430888559358176,
+        "step": 90
+      }
+    ],
+    "trajectory": "e9a1e46fb73408662216394871d2985c61c7e389e96e588019267497edc76507"
+  }
+]
