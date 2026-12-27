@@ -64,6 +64,12 @@ def candidate(xy, center, top, yaw):
                 requested_open_m=request, width_pass=bool(request <= MAX_OPEN))
 
 
+def world_xy(u, v, d):
+    """Reconstruct calibrated world XY for ROI depth samples."""
+    return np.c_[CAM[0]+(u+ROI-(PIXELS-1)/2)*d/FOCAL,
+               CAM[1]+((PIXELS-1)/2-v-ROI)*d/FOCAL]
+
+
 def propose(depth):
     """Only raw axial depth and fixed camera calibration; no fixture metadata."""
     depth = np.asarray(depth)
@@ -81,8 +87,7 @@ def propose(depth):
             or max(u.max(), v.max()) >= len(roi)-2):
         return dict(status="outside_envelope", invalid_pixels=0, count=len(v), plans={})
     d = roi[v, u].astype(float)
-    xy = np.c_[CAM[0]+(u+ROI-(PIXELS-1)/2)*d/FOCAL,
-               CAM[1]+((PIXELS-1)/2-v-ROI)*d/FOCAL]
+    xy = world_xy(u, v, d)
     top = float(np.median(CAM[2]-d))
     center = (xy.min(0)+xy.max(0))/2
     val, vec = np.linalg.eigh(np.cov(xy.T))

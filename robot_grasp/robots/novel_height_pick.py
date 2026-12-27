@@ -44,7 +44,7 @@ def surface_speed_bound(item,velocity):
     return float(np.linalg.norm(velocity[:3])+radius*np.linalg.norm(velocity[3:]))
 
 
-def observed_fixture(item,seed,m,d,renderer):
+def observed_fixture(item,seed,m,d,renderer,*,return_depth=False):
     mj.mj_resetData(m,d)
     xy,yaw=vision.pose(seed)
     d.qpos[:]=[*xy,item.dimensions_mm[2]/2000+.002,*bench.quat(yaw)]
@@ -68,9 +68,10 @@ def observed_fixture(item,seed,m,d,renderer):
     assert np.array_equal(q,d.qpos) and np.array_equal(v,d.qvel)
     obs=vision.propose(depth)
     candidate=next((p for p in obs["plans"].get("oriented",[]) if p["width_pass"]),None)
-    return dict(seed=seed,identity=item.key,dimensions_mm=item.dimensions_mm,
+    result = dict(seed=seed,identity=item.key,dimensions_mm=item.dimensions_mm,
                 qpos=q.tolist(),qvel=v.tolist(),depth_sha256=hashlib.sha256(depth.tobytes()).hexdigest(),
                 observation=obs,candidate=candidate)
+    return (result,depth) if return_depth else result
 
 
 def height_for(arm,p,policy):

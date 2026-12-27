@@ -1,0 +1,2288 @@
+{
+  "box": {
+    "actual_runs": {
+      "contour": 180,
+      "pca": 126
+    },
+    "assignments": 180,
+    "by_size": {
+      "32": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 11,
+          "finger_desk": 0,
+          "high_load": 6,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 6,
+          "strict": 25
+        }
+      },
+      "38": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 10,
+          "finger_desk": 0,
+          "high_load": 7,
+          "lift": 34,
+          "reject": 0,
+          "release_failure": 6,
+          "strict": 26
+        }
+      },
+      "42": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 8,
+          "finger_desk": 0,
+          "high_load": 5,
+          "lift": 35,
+          "reject": 0,
+          "release_failure": 6,
+          "strict": 28
+        }
+      },
+      "48": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 12,
+          "reject": 24,
+          "release_failure": 0,
+          "strict": 12
+        }
+      },
+      "54": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 6,
+          "reject": 30,
+          "release_failure": 0,
+          "strict": 6
+        }
+      }
+    },
+    "changed_cases": [
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_0",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_1",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": false,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_2",
+        "pca": {
+          "collision": true,
+          "finger_desk": false,
+          "high_load": true,
+          "lift": true,
+          "reject": false,
+          "release_failure": true,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_3",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120100
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120100
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120100
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120101
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120102
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120102
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120102
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120103
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120104
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120107
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120108
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120109
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120110
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "60g_mu1.6",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "90g_mu1.0",
+        "seed": 6120111
+      },
+      {
+        "contour": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": true,
+          "reject": false,
+          "release_failure": false,
+          "strict": true
+        },
+        "identity": "holdout_4",
+        "pca": {
+          "collision": false,
+          "finger_desk": false,
+          "high_load": false,
+          "lift": false,
+          "reject": true,
+          "release_failure": false,
+          "strict": false
+        },
+        "physics": "110g_mu1.0",
+        "seed": 6120111
+      }
+    ],
+    "contour_reasons": {
+      "contour": 60
+    },
+    "executions": 306,
+    "flags": {
+      "contour": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_load": 0,
+        "lift": 180,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 180
+      },
+      "pca": {
+        "collision": 29,
+        "finger_desk": 0,
+        "high_load": 18,
+        "lift": 123,
+        "reject": 54,
+        "release_failure": 18,
+        "strict": 97
+      }
+    },
+    "paired": {
+      "collision_new": 0,
+      "collision_removed": 29,
+      "finger_desk_new": 0,
+      "finger_desk_removed": 0,
+      "high_load_new": 0,
+      "high_load_removed": 18,
+      "lift_new": 57,
+      "lift_removed": 0,
+      "reject_new": 0,
+      "reject_removed": 54,
+      "release_failure_new": 0,
+      "release_failure_removed": 18,
+      "strict_new": 83,
+      "strict_removed": 0
+    },
+    "scenes": 60,
+    "selected_heading_error_deg": {
+      "contour": {
+        "max": 0.17035432528096806,
+        "median": 0.01061335069531566,
+        "n": 60
+      },
+      "pca": {
+        "max": 27.97317222194357,
+        "median": 17.811233101791913,
+        "n": 42
+      }
+    },
+    "stages": {
+      "contour": {
+        "admitted": 60
+      },
+      "pca": {
+        "admitted": 42,
+        "no_candidate": 18
+      }
+    },
+    "strict_delta": 0.46111111111111114,
+    "strict_delta_seed_interval": [
+      0.3055555555555555,
+      0.6055555555555555
+    ]
+  },
+  "cylinder": {
+    "actual_runs": {
+      "contour": 180,
+      "pca": 180
+    },
+    "assignments": 180,
+    "by_size": {
+      "32": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        }
+      },
+      "38": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        }
+      },
+      "42": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        }
+      },
+      "48": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        }
+      },
+      "54": {
+        "contour": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        },
+        "pca": {
+          "collision": 0,
+          "finger_desk": 0,
+          "high_load": 0,
+          "lift": 36,
+          "reject": 0,
+          "release_failure": 0,
+          "strict": 36
+        }
+      }
+    },
+    "changed_cases": [],
+    "contour_reasons": {
+      "area_veto": 60
+    },
+    "executions": 360,
+    "flags": {
+      "contour": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_load": 0,
+        "lift": 180,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 180
+      },
+      "pca": {
+        "collision": 0,
+        "finger_desk": 0,
+        "high_load": 0,
+        "lift": 180,
+        "reject": 0,
+        "release_failure": 0,
+        "strict": 180
+      }
+    },
+    "paired": {
+      "collision_new": 0,
+      "collision_removed": 0,
+      "finger_desk_new": 0,
+      "finger_desk_removed": 0,
+      "high_load_new": 0,
+      "high_load_removed": 0,
+      "lift_new": 0,
+      "lift_removed": 0,
+      "reject_new": 0,
+      "reject_removed": 0,
+      "release_failure_new": 0,
+      "release_failure_removed": 0,
+      "strict_new": 0,
+      "strict_removed": 0
+    },
+    "scenes": 60,
+    "selected_heading_error_deg": {
+      "contour": {
+        "max": null,
+        "median": null,
+        "n": 0
+      },
+      "pca": {
+        "max": null,
+        "median": null,
+        "n": 0
+      }
+    },
+    "stages": {
+      "contour": {
+        "admitted": 60
+      },
+      "pca": {
+        "admitted": 60
+      }
+    },
+    "strict_delta": 0.0,
+    "strict_delta_seed_interval": [
+      0.0,
+      0.0
+    ]
+  }
+}
