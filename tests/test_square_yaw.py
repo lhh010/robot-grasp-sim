@@ -76,6 +76,13 @@ class SquareYawTests(unittest.TestCase):
         self.assertTrue(set(q.DIMS["dev"]).isdisjoint(q.DIMS["holdout"]))
         self.assertTrue(set(q.SEEDS["dev"]).isdisjoint(q.SEEDS["holdout"]))
 
+    def test_tolerance_does_not_hide_candidate_changes(self):
+        v=dict(anisotropy=1.,area_ratio=.8,rectangle=dict(area_m2=.001,yaw_deg=15.))
+        self.assertTrue(q.matches_archive(v,dict(v,anisotropy=1.+4e-15)))
+        self.assertFalse(q.matches_archive(v,dict(v,area_ratio=.8+1e-10)))
+        self.assertFalse(q.matches_archive(v,dict(v,rectangle=dict(v["rectangle"],yaw_deg=15.+5e-15))))
+        self.assertFalse(q.matches_archive(v,dict(v,area_ratio=float("nan"))))
+
     def test_archives(self):
         root=Path("experiments/square_depth_yaw")
         for split in q.DIMS:

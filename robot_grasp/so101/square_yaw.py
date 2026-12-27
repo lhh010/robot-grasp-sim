@@ -140,6 +140,23 @@ def collect(split,out,workers):
         list(pool.map(block,jobs))
 
 
+def matches_archive(actual,saved):
+    """Allow only last-bit differences in non-decision diagnostics across BLAS builds."""
+    if not isinstance(saved,dict) or actual.keys()!=saved.keys():
+        return False
+    for key,value in actual.items():
+        other=saved[key]
+        if key in ("anisotropy","area_ratio","area_m2") and value is not None:
+            if not isinstance(other,float) or not np.isclose(value,other,atol=1e-14,rtol=0):
+                return False
+        elif key=="rectangle" and isinstance(value,dict):
+            if not matches_archive(value,other):
+                return False
+        elif value!=other:
+            return False
+    return True
+
+
 def load_and_validate(folder,split,shape):
     rows=p.cal.load(folder/shape)
     expected={(f"{split}_{i}",seed):dims for i,dims in enumerate(DIMS[split]) for seed in SEEDS[split]}
@@ -153,10 +170,13 @@ def load_and_validate(folder,split,shape):
         depth=np.frombuffer(raw,dtype="<f4").reshape(vision.PIXELS,vision.PIXELS)
         o=vision.propose(depth)
         new,info=contour_plan(depth,o)
-        assert o==inp["observation"] and info==r["fit"] and inp["shape"]==shape
+        if not (matches_archive(o,inp["observation"]) and matches_archive(info,r["fit"])
+                and inp["shape"]==shape and selected(o)[1]==inp["candidate"]):
+            raise ValueError("depth replay differs from recorded observation")
         for mode,observation in zip(MODES,(o,new)):
             lane=r["lanes"][mode]
-            assert lane["observation"]==observation
+            if not matches_archive(observation,lane["observation"]):
+                raise ValueError("lane observation mismatch")
             assert selected(observation)==(lane["selected_index"],lane["candidate"])
             for runs in lane["arm"]["values"].values():
                 run,=runs
