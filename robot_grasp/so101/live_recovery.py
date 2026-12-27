@@ -213,7 +213,7 @@ def validate(rows,split,shape):
                            actions=[q.b.metrics(r) for r in runs]))
     return result
 
-def describe(items):
+def describe(items,modes=recovery.MODES):
     totals = {}
     for idx,policy in enumerate(POLICIES):
         values = [r["actions"][idx] for r in items]
@@ -223,7 +223,7 @@ def describe(items):
         totals[policy]["peak_N"] = max(v["peak_N"] for v in values)
     changes = [q.b.regression(r["actions"],1,0) for r in items]
     return dict(n=len(items),policies=totals,paired={k:sum(x[k] for x in changes) for k in changes[0]},
-                visual={k:sum(r["accepted"][k] for r in items) for k in recovery.MODES},
+                visual={k:sum(r["accepted"][k] for r in items) for k in modes},
                 false_accept=sum(r["false_accept"] for r in items),
                 mean_wait_ms=float(np.mean([r["wait_ms"] for r in items])))
 
