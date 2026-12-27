@@ -1,0 +1,3241 @@
+{
+  "model_sha256": "18cd1085252b0202bc56473e661b6f73557c1b439ba9e58586ccd4504f34de77",
+  "shapes": {
+    "box": {
+      "all": {
+        "false_accept": 0,
+        "mean_wait_ms": 40.8,
+        "n": 30,
+        "paired": {
+          "clean_new": 0,
+          "clean_removed": 0,
+          "collision_new": 0,
+          "collision_removed": 0,
+          "finger_desk_new": 0,
+          "finger_desk_removed": 0,
+          "high_load_new": 0,
+          "high_load_removed": 0,
+          "release_failure_new": 0,
+          "release_failure_removed": 0,
+          "strict_new": 0,
+          "strict_removed": 0
+        },
+        "policies": {
+          "boost100": {
+            "collision": 0,
+            "finger_desk": 0,
+            "high_load": 0,
+            "lift": 24,
+            "mean_executed_Ns": 6.718550725236784,
+            "peak_N": 1.2576720611022183,
+            "reject": 6,
+            "release_failure": 0,
+            "strict": 24
+          },
+          "combined": {
+            "collision": 0,
+            "finger_desk": 0,
+            "high_load": 0,
+            "lift": 24,
+            "mean_executed_Ns": 6.480062067294654,
+            "peak_N": 1.2576720611022183,
+            "reject": 6,
+            "release_failure": 0,
+            "strict": 24
+          }
+        },
+        "visual": {
+          "fusion": 24,
+          "retry": 12,
+          "single": 6
+        }
+      },
+      "by_mask": {
+        "clean": {
+          "false_accept": 0,
+          "mean_wait_ms": 0.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.718366053933644,
+              "peak_N": 1.1963019327549465,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.104016325994042,
+              "peak_N": 1.1963019327549465,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            }
+          },
+          "visual": {
+            "fusion": 6,
+            "retry": 6,
+            "single": 6
+          }
+        },
+        "permanent": {
+          "false_accept": 0,
+          "mean_wait_ms": 68.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 0,
+              "mean_executed_Ns": null,
+              "peak_N": 0.0,
+              "reject": 6,
+              "release_failure": 0,
+              "strict": 0
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 0,
+              "mean_executed_Ns": null,
+              "peak_N": 0.0,
+              "reject": 6,
+              "release_failure": 0,
+              "strict": 0
+            }
+          },
+          "visual": {
+            "fusion": 0,
+            "retry": 0,
+            "single": 0
+          }
+        },
+        "sparse": {
+          "false_accept": 0,
+          "mean_wait_ms": 68.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.71484572577211,
+              "peak_N": 1.2485887532578843,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.701924192038682,
+              "peak_N": 1.2485887532578843,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            }
+          },
+          "visual": {
+            "fusion": 6,
+            "retry": 0,
+            "single": 0
+          }
+        },
+        "strips": {
+          "false_accept": 0,
+          "mean_wait_ms": 34.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.720288675792545,
+              "peak_N": 1.2576720611022183,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.4066882094494035,
+              "peak_N": 1.2576720611022183,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            }
+          },
+          "visual": {
+            "fusion": 6,
+            "retry": 0,
+            "single": 0
+          }
+        },
+        "transient": {
+          "false_accept": 0,
+          "mean_wait_ms": 34.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.72070244544884,
+              "peak_N": 1.2374302149899268,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.7076195416964906,
+              "peak_N": 1.2374302149899268,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            }
+          },
+          "visual": {
+            "fusion": 6,
+            "retry": 6,
+            "single": 0
+          }
+        }
+      },
+      "interval": [
+        0.6,
+        1.0
+      ],
+      "records": [
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179719512491519,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.632850191009262,
+              "peak_N": 0.9537453891778301,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 5.329719513243853,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 4.789902497813465,
+              "peak_N": 0.7558628795600595,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1812550318376465,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.632329642368804,
+              "peak_N": 0.9439763372827845,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.141255031837493,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.5933151568322845,
+              "peak_N": 0.943962252670355,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1797195118877175,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.6226343840617075,
+              "peak_N": 1.076149188647333,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1797195118877175,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.6226343840617075,
+              "peak_N": 1.076149188647333,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1812550320173605,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.632041822633755,
+              "peak_N": 1.0981628736376852,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1812550320173605,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.632041822633755,
+              "peak_N": 1.0981628736376852,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179719513169831,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.615575675391713,
+              "peak_N": 1.176591978376608,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179719513169831,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.615575675391713,
+              "peak_N": 1.176591978376608,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181255032118838,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.612435727250561,
+              "peak_N": 1.2374302149899268,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181255032118838,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.612435727250561,
+              "peak_N": 1.2374302149899268,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180488574745625,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.633236566796237,
+              "peak_N": 0.9376278199508967,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180488574745625,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.633236566796237,
+              "peak_N": 0.9376278199508967,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181844095681794,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.626257858665837,
+              "peak_N": 0.9459030448073094,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.141844095681793,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.588089677188685,
+              "peak_N": 0.9458993795272792,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "sparse",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151003,
+          "status": "admitted",
+          "wait_ms": 68,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1804885743808,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.6260409587973585,
+              "peak_N": 1.1368404145286328,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1804885743808,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.6260409587973585,
+              "peak_N": 1.1368404145286328,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181844095681794,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.627328542659767,
+              "peak_N": 1.1010853279329766,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181844095681794,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.627328542659767,
+              "peak_N": 1.1010853279329766,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "sparse",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151003,
+          "status": "admitted",
+          "wait_ms": 68,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180488574732058,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.605222848155836,
+              "peak_N": 1.2576720611022183,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180488574732058,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.605222848155836,
+              "peak_N": 1.2576720611022183,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181844095681794,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.60424220087169,
+              "peak_N": 1.2180734954863122,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181844095681794,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.60424220087169,
+              "peak_N": 1.2180734954863122,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "sparse",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151003,
+          "status": "admitted",
+          "wait_ms": 68,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151004,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151004,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151004,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179720402248522,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.830816874771697,
+              "peak_N": 0.956372164753569,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.139720402244319,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.791333937794121,
+              "peak_N": 0.9563725563815871,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181255285382243,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.828751326422099,
+              "peak_N": 0.9415072953599894,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 5.331255285618457,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 4.984682177623867,
+              "peak_N": 0.7456775679920028,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1797204030432376,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.817287244272014,
+              "peak_N": 1.0774618786108747,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1797204030432376,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.817287244272014,
+              "peak_N": 1.0774618786108747,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.181255285540473,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.817932061265106,
+              "peak_N": 1.1057343939974498,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.141255285540179,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.7803984120044944,
+              "peak_N": 1.1059207759255467,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179720403596636,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.799303361396206,
+              "peak_N": 1.173446386768479,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179720403596636,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.799303361396206,
+              "peak_N": 1.173446386768479,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1812552856104155,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.81054829331863,
+              "peak_N": 1.2215844705694592,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1812552856104155,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.81054829331863,
+              "peak_N": 1.2215844705694592,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1804942078056335,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.828778205571978,
+              "peak_N": 0.9375091498699506,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.140494207804399,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.789417184648566,
+              "peak_N": 0.9375004724172352,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "sparse",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 68,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180494207992611,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.812774870113512,
+              "peak_N": 1.140675427930605,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180494207992611,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.812774870113512,
+              "peak_N": 1.140675427930605,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "sparse",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 68,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1804942081561265,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.7896926767498735,
+              "peak_N": 1.2485887532578843,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1804942081561265,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.7896926767498735,
+              "peak_N": 1.2485887532578843,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "sparse",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 68,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179945829602871,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.829206665310618,
+              "peak_N": 0.9463898294324011,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 5.329945830222126,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 4.986055990868802,
+              "peak_N": 0.7553442734656997,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151004,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179945829843695,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.821843846269696,
+              "peak_N": 1.073527249211393,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179945829843695,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.821843846269696,
+              "peak_N": 1.073527249211393,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151004,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179945830407655,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.788085561558863,
+              "peak_N": 1.1963019327549465,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179945830407655,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.788085561558863,
+              "peak_N": 1.1963019327549465,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151004,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        }
+      ]
+    },
+    "cylinder": {
+      "all": {
+        "false_accept": 0,
+        "mean_wait_ms": 43.06666666666667,
+        "n": 30,
+        "paired": {
+          "clean_new": 0,
+          "clean_removed": 0,
+          "collision_new": 0,
+          "collision_removed": 0,
+          "finger_desk_new": 0,
+          "finger_desk_removed": 0,
+          "high_load_new": 0,
+          "high_load_removed": 0,
+          "release_failure_new": 0,
+          "release_failure_removed": 0,
+          "strict_new": 0,
+          "strict_removed": 0
+        },
+        "policies": {
+          "boost100": {
+            "collision": 0,
+            "finger_desk": 0,
+            "high_load": 0,
+            "lift": 16,
+            "mean_executed_Ns": 6.713911849848567,
+            "peak_N": 1.2424455006720958,
+            "reject": 14,
+            "release_failure": 0,
+            "strict": 16
+          },
+          "combined": {
+            "collision": 0,
+            "finger_desk": 0,
+            "high_load": 0,
+            "lift": 16,
+            "mean_executed_Ns": 6.363715914847309,
+            "peak_N": 1.2424455006720958,
+            "reject": 14,
+            "release_failure": 0,
+            "strict": 16
+          }
+        },
+        "visual": {
+          "fusion": 16,
+          "retry": 12,
+          "single": 6
+        }
+      },
+      "by_mask": {
+        "clean": {
+          "false_accept": 0,
+          "mean_wait_ms": 0.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.724860870532146,
+              "peak_N": 1.23967648601477,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.110942606817781,
+              "peak_N": 1.23967648601477,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            }
+          },
+          "visual": {
+            "fusion": 6,
+            "retry": 6,
+            "single": 6
+          }
+        },
+        "permanent": {
+          "false_accept": 0,
+          "mean_wait_ms": 68.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 0,
+              "mean_executed_Ns": null,
+              "peak_N": 0.0,
+              "reject": 6,
+              "release_failure": 0,
+              "strict": 0
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 0,
+              "mean_executed_Ns": null,
+              "peak_N": 0.0,
+              "reject": 6,
+              "release_failure": 0,
+              "strict": 0
+            }
+          },
+          "visual": {
+            "fusion": 0,
+            "retry": 0,
+            "single": 0
+          }
+        },
+        "sparse": {
+          "false_accept": 0,
+          "mean_wait_ms": 68.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 0,
+              "mean_executed_Ns": null,
+              "peak_N": 0.0,
+              "reject": 6,
+              "release_failure": 0,
+              "strict": 0
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 0,
+              "mean_executed_Ns": null,
+              "peak_N": 0.0,
+              "reject": 6,
+              "release_failure": 0,
+              "strict": 0
+            }
+          },
+          "visual": {
+            "fusion": 0,
+            "retry": 0,
+            "single": 0
+          }
+        },
+        "strips": {
+          "false_accept": 0,
+          "mean_wait_ms": 45.333333333333336,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 4,
+              "mean_executed_Ns": 6.679356893920572,
+              "peak_N": 1.2424455006720958,
+              "reject": 2,
+              "release_failure": 0,
+              "strict": 4
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 4,
+              "mean_executed_Ns": 6.2188908089466635,
+              "peak_N": 1.2424455006720958,
+              "reject": 2,
+              "release_failure": 0,
+              "strict": 4
+            }
+          },
+          "visual": {
+            "fusion": 4,
+            "retry": 0,
+            "single": 0
+          }
+        },
+        "transient": {
+          "false_accept": 0,
+          "mean_wait_ms": 34.0,
+          "n": 6,
+          "paired": {
+            "clean_new": 0,
+            "clean_removed": 0,
+            "collision_new": 0,
+            "collision_removed": 0,
+            "finger_desk_new": 0,
+            "finger_desk_removed": 0,
+            "high_load_new": 0,
+            "high_load_removed": 0,
+            "release_failure_new": 0,
+            "release_failure_removed": 0,
+            "strict_new": 0,
+            "strict_removed": 0
+          },
+          "policies": {
+            "boost100": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.725999466450319,
+              "peak_N": 1.2355002686100378,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            },
+            "combined": {
+              "collision": 0,
+              "finger_desk": 0,
+              "high_load": 0,
+              "lift": 6,
+              "mean_executed_Ns": 6.713039293477269,
+              "peak_N": 1.2355002686100378,
+              "reject": 0,
+              "release_failure": 0,
+              "strict": 6
+            }
+          },
+          "visual": {
+            "fusion": 6,
+            "retry": 6,
+            "single": 0
+          }
+        }
+      },
+      "interval": [
+        0.2333333333333333,
+        0.8
+      ],
+      "records": [
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180077501073101,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.639056923779233,
+              "peak_N": 0.9363489809704877,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 5.330077501904092,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 4.797346232430296,
+              "peak_N": 0.7189280643854759,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179923243097211,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.639182707789295,
+              "peak_N": 0.9375210934719157,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.1399232430966055,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.600419437857588,
+              "peak_N": 0.9375230391247752,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.18007750107859,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.6240464334229925,
+              "peak_N": 1.0625268166101671,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.18007750107859,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.6240464334229925,
+              "peak_N": 1.0625268166101671,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179923243191278,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.634103359363152,
+              "peak_N": 1.060288496052827,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179923243191278,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.634103359363152,
+              "peak_N": 1.060288496052827,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180077502176227,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.600445450331805,
+              "peak_N": 1.2378361928173844,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180077502176227,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.600445450331805,
+              "peak_N": 1.2378361928173844,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179924770512542,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.60718229144995,
+              "peak_N": 1.188378133077953,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179924770512542,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.60718229144995,
+              "peak_N": 1.188378133077953,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180151032653575,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.639277171378833,
+              "peak_N": 0.9372966705756085,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180151032653575,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.639277171378833,
+              "peak_N": 0.9372966705756085,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 1.4978950302335647e-09,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "sparse",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180151033040235,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.632539919629277,
+              "peak_N": 1.077914357154898,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180151033040235,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.632539919629277,
+              "peak_N": 1.077914357154898,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 1.4978950302335647e-09,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "sparse",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180151034054616,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.604126504260586,
+              "peak_N": 1.2424455006720958,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180151034054616,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.604126504260586,
+              "peak_N": 1.2424455006720958,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 1.4978950302335647e-09,
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151002,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "sparse",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "60g_mu1.6",
+          "seed": 6151004,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "90g_mu1.0",
+          "seed": 6151004,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_0",
+          "physics": "110g_mu1.0",
+          "seed": 6151004,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180078526876935,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.841506301174326,
+              "peak_N": 0.9358128013903293,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.140078526876393,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.802508533267733,
+              "peak_N": 0.935815644737386,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.179924560165407,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.841483980413593,
+              "peak_N": 0.9376712269718253,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 5.329924560834721,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 4.99961964051796,
+              "peak_N": 0.7196303232189958,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "strips",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151001,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180078526966092,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.824332661232814,
+              "peak_N": 1.0953791291938173,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180078526966092,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.824332661232814,
+              "peak_N": 1.0953791291938173,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "strips",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151001,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180078527438198,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.809689477692376,
+              "peak_N": 1.2355002686100378,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180078527438198,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.809689477692376,
+              "peak_N": 1.2355002686100378,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "transient",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151000,
+          "status": "admitted",
+          "wait_ms": 34,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "strips",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151001,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "sparse",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151002,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "sparse",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151002,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "sparse",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151002,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": false,
+            "retry": false,
+            "single": false
+          },
+          "actions": [
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            },
+            {
+              "clean": false,
+              "collision": false,
+              "drive_Ns": 0.0,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": false,
+              "normal_Ns": 0.0,
+              "peak_N": 0.0,
+              "reject": true,
+              "release_failure": false,
+              "strict": false
+            }
+          ],
+          "case": "permanent",
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151003,
+          "status": "no_candidate",
+          "wait_ms": 68
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.18008348186784,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.840887369951359,
+              "peak_N": 0.9362019698801058,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 5.330083482539651,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 4.999088479014105,
+              "peak_N": 0.7236943062238519,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "60g_mu1.6",
+          "seed": 6151004,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180083482164625,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.836942556182245,
+              "peak_N": 1.095503083200816,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180083482164625,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.836942556182245,
+              "peak_N": 1.095503083200816,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "90g_mu1.0",
+          "seed": 6151004,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "accepted": {
+            "fusion": true,
+            "retry": true,
+            "single": true
+          },
+          "actions": [
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180083482858611,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.807786489525239,
+              "peak_N": 1.23967648601477,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            },
+            {
+              "clean": true,
+              "collision": false,
+              "drive_Ns": 7.180083482858611,
+              "finger_desk": false,
+              "high_load": false,
+              "lift": true,
+              "normal_Ns": 6.807786489525239,
+              "peak_N": 1.23967648601477,
+              "reject": false,
+              "release_failure": false,
+              "strict": true
+            }
+          ],
+          "case": "clean",
+          "center_m": 0.0,
+          "false_accept": false,
+          "identity": "dev_1",
+          "physics": "110g_mu1.0",
+          "seed": 6151004,
+          "status": "admitted",
+          "wait_ms": 0,
+          "width_m": 0.0,
+          "yaw_deg": 0.0
+        }
+      ]
+    }
+  }
+}
