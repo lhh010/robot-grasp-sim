@@ -1,0 +1,4 @@
+Frozen after corrected dev; no threshold, cohort, model or policy changes for holdout.
+0b88361061d68fc31fcbc909a753f2a37d2a2b89c0f8181b1996096f9722ad3d  robot_grasp/so101/loss_sensor.py
+dcf020ab20c14eb4247a1244a23afb9e24084ea9bbc186bbc54b7ee5c9528db4  experiments/loss_sensor/PROTOCOL.md
+Dev: 32 contexts, 128 real simulations. All early policies 16/16 safe empty exits and 9 strict successes. Six residual collisions occurred at 145g (not tagged as empty by endpoint definition); no tuning.
