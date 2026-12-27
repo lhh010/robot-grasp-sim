@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v0.95
+# 五机械臂桌面抓取仿真 · v0.98
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.95 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v0.98 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -41,6 +41,10 @@ py -3.12 -m venv .venv
 | [docs](docs) | 历史实验手册和目录迁移指南 |
 
 原有 `run.ps1` 和 `python grasp.py` 入口保持不变。其他脚本从根目录以模块方式启动，例如 `python -m robot_grasp.robots.robot_view --robot so101`。旧命令和分支迁移见[开发指南](docs/layout.md)。
+
+## v0.96 至 v0.98 · 受扰触觉与加力时机
+
+[三档夹力](experiments/so101_three_grip/)和[独立风险校准](experiments/so101_risk_grip/)均未支持切换默认策略。[两阶段复核](experiments/so101_boost_deadline/)在 300 组物理条件、每组 128 次信道抽样下仍有 7 次重放未达到固定高档的严格成功。另见[独立表面摩擦复核](experiments/novel_mass_friction/)。
 
 ## v0.95 110 g 重箱加力幅度与时机
 
