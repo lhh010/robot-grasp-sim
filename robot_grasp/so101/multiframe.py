@@ -35,16 +35,16 @@ def collect(split,out,workers):
         list(pool.map(block,jobs))
 
 
-def groups(rows):
+def groups(rows,physics=PHYSICS):
     for row in rows:
-        for key in PHYSICS:
+        for key in physics:
             yield row["input"],key,row["arms"]["so101"]["values"].get(key,[None]*3)
 
 
-def validate(rows,split):
-    expected = {(f"{split}_{i}",s):dims for i,dims in enumerate(DIMS[split]) for s in SEEDS[split]}
-    p.validate_pairs(rows,expected,arms=("so101",),physics=PHYSICS,grips=(.60,)*3)
-    for _,_,runs in groups(rows):
+def validate(rows,split,*,dims=DIMS,seeds=SEEDS,physics=PHYSICS,shape="box"):
+    expected = {(f"{split}_{i}",s):size for i,size in enumerate(dims[split]) for s in seeds[split]}
+    p.validate_pairs(rows,expected,arms=("so101",),physics=physics,grips=(.60,)*3,shape=shape)
+    for _,_,runs in groups(rows,physics):
         ref = runs[0]
         if not ref:
             continue
@@ -93,8 +93,8 @@ def draws(obs,samples):
                max((v for v in packets if v is not None),default=0.)>.735,inputs(packets,normal))
 
 
-def cases(rows):
-    for obs,key,g in groups(rows):
+def cases(rows,physics=PHYSICS):
+    for obs,key,g in groups(rows,physics):
         actions = list(map(d.metrics,g))
         if g[0]:
             early,enough,old,peak,x = map(np.asarray,zip(*draws(obs,g[0]["samples"])))
@@ -207,14 +207,14 @@ def describe(rows):
     return report
 
 
-def summarize(records,models):
+def summarize(records,models,physics=PHYSICS):
     rows = [score(r,models) for r in records]
     seeds = sorted({r["seed"] for r in rows})
     deltas = np.array([np.mean([r["results"]["combined"]["means"]["normal_Ns"]-
                                r["actions"][1]["normal_Ns"] for r in rows if r["seed"]==s]) for s in seeds])
     ids = np.random.default_rng(6101).integers(len(seeds),size=(10000,len(seeds)))
     return dict(n=len(rows),draws=d.DRAWS,all=describe(rows),
-                by_physics={k:describe([r for r in rows if r["physics"]==k]) for k in PHYSICS},
+                by_physics={k:describe([r for r in rows if r["physics"]==k]) for k in physics},
                 combined_load_delta=float(deltas.mean()),
                 interval=np.quantile(deltas[ids].mean(1),[.025,.975]).tolist(),records=rows)
 

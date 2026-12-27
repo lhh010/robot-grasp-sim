@@ -25,6 +25,12 @@ class Box:
     faces: tuple[tuple[int, int], ...]
 
 
+@dataclass(frozen=True)
+class Cylinder:
+    radius: float
+    half_height: float
+
+
 CUBE = Box((.02, .02, .02), ((0, 1), (0, -1), (1, 1), (1, -1), (2, 1), (2, -1)))
 TALL = Box((.016, .020, .031), ((2, 1),))
 
@@ -35,24 +41,31 @@ def projected_half_height(half, rotation):
 
 def pose_metrics(center, rotation, box, desk_z):
     r = np.asarray(rotation).reshape(3, 3)
-    best = max(sign * r[2, axis] for axis, sign in box.faces)
+    if isinstance(box,Cylinder):
+        best = r[2,2]
+        extent = box.radius*np.hypot(r[2,0],r[2,1])+box.half_height*abs(best)
+    else:
+        best = max(sign * r[2, axis] for axis, sign in box.faces)
+        extent = projected_half_height(box.half,r)
     return dict(tilt_deg=float(np.degrees(np.arccos(np.clip(best, -1, 1)))),
-                clearance_m=float(center[2] - projected_half_height(box.half, r) - desk_z),
+                clearance_m=float(center[2] - extent - desk_z),
                 root_z_m=float(center[2]),
                 error_m=float(np.linalg.norm(center[:2] - bench.GOAL)))
 
 
 def sample(m, d, *, body, geom, desk, box, fingers=()):
-    # The geometry is a centered single box; reject incompatible callers rather than
-    # silently using an approximate bounding box for arbitrary shapes.
-    if (m.geom_type[geom] != mj.mjtGeom.mjGEOM_BOX
+    if isinstance(box,Cylinder):
+        kind,size = mj.mjtGeom.mjGEOM_CYLINDER,(box.radius,box.half_height)
+    else:
+        kind,size = mj.mjtGeom.mjGEOM_BOX,box.half
+    if (m.geom_type[geom] != kind
             or int(m.geom_bodyid[geom]) != body
-            or not np.allclose(m.geom_size[geom], box.half, rtol=0, atol=1e-12)
+            or not np.allclose(m.geom_size[geom,:len(size)], size, rtol=0, atol=1e-12)
             or not np.allclose(m.geom_pos[geom], 0, rtol=0, atol=1e-12)
             or not np.allclose(m.geom_quat[geom], [1, 0, 0, 0], rtol=0, atol=1e-12)
             or m.geom_type[desk] != mj.mjtGeom.mjGEOM_BOX
             or not np.allclose(d.geom_xmat[desk], np.eye(3).ravel(), rtol=0, atol=1e-12)):
-        raise ValueError("requires a centered box and horizontal box desk")
+        raise ValueError("requires a matching centered primitive and horizontal box desk")
     desk_z = d.geom_xpos[desk, 2] + m.geom_size[desk, 2]
     metrics = pose_metrics(d.xpos[body], d.xmat[body], box, desk_z)
     loads = {"support_N": 0., "jaw_N": 0.}

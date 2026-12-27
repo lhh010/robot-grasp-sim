@@ -124,7 +124,9 @@ def validate(rows,split):
     validate_pairs(rows,expected)
 
 
-def validate_pairs(rows,expected,*,arms=cal.ARMS,physics=PHYSICS,grips=GRIPS):
+def validate_pairs(rows,expected,*,arms=cal.ARMS,physics=PHYSICS,grips=GRIPS,shape="box"):
+    if shape not in ("box","cylinder"):
+        raise ValueError("unsupported inertia")
     keys = [(r["input"]["identity"],r["input"]["seed"]) for r in rows]
     if set(keys)!=set(expected) or len(keys)!=len(expected):
         raise ValueError("incomplete physical cohort")
@@ -146,7 +148,11 @@ def validate_pairs(rows,expected,*,arms=cal.ARMS,physics=PHYSICS,grips=GRIPS):
                     raise ValueError("invalid grip pair")
                 for r in runs:
                     initial.add(r["initial"])
-                    if r["mass"]!=mass or not np.allclose(r["inertia"],mass*(size.sum()-size)/12,atol=1e-14,rtol=0):
+                    inertia = mass*(size.sum()-size)/12
+                    if shape=="cylinder":
+                        radial = mass*(3*size[0]/4+size[2])/12
+                        inertia = [radial,radial,mass*size[0]/8]
+                    if r["mass"]!=mass or not np.allclose(r["inertia"],inertia,atol=1e-14,rtol=0):
                         raise ValueError("incorrect mass or inertia")
                     coeff = {"box_desk":1.6,"finger_desk":1.6,"box_finger":mu}
                     if ("box_desk" not in r["contacts"] or set(r["mixed"])!=set(r["contacts"])

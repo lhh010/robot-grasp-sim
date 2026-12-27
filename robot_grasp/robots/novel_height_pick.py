@@ -39,6 +39,11 @@ def physics(m,desk,item):
     m.geom_condim[item]=4
 
 
+def surface_speed_bound(item,velocity):
+    radius=np.hypot(item.dimensions_mm[0],item.dimensions_mm[2])/2000
+    return float(np.linalg.norm(velocity[:3])+radius*np.linalg.norm(velocity[3:]))
+
+
 def observed_fixture(item,seed,m,d,renderer):
     mj.mj_resetData(m,d)
     xy,yaw=vision.pose(seed)
@@ -49,7 +54,11 @@ def observed_fixture(item,seed,m,d,renderer):
     mj.mj_forward(m,d)
     q=d.qpos.copy()
     v=d.qvel.copy()
-    assert np.linalg.norm(v)<.001
+    if item.shape=="cylinder":
+        if not surface_speed_bound(item,v)<.001:
+            raise ValueError("cylinder not settled at capture")
+    else:
+        assert np.linalg.norm(v)<.001
     renderer.update_scene(d,camera="overhead")
     renderer.enable_depth_rendering()
     try:
@@ -85,6 +94,8 @@ class Trial(pre.PlanTrial):
         self.desk=self.m.geom("desk").id
         physics(self.m,self.desk,self.object_geom)
         self.box=support.Box(tuple(np.asarray(item.dimensions_mm)/2000),((2,1),))
+        if item.shape=="cylinder":
+            self.box=support.Cylinder(item.dimensions_mm[0]/2000,item.dimensions_mm[2]/2000)
 
     def reset_observation(self,obs):
         d=self.d

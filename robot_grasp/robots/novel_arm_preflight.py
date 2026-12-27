@@ -33,7 +33,13 @@ def scene(arm, item):
     w.add_geom(name="desk",type=G.mjGEOM_BOX,pos=[.37,0,-.035],size=[.49,.43,.035])
     b=w.add_body(name="cube",pos=[.39,-.12,item.dimensions_mm[2]/2000])
     b.add_freejoint(name="cube_free")
-    b.add_geom(name="cube_geom",type=G.mjGEOM_BOX,size=np.asarray(item.dimensions_mm)/2000,mass=.05)
+    size=np.asarray(item.dimensions_mm)/2000
+    if item.shape=="box":
+        b.add_geom(name="cube_geom",type=G.mjGEOM_BOX,size=size,mass=.05)
+    elif item.shape=="cylinder" and size[0]==size[1]:
+        b.add_geom(name="cube_geom",type=G.mjGEOM_CYLINDER,size=[size[0],size[2],0],mass=.05)
+    else:
+        raise ValueError("requires a box or round cylinder")
     return s.compile()
 
 

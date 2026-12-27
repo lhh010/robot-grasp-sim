@@ -64,10 +64,10 @@ def block(job):
     collect_block(job,DIMS,SEEDS,ShearTrial,MODES)
 
 
-def collect_block(job,dims,seeds,trial_type,modes,*,physics=p.PHYSICS):
+def collect_block(job,dims,seeds,trial_type,modes,*,physics=p.PHYSICS,shape="box"):
     split,i,j,out = job
     vision = p.pick.vision
-    item = vision.Fixture(f"{split}_{i}","box",dims[split][i])
+    item = vision.Fixture(f"{split}_{i}",shape,dims[split][i])
     m = vision.scene(item)
     p.pick.physics(m,m.geom("desk").id,m.geom("shape").id)
     d = mj.MjData(m)
@@ -76,6 +76,8 @@ def collect_block(job,dims,seeds,trial_type,modes,*,physics=p.PHYSICS):
     with mj.Renderer(m,height=vision.PIXELS,width=vision.PIXELS) as renderer:
         for s in seeds[split][j:j+2]:
             obs = p.pick.observed_fixture(item,s,m,d,renderer)
+            if shape!="box":
+                obs["shape"] = shape
             rows.append(dict(input=obs,arms={"so101":p.run_arm(trial,obs,grips=modes,physics=physics)}))
     raw = json.dumps(rows,sort_keys=True,allow_nan=False,separators=(",",":")).encode()
     (out/f"{item.key}-{j:02}.json.gz").write_bytes(gzip.compress(raw,mtime=0))
