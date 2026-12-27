@@ -36,8 +36,14 @@ class Trial(f.live.Trial):
         self.lift_end = len(dict(paths)["lift"])-1
         return super().execute(self.queue)
 
+    def sample_control(self,phase):
+        return super().contact_sample(phase)
+
+    def should_stop(self):
+        return self.enabled and empty(self.tail)
+
     def contact_sample(self,phase):
-        force,desk,bad = super().contact_sample(phase)
+        force,desk,bad = self.sample_control(phase)
         self.steps += 1
         d = self.d
         if self.boundary is None:
@@ -46,7 +52,7 @@ class Trial(f.live.Trial):
         if phase=="lift":
             self.tail.append(force.tolist())
             if self.count["lift"]==self.lift_end:
-                self.stop = self.enabled and empty(self.tail)
+                self.stop = self.should_stop()
                 self.boundary = dict(prefix=self.prefix_digest.hexdigest(),forces=list(self.tail),
                     rise=float(d.xpos[self.body,2])-self.initial_z,desk=float(desk))
                 if self.stop:
@@ -71,7 +77,7 @@ class Trial(f.live.Trial):
                     xy_mm=1000*float(np.linalg.norm(self.d.joint("cube_free").qpos[:2]-obs["qpos"][:2])))
 
 
-def simulate(shape,w,h,seed,mass):
+def simulate(shape,w,h,seed,mass,*,trial_type=Trial):
     item = f.vision.Fixture("stop_0",shape,(w,w,h))
     key = "90g_mu1.0"
     model,data = f.live.begin(item,key)
@@ -88,7 +94,7 @@ def simulate(shape,w,h,seed,mass):
         raise ValueError("expected clean observation")
     obs.update(candidate=plan["candidate"],observation=f.vision.propose(plan["image"]),
                depth_sha256=f.a.sha(plan["image"]))
-    trial = Trial("so101",item)
+    trial = trial_type("so101",item)
     trial.models = f.s.frozen()
     arm = f.p.run_arm(trial,obs,physics={key:(mass/1000,1.)},grips=(False,True))
     return dict(args=[shape,w,h,seed,mass],model=f.s.DIGEST,depth=obs["depth_sha256"],
@@ -159,8 +165,8 @@ def worker(args):
     return simulate(*args)
 
 
-if __name__=="__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
+def main(description,jobs,worker,summarize):
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--split",choices=SIZES,required=True)
     parser.add_argument("--out",type=Path,required=True)
     group = parser.add_mutually_exclusive_group(required=True)
@@ -177,3 +183,7 @@ if __name__=="__main__":
     else:
         rows = json.loads(gzip.decompress((args.read/"runs.json.gz").read_bytes()))
     f.live.m.write(args.out/"summary.json",summarize(rows,args.split))
+
+
+if __name__=="__main__":
+    main(__doc__,jobs,worker,summarize)
