@@ -1,0 +1,7800 @@
+{
+  "box": {
+    "delta": 1.0,
+    "groups": {
+      "clean": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 0.0,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 0.0,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 0.0,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        }
+      },
+      "motion": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 8
+        },
+        "retry": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "permanent": {
+        "fusion": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "sparse": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "strips": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 33.333333333333336,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "transient": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 33.333333333333336,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 33.333333333333336,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      }
+    },
+    "interval": [
+      1.0,
+      1.0
+    ],
+    "records": [
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 743,
+            "observed": 77657,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 819,
+            "observed": 77581,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 3,
+            "observed": 77657,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77581,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 796,
+            "observed": 77604,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 805,
+            "observed": 77595,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 7,
+            "observed": 77604,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77595,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 817,
+            "observed": 77583,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 817,
+            "observed": 77583,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 722,
+            "observed": 77678,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 797,
+            "observed": 77603,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 817,
+            "observed": 77583,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 8,
+            "observed": 77678,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77603,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 792,
+            "observed": 77608,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 792,
+            "observed": 77608,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 753,
+            "observed": 77647,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 776,
+            "observed": 77624,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 792,
+            "observed": 77608,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 2,
+            "observed": 77647,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77624,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 786,
+            "observed": 77614,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 786,
+            "observed": 77614,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 844,
+            "observed": 77556,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 786,
+            "observed": 77614,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 10,
+            "observed": 77556,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77578,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 809,
+            "observed": 77591,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 809,
+            "observed": 77591,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 769,
+            "observed": 77631,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 874,
+            "observed": 77526,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 809,
+            "observed": 77591,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 9,
+            "observed": 77631,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77526,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 780,
+            "observed": 77620,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 780,
+            "observed": 77620,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 738,
+            "observed": 77662,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 781,
+            "observed": 77619,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 780,
+            "observed": 77620,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 10,
+            "observed": 77662,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77619,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 779,
+            "observed": 77621,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 775,
+            "observed": 77625,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 11,
+            "observed": 77621,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77625,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      }
+    ]
+  },
+  "cylinder": {
+    "delta": 1.0,
+    "groups": {
+      "clean": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 0.0,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 0.0,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 0.0,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        }
+      },
+      "motion": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 8
+        },
+        "retry": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "permanent": {
+        "fusion": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "sparse": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "strips": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 33.333333333333336,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 66.66666666666667,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      },
+      "transient": {
+        "fusion": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 33.333333333333336,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "retry": {
+          "accepted": 8,
+          "combined": 1.0,
+          "extra_ms": 33.333333333333336,
+          "fixed": 1.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 0,
+          "resets": 0
+        },
+        "single": {
+          "accepted": 0,
+          "combined": 0.0,
+          "extra_ms": 0.0,
+          "fixed": 0.0,
+          "mismatch": 0,
+          "n": 8,
+          "rejected": 8,
+          "resets": 0
+        }
+      }
+    },
+    "interval": [
+      1.0,
+      1.0
+    ],
+    "records": [
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 743,
+            "observed": 77657,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 819,
+            "observed": 77581,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 3,
+            "observed": 77657,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77581,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 796,
+            "observed": 77604,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 805,
+            "observed": 77595,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 798,
+            "observed": 77602,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 7,
+            "observed": 77604,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77595,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 817,
+            "observed": 77583,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 817,
+            "observed": 77583,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 722,
+            "observed": 77678,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 797,
+            "observed": 77603,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 817,
+            "observed": 77583,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 8,
+            "observed": 77678,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77603,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 792,
+            "observed": 77608,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 792,
+            "observed": 77608,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 753,
+            "observed": 77647,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 776,
+            "observed": 77624,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 792,
+            "observed": 77608,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 2,
+            "observed": 77647,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77624,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_0",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 786,
+            "observed": 77614,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 786,
+            "observed": 77614,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 844,
+            "observed": 77556,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 786,
+            "observed": 77614,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 10,
+            "observed": 77556,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77578,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131000,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131000
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 809,
+            "observed": 77591,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 809,
+            "observed": 77591,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 769,
+            "observed": 77631,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 874,
+            "observed": 77526,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 809,
+            "observed": 77591,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 9,
+            "observed": 77631,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77526,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131001,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131001
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 780,
+            "observed": 77620,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 780,
+            "observed": 77620,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 738,
+            "observed": 77662,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 781,
+            "observed": 77619,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 780,
+            "observed": 77620,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 10,
+            "observed": 77662,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77619,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131002,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131002
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "clean",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "transient",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "transient",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "strips",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "strips",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 2,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 64960,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "sparse",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 779,
+            "observed": 77621,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 775,
+            "observed": 77625,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "sparse",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 822,
+            "observed": 77578,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 11,
+            "observed": 77621,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 77625,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "retry",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "permanent",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "fusion",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": false,
+        "case": "motion",
+        "combined": 0.0,
+        "fixed": 0.0,
+        "frames": 1,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": false,
+        "mode": "single",
+        "scene_seed": 6131003,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "retry",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      },
+      {
+        "accepted": true,
+        "case": "motion",
+        "combined": 1.0,
+        "fixed": 1.0,
+        "frames": 3,
+        "history": [
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": false,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 13440,
+            "observed": 64960,
+            "reset": true,
+            "status": "invalid_roi"
+          },
+          {
+            "missing": 0,
+            "observed": 78400,
+            "reset": false,
+            "status": "proposed"
+          }
+        ],
+        "identity": "dev_1",
+        "matching": true,
+        "mode": "fusion",
+        "scene_seed": 6131000,
+        "seed": 6131003
+      }
+    ]
+  }
+}
