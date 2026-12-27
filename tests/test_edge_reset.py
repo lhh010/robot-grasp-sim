@@ -1,3 +1,7 @@
+import copy
+import gzip
+import json
+from pathlib import Path
 import unittest
 
 import numpy as np
@@ -43,3 +47,28 @@ class EdgeTests(unittest.TestCase):
     def test_cannot_replace_previous_success(self):
         with self.assertRaises(ValueError):
             e.recover(dict(input=dict(candidate={})))
+
+
+class RecoveryArchiveTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        folder = Path("experiments/edge_reset/dev")
+        cls.rows = e.p.cal.load(e.live.ROOT/"dev/cylinder")
+        cls.archive = json.loads(gzip.decompress((folder/"cylinder.json.gz").read_bytes()))
+        cls.expected = json.loads((folder/"summary.json").read_bytes())["cylinder"]
+
+    def test_recompute_and_check_motion(self):
+        moves = e.motion(self.rows,"dev")
+        self.assertEqual(moves,self.archive["motion"])
+        self.assertEqual(e.summarize(self.rows,self.archive["recovered"],moves,"cylinder"),
+                         self.expected)
+
+    def test_omitted_candidate_is_rejected(self):
+        with self.assertRaisesRegex(ValueError,"missing or unexpected"):
+            e.summarize(self.rows,self.archive["recovered"][1:],self.archive["motion"],"cylinder")
+
+    def test_stale_decision_is_rejected(self):
+        recovered = copy.deepcopy(self.archive["recovered"])
+        recovered[0]["input"]["qpos"][0] += .002
+        with self.assertRaisesRegex(ValueError,"different recovery state"):
+            e.summarize(self.rows,recovered,self.archive["motion"],"cylinder")
