@@ -10,6 +10,14 @@ def sample(step,phase,force=(.5,.5),gap=35.):
 
 
 class CarryChronologyTests(unittest.TestCase):
+    def test_force_rounding_only(self):
+        x = .7550856334009923
+        y = np.nextafter(x,np.inf)
+        packet = [[420,[.82,x]]]
+        self.assertTrue(c.packets_match(packet,[[420,[.82,y]]]))
+        for other in ([],[None],[[421,[.82,x]]],[[420,[.82,np.nextafter(y,np.inf)]]]):
+            self.assertFalse(c.packets_match(packet,other))
+
     def test_split(self):
         self.assertFalse(set(c.SIZES["dev"]) & set(c.SIZES["holdout"]))
         self.assertFalse(set(c.SEEDS["dev"]) & set(c.SEEDS["holdout"]))

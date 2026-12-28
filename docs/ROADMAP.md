@@ -79,7 +79,9 @@ alpha.14 实跑联合介入碰撞212→15但严格234→230。alpha.15 固定报
 | R5 · [v1.0-alpha.9 单物体无窗口统一入口](../experiments/single_episode/) | 120 对初态，第四帧完整时两控制各成功 120 次，继续缺测时各成功 22 次、拒绝 98 次。未覆盖物理滑落。 |
 | R5 · [v1.0-alpha.10 抬升末空抓检测](../experiments/lift_stop/) | 48 次超载均检出但夹指已互碰，正常负载 48 次未误停。 |
 | R5 · [v1.0-alpha.11 抬升中提前张开](../experiments/early_open/) | 提前张开避免 48 次夹指碰撞，正常抓放 48/48，使用理想指力。 |
-| R5 · [v1.0-alpha.12 传感鲁棒性](https://github.com/lhh010/robot-grasp-sim/tree/e272a91b9550d47529cb7fb18b5fe376340e607c/experiments/loss_sensor) · [alpha.13 后段时序](https://github.com/lhh010/robot-grasp-sim/tree/d68589fc4064dad537a2cfa6f866f003c388b679/experiments/carry_chronology) · [alpha.14 实际介入](https://github.com/lhh010/robot-grasp-sim/tree/5f2eba1b926e1690ae0b887f282f1739f6e88962/experiments/carry_intervention) | 独立分支已核验；组合介入碰撞212→15，4原成功损失，未默认。 |
+| R5 · [v1.0-alpha.12 传感鲁棒性](../experiments/loss_sensor/) | 2048次实际仿真；原受扰→中值漏检60→0/240、安全退出180→240；145g临界载荷85次互碰仍未处理。 |
+| R5 · [v1.0-alpha.13 搬运/放置失持时序](../experiments/carry_chronology/) | 1536次实跑、记录不改轨迹；混合影子提前≥100ms命中188/208、成功误警15/232，未介入。 |
+| R5 · [v1.0-alpha.14 实际安全介入](../experiments/carry_intervention/) | 720配对初态，组合碰撞212→15、严格234→230，190/226安全退出，未准入默认。 |
 | R5 · [v1.0-alpha.15 有界撤离](../experiments/guarded_withdrawal/) | 新720配对，安全退出185→212/235，无新增碰撞/高载/释放失败及严格损失，未默认。 |
 | R5 · [v0.85 时长对照](../experiments/so101_novel_timing/) | 留出严格成功原时序 36/60，加快抬升 28/60、搬运 32/60、两段 25/60。全部新增互碰，不采用。 |
 

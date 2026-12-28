@@ -186,6 +186,21 @@ def alarm(trace,phase_end,args,mode):
     return dict(first=first,reference_gap_mm=ref,received=received,missing=len(trace)-received)
 
 
+def packets_match(actual, archived):
+    """Keep delivery and source indices exact. Allow one ULP of force rounding."""
+    if len(actual)!=len(archived):
+        return False
+    for a,b in zip(actual,archived):
+        if a==b:
+            continue
+        if a is None or b is None or a[0]!=b[0] or len(a[1])!=2 or len(b[1])!=2:
+            return False
+        for x,y in zip(a[1],b[1]):
+            if not (np.isfinite(y) and np.nextafter(x,-np.inf)<=y<=np.nextafter(x,np.inf)):
+                return False
+    return True
+
+
 def verify(row):
     if row["model"]!=f.s.DIGEST: raise ValueError("model hash mismatch")
     if row["status"]!="admitted":
@@ -198,7 +213,7 @@ def verify(row):
     assert len(run["forces"])==l.N
     physical=tuple(row["args"][1:])
     n,boundary,packets=l.replay(run["forces"],physical,"mixed","median")
-    assert packets==run["received"] and (run["first"] or {}).get("step")==n
+    assert packets_match(packets,run["received"]) and (run["first"] or {}).get("step")==n
     assert run["stop"]==(n is not None or boundary)
     telemetry=row["telemetry"]
     assert tuple(telemetry["columns"])==COLS
