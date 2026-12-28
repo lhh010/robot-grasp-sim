@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.11
+# 五机械臂桌面抓取仿真 · v1.0-alpha.17
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.11 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.17 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -11,6 +11,23 @@
 | WidowX 250S | SO-101 + Parallel80 |
 |---|---|
 | ![WidowX 250S 搬运马克杯](experiments/transfer/wx250s.png) | ![SO-101 搬运马克杯](experiments/transfer/so101.png) |
+
+## 最新实验 · SO-101 撤离超时后怎么办？
+
+夹爪撤离时如果触觉数据中断，机械臂先停住。等到关节稳定，并收到停下后采集的两组有效读数，才允许向原终点重新规划一次。再次超时就停止。
+
+| 原策略 · 超时后保持停止 | 新策略 · 重新观察后继续撤离 |
+|---|---|
+| ![原策略下夹指停在圆柱上方，间距约 44 mm](experiments/withdrawal_timeout_recovery/withdraw.png) | ![同一圆柱重规划后，夹指升高，间距约 88 mm](experiments/withdrawal_timeout_recovery/reobserve.png) |
+| 最终指物间距 **43.6 mm**，退出未通过 | 最终指物间距 **87.9 mm**，退出通过 |
+
+两图为同一留出案例的 MuJoCo 无窗口重放，使用相同视角，调整了照明和物体配色以便观察。圆柱直径 51 mm、高 53 mm、质量 145 g，种子为 6270103。图中物体已放下，评价的是夹爪能否安全撤离。
+
+720 个配对初态中有 234 次搬运或放置中止，其中 9 次撤离时触觉超时。新策略让其中 2 次通过退出验收，全部中止中的安全退出从 **217 增至 219**。两组严格抓放成功均为 **234/720**。超时样本较少，实验控制尚未设为默认。
+
+![9 次触觉超时的逐例结果，两次新增通过，两次此前已碰撞](experiments/withdrawal_timeout_recovery/timeout-exits.svg)
+
+[实验协议和完整结果](experiments/withdrawal_timeout_recovery/) · [逐例记录](experiments/withdrawal_timeout_recovery/audit.json) · [复核方法](experiments/REPRODUCIBILITY.md)
 
 ## Windows 启动
 
@@ -41,6 +58,19 @@ py -3.12 -m venv .venv
 | [docs](docs) | 历史实验手册和目录迁移指南 |
 
 原有 `run.ps1` 和 `python grasp.py` 入口保持不变。其他脚本从根目录以模块方式启动，例如 `python -m robot_grasp.robots.robot_view --robot so101`。旧命令和分支迁移见[开发指南](docs/layout.md)。
+
+## 从触觉失载到撤离控制
+
+各版本使用独立的留出初态，表中只比较同一轮的配对结果。
+
+| SO-101 实验 | 主要结果 |
+|---|---|
+| [alpha.17 超时恢复](experiments/withdrawal_timeout_recovery/) | 超时后最多重规划一次，9 次超时中的安全退出从 5 次增至 7 次。 |
+| [alpha.16 报警确认](experiments/selective_confirmation/) | 等待确认没有减少误警，碰撞从 15 次增至 16 次，未采用。 |
+| [alpha.15 有界撤离](experiments/guarded_withdrawal/) | 停臂松爪后增加一次受限撤离，235 次中止中的安全退出从 185 次增至 212 次。 |
+| [alpha.14 搬运干预](experiments/carry_intervention/) | 碰撞从 212 次降至 15 次，严格成功也从 234 次降至 230 次。 |
+| [alpha.13 失载时序](experiments/carry_chronology/) | 仅记录报警，208 次夹指碰撞中有 188 次可提前至少 100 ms 预警。 |
+| [alpha.12 触觉干扰](experiments/loss_sensor/) | 仅用历史和当前读数的中值滤波，将 240 次受扰失载中的漏检从 60 次降至 0 次。 |
 
 ## v1.0-alpha.11 抬升中提前张开
 

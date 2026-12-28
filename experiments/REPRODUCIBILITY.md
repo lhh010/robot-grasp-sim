@@ -1,6 +1,22 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.11。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.17。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.12 至 alpha.17
+
+在项目根目录运行。第一条测试命令复核六轮归档和相关控制逻辑。后两条从最新两轮留出集重算汇总，写入独立目录。无需启动 3D 窗口或重新训练。使用普通 Python 模式，保留归档校验所需的断言。
+
+```powershell
+$py = ".\.venv\Scripts\python.exe"
+$env:OPENBLAS_NUM_THREADS = "1"
+& $py -m unittest tests.test_loss_sensor tests.test_carry_chronology tests.test_carry_intervention tests.test_guarded_withdrawal tests.test_selective_confirmation tests.test_withdrawal_timeout_recovery
+& $py -m robot_grasp.so101.selective_confirmation --split holdout --read experiments/selective_confirmation/holdout --out __pycache__/audit16
+& $py -m robot_grasp.so101.withdrawal_timeout_recovery --split holdout --read experiments/withdrawal_timeout_recovery/holdout --out __pycache__/audit17
+```
+
+[alpha.16](selective_confirmation/) 与 [alpha.17](withdrawal_timeout_recovery/) 分别从 alpha.15 即时报警方案出发。alpha.17 未启用 alpha.16 的等待确认。两轮各有 720 个不同的初态，请在各自版本内比较。各版本的完整动力学复跑命令见[实验索引](README.md)。
+
+alpha.13 在跨平台重算时允许单个法向力分量相差一个相邻浮点值。数据包来源、缺测位置、首次触发时刻与汇总仍需一致。
 
 ## v1.0-alpha.11 抬升中提前张开
 

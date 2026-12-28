@@ -1,6 +1,6 @@
 # v1.0-alpha.16 · 搬运/放置误警选择性确认
 
-* Simulation only (SO-101, MuJoCo 4.1.0); main not changed, optional experimental controller, no hardware validation.
+* Simulation only (SO-101, MuJoCo 4.1.0); archived negative result, optional experimental controller, no hardware validation.
 * [预注册协议](PROTOCOL.md) · [冻结规则](FROZEN.md) · [开发影子评分](dev_shadow/selection.json)
 * Comparison lane names are `base` (no carry/place intervention, alpha.12 lift guard retained),
   `withdraw` (immediate alpha.15), `confirm` (selective before same withdrawal).

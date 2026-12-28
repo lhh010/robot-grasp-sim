@@ -5,6 +5,7 @@
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
 | v1.0-alpha.17 | 撤离传感超时后一次有限恢复 | [协议、配对和因果审计](withdrawal_timeout_recovery/) |
+| v1.0-alpha.16 | 选择性误警确认（未采用） | [协议、三组实跑与反例](selective_confirmation/) |
 | v1.0-alpha.15 | 有界失载撤离 | [冻结协议、配对和复现](guarded_withdrawal/) |
 | v1.0-alpha.14 | 搬运/放置物理安全介入（未准入） | [冻结协议、四组配对和复现](carry_intervention/) |
 | v1.0-alpha.13 | 临界负载搬运与放置失稳时序 | [配对记录、影子报警与复现](carry_chronology/) |

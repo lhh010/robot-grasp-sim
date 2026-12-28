@@ -19,6 +19,12 @@ the newly appended recovery metadata. All archived pairs preserve the
 initial path/abort/stop and observation prefix through the second command.
 The two armed trajectories do not share mutable controller state.
 
+## 留出集图示
+
+[项目首页](../../README.md)展示种子 6270103 的双策略重放。下图依据 [audit.json](audit.json) 的 holdout.cases 绘制，逐例比较停止和允许一次重规划后的间距。安全退出按整个过程评分，间距单独达标也可能失败。
+
+![九次超时的间距和退出验收](timeout-exits.svg)
+
 ## Reproduction
 
 Run from repository root, Python 3.12.16 / MuJoCo 4.1.0 / NumPy 2.5.5,
