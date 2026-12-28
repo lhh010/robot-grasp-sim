@@ -1,0 +1,1305 @@
+{
+  "actual": 192,
+  "all": {
+    "cases": [
+      {
+        "args": [
+          "dev",
+          "cylinder",
+          48,
+          50,
+          6271000,
+          145
+        ],
+        "base_gap_mm": 70.85114749457807,
+        "base_safe": true,
+        "delta": {
+          "lost_strict": false,
+          "new_collision": false,
+          "new_high": false,
+          "new_release_failure": false,
+          "safe_gain": false,
+          "safe_loss": false
+        },
+        "initial": {
+          "actual_start": 3557,
+          "attempt": 3532,
+          "contact_steps": 0,
+          "finish": null,
+          "first_command": {
+            "actual": [
+              -0.7244417113525862,
+              0.1607943453651617,
+              0.3474770929496929,
+              1.0643004570365713,
+              -0.6757729087699887
+            ],
+            "step": 3532,
+            "stock": [
+              -0.7244414313144663,
+              0.159625734896142,
+              0.34758960601427114,
+              1.0640633955100913,
+              -0.6757730123786732
+            ]
+          },
+          "first_swept_collision": null,
+          "jaw_object_contact_steps": 0,
+          "max_tcp_motion_m": 0.047991503798896724,
+          "min_desk_m": 0.07288591244163152,
+          "min_object_m": 0.02331788656048511,
+          "mode": "withdraw",
+          "plan": {
+            "geometry": {
+              "height_m": 0.06,
+              "margin_rad": 0.1645534413184191,
+              "max_speed": 0.9799776130401394
+            },
+            "min_static_m": 0.07290801838867814,
+            "net_speed_rad_s": 0.0012329856774430643,
+            "opening_m": 0.06307043956807529,
+            "packets": [
+              {
+                "arrival": 3511,
+                "force": [
+                  0.010359424236500043,
+                  0.019883786226902126
+                ],
+                "gap_mm": 60.63761929342747,
+                "source": 3491
+              },
+              {
+                "arrival": 3531,
+                "force": [
+                  0.012457150206537017,
+                  0.025693247731378654
+                ],
+                "gap_mm": 62.63801486957755,
+                "source": 3511
+              }
+            ],
+            "path_sha": "17017995b5e4401d5cd6d4bbc82c640e3d23f274665d041308f151ab148e3c3d",
+            "speed_rad_s": 0.06521527008286856,
+            "start_q_rad": [
+              -0.724441712208223,
+              0.16103159038058404,
+              0.3476054334693541,
+              1.0639989740698685,
+              -0.6757730135124729
+            ],
+            "start_tcp_m": [
+              0.3898355030588227,
+              0.12985143196564713,
+              0.08395128387887325
+            ],
+            "target_rad": [
+              -0.7244416899815572,
+              0.025530755596971034,
+              0.06025860911854516,
+              1.4849551235324263,
+              -0.6757621770186131
+            ]
+          },
+          "prefix": "a8e19b81ff278a65790782fd1ee0e4bef46142c1119fc1b0904469703372a10d",
+          "start": 3532,
+          "status": "interrupted",
+          "stop": {
+            "packet": null,
+            "reason": "source_timeout",
+            "step": 3762
+          }
+        },
+        "pure_clearance": false,
+        "recovery": {
+          "actual_start": 3824,
+          "attempt": 3802,
+          "command": {
+            "actual": [
+              -0.724441704518052,
+              0.03557902189347875,
+              0.13769650355168006,
+              1.397101813836537,
+              -0.6757621492486517
+            ],
+            "held": [
+              -0.7244448971181885,
+              0.036558106069292565,
+              0.1388632678707598,
+              1.3960048439152761,
+              -0.6757621660722185
+            ],
+            "step": 3802
+          },
+          "contact_steps": 0,
+          "finish": 3921,
+          "first_swept_collision": null,
+          "jaw_object_contact_steps": 0,
+          "max_tcp_motion_m": 0.012229442351322346,
+          "min_desk_m": 0.1,
+          "min_object_m": 0.07094090411545695,
+          "mode": "reobserve",
+          "plan": {
+            "geometry": {
+              "budget": 603,
+              "goal_tcp_m": [
+                0.3898355030588227,
+                0.12985143196564713,
+                0.14395128387887324
+              ],
+              "margin_rad": 0.1627516481265896,
+              "max_speed": 0.5509966244616749,
+              "remainder_m": 0.012178513822061338,
+              "steps": 120
+            },
+            "goal_tcp_m": [
+              0.3898355030588227,
+              0.12985143196564713,
+              0.14395128387887324
+            ],
+            "min_static_m": 0.1,
+            "net_speed_rad_s": 0.023360959341298,
+            "opening_m": 0.0639992936853561,
+            "packets": [
+              {
+                "arrival": 3791,
+                "force": [
+                  0.014616079326385124,
+                  0.046669899322165045
+                ],
+                "gap_mm": 64.17151952962296,
+                "source": 3771
+              },
+              {
+                "arrival": 3801,
+                "force": [
+                  0.022890338394686956,
+                  0.046598495178486285
+                ],
+                "gap_mm": 63.63869028700565,
+                "source": 3781
+              }
+            ],
+            "path_sha": "9af35412a83a2feb71de6e047a408ea0fbd844866c3c7579f463bed94ae85bdd",
+            "speed_rad_s": 0.06851984997041399,
+            "start_q_rad": [
+              -0.7244416990944564,
+              0.03566319057753045,
+              0.13816545252702583,
+              1.3965887063384097,
+              -0.6757621416168667
+            ],
+            "start_tcp_m": [
+              0.38989297457424915,
+              0.1299023104212132,
+              0.1317727700568119
+            ],
+            "target_rad": [
+              -0.7244417224562767,
+              0.025367559658377826,
+              0.060604155249234716,
+              1.4847246023544522,
+              -0.6757622076211169
+            ]
+          },
+          "prefix": "c352a49542e56385c11ab0944834e2bc490383e63e7486953efde5f717db96f3",
+          "second_stop": null,
+          "start": 3802,
+          "status": "completed",
+          "stop": 3762,
+          "stop_prefix": "9412ebca752d1b4bbf2bc12a78945c060fd75ae7a80338726aba3e273059970f"
+        },
+        "reobserve_gap_mm": 83.08416760543065,
+        "reobserve_safe": true
+      },
+      {
+        "args": [
+          "dev",
+          "cylinder",
+          48,
+          50,
+          6271001,
+          145
+        ],
+        "base_gap_mm": 48.751117812443134,
+        "base_safe": false,
+        "delta": {
+          "lost_strict": false,
+          "new_collision": false,
+          "new_high": false,
+          "new_release_failure": false,
+          "safe_gain": true,
+          "safe_loss": false
+        },
+        "initial": {
+          "actual_start": 3539,
+          "attempt": 3512,
+          "contact_steps": 0,
+          "finish": null,
+          "first_command": {
+            "actual": [
+              -0.7244444018584913,
+              0.13409410258515295,
+              0.3271391342625864,
+              1.109563177922321,
+              -0.6757730214942124
+            ],
+            "step": 3512,
+            "stock": [
+              -0.7244445787189541,
+              0.1350438804290677,
+              0.3267938759105572,
+              1.1092577830743167,
+              -0.6757731180033688
+            ]
+          },
+          "first_swept_collision": null,
+          "jaw_object_contact_steps": 0,
+          "max_tcp_motion_m": 0.01899733720320678,
+          "min_desk_m": 0.07986082359190995,
+          "min_object_m": 0.030198137189538742,
+          "mode": "withdraw",
+          "plan": {
+            "geometry": {
+              "height_m": 0.06,
+              "margin_rad": 0.11312239988407935,
+              "max_speed": 0.9863670172753913
+            },
+            "min_static_m": 0.07987886073454631,
+            "net_speed_rad_s": 0.0017577641182318744,
+            "opening_m": 0.06382721921248191,
+            "packets": [
+              {
+                "arrival": 3491,
+                "force": [
+                  0.028580033067474545,
+                  0.014086098150867626
+                ],
+                "gap_mm": 62.62327695930736,
+                "source": 3471
+              },
+              {
+                "arrival": 3511,
+                "force": [
+                  0.026065754638316528,
+                  0.004458050266572743
+                ],
+                "gap_mm": 63.4013126595774,
+                "source": 3491
+              }
+            ],
+            "path_sha": "d20841f72158f7b218908454e64d73bcd64ff4e204b2cd02cbcf0d27a864814d",
+            "speed_rad_s": 0.12529593523773228,
+            "start_q_rad": [
+              -0.7244444019077266,
+              0.13428403273465833,
+              0.3273264770405214,
+              1.1092324106919753,
+              -0.675773100510308
+            ],
+            "start_tcp_m": [
+              0.3899742166165347,
+              0.12997490859597663,
+              0.09087225243232987
+            ],
+            "target_rad": [
+              -0.7244444515529909,
+              0.025823716258623258,
+              0.00863067769080579,
+              1.536283575712324,
+              -0.6757649388368167
+            ]
+          },
+          "prefix": "2650994f820d2f5ec182190cd3ab0fdc2b38035e084886db1d3035d062c73b15",
+          "start": 3512,
+          "status": "interrupted",
+          "stop": {
+            "packet": null,
+            "reason": "source_timeout",
+            "step": 3632
+          }
+        },
+        "pure_clearance": true,
+        "recovery": {
+          "actual_start": 3702,
+          "attempt": 3680,
+          "command": {
+            "actual": [
+              -0.7244457266243424,
+              0.07640713111917433,
+              0.25417424098623975,
+              1.2394162081207425,
+              -0.6757653880667724
+            ],
+            "held": [
+              -0.7244452540181033,
+              0.07814845575310184,
+              0.25372520245910757,
+              1.2383510006570981,
+              -0.6757654427954481
+            ],
+            "step": 3680
+          },
+          "contact_steps": 0,
+          "finish": 3903,
+          "first_swept_collision": null,
+          "jaw_object_contact_steps": 0,
+          "max_tcp_motion_m": 0.0412832540780791,
+          "min_desk_m": 0.09862900149412294,
+          "min_object_m": 0.04886038029679348,
+          "mode": "reobserve",
+          "plan": {
+            "geometry": {
+              "budget": 725,
+              "goal_tcp_m": [
+                0.3899742166165347,
+                0.12997490859597663,
+                0.15087225243232988
+              ],
+              "margin_rad": 0.10977626142546892,
+              "max_speed": 0.9927096469962704,
+              "remainder_m": 0.0412067778295435,
+              "steps": 224
+            },
+            "goal_tcp_m": [
+              0.3899742166165347,
+              0.12997490859597663,
+              0.15087225243232988
+            ],
+            "min_static_m": 0.09863066959587624,
+            "net_speed_rad_s": 0.02454088955723766,
+            "opening_m": 0.06399948652731322,
+            "packets": [
+              {
+                "arrival": 3661,
+                "force": [
+                  0.01587432338139242,
+                  0.026102081310131964
+                ],
+                "gap_mm": 63.58565234417849,
+                "source": 3641
+              },
+              {
+                "arrival": 3671,
+                "force": [
+                  0.01834096236433491,
+                  0.033494086665832645
+                ],
+                "gap_mm": 63.97510415218849,
+                "source": 3651
+              }
+            ],
+            "path_sha": "e863894c8cf2206a09550a76ede62f5cee09b386a6c599a11322cd54b392b638",
+            "speed_rad_s": 0.11444946742703815,
+            "start_q_rad": [
+              -0.7244457285040098,
+              0.07658163922668194,
+              0.25455817450032353,
+              1.2389071854907527,
+              -0.6757653726616002
+            ],
+            "start_tcp_m": [
+              0.38995070926454123,
+              0.12995446500558283,
+              0.10966547460278638
+            ],
+            "target_rad": [
+              -0.7244444183152946,
+              0.025914658763181476,
+              0.008486503314291342,
+              1.5363569434343556,
+              -0.6757649050059205
+            ]
+          },
+          "prefix": "38ea99185e80d21aef7a7496b0ee1f074cb7079d8a9f9fee5526de783a7fa08e",
+          "second_stop": null,
+          "start": 3680,
+          "status": "completed",
+          "stop": 3632,
+          "stop_prefix": "24c3234b74ee3021b1224635c47521fdc477d320ebbdb8791e5b02704e2457f6"
+        },
+        "reobserve_gap_mm": 90.03579934200653,
+        "reobserve_safe": true
+      }
+    ],
+    "counts": {
+      "lost_strict": 0,
+      "motion": 2,
+      "motion_collision": 0,
+      "motion_complete": 2,
+      "motion_jaw_object_contact": 0,
+      "new_collision": 0,
+      "new_high": 0,
+      "new_release_failure": 0,
+      "pure_clearance_rescued": 1,
+      "pure_clearance_timeout": 1,
+      "reobserve_abort": 30,
+      "reobserve_collision": 2,
+      "reobserve_high": 9,
+      "reobserve_release_failure": 4,
+      "reobserve_safe": 26,
+      "reobserve_strict": 31,
+      "safe_gain": 1,
+      "safe_loss": 0,
+      "timeout": 2,
+      "timeout_safe_base": 1,
+      "timeout_safe_reobserve": 2,
+      "withdraw_abort": 30,
+      "withdraw_collision": 2,
+      "withdraw_high": 9,
+      "withdraw_release_failure": 4,
+      "withdraw_safe": 25,
+      "withdraw_strict": 31
+    },
+    "motion_latency_ms": {
+      "max": 44,
+      "median": 44.0,
+      "min": 44,
+      "n": 2
+    },
+    "n": 96,
+    "second_stop": {},
+    "status": {
+      "completed": 2,
+      "not_applicable": 94
+    }
+  },
+  "by_shape_mass": {
+    "box_135": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 2,
+        "reobserve_collision": 0,
+        "reobserve_high": 4,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 2,
+        "reobserve_strict": 6,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 2,
+        "withdraw_collision": 0,
+        "withdraw_high": 4,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 2,
+        "withdraw_strict": 6
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "box_145": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 6,
+        "reobserve_collision": 0,
+        "reobserve_high": 3,
+        "reobserve_release_failure": 3,
+        "reobserve_safe": 5,
+        "reobserve_strict": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 6,
+        "withdraw_collision": 0,
+        "withdraw_high": 3,
+        "withdraw_release_failure": 3,
+        "withdraw_safe": 5,
+        "withdraw_strict": 0
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "box_155": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 7,
+        "reobserve_collision": 1,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 6,
+        "reobserve_strict": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 7,
+        "withdraw_collision": 1,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 6,
+        "withdraw_strict": 0
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "box_175": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 0,
+        "reobserve_collision": 0,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 0,
+        "reobserve_strict": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_strict": 0
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "box_210": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 0,
+        "reobserve_collision": 0,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 0,
+        "reobserve_strict": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_strict": 0
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "box_90": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 0,
+        "reobserve_collision": 0,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 0,
+        "reobserve_strict": 8,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_strict": 8
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "cylinder_135": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 0,
+        "reobserve_collision": 0,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 0,
+        "reobserve_strict": 8,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_strict": 8
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "cylinder_145": {
+      "cases": [
+        {
+          "args": [
+            "dev",
+            "cylinder",
+            48,
+            50,
+            6271000,
+            145
+          ],
+          "base_gap_mm": 70.85114749457807,
+          "base_safe": true,
+          "delta": {
+            "lost_strict": false,
+            "new_collision": false,
+            "new_high": false,
+            "new_release_failure": false,
+            "safe_gain": false,
+            "safe_loss": false
+          },
+          "initial": {
+            "actual_start": 3557,
+            "attempt": 3532,
+            "contact_steps": 0,
+            "finish": null,
+            "first_command": {
+              "actual": [
+                -0.7244417113525862,
+                0.1607943453651617,
+                0.3474770929496929,
+                1.0643004570365713,
+                -0.6757729087699887
+              ],
+              "step": 3532,
+              "stock": [
+                -0.7244414313144663,
+                0.159625734896142,
+                0.34758960601427114,
+                1.0640633955100913,
+                -0.6757730123786732
+              ]
+            },
+            "first_swept_collision": null,
+            "jaw_object_contact_steps": 0,
+            "max_tcp_motion_m": 0.047991503798896724,
+            "min_desk_m": 0.07288591244163152,
+            "min_object_m": 0.02331788656048511,
+            "mode": "withdraw",
+            "plan": {
+              "geometry": {
+                "height_m": 0.06,
+                "margin_rad": 0.1645534413184191,
+                "max_speed": 0.9799776130401394
+              },
+              "min_static_m": 0.07290801838867814,
+              "net_speed_rad_s": 0.0012329856774430643,
+              "opening_m": 0.06307043956807529,
+              "packets": [
+                {
+                  "arrival": 3511,
+                  "force": [
+                    0.010359424236500043,
+                    0.019883786226902126
+                  ],
+                  "gap_mm": 60.63761929342747,
+                  "source": 3491
+                },
+                {
+                  "arrival": 3531,
+                  "force": [
+                    0.012457150206537017,
+                    0.025693247731378654
+                  ],
+                  "gap_mm": 62.63801486957755,
+                  "source": 3511
+                }
+              ],
+              "path_sha": "17017995b5e4401d5cd6d4bbc82c640e3d23f274665d041308f151ab148e3c3d",
+              "speed_rad_s": 0.06521527008286856,
+              "start_q_rad": [
+                -0.724441712208223,
+                0.16103159038058404,
+                0.3476054334693541,
+                1.0639989740698685,
+                -0.6757730135124729
+              ],
+              "start_tcp_m": [
+                0.3898355030588227,
+                0.12985143196564713,
+                0.08395128387887325
+              ],
+              "target_rad": [
+                -0.7244416899815572,
+                0.025530755596971034,
+                0.06025860911854516,
+                1.4849551235324263,
+                -0.6757621770186131
+              ]
+            },
+            "prefix": "a8e19b81ff278a65790782fd1ee0e4bef46142c1119fc1b0904469703372a10d",
+            "start": 3532,
+            "status": "interrupted",
+            "stop": {
+              "packet": null,
+              "reason": "source_timeout",
+              "step": 3762
+            }
+          },
+          "pure_clearance": false,
+          "recovery": {
+            "actual_start": 3824,
+            "attempt": 3802,
+            "command": {
+              "actual": [
+                -0.724441704518052,
+                0.03557902189347875,
+                0.13769650355168006,
+                1.397101813836537,
+                -0.6757621492486517
+              ],
+              "held": [
+                -0.7244448971181885,
+                0.036558106069292565,
+                0.1388632678707598,
+                1.3960048439152761,
+                -0.6757621660722185
+              ],
+              "step": 3802
+            },
+            "contact_steps": 0,
+            "finish": 3921,
+            "first_swept_collision": null,
+            "jaw_object_contact_steps": 0,
+            "max_tcp_motion_m": 0.012229442351322346,
+            "min_desk_m": 0.1,
+            "min_object_m": 0.07094090411545695,
+            "mode": "reobserve",
+            "plan": {
+              "geometry": {
+                "budget": 603,
+                "goal_tcp_m": [
+                  0.3898355030588227,
+                  0.12985143196564713,
+                  0.14395128387887324
+                ],
+                "margin_rad": 0.1627516481265896,
+                "max_speed": 0.5509966244616749,
+                "remainder_m": 0.012178513822061338,
+                "steps": 120
+              },
+              "goal_tcp_m": [
+                0.3898355030588227,
+                0.12985143196564713,
+                0.14395128387887324
+              ],
+              "min_static_m": 0.1,
+              "net_speed_rad_s": 0.023360959341298,
+              "opening_m": 0.0639992936853561,
+              "packets": [
+                {
+                  "arrival": 3791,
+                  "force": [
+                    0.014616079326385124,
+                    0.046669899322165045
+                  ],
+                  "gap_mm": 64.17151952962296,
+                  "source": 3771
+                },
+                {
+                  "arrival": 3801,
+                  "force": [
+                    0.022890338394686956,
+                    0.046598495178486285
+                  ],
+                  "gap_mm": 63.63869028700565,
+                  "source": 3781
+                }
+              ],
+              "path_sha": "9af35412a83a2feb71de6e047a408ea0fbd844866c3c7579f463bed94ae85bdd",
+              "speed_rad_s": 0.06851984997041399,
+              "start_q_rad": [
+                -0.7244416990944564,
+                0.03566319057753045,
+                0.13816545252702583,
+                1.3965887063384097,
+                -0.6757621416168667
+              ],
+              "start_tcp_m": [
+                0.38989297457424915,
+                0.1299023104212132,
+                0.1317727700568119
+              ],
+              "target_rad": [
+                -0.7244417224562767,
+                0.025367559658377826,
+                0.060604155249234716,
+                1.4847246023544522,
+                -0.6757622076211169
+              ]
+            },
+            "prefix": "c352a49542e56385c11ab0944834e2bc490383e63e7486953efde5f717db96f3",
+            "second_stop": null,
+            "start": 3802,
+            "status": "completed",
+            "stop": 3762,
+            "stop_prefix": "9412ebca752d1b4bbf2bc12a78945c060fd75ae7a80338726aba3e273059970f"
+          },
+          "reobserve_gap_mm": 83.08416760543065,
+          "reobserve_safe": true
+        },
+        {
+          "args": [
+            "dev",
+            "cylinder",
+            48,
+            50,
+            6271001,
+            145
+          ],
+          "base_gap_mm": 48.751117812443134,
+          "base_safe": false,
+          "delta": {
+            "lost_strict": false,
+            "new_collision": false,
+            "new_high": false,
+            "new_release_failure": false,
+            "safe_gain": true,
+            "safe_loss": false
+          },
+          "initial": {
+            "actual_start": 3539,
+            "attempt": 3512,
+            "contact_steps": 0,
+            "finish": null,
+            "first_command": {
+              "actual": [
+                -0.7244444018584913,
+                0.13409410258515295,
+                0.3271391342625864,
+                1.109563177922321,
+                -0.6757730214942124
+              ],
+              "step": 3512,
+              "stock": [
+                -0.7244445787189541,
+                0.1350438804290677,
+                0.3267938759105572,
+                1.1092577830743167,
+                -0.6757731180033688
+              ]
+            },
+            "first_swept_collision": null,
+            "jaw_object_contact_steps": 0,
+            "max_tcp_motion_m": 0.01899733720320678,
+            "min_desk_m": 0.07986082359190995,
+            "min_object_m": 0.030198137189538742,
+            "mode": "withdraw",
+            "plan": {
+              "geometry": {
+                "height_m": 0.06,
+                "margin_rad": 0.11312239988407935,
+                "max_speed": 0.9863670172753913
+              },
+              "min_static_m": 0.07987886073454631,
+              "net_speed_rad_s": 0.0017577641182318744,
+              "opening_m": 0.06382721921248191,
+              "packets": [
+                {
+                  "arrival": 3491,
+                  "force": [
+                    0.028580033067474545,
+                    0.014086098150867626
+                  ],
+                  "gap_mm": 62.62327695930736,
+                  "source": 3471
+                },
+                {
+                  "arrival": 3511,
+                  "force": [
+                    0.026065754638316528,
+                    0.004458050266572743
+                  ],
+                  "gap_mm": 63.4013126595774,
+                  "source": 3491
+                }
+              ],
+              "path_sha": "d20841f72158f7b218908454e64d73bcd64ff4e204b2cd02cbcf0d27a864814d",
+              "speed_rad_s": 0.12529593523773228,
+              "start_q_rad": [
+                -0.7244444019077266,
+                0.13428403273465833,
+                0.3273264770405214,
+                1.1092324106919753,
+                -0.675773100510308
+              ],
+              "start_tcp_m": [
+                0.3899742166165347,
+                0.12997490859597663,
+                0.09087225243232987
+              ],
+              "target_rad": [
+                -0.7244444515529909,
+                0.025823716258623258,
+                0.00863067769080579,
+                1.536283575712324,
+                -0.6757649388368167
+              ]
+            },
+            "prefix": "2650994f820d2f5ec182190cd3ab0fdc2b38035e084886db1d3035d062c73b15",
+            "start": 3512,
+            "status": "interrupted",
+            "stop": {
+              "packet": null,
+              "reason": "source_timeout",
+              "step": 3632
+            }
+          },
+          "pure_clearance": true,
+          "recovery": {
+            "actual_start": 3702,
+            "attempt": 3680,
+            "command": {
+              "actual": [
+                -0.7244457266243424,
+                0.07640713111917433,
+                0.25417424098623975,
+                1.2394162081207425,
+                -0.6757653880667724
+              ],
+              "held": [
+                -0.7244452540181033,
+                0.07814845575310184,
+                0.25372520245910757,
+                1.2383510006570981,
+                -0.6757654427954481
+              ],
+              "step": 3680
+            },
+            "contact_steps": 0,
+            "finish": 3903,
+            "first_swept_collision": null,
+            "jaw_object_contact_steps": 0,
+            "max_tcp_motion_m": 0.0412832540780791,
+            "min_desk_m": 0.09862900149412294,
+            "min_object_m": 0.04886038029679348,
+            "mode": "reobserve",
+            "plan": {
+              "geometry": {
+                "budget": 725,
+                "goal_tcp_m": [
+                  0.3899742166165347,
+                  0.12997490859597663,
+                  0.15087225243232988
+                ],
+                "margin_rad": 0.10977626142546892,
+                "max_speed": 0.9927096469962704,
+                "remainder_m": 0.0412067778295435,
+                "steps": 224
+              },
+              "goal_tcp_m": [
+                0.3899742166165347,
+                0.12997490859597663,
+                0.15087225243232988
+              ],
+              "min_static_m": 0.09863066959587624,
+              "net_speed_rad_s": 0.02454088955723766,
+              "opening_m": 0.06399948652731322,
+              "packets": [
+                {
+                  "arrival": 3661,
+                  "force": [
+                    0.01587432338139242,
+                    0.026102081310131964
+                  ],
+                  "gap_mm": 63.58565234417849,
+                  "source": 3641
+                },
+                {
+                  "arrival": 3671,
+                  "force": [
+                    0.01834096236433491,
+                    0.033494086665832645
+                  ],
+                  "gap_mm": 63.97510415218849,
+                  "source": 3651
+                }
+              ],
+              "path_sha": "e863894c8cf2206a09550a76ede62f5cee09b386a6c599a11322cd54b392b638",
+              "speed_rad_s": 0.11444946742703815,
+              "start_q_rad": [
+                -0.7244457285040098,
+                0.07658163922668194,
+                0.25455817450032353,
+                1.2389071854907527,
+                -0.6757653726616002
+              ],
+              "start_tcp_m": [
+                0.38995070926454123,
+                0.12995446500558283,
+                0.10966547460278638
+              ],
+              "target_rad": [
+                -0.7244444183152946,
+                0.025914658763181476,
+                0.008486503314291342,
+                1.5363569434343556,
+                -0.6757649050059205
+              ]
+            },
+            "prefix": "38ea99185e80d21aef7a7496b0ee1f074cb7079d8a9f9fee5526de783a7fa08e",
+            "second_stop": null,
+            "start": 3680,
+            "status": "completed",
+            "stop": 3632,
+            "stop_prefix": "24c3234b74ee3021b1224635c47521fdc477d320ebbdb8791e5b02704e2457f6"
+          },
+          "reobserve_gap_mm": 90.03579934200653,
+          "reobserve_safe": true
+        }
+      ],
+      "counts": {
+        "lost_strict": 0,
+        "motion": 2,
+        "motion_collision": 0,
+        "motion_complete": 2,
+        "motion_jaw_object_contact": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "pure_clearance_rescued": 1,
+        "pure_clearance_timeout": 1,
+        "reobserve_abort": 7,
+        "reobserve_collision": 0,
+        "reobserve_high": 2,
+        "reobserve_release_failure": 1,
+        "reobserve_safe": 6,
+        "reobserve_strict": 1,
+        "safe_gain": 1,
+        "safe_loss": 0,
+        "timeout": 2,
+        "timeout_safe_base": 1,
+        "timeout_safe_reobserve": 2,
+        "withdraw_abort": 7,
+        "withdraw_collision": 0,
+        "withdraw_high": 2,
+        "withdraw_release_failure": 1,
+        "withdraw_safe": 5,
+        "withdraw_strict": 1
+      },
+      "motion_latency_ms": {
+        "max": 44,
+        "median": 44.0,
+        "min": 44,
+        "n": 2
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "completed": 2,
+        "not_applicable": 6
+      }
+    },
+    "cylinder_155": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 8,
+        "reobserve_collision": 1,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 7,
+        "reobserve_strict": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 8,
+        "withdraw_collision": 1,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 7,
+        "withdraw_strict": 0
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "cylinder_175": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 0,
+        "reobserve_collision": 0,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 0,
+        "reobserve_strict": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_strict": 0
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "cylinder_210": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 0,
+        "reobserve_collision": 0,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 0,
+        "reobserve_strict": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_strict": 0
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    },
+    "cylinder_90": {
+      "cases": [],
+      "counts": {
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "reobserve_abort": 0,
+        "reobserve_collision": 0,
+        "reobserve_high": 0,
+        "reobserve_release_failure": 0,
+        "reobserve_safe": 0,
+        "reobserve_strict": 8,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_abort": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_strict": 8
+      },
+      "motion_latency_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 8,
+      "second_stop": {},
+      "status": {
+        "not_applicable": 8
+      }
+    }
+  }
+}

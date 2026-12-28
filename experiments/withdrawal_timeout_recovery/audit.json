@@ -1,0 +1,695 @@
+{
+  "dev": {
+    "cases": [
+      {
+        "args": [
+          "dev",
+          "cylinder",
+          48,
+          50,
+          6271000,
+          145
+        ],
+        "arrivals": [
+          3791,
+          3801
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 44,
+        "first_abort_step": 3381,
+        "first_command": 3532,
+        "first_motion": 3557,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.3898355030588227,
+          0.12985143196564713,
+          0.14395128387887324
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1206,
+        "reobserve_to_command_ms": 80,
+        "safe": [
+          true,
+          true
+        ],
+        "second_attempt": 3802,
+        "second_command": 3802,
+        "second_finish": 3921,
+        "second_min_desk_mm": 100.0,
+        "second_min_object_mm": 70.94090411545695,
+        "second_motion": 3824,
+        "second_stop": null,
+        "segment_duration_ms": 240,
+        "separation_mm": [
+          70.85114749457807,
+          83.08416760543065
+        ],
+        "sources": [
+          3771,
+          3781
+        ],
+        "status": "completed",
+        "timeout": 3762
+      },
+      {
+        "args": [
+          "dev",
+          "cylinder",
+          48,
+          50,
+          6271001,
+          145
+        ],
+        "arrivals": [
+          3661,
+          3671
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 44,
+        "first_abort_step": 3361,
+        "first_command": 3512,
+        "first_motion": 3539,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.3899742166165347,
+          0.12997490859597663,
+          0.15087225243232988
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1450,
+        "reobserve_to_command_ms": 96,
+        "safe": [
+          false,
+          true
+        ],
+        "second_attempt": 3680,
+        "second_command": 3680,
+        "second_finish": 3903,
+        "second_min_desk_mm": 98.62900149412295,
+        "second_min_object_mm": 48.86038029679348,
+        "second_motion": 3702,
+        "second_stop": null,
+        "segment_duration_ms": 448,
+        "separation_mm": [
+          48.751117812443134,
+          90.03579934200653
+        ],
+        "sources": [
+          3641,
+          3651
+        ],
+        "status": "completed",
+        "timeout": 3632
+      }
+    ],
+    "paired_delta_95": {
+      "collision": [
+        0.0,
+        0.0
+      ],
+      "safe": [
+        0.0,
+        0.03125
+      ],
+      "strict": [
+        0.0,
+        0.0
+      ]
+    },
+    "seed_blocks": 4
+  },
+  "holdout": {
+    "cases": [
+      {
+        "args": [
+          "holdout",
+          "box",
+          36,
+          34,
+          6270110,
+          135
+        ],
+        "arrivals": [
+          3641,
+          3661
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 48,
+        "first_abort_step": 3361,
+        "first_command": 3552,
+        "first_motion": 3578,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.38978472325342667,
+          0.1298072844211283,
+          0.1463530701042968
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1486,
+        "reobserve_to_command_ms": 100,
+        "safe": [
+          false,
+          true
+        ],
+        "second_attempt": 3662,
+        "second_command": 3662,
+        "second_finish": null,
+        "second_min_desk_mm": 80.95004160767233,
+        "second_min_object_mm": 47.71907579206818,
+        "second_motion": 3686,
+        "second_stop": {
+          "packet": null,
+          "reason": "source_timeout",
+          "step": 3872
+        },
+        "segment_duration_ms": 590,
+        "separation_mm": [
+          47.74721923880303,
+          90.75199990045701
+        ],
+        "sources": [
+          3621,
+          3641
+        ],
+        "status": "interrupted",
+        "timeout": 3612
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          42,
+          43,
+          6270111,
+          145
+        ],
+        "arrivals": [
+          3931,
+          3941
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "first_abort_step": 3371,
+        "first_command": 3562,
+        "first_motion": 3588,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.3907329887855067,
+          0.13064635627000135,
+          0.1464331451382666
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "safe": [
+          true,
+          true
+        ],
+        "second_attempt": 3942,
+        "second_command": null,
+        "second_finish": null,
+        "second_motion": null,
+        "second_stop": null,
+        "separation_mm": [
+          92.56381358017363,
+          92.56381358017363
+        ],
+        "sources": [
+          3911,
+          3921
+        ],
+        "status": "short_remainder",
+        "timeout": 3882
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          47,
+          46,
+          6270109,
+          145
+        ],
+        "arrivals": [
+          3891,
+          3901
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 40,
+        "first_abort_step": 3401,
+        "first_command": 3632,
+        "first_motion": 3657,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.3900379279871951,
+          0.13003050478489303,
+          0.13649270984553835
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 998,
+        "reobserve_to_command_ms": 108,
+        "safe": [
+          true,
+          true
+        ],
+        "second_attempt": 3906,
+        "second_command": 3906,
+        "second_finish": null,
+        "second_min_desk_mm": 100.0,
+        "second_min_object_mm": 64.88331940065235,
+        "second_motion": 3926,
+        "second_stop": {
+          "packet": null,
+          "reason": "source_timeout",
+          "step": 4012
+        },
+        "segment_duration_ms": 240,
+        "separation_mm": [
+          64.75495598543331,
+          79.59533798584667
+        ],
+        "sources": [
+          3871,
+          3881
+        ],
+        "status": "interrupted",
+        "timeout": 3852
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          42,
+          43,
+          6270101,
+          145
+        ],
+        "arrivals": [
+          3821,
+          3861
+        ],
+        "collision": [
+          true,
+          true
+        ],
+        "command_to_measured_motion_ms": 38,
+        "first_abort_step": 3451,
+        "first_command": 3632,
+        "first_motion": 3657,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.39003505954575834,
+          0.13002985602799852,
+          0.1198400924675945
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1086,
+        "reobserve_to_command_ms": 140,
+        "safe": [
+          false,
+          false
+        ],
+        "second_attempt": 3862,
+        "second_command": 3862,
+        "second_finish": 4024,
+        "second_min_desk_mm": 78.70204908538321,
+        "second_min_object_mm": 36.60846958133766,
+        "second_motion": 3881,
+        "second_stop": null,
+        "segment_duration_ms": 326,
+        "separation_mm": [
+          36.638022869859284,
+          66.39042162584327
+        ],
+        "sources": [
+          3801,
+          3841
+        ],
+        "status": "completed",
+        "timeout": 3792
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          42,
+          43,
+          6270102,
+          145
+        ],
+        "arrivals": [
+          3721,
+          3741
+        ],
+        "collision": [
+          true,
+          true
+        ],
+        "command_to_measured_motion_ms": 48,
+        "first_abort_step": 3431,
+        "first_command": 3612,
+        "first_motion": 3638,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.38969302829934044,
+          0.12972415814180016,
+          0.12584243474234907
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1326,
+        "reobserve_to_command_ms": 120,
+        "safe": [
+          false,
+          false
+        ],
+        "second_attempt": 3742,
+        "second_command": 3742,
+        "second_finish": 4027,
+        "second_min_desk_mm": 62.14724199898283,
+        "second_min_object_mm": 21.23070330618309,
+        "second_motion": 3766,
+        "second_stop": null,
+        "segment_duration_ms": 572,
+        "separation_mm": [
+          21.235675993302475,
+          72.41889607237384
+        ],
+        "sources": [
+          3701,
+          3721
+        ],
+        "status": "completed",
+        "timeout": 3682
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          42,
+          43,
+          6270110,
+          145
+        ],
+        "arrivals": [
+          3731,
+          3741
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 34,
+        "first_abort_step": 3341,
+        "first_command": 3492,
+        "first_motion": 3518,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.390085155839952,
+          0.13007421794785293,
+          0.1560055030671123
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1306,
+        "reobserve_to_command_ms": 120,
+        "safe": [
+          true,
+          true
+        ],
+        "second_attempt": 3752,
+        "second_command": 3752,
+        "second_finish": 3871,
+        "second_min_desk_mm": 100.0,
+        "second_min_object_mm": 82.59293864601437,
+        "second_motion": 3769,
+        "second_stop": null,
+        "segment_duration_ms": 240,
+        "separation_mm": [
+          82.47638550049665,
+          100.0
+        ],
+        "sources": [
+          3711,
+          3721
+        ],
+        "status": "completed",
+        "timeout": 3692
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          47,
+          46,
+          6270105,
+          145
+        ],
+        "arrivals": [
+          3901,
+          3921
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 38,
+        "first_abort_step": 3431,
+        "first_command": 3642,
+        "first_motion": 3667,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.39002005702932874,
+          0.1300147335730514,
+          0.12684819682177578
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 966,
+        "reobserve_to_command_ms": 140,
+        "safe": [
+          true,
+          true
+        ],
+        "second_attempt": 3922,
+        "second_command": 3922,
+        "second_finish": 4041,
+        "second_min_desk_mm": 98.72645378027931,
+        "second_min_object_mm": 52.87228420240253,
+        "second_motion": 3941,
+        "second_stop": null,
+        "segment_duration_ms": 240,
+        "separation_mm": [
+          52.786689873519926,
+          69.92593163124954
+        ],
+        "sources": [
+          3881,
+          3901
+        ],
+        "status": "completed",
+        "timeout": 3852
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          51,
+          53,
+          6270103,
+          145
+        ],
+        "arrivals": [
+          3631,
+          3651
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 44,
+        "first_abort_step": 3361,
+        "first_command": 3492,
+        "first_motion": 3519,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.39000995908739583,
+          0.13000694796670562,
+          0.15176583201564853
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1506,
+        "reobserve_to_command_ms": 100,
+        "safe": [
+          false,
+          true
+        ],
+        "second_attempt": 3652,
+        "second_command": 3652,
+        "second_finish": 3890,
+        "second_min_desk_mm": 96.6186506000658,
+        "second_min_object_mm": 43.8039200395715,
+        "second_motion": 3674,
+        "second_stop": null,
+        "segment_duration_ms": 478,
+        "separation_mm": [
+          43.62624618450383,
+          87.87376839880928
+        ],
+        "sources": [
+          3611,
+          3631
+        ],
+        "status": "completed",
+        "timeout": 3602
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          51,
+          53,
+          6270108,
+          145
+        ],
+        "arrivals": [
+          3871,
+          3891
+        ],
+        "collision": [
+          false,
+          false
+        ],
+        "command_to_measured_motion_ms": 100,
+        "first_abort_step": 3391,
+        "first_command": 3562,
+        "first_motion": 3587,
+        "high": [
+          false,
+          false
+        ],
+        "original_goal_m": [
+          0.3898416592615916,
+          0.1298566178639175,
+          0.1416463143357977
+        ],
+        "released": [
+          true,
+          true
+        ],
+        "remaining_budget_ms": 1026,
+        "reobserve_to_command_ms": 100,
+        "safe": [
+          true,
+          true
+        ],
+        "second_attempt": 3892,
+        "second_command": 3892,
+        "second_finish": null,
+        "second_min_desk_mm": 100.0,
+        "second_min_object_mm": 74.61376397824462,
+        "second_motion": 3942,
+        "second_stop": {
+          "packet": null,
+          "reason": "source_timeout",
+          "step": 4002
+        },
+        "segment_duration_ms": 240,
+        "separation_mm": [
+          74.51853434437673,
+          77.57641254585945
+        ],
+        "sources": [
+          3851,
+          3871
+        ],
+        "status": "interrupted",
+        "timeout": 3842
+      }
+    ],
+    "paired_delta_95": {
+      "collision": [
+        0.0,
+        0.0
+      ],
+      "safe": [
+        0.0,
+        0.006944444444444444
+      ],
+      "strict": [
+        0.0,
+        0.0
+      ]
+    },
+    "seed_blocks": 12
+  }
+}
