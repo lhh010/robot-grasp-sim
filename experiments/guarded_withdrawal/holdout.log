@@ -1,0 +1,40 @@
+holdout box 0 10 complete
+holdout box 0 2 complete
+holdout box 0 6 complete
+holdout box 0 0 complete
+holdout box 0 8 complete
+holdout box 0 4 complete
+holdout box 1 0 complete
+holdout box 1 2 complete
+holdout box 1 6 complete
+holdout box 1 8 complete
+holdout box 1 4 complete
+holdout box 1 10 complete
+holdout box 2 0 complete
+holdout box 2 2 complete
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./alpha15/robot_grasp/so101/guarded_withdrawal.py", line 391, in <module>
+    main()
+  File "./alpha15/robot_grasp/so101/guarded_withdrawal.py", line 386, in main
+    if not a.read: collect(a.split,a.out,a.workers)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./alpha15/robot_grasp/so101/guarded_withdrawal.py", line 323, in collect
+    with ProcessPoolExecutor(workers) as pool: list(pool.map(shard,tasks))
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.

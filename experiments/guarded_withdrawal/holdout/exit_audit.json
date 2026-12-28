@@ -1,0 +1,454 @@
+{
+  "counts": {
+    "executed_from_carry": 0,
+    "executed_from_place": 37,
+    "remaining_collision": 10,
+    "remaining_separation_short": 14,
+    "remaining_unreleased": 7,
+    "remaining_unsettled": 0,
+    "source_timeout": 15
+  },
+  "status": {
+    "completed": {
+      "n": 22,
+      "new_safe": 18,
+      "old_safe": 1
+    },
+    "ik": {
+      "n": 190,
+      "new_safe": 183,
+      "old_safe": 183
+    },
+    "interrupted": {
+      "n": 15,
+      "new_safe": 10,
+      "old_safe": 0
+    },
+    "joint_margin": {
+      "n": 1,
+      "new_safe": 1,
+      "old_safe": 1
+    },
+    "no_eligible_window": {
+      "n": 7,
+      "new_safe": 0,
+      "old_safe": 0
+    }
+  },
+  "unsafe": [
+    {
+      "args": [
+        "holdout",
+        "box",
+        34,
+        32,
+        6250101,
+        135
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 100.0,
+      "withdrawal_status": "completed"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        34,
+        32,
+        6250103,
+        145
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 100.0,
+      "withdrawal_status": "ik"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        34,
+        32,
+        6250104,
+        135
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 48.498143753420024,
+      "withdrawal_status": "interrupted"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        34,
+        32,
+        6250105,
+        155
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 100.0,
+      "withdrawal_status": "ik"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        34,
+        32,
+        6250106,
+        145
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 100.0,
+      "withdrawal_status": "ik"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        34,
+        32,
+        6250109,
+        135
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 42.857356928662554,
+      "withdrawal_status": "interrupted"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        49,
+        51,
+        6250101,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 45.55974747568614,
+      "withdrawal_status": "ik"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        49,
+        51,
+        6250108,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 48.817431724955725,
+      "withdrawal_status": "ik"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        54,
+        55,
+        6250103,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": true,
+        "unsettled": false
+      },
+      "terminal_gap_mm": -1.1194595106567549,
+      "withdrawal_status": "no_eligible_window"
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        54,
+        55,
+        6250104,
+        145
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 76.44820065862436,
+      "withdrawal_status": "ik"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        40,
+        41,
+        6250103,
+        145
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": true,
+        "unreleased": true,
+        "unsettled": false
+      },
+      "terminal_gap_mm": -1.0268378270333374,
+      "withdrawal_status": "no_eligible_window"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        40,
+        41,
+        6250106,
+        145
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 100.0,
+      "withdrawal_status": "completed"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        40,
+        41,
+        6250109,
+        145
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 100.0,
+      "withdrawal_status": "completed"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        44,
+        6250106,
+        145
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 87.54334971315632,
+      "withdrawal_status": "completed"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        44,
+        6250110,
+        155
+      ],
+      "flags": {
+        "collision": true,
+        "separation_short": false,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 100.0,
+      "withdrawal_status": "ik"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        49,
+        51,
+        6250103,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": true,
+        "unsettled": false
+      },
+      "terminal_gap_mm": -0.7282442266237613,
+      "withdrawal_status": "no_eligible_window"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        49,
+        51,
+        6250104,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": true,
+        "unsettled": false
+      },
+      "terminal_gap_mm": -1.1496364179969225,
+      "withdrawal_status": "no_eligible_window"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        49,
+        51,
+        6250108,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": true,
+        "unsettled": false
+      },
+      "terminal_gap_mm": -0.7724793131983287,
+      "withdrawal_status": "no_eligible_window"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        49,
+        51,
+        6250110,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 46.81392353192116,
+      "withdrawal_status": "interrupted"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        54,
+        55,
+        6250104,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": true,
+        "unsettled": false
+      },
+      "terminal_gap_mm": -1.1882666689367851,
+      "withdrawal_status": "no_eligible_window"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        54,
+        55,
+        6250105,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": true,
+        "unsettled": false
+      },
+      "terminal_gap_mm": -1.1580446761736405,
+      "withdrawal_status": "no_eligible_window"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        54,
+        55,
+        6250110,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 39.25330087512249,
+      "withdrawal_status": "interrupted"
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        54,
+        55,
+        6250111,
+        145
+      ],
+      "flags": {
+        "collision": false,
+        "separation_short": true,
+        "unreleased": false,
+        "unsettled": false
+      },
+      "terminal_gap_mm": 44.19811814892056,
+      "withdrawal_status": "interrupted"
+    }
+  ]
+}
