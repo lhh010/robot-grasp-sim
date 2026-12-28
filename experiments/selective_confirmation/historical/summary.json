@@ -1,0 +1,479 @@
+{
+  "actual": 21,
+  "all": {
+    "cases": {
+      "lost_strict": [],
+      "new_collision": [
+        [
+          "cylinder",
+          44,
+          43,
+          6240103,
+          145
+        ]
+      ],
+      "new_high": [],
+      "new_release_failure": [],
+      "rescued_strict": [],
+      "safe_gain": [],
+      "safe_loss": [
+        [
+          "cylinder",
+          44,
+          43,
+          6240103,
+          145
+        ]
+      ],
+      "short_lead": [
+        [
+          "box",
+          39,
+          40,
+          6240103,
+          145
+        ],
+        [
+          "box",
+          39,
+          40,
+          6240106,
+          155
+        ],
+        [
+          "box",
+          44,
+          43,
+          6240109,
+          155
+        ],
+        [
+          "cylinder",
+          33,
+          31,
+          6240102,
+          135
+        ],
+        [
+          "cylinder",
+          44,
+          43,
+          6240103,
+          145
+        ],
+        [
+          "cylinder",
+          44,
+          43,
+          6240105,
+          145
+        ],
+        [
+          "cylinder",
+          44,
+          43,
+          6240110,
+          145
+        ]
+      ]
+    },
+    "counts": {
+      "base_abort": 0,
+      "base_collision": 7,
+      "base_high": 5,
+      "base_release_failure": 5,
+      "base_safe_abort": 0,
+      "base_strict": 0,
+      "confirm_abort": 7,
+      "confirm_collision": 1,
+      "confirm_high": 0,
+      "confirm_release_failure": 0,
+      "confirm_safe_abort": 6,
+      "confirm_strict": 0,
+      "lost_strict": 0,
+      "new_collision": 1,
+      "new_high": 0,
+      "new_release_failure": 0,
+      "rescued_strict": 0,
+      "resolution_immediate": 6,
+      "resolution_timeout": 1,
+      "safe_gain": 0,
+      "safe_loss": 1,
+      "short_lead": 7,
+      "short_lead_delayed": 1,
+      "strict_false_confirm": 0,
+      "strict_false_immediate": 0,
+      "withdraw_abort": 7,
+      "withdraw_collision": 0,
+      "withdraw_high": 0,
+      "withdraw_release_failure": 0,
+      "withdraw_safe_abort": 7,
+      "withdraw_strict": 0
+    },
+    "n": 7
+  },
+  "by_shape_mass": {
+    "box_135": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    },
+    "box_145": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": [
+          [
+            "box",
+            39,
+            40,
+            6240103,
+            145
+          ]
+        ]
+      },
+      "counts": {
+        "base_abort": 0,
+        "base_collision": 1,
+        "base_high": 1,
+        "base_release_failure": 1,
+        "base_safe_abort": 0,
+        "base_strict": 0,
+        "confirm_abort": 1,
+        "confirm_collision": 0,
+        "confirm_high": 0,
+        "confirm_release_failure": 0,
+        "confirm_safe_abort": 1,
+        "confirm_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "rescued_strict": 0,
+        "resolution_immediate": 1,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "short_lead": 1,
+        "short_lead_delayed": 0,
+        "strict_false_confirm": 0,
+        "strict_false_immediate": 0,
+        "withdraw_abort": 1,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe_abort": 1,
+        "withdraw_strict": 0
+      },
+      "n": 1
+    },
+    "box_155": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": [
+          [
+            "box",
+            39,
+            40,
+            6240106,
+            155
+          ],
+          [
+            "box",
+            44,
+            43,
+            6240109,
+            155
+          ]
+        ]
+      },
+      "counts": {
+        "base_abort": 0,
+        "base_collision": 2,
+        "base_high": 0,
+        "base_release_failure": 0,
+        "base_safe_abort": 0,
+        "base_strict": 0,
+        "confirm_abort": 2,
+        "confirm_collision": 0,
+        "confirm_high": 0,
+        "confirm_release_failure": 0,
+        "confirm_safe_abort": 2,
+        "confirm_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "rescued_strict": 0,
+        "resolution_immediate": 2,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "short_lead": 2,
+        "short_lead_delayed": 0,
+        "strict_false_confirm": 0,
+        "strict_false_immediate": 0,
+        "withdraw_abort": 2,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe_abort": 2,
+        "withdraw_strict": 0
+      },
+      "n": 2
+    },
+    "box_175": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    },
+    "box_210": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    },
+    "box_90": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    },
+    "cylinder_135": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": [
+          [
+            "cylinder",
+            33,
+            31,
+            6240102,
+            135
+          ]
+        ]
+      },
+      "counts": {
+        "base_abort": 0,
+        "base_collision": 1,
+        "base_high": 1,
+        "base_release_failure": 1,
+        "base_safe_abort": 0,
+        "base_strict": 0,
+        "confirm_abort": 1,
+        "confirm_collision": 0,
+        "confirm_high": 0,
+        "confirm_release_failure": 0,
+        "confirm_safe_abort": 1,
+        "confirm_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "rescued_strict": 0,
+        "resolution_immediate": 1,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "short_lead": 1,
+        "short_lead_delayed": 0,
+        "strict_false_confirm": 0,
+        "strict_false_immediate": 0,
+        "withdraw_abort": 1,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe_abort": 1,
+        "withdraw_strict": 0
+      },
+      "n": 1
+    },
+    "cylinder_145": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [
+          [
+            "cylinder",
+            44,
+            43,
+            6240103,
+            145
+          ]
+        ],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [
+          [
+            "cylinder",
+            44,
+            43,
+            6240103,
+            145
+          ]
+        ],
+        "short_lead": [
+          [
+            "cylinder",
+            44,
+            43,
+            6240103,
+            145
+          ],
+          [
+            "cylinder",
+            44,
+            43,
+            6240105,
+            145
+          ],
+          [
+            "cylinder",
+            44,
+            43,
+            6240110,
+            145
+          ]
+        ]
+      },
+      "counts": {
+        "base_abort": 0,
+        "base_collision": 3,
+        "base_high": 3,
+        "base_release_failure": 3,
+        "base_safe_abort": 0,
+        "base_strict": 0,
+        "confirm_abort": 3,
+        "confirm_collision": 1,
+        "confirm_high": 0,
+        "confirm_release_failure": 0,
+        "confirm_safe_abort": 2,
+        "confirm_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 1,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "rescued_strict": 0,
+        "resolution_immediate": 2,
+        "resolution_timeout": 1,
+        "safe_gain": 0,
+        "safe_loss": 1,
+        "short_lead": 3,
+        "short_lead_delayed": 1,
+        "strict_false_confirm": 0,
+        "strict_false_immediate": 0,
+        "withdraw_abort": 3,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe_abort": 3,
+        "withdraw_strict": 0
+      },
+      "n": 3
+    },
+    "cylinder_155": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    },
+    "cylinder_175": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    },
+    "cylinder_210": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    },
+    "cylinder_90": {
+      "cases": {
+        "lost_strict": [],
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "rescued_strict": [],
+        "safe_gain": [],
+        "safe_loss": [],
+        "short_lead": []
+      },
+      "counts": {},
+      "n": 0
+    }
+  }
+}

@@ -1,0 +1,3654 @@
+{
+  "dev": {
+    "alarm_delay_ms": {
+      "max": 40,
+      "median": 0.0,
+      "min": 0,
+      "n": 32
+    },
+    "cases": [
+      {
+        "args": [
+          "dev",
+          "box",
+          47,
+          49,
+          6261000,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          false,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244411387934048,
+              0.1738007568475007,
+              0.3574441765911945,
+              1.0398168219274164,
+              -0.597502093260371
+            ],
+            "planned": [
+              -0.7244530288576261,
+              0.2157871706024601,
+              0.38567378105403044,
+              0.9782467975486228,
+              -0.5975023724267643
+            ],
+            "step": 3392
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3392
+          }
+        },
+        "confirm_response": {
+          "gap": 3432,
+          "slow": 3394
+        },
+        "confirmation": {
+          "candidate_step": 3371,
+          "confirmation": "timeout",
+          "force_N": [
+            0.0025137908917699063,
+            0.017747080525451358
+          ],
+          "gap_mm": 32.348190996118085,
+          "phase": "place",
+          "prefix": "6914b3002ca9f3adbd186f876789c0f9a702cb337777fa080b16d055105439c4",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3351,
+          "step": 3391
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.0025137908917699063,
+                0.017747080525451358
+              ],
+              "gap_mm": 32.348190996118085,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3351,
+              "step": 3371
+            },
+            "packet": null,
+            "resolution": "timeout",
+            "step": 3391
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244441480694401,
+              0.14815525862223428,
+              0.3382441583138694,
+              1.084624273846741,
+              -0.597502245207138
+            ],
+            "planned": [
+              -0.7244530259156537,
+              0.18835140290983599,
+              0.36987741055846995,
+              1.021580798656791,
+              -0.5975023693208897
+            ],
+            "step": 3372
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3372
+          }
+        },
+        "immediate_response": {
+          "gap": 3412,
+          "slow": 3374
+        },
+        "no_intervention_collision": null,
+        "original_alarm": {
+          "force_N": [
+            0.0025137908917699063,
+            0.017747080525451358
+          ],
+          "gap_mm": 32.348190996118085,
+          "phase": "place",
+          "prefix": "ed9a954d6a92277771c1eeb32010b3c02c4b863383827732a3898f974ba90d10",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3351,
+          "step": 3371
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "dev",
+          "box",
+          47,
+          49,
+          6261003,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244690609586246,
+              0.03224959399056426,
+              0.10320908500141317,
+              1.4362222482315952,
+              -0.41615135556292343
+            ],
+            "planned": [
+              -0.7244529943291526,
+              0.03838101554691417,
+              0.15511776446386039,
+              1.3837207997375662,
+              -0.4161438471499413
+            ],
+            "step": 3212
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3212
+          }
+        },
+        "confirm_response": {
+          "gap": 3252,
+          "slow": 3214
+        },
+        "confirmation": {
+          "candidate_step": 3191,
+          "confirmation": "timeout",
+          "force_N": [
+            0.015841522281939014,
+            0.03019141214950014
+          ],
+          "gap_mm": 41.97971700417728,
+          "phase": "place",
+          "prefix": "9821097d691985e3e6c5e5cb6cabb8ee2ff8b35f7a747e92f18c64ab6ce4d80c",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3171,
+          "step": 3211
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.015841522281939014,
+                0.03019141214950014
+              ],
+              "gap_mm": 41.97971700417728,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3171,
+              "step": 3191
+            },
+            "packet": null,
+            "resolution": "timeout",
+            "step": 3211
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244751230581457,
+              0.029411159850223068,
+              0.07056266636283975,
+              1.4721532939894395,
+              -0.416155770284422
+            ],
+            "planned": [
+              -0.724452989125595,
+              0.03207719564978033,
+              0.1205161551524071,
+              1.423996631465004,
+              -0.41614384174783886
+            ],
+            "step": 3192
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3192
+          }
+        },
+        "immediate_response": {
+          "gap": 3232,
+          "slow": 3194
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3369
+        },
+        "original_alarm": {
+          "force_N": [
+            0.015841522281939014,
+            0.03019141214950014
+          ],
+          "gap_mm": 41.97971700417728,
+          "phase": "place",
+          "prefix": "39da7d71994d56d0dc9b20a1c6b319d2605fe81cd7a236508aecda8c2f390dc7",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3171,
+          "step": 3191
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "dev",
+          "cylinder",
+          36,
+          37,
+          6261000,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244757660184963,
+              0.028281968704816154,
+              0.05955508026872945,
+              1.4838434370950508,
+              -0.6757880920178986
+            ],
+            "planned": [
+              -0.7244529856222032,
+              0.03170212129229543,
+              0.10860412686527676,
+              1.4362305614113122,
+              -0.6757734674707727
+            ],
+            "step": 3182
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3182
+          }
+        },
+        "confirm_response": {
+          "gap": 3222,
+          "slow": 3184
+        },
+        "confirmation": {
+          "candidate_step": 3161,
+          "confirmation": "timeout",
+          "force_N": [
+            0.01563833760653396,
+            0.005848993025227185
+          ],
+          "gap_mm": 30.623814447801887,
+          "phase": "place",
+          "prefix": "7e376b53dd5813d76b25c42855f72caee0cc65ae03ce2d8f26f3068c991664c7",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3141,
+          "step": 3181
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.01563833760653396,
+                0.005848993025227185
+              ],
+              "gap_mm": 30.623814447801887,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3141,
+              "step": 3161
+            },
+            "packet": {
+              "arrival_step": 3181,
+              "force_N": [
+                0.007737370478549997,
+                0.0
+              ],
+              "gap_mm": 26.467617274587507,
+              "phase": "place",
+              "source_step": 3161
+            },
+            "resolution": "timeout",
+            "step": 3181
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244846651175079,
+              0.02753651160723883,
+              0.028686423212205624,
+              1.515862522984684,
+              -0.6757966707815043
+            ],
+            "planned": [
+              -0.724452979641768,
+              0.028053835917541108,
+              0.07380599758810687,
+              1.4739141663535462,
+              -0.6757734613350121
+            ],
+            "step": 3162
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3162
+          }
+        },
+        "immediate_response": {
+          "gap": 3202,
+          "slow": 3163
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3287
+        },
+        "original_alarm": {
+          "force_N": [
+            0.01563833760653396,
+            0.005848993025227185
+          ],
+          "gap_mm": 30.623814447801887,
+          "phase": "place",
+          "prefix": "ae9ecd8b859620f4c7be0bb34939009bbbd803f0bc78fb38e9da3b96ad25ac0a",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3141,
+          "step": 3161
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "dev",
+          "cylinder",
+          47,
+          49,
+          6261003,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244662158207008,
+              0.045657704201718385,
+              0.16945038280308386,
+              1.3561723283810272,
+              -0.6757762666788346
+            ],
+            "planned": [
+              -0.7244530035952602,
+              0.059947125106964136,
+              0.22123775424285755,
+              1.2971323142983475,
+              -0.6757734862888086
+            ],
+            "step": 3252
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3252
+          }
+        },
+        "confirm_response": {
+          "gap": 3292,
+          "slow": 3254
+        },
+        "confirmation": {
+          "candidate_step": 3231,
+          "confirmation": "timeout",
+          "force_N": [
+            0.024353079188557523,
+            0.01760274408194676
+          ],
+          "gap_mm": 21.240089299454723,
+          "phase": "place",
+          "prefix": "276207fe28a24ddb008892808452dc11728c319ca84534be96a8e1ce980b90e8",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3211,
+          "step": 3251
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.024353079188557523,
+                0.01760274408194676
+              ],
+              "gap_mm": 21.240089299454723,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3211,
+              "step": 3231
+            },
+            "packet": {
+              "arrival_step": 3251,
+              "force_N": [
+                0.01530659769282233,
+                0.038279175194761234
+              ],
+              "gap_mm": 16.819861356833705,
+              "phase": "place",
+              "source_step": 3231
+            },
+            "resolution": "timeout",
+            "step": 3251
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244688106883251,
+              0.03744276129266707,
+              0.13603994014107887,
+              1.3974077199612482,
+              -0.675778090257783
+            ],
+            "planned": [
+              -0.7244529987398232,
+              0.048916575850550224,
+              0.18746088197988467,
+              1.3414485407667,
+              -0.6757734812411551
+            ],
+            "step": 3232
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3232
+          }
+        },
+        "immediate_response": {
+          "gap": 3271,
+          "slow": 3234
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3314
+        },
+        "original_alarm": {
+          "force_N": [
+            0.024353079188557523,
+            0.01760274408194676
+          ],
+          "gap_mm": 21.240089299454723,
+          "phase": "place",
+          "prefix": "10329aee8f320350db138beef624174f6f538109d2e0935d51c26c3d2c0e5e08",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3211,
+          "step": 3231
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "command_delay_ms": {
+      "base": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "confirm": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 64
+      },
+      "withdraw": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 64
+      }
+    },
+    "counts": {
+      "candidate_carry": 22,
+      "candidate_place": 10,
+      "confirmed_later": 4,
+      "confirmed_same_step": 28,
+      "immediate": 28,
+      "never_confirmed": 0,
+      "original_alarms": 32,
+      "timeout": 4
+    },
+    "measured_response_ms": {
+      "base": {
+        "gap": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "slow": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      },
+      "confirm": {
+        "gap": {
+          "max": 84,
+          "median": 82.0,
+          "min": 68,
+          "n": 32
+        },
+        "slow": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 32
+        }
+      },
+      "withdraw": {
+        "gap": {
+          "max": 84,
+          "median": 82.0,
+          "min": 68,
+          "n": 32
+        },
+        "slow": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 32
+        }
+      }
+    },
+    "seed_block_delta": {
+      "collision_95": [
+        0.0,
+        0.0
+      ],
+      "n_seeds": 4,
+      "strict_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "historical": {
+    "alarm_delay_ms": {
+      "max": 40,
+      "median": 0.0,
+      "min": 0,
+      "n": 7
+    },
+    "cases": [
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          44,
+          43,
+          6240103,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          true
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244440192205325,
+              0.1546519277586566,
+              0.3431468077294723,
+              1.0730734921548704,
+              -0.6757735487335814
+            ],
+            "planned": [
+              -0.7244530270519692,
+              0.19669063305664936,
+              0.37464916090202155,
+              1.0087017551887616,
+              -0.6757735109771525
+            ],
+            "step": 3372
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3372
+          }
+        },
+        "confirm_response": {
+          "gap": 3399,
+          "slow": 3374
+        },
+        "confirmation": {
+          "candidate_step": 3351,
+          "confirmation": "timeout",
+          "force_N": [
+            0.023145446805852007,
+            0.03337828882183673
+          ],
+          "gap_mm": 6.86981348531189,
+          "phase": "place",
+          "prefix": "e427d09de2641623eb1647215318f501d69ef19f439200caa1572c29b1d81f4b",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3331,
+          "step": 3371
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.023145446805852007,
+                0.03337828882183673
+              ],
+              "gap_mm": 6.86981348531189,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3331,
+              "step": 3351
+            },
+            "packet": {
+              "arrival_step": 3371,
+              "force_N": [
+                0.02449448597495085,
+                0.00331573330603668
+              ],
+              "gap_mm": 2.3374865827973714,
+              "phase": "place",
+              "source_step": 3351
+            },
+            "resolution": "timeout",
+            "step": 3371
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244470942470391,
+              0.12960940962423922,
+              0.321599369619502,
+              1.119783714065491,
+              -0.6757737267457262
+            ],
+            "planned": [
+              -0.7244530240053332,
+              0.16680163396724346,
+              0.3590082427933352,
+              1.0541766618781732,
+              -0.6757735077239911
+            ],
+            "step": 3352
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3352
+          }
+        },
+        "immediate_response": {
+          "gap": 3392,
+          "slow": 3354
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3362
+        },
+        "original_alarm": {
+          "force_N": [
+            0.023145446805852007,
+            0.03337828882183673
+          ],
+          "gap_mm": 6.86981348531189,
+          "phase": "place",
+          "prefix": "e8073dabf49034ecac52b6d678e37b0e47adc9245926c9190d6f7dbbad150df7",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3331,
+          "step": 3351
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          false
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "command_delay_ms": {
+      "base": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "confirm": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 14
+      },
+      "withdraw": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 14
+      }
+    },
+    "counts": {
+      "candidate_carry": 2,
+      "candidate_place": 5,
+      "confirmed_later": 1,
+      "confirmed_same_step": 6,
+      "immediate": 6,
+      "never_confirmed": 0,
+      "original_alarms": 7,
+      "timeout": 1
+    },
+    "measured_response_ms": {
+      "base": {
+        "gap": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "slow": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      },
+      "confirm": {
+        "gap": {
+          "max": 82,
+          "median": 80.0,
+          "min": 56,
+          "n": 7
+        },
+        "slow": {
+          "max": 6,
+          "median": 6.0,
+          "min": 4,
+          "n": 7
+        }
+      },
+      "withdraw": {
+        "gap": {
+          "max": 82,
+          "median": 80.0,
+          "min": 68,
+          "n": 7
+        },
+        "slow": {
+          "max": 6,
+          "median": 6.0,
+          "min": 4,
+          "n": 7
+        }
+      }
+    },
+    "seed_block_delta": {
+      "collision_95": [
+        0.0,
+        0.25
+      ],
+      "n_seeds": 6,
+      "strict_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "holdout": {
+    "alarm_delay_ms": {
+      "max": 40,
+      "median": 0.0,
+      "min": 0,
+      "n": 222
+    },
+    "cases": [
+      {
+        "args": [
+          "holdout",
+          "box",
+          35,
+          33,
+          6260100,
+          135
+        ],
+        "base_strict": false,
+        "collisions": [
+          false,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7248361362231436,
+              0.3727389718408476,
+              0.41402152939060544,
+              0.7743608180346297,
+              -0.9083558535761616
+            ],
+            "planned": [
+              -0.724453045117697,
+              0.4291165360429642,
+              0.4152868150569619,
+              0.7329316329567626,
+              -0.9083304719292985
+            ],
+            "step": 3512
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3512
+          }
+        },
+        "confirm_response": {
+          "gap": 3921,
+          "slow": 3513
+        },
+        "confirmation": {
+          "candidate_step": 3491,
+          "confirmation": "timeout",
+          "force_N": [
+            0.02327894885575172,
+            0.00683032493150278
+          ],
+          "gap_mm": 23.635575112300742,
+          "phase": "place",
+          "prefix": "3cd20cd20199a23ed20bdb132bad0137424b889aa9485e1eecd03f4b7a0eac45",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3471,
+          "step": 3511
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.02327894885575172,
+                0.00683032493150278
+              ],
+              "gap_mm": 23.635575112300742,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3471,
+              "step": 3491
+            },
+            "packet": {
+              "arrival_step": 3511,
+              "force_N": [
+                0.007894069101443708,
+                0.03455053984252897
+              ],
+              "gap_mm": 19.31184757924429,
+              "phase": "place",
+              "source_step": 3491
+            },
+            "resolution": "timeout",
+            "step": 3511
+          }
+        ],
+        "high": [
+          true,
+          false,
+          true
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244508555238285,
+              0.3532109503018736,
+              0.4124408227789987,
+              0.8038770452859946,
+              -0.9083302494630892
+            ],
+            "planned": [
+              -0.7244530435567847,
+              0.40296050691107826,
+              0.4166750350658137,
+              0.758463823648454,
+              -0.9083304702493513
+            ],
+            "step": 3492
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3492
+          }
+        },
+        "immediate_response": {
+          "gap": 3532,
+          "slow": 3494
+        },
+        "no_intervention_collision": null,
+        "original_alarm": {
+          "force_N": [
+            0.02327894885575172,
+            0.00683032493150278
+          ],
+          "gap_mm": 23.635575112300742,
+          "phase": "place",
+          "prefix": "4a47df47392e3a9b320b2942831b888e20eea002a442710c3a476b5df12d8381",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3471,
+          "step": 3491
+        },
+        "released": [
+          false,
+          true,
+          false
+        ],
+        "safe": [
+          false,
+          true,
+          false
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          35,
+          33,
+          6260101,
+          135
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          true
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244399902115126,
+              0.19473396556905098,
+              0.3697809467786724,
+              1.0066018007384614,
+              -0.2612669052586015
+            ],
+            "planned": [
+              -0.7244530322048509,
+              0.24196070622578236,
+              0.39665189666860906,
+              0.9417007879241795,
+              -0.26126664172504677
+            ],
+            "step": 3392
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3392
+          }
+        },
+        "confirm_response": {
+          "gap": 3420,
+          "slow": 3394
+        },
+        "confirmation": {
+          "candidate_step": 3371,
+          "confirmation": "timeout",
+          "force_N": [
+            0.0,
+            0.013213435354022827
+          ],
+          "gap_mm": 6.2479766885181816,
+          "phase": "place",
+          "prefix": "7a6d7cd0e1d99c8c04af4618ddbd673b3ec44ff533efd319f249fd22bab8d60b",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3351,
+          "step": 3391
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.0,
+                0.013213435354022827
+              ],
+              "gap_mm": 6.2479766885181816,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3351,
+              "step": 3371
+            },
+            "packet": {
+              "arrival_step": 3391,
+              "force_N": [
+                0.006644730776330869,
+                0.027577478505492144
+              ],
+              "gap_mm": 1.7843554287170387,
+              "phase": "place",
+              "source_step": 3371
+            },
+            "resolution": "timeout",
+            "step": 3391
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244445896984981,
+              0.16566794026650108,
+              0.35125483438836197,
+              1.0538734518130533,
+              -0.2612669237698312
+            ],
+            "planned": [
+              -0.7244530290306698,
+              0.21101424865037968,
+              0.38208378890703387,
+              0.9873297545465676,
+              -0.2612666383718857
+            ],
+            "step": 3372
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3372
+          }
+        },
+        "immediate_response": {
+          "gap": 3412,
+          "slow": 3374
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3381
+        },
+        "original_alarm": {
+          "force_N": [
+            0.0,
+            0.013213435354022827
+          ],
+          "gap_mm": 6.2479766885181816,
+          "phase": "place",
+          "prefix": "8802d013b86b8eea6f239f29830a1ba3fa0814fbe43d86fd956ba74017076d58",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3351,
+          "step": 3371
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          false
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          35,
+          33,
+          6260103,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          true,
+          true
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7245372268909703,
+              0.027636338349673117,
+              -0.03129971549056304,
+              1.5747698012991367,
+              -1.1641853046875534
+            ],
+            "planned": [
+              -0.7244508624219504,
+              0.026523051265707413,
+              -0.003499966900308654,
+              1.550636082326535,
+              -1.1641053915438475
+            ],
+            "step": 3112
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3112
+          }
+        },
+        "confirm_response": {
+          "gap": 3143,
+          "slow": 3113
+        },
+        "confirmation": {
+          "candidate_step": 3091,
+          "confirmation": "timeout",
+          "force_N": [
+            0.013750195771485799,
+            0.015125900418577448
+          ],
+          "gap_mm": -0.12590757181478485,
+          "phase": "place",
+          "prefix": "ecf6a79cfbcb5c9b9c6f6a1e836370cadbc699e01d931175e5bda8040d16e76f",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3071,
+          "step": 3111
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.013750195771485799,
+                0.015125900418577448
+              ],
+              "gap_mm": -0.12590757181478485,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3071,
+              "step": 3091
+            },
+            "packet": null,
+            "resolution": "timeout",
+            "step": 3111
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7245918744039446,
+              0.028231939225940025,
+              -0.045971438487530145,
+              1.5886708190350762,
+              -1.1642297576422067
+            ],
+            "planned": [
+              -0.7244540853685194,
+              0.02741607902655967,
+              -0.028110818757446095,
+              1.5732392140087463,
+              -1.1641092387053793
+            ],
+            "step": 3092
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3092
+          }
+        },
+        "immediate_response": {
+          "gap": 3120,
+          "slow": 3092
+        },
+        "no_intervention_collision": {
+          "phase": "carry",
+          "step": 2991
+        },
+        "original_alarm": {
+          "force_N": [
+            0.013750195771485799,
+            0.015125900418577448
+          ],
+          "gap_mm": -0.12590757181478485,
+          "phase": "place",
+          "prefix": "290fa9921bbc8ba433a70db54214a9983bd3bb417a729ec1f1ff9fa4f421e1bd",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3071,
+          "step": 3091
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          false,
+          false
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          35,
+          33,
+          6260104,
+          135
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244447045611729,
+              0.13881328505499704,
+              0.33020732796741703,
+              1.1021980088181909,
+              -0.9742720862509929
+            ],
+            "planned": [
+              -0.7244530258391998,
+              0.17881293989559371,
+              0.3672718584507384,
+              1.0342896126150964,
+              -0.9742724411343552
+            ],
+            "step": 3352
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3352
+          }
+        },
+        "confirm_response": {
+          "gap": 3392,
+          "slow": 3354
+        },
+        "confirmation": {
+          "candidate_step": 3341,
+          "confirmation": "boundary_or_gap",
+          "force_N": [
+            0.00037017831287945377,
+            0.024536773684373483
+          ],
+          "gap_mm": 30.011314772919583,
+          "phase": "place",
+          "prefix": "1fcfc39bd1e9631e3c16228e7993a6c2034a2236d5ef83fd858da447decb7542",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3321,
+          "step": 3351
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.00037017831287945377,
+                0.024536773684373483
+              ],
+              "gap_mm": 30.011314772919583,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3321,
+              "step": 3341
+            },
+            "packet": {
+              "arrival_step": 3351,
+              "force_N": [
+                0.011257419250956044,
+                0.024698144023797927
+              ],
+              "gap_mm": 27.366333340007465,
+              "phase": "place",
+              "source_step": 3331
+            },
+            "resolution": "boundary_or_gap",
+            "step": 3351
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244474238604081,
+              0.1262437718628055,
+              0.3183614048472218,
+              1.1265842773576284,
+              -0.9742722858568668
+            ],
+            "planned": [
+              -0.7244530238467658,
+              0.16635132550402615,
+              0.35534083897605695,
+              1.0586810312689257,
+              -0.9742724390632586
+            ],
+            "step": 3342
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3342
+          }
+        },
+        "immediate_response": {
+          "gap": 3382,
+          "slow": 3344
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3463
+        },
+        "original_alarm": {
+          "force_N": [
+            0.00037017831287945377,
+            0.024536773684373483
+          ],
+          "gap_mm": 30.011314772919583,
+          "phase": "place",
+          "prefix": "4a4087cf0f7a771177b76c902cf8024fd004f83c54fe041e14c29bd470e1a27c",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3321,
+          "step": 3341
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          35,
+          33,
+          6260104,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244842855282332,
+              0.027534673192329436,
+              0.0298534366612258,
+              1.514654114322218,
+              -0.974295582312013
+            ],
+            "planned": [
+              -0.7244529794479625,
+              0.028177405843396064,
+              0.07557983395766531,
+              1.472092318651995,
+              -0.9742723926695538
+            ],
+            "step": 3162
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3162
+          }
+        },
+        "confirm_response": {
+          "gap": 3202,
+          "slow": 3163
+        },
+        "confirmation": {
+          "candidate_step": 3141,
+          "confirmation": "timeout",
+          "force_N": [
+            0.026664718869939933,
+            0.013633099042010481
+          ],
+          "gap_mm": 23.676509651067832,
+          "phase": "place",
+          "prefix": "e0ff2a1160f63c3290d0b0dfebdf05e51c416397c9082081823c03978d0f80f2",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3121,
+          "step": 3161
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.026664718869939933,
+                0.013633099042010481
+              ],
+              "gap_mm": 23.676509651067832,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3121,
+              "step": 3141
+            },
+            "packet": {
+              "arrival_step": 3161,
+              "force_N": [
+                0.022186593609928813,
+                0.006216868717826852
+              ],
+              "gap_mm": 19.660727694534746,
+              "phase": "place",
+              "source_step": 3141
+            },
+            "resolution": "timeout",
+            "step": 3161
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244978082389218,
+              0.026825024138067196,
+              0.0018340507562993869,
+              1.5426748678582252,
+              -0.9743092686347843
+            ],
+            "planned": [
+              -0.7244529698504019,
+              0.02613651645735942,
+              0.04224053294312362,
+              1.5066298698135059,
+              -0.9742723832955842
+            ],
+            "step": 3142
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3142
+          }
+        },
+        "immediate_response": {
+          "gap": 3181,
+          "slow": 3143
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3234
+        },
+        "original_alarm": {
+          "force_N": [
+            0.026664718869939933,
+            0.013633099042010481
+          ],
+          "gap_mm": 23.676509651067832,
+          "phase": "place",
+          "prefix": "c2766c5cf846bd8cd40403d7ecd5b20a5661bb696373f378a96a3b407de7a3b5",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3121,
+          "step": 3141
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          35,
+          33,
+          6260107,
+          135
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244453154714465,
+              0.1519384294709779,
+              0.3410760263989038,
+              1.0779369710152749,
+              -0.7942632371223932
+            ],
+            "planned": [
+              -0.7244530274612225,
+              0.19472553747782545,
+              0.37507924993539926,
+              1.0106119090953158,
+              -0.7942634704379111
+            ],
+            "step": 3362
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3362
+          }
+        },
+        "confirm_response": {
+          "gap": 3401,
+          "slow": 3364
+        },
+        "confirmation": {
+          "candidate_step": 3341,
+          "confirmation": "timeout",
+          "force_N": [
+            0.016206097808162862,
+            0.013338201570870758
+          ],
+          "gap_mm": 12.783255130240207,
+          "phase": "place",
+          "prefix": "88d118d16e5f5c21d1a87b1a5d32e6b936549f5cadfae45c41b74b5dbc7aafe6",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3321,
+          "step": 3361
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.016206097808162862,
+                0.013338201570870758
+              ],
+              "gap_mm": 12.783255130240207,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3321,
+              "step": 3341
+            },
+            "packet": {
+              "arrival_step": 3361,
+              "force_N": [
+                0.018166404520216825,
+                0.004642724352465707
+              ],
+              "gap_mm": 8.321859909408477,
+              "phase": "place",
+              "source_step": 3341
+            },
+            "resolution": "timeout",
+            "step": 3361
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244481923185241,
+              0.12612304322806736,
+              0.31837459031488735,
+              1.1265838324085744,
+              -0.7942635533490303
+            ],
+            "planned": [
+              -0.7244530238467659,
+              0.16635132550402443,
+              0.3553408389760564,
+              1.0586810312689308,
+              -0.7942634666337093
+            ],
+            "step": 3342
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3342
+          }
+        },
+        "immediate_response": {
+          "gap": 3382,
+          "slow": 3344
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3383
+        },
+        "original_alarm": {
+          "force_N": [
+            0.016206097808162862,
+            0.013338201570870758
+          ],
+          "gap_mm": 12.783255130240207,
+          "phase": "place",
+          "prefix": "82508231e7fc8d82c46831cc701ad6410910b6785f0ecdf15e2e6b3d217ae162",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3321,
+          "step": 3341
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          41,
+          42,
+          6260105,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244652075007918,
+              0.057570192217159095,
+              0.208035337274295,
+              1.3053831936039608,
+              -0.401199835832398
+            ],
+            "planned": [
+              -0.7244530088790362,
+              0.07665231988373156,
+              0.2600314682370959,
+              1.2422853059969798,
+              -0.4011982102836882
+            ],
+            "step": 3272
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3272
+          }
+        },
+        "confirm_response": {
+          "gap": 3312,
+          "slow": 3274
+        },
+        "confirmation": {
+          "candidate_step": 3251,
+          "confirmation": "timeout",
+          "force_N": [
+            0.018329416314805263,
+            0.02746263445934196
+          ],
+          "gap_mm": 23.571742379877787,
+          "phase": "place",
+          "prefix": "19c2f29effdeda3592130e3e1bac74175f32aa4bb5763e2f5575a9428f61e401",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3231,
+          "step": 3271
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.018329416314805263,
+                0.02746263445934196
+              ],
+              "gap_mm": 23.571742379877787,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3231,
+              "step": 3251
+            },
+            "packet": {
+              "arrival_step": 3271,
+              "force_N": [
+                0.00113173428359813,
+                0.016026321465736328
+              ],
+              "gap_mm": 19.620114753336754,
+              "phase": "place",
+              "source_step": 3251
+            },
+            "resolution": "timeout",
+            "step": 3271
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244665161141557,
+              0.046656963191196436,
+              0.17458102246204193,
+              1.349709008178664,
+              -0.4012008605891502
+            ],
+            "planned": [
+              -0.7244530041131038,
+              0.06229023380125394,
+              0.22713578976624033,
+              1.2891107391811372,
+              -0.4011982053125243
+            ],
+            "step": 3252
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3252
+          }
+        },
+        "immediate_response": {
+          "gap": 3292,
+          "slow": 3254
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3344
+        },
+        "original_alarm": {
+          "force_N": [
+            0.018329416314805263,
+            0.02746263445934196
+          ],
+          "gap_mm": 23.571742379877787,
+          "phase": "place",
+          "prefix": "5f5c744ee6796caec0019563c4332b62414864b72a0162df5089a1384c4d5514",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3231,
+          "step": 3251
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "box",
+          46,
+          45,
+          6260100,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          true,
+          true
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244376558011519,
+              0.16542781474821758,
+              0.35183292466321225,
+              1.0540324300672594,
+              -0.9089533813943291
+            ],
+            "planned": [
+              -0.7244530281019159,
+              0.20907107419063956,
+              0.3798722469640267,
+              0.9910045992968466,
+              -0.9089533127716873
+            ],
+            "step": 3382
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3382
+          }
+        },
+        "confirm_response": {
+          "gap": 3413,
+          "slow": 3384
+        },
+        "confirmation": {
+          "candidate_step": 3361,
+          "confirmation": "timeout",
+          "force_N": [
+            0.02223195439763538,
+            0.027200667017598643
+          ],
+          "gap_mm": -0.5016272362589895,
+          "phase": "place",
+          "prefix": "35f049bcba3a37894556a3de85c32f36c99db91b80f1d5fe9f0fc422c62ef16a",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3341,
+          "step": 3381
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.02223195439763538,
+                0.027200667017598643
+              ],
+              "gap_mm": -0.5016272362589895,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3341,
+              "step": 3361
+            },
+            "packet": {
+              "arrival_step": 3381,
+              "force_N": [
+                0.03230843441370933,
+                0.00997767869912306
+              ],
+              "gap_mm": 0.20778612261902837,
+              "phase": "place",
+              "source_step": 3361
+            },
+            "resolution": "timeout",
+            "step": 3381
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.724442287106023,
+              0.13995528379810332,
+              0.3311185408784407,
+              1.100027505824334,
+              -0.9089534953358295
+            ],
+            "planned": [
+              -0.7244530251845199,
+              0.17899424364479916,
+              0.3655593858586336,
+              1.0353972477304836,
+              -0.9089533096568325
+            ],
+            "step": 3362
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3362
+          }
+        },
+        "immediate_response": {
+          "gap": 3391,
+          "slow": 3364
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3304
+        },
+        "original_alarm": {
+          "force_N": [
+            0.02223195439763538,
+            0.027200667017598643
+          ],
+          "gap_mm": -0.5016272362589895,
+          "phase": "place",
+          "prefix": "e47e38c5b7e5a14f9c6cfe707c84f74a93f88e50d8ceffee86c9828d0afc3b4e",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3341,
+          "step": 3361
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          false,
+          false
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          35,
+          33,
+          6260104,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          true,
+          true
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244727408084767,
+              0.039641355760750056,
+              0.146491736770095,
+              1.3851352410786326,
+              -0.6757783565154507
+            ],
+            "planned": [
+              -0.7244529995703316,
+              0.0527748110989294,
+              0.19971945005976527,
+              1.3257972226614896,
+              -0.6757734819257638
+            ],
+            "step": 3232
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3232
+          }
+        },
+        "confirm_response": {
+          "gap": 3263,
+          "slow": 3234
+        },
+        "confirmation": {
+          "candidate_step": 3211,
+          "confirmation": "timeout",
+          "force_N": [
+            0.006614814102775101,
+            0.03289836778895812
+          ],
+          "gap_mm": -0.12711137733082753,
+          "phase": "place",
+          "prefix": "9f43bce65038d302158b8421f77286fb72dc628547f5188a6558c2977807a4eb",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3191,
+          "step": 3231
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.006614814102775101,
+                0.03289836778895812
+              ],
+              "gap_mm": -0.12711137733082753,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3191,
+              "step": 3211
+            },
+            "packet": {
+              "arrival_step": 3231,
+              "force_N": [
+                0.013724218310355175,
+                0.050349501761334056
+              ],
+              "gap_mm": 0.0038564503464457167,
+              "phase": "place",
+              "source_step": 3211
+            },
+            "resolution": "timeout",
+            "step": 3231
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244751490795064,
+              0.03343554911516732,
+              0.11170952923176876,
+              1.4263043565639597,
+              -0.6757808978444857
+            ],
+            "planned": [
+              -0.7244529947945652,
+              0.04070026621342362,
+              0.1663195855358986,
+              1.3706168746980463,
+              -0.6757734768433719
+            ],
+            "step": 3212
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3212
+          }
+        },
+        "immediate_response": {
+          "gap": 3242,
+          "slow": 3214
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3133
+        },
+        "original_alarm": {
+          "force_N": [
+            0.006614814102775101,
+            0.03289836778895812
+          ],
+          "gap_mm": -0.12711137733082753,
+          "phase": "place",
+          "prefix": "90561716ac55ffaf6f707a6a8a18693e5cfb9fd22805762f0f55c0a1c5b9d6fe",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3191,
+          "step": 3211
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          false,
+          false
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          35,
+          33,
+          6260111,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244737176527938,
+              0.029482013026038974,
+              0.07769315991537452,
+              1.4644228243246646,
+              -0.6757849090200236
+            ],
+            "planned": [
+              -0.724452989129614,
+              0.03339295216941515,
+              0.1302381245054134,
+              1.4133307692046875,
+              -0.6757734709522534
+            ],
+            "step": 3192
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3192
+          }
+        },
+        "confirm_response": {
+          "gap": 3232,
+          "slow": 3194
+        },
+        "confirmation": {
+          "candidate_step": 3171,
+          "confirmation": "timeout",
+          "force_N": [
+            0.02433859587495232,
+            0.01636383985282296
+          ],
+          "gap_mm": 19.503974000681566,
+          "phase": "place",
+          "prefix": "260f29ff436e2137aab7213ab508a32bb9233fad952c89ac2fa09da3e583c813",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3151,
+          "step": 3191
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.02433859587495232,
+                0.01636383985282296
+              ],
+              "gap_mm": 19.503974000681566,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3151,
+              "step": 3171
+            },
+            "packet": {
+              "arrival_step": 3191,
+              "force_N": [
+                0.020299536167029474,
+                0.025192806630148914
+              ],
+              "gap_mm": 15.44893065840647,
+              "phase": "place",
+              "source_step": 3171
+            },
+            "resolution": "timeout",
+            "step": 3191
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244814778843277,
+              0.028028087511535228,
+              0.04521643408384999,
+              1.498921360741126,
+              -0.6757915693874652
+            ],
+            "planned": [
+              -0.7244529831257981,
+              0.02868052091374749,
+              0.09434728044265989,
+              1.453198034873892,
+              -0.6757734647638483
+            ],
+            "step": 3172
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3172
+          }
+        },
+        "immediate_response": {
+          "gap": 3212,
+          "slow": 3174
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3245
+        },
+        "original_alarm": {
+          "force_N": [
+            0.02433859587495232,
+            0.01636383985282296
+          ],
+          "gap_mm": 19.503974000681566,
+          "phase": "place",
+          "prefix": "9472a7be471465e300f8b7f149317ec4eb7a5f4a9658027170962b66e0004efb",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3151,
+          "step": 3171
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          41,
+          42,
+          6260110,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244510656245152,
+              0.09792567474810844,
+              0.2839825519828214,
+              1.1891058648511121,
+              -0.6757741595591981
+            ],
+            "planned": [
+              -0.7244530188189915,
+              0.12956082839647642,
+              0.3271605069729915,
+              1.123093495354229,
+              -0.6757735022377751
+            ],
+            "step": 3322
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3322
+          }
+        },
+        "confirm_response": {
+          "gap": 3361,
+          "slow": 3324
+        },
+        "confirmation": {
+          "candidate_step": 3301,
+          "confirmation": "timeout",
+          "force_N": [
+            0.009402872355681303,
+            0.028122368748600746
+          ],
+          "gap_mm": 29.070643343433947,
+          "phase": "place",
+          "prefix": "592c6362f6d7079e2ccb4babe0b8b4914c93079ba41e68366ac6e3f946f7f24e",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3281,
+          "step": 3321
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.009402872355681303,
+                0.028122368748600746
+              ],
+              "gap_mm": 29.070643343433947,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3281,
+              "step": 3301
+            },
+            "packet": {
+              "arrival_step": 3321,
+              "force_N": [
+                0.023202989499814086,
+                0.010345918932263292
+              ],
+              "gap_mm": 24.84278926999317,
+              "phase": "place",
+              "source_step": 3301
+            },
+            "resolution": "timeout",
+            "step": 3321
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244544776174364,
+              0.07954173981476367,
+              0.2554121829815657,
+              1.236238434163571,
+              -0.6757746435633079
+            ],
+            "planned": [
+              -0.7244530147861759,
+              0.10788084766725067,
+              0.30064097150110636,
+              1.171063094507169,
+              -0.6757734980130673
+            ],
+            "step": 3302
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3302
+          }
+        },
+        "immediate_response": {
+          "gap": 3341,
+          "slow": 3304
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3418
+        },
+        "original_alarm": {
+          "force_N": [
+            0.009402872355681303,
+            0.028122368748600746
+          ],
+          "gap_mm": 29.070643343433947,
+          "phase": "place",
+          "prefix": "1b58c84837ebb4fcc18c036837b1f6e283c8f5f2994aabc388950f308555e8cf",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3281,
+          "step": 3301
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          46,
+          45,
+          6260103,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          true,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244539861972258,
+              0.08688244576269462,
+              0.2673225669443666,
+              1.2170102247967594,
+              -0.6757744307620205
+            ],
+            "planned": [
+              -0.7244530166011169,
+              0.1146517519968916,
+              0.31301068660780196,
+              1.151899439015593,
+              -0.675773499912787
+            ],
+            "step": 3312
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3312
+          }
+        },
+        "confirm_response": {
+          "gap": 3351,
+          "slow": 3314
+        },
+        "confirmation": {
+          "candidate_step": 3291,
+          "confirmation": "timeout",
+          "force_N": [
+            0.024765094561767977,
+            0.03463344587429493
+          ],
+          "gap_mm": 37.3078108700157,
+          "phase": "place",
+          "prefix": "b2a1de41ea114040e6fbfe4c2ac387e07abe0e7638fcc5a857e68124be372502",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3271,
+          "step": 3311
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.024765094561767977,
+                0.03463344587429493
+              ],
+              "gap_mm": 37.3078108700157,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3271,
+              "step": 3291
+            },
+            "packet": {
+              "arrival_step": 3311,
+              "force_N": [
+                0.0034021065775023847,
+                0.01832166925173337
+              ],
+              "gap_mm": 33.23144273144433,
+              "phase": "place",
+              "source_step": 3291
+            },
+            "resolution": "timeout",
+            "step": 3311
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244577123238762,
+              0.0705086134594706,
+              0.2372828179243026,
+              1.263331629173574,
+              -0.6757749916184288
+            ],
+            "planned": [
+              -0.7244530124785853,
+              0.09497897937233447,
+              0.28492879828427686,
+              1.199384796928472,
+              -0.6757734955975916
+            ],
+            "step": 3292
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3292
+          }
+        },
+        "immediate_response": {
+          "gap": 3332,
+          "slow": 3294
+        },
+        "no_intervention_collision": {
+          "phase": "place",
+          "step": 3448
+        },
+        "original_alarm": {
+          "force_N": [
+            0.024765094561767977,
+            0.03463344587429493
+          ],
+          "gap_mm": 37.3078108700157,
+          "phase": "place",
+          "prefix": "b6768601ea1705353187611e1295a43bd7ece8d8476d027bd0734d9fb168c82d",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3271,
+          "step": 3291
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          46,
+          45,
+          6260105,
+          145
+        ],
+        "base_strict": false,
+        "collisions": [
+          false,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244447824302782,
+              0.2661400994089181,
+              0.39814080229021076,
+              0.9058506599693311,
+              -0.6757731183441054
+            ],
+            "planned": [
+              -0.7244530367378738,
+              0.3148789999971957,
+              0.4111462468404732,
+              0.8529340818975675,
+              -0.6757735213163584
+            ],
+            "step": 3452
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3452
+          }
+        },
+        "confirm_response": {
+          "gap": 3492,
+          "slow": 3454
+        },
+        "confirmation": {
+          "candidate_step": 3431,
+          "confirmation": "timeout",
+          "force_N": [
+            0.027008641481256406,
+            0.020926446705928976
+          ],
+          "gap_mm": 19.290608209229024,
+          "phase": "place",
+          "prefix": "dd5b0aadb5dd6212ca1c89e2eabdc54fde8e1685287b34e5059f59f4de673cea",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3411,
+          "step": 3451
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.027008641481256406,
+                0.020926446705928976
+              ],
+              "gap_mm": 19.290608209229024,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3411,
+              "step": 3431
+            },
+            "packet": null,
+            "resolution": "timeout",
+            "step": 3451
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244410830834813,
+              0.23628971154905695,
+              0.38826729347475764,
+              0.9455187724961779,
+              -0.6757730317342447
+            ],
+            "planned": [
+              -0.7244530346547248,
+              0.28372403722977485,
+              0.4070520079663685,
+              0.8885971268495039,
+              -0.6757735190789672
+            ],
+            "step": 3432
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3432
+          }
+        },
+        "immediate_response": {
+          "gap": 3472,
+          "slow": 3434
+        },
+        "no_intervention_collision": null,
+        "original_alarm": {
+          "force_N": [
+            0.027008641481256406,
+            0.020926446705928976
+          ],
+          "gap_mm": 19.290608209229024,
+          "phase": "place",
+          "prefix": "409671906940f2a64f5a0a55733832cfa094837055b1929d1dbfaf70f98e819c",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3411,
+          "step": 3431
+        },
+        "released": [
+          false,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          true,
+          true
+        ],
+        "strict": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          50,
+          52,
+          6260111,
+          145
+        ],
+        "base_strict": true,
+        "collisions": [
+          false,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7246082128003029,
+              0.26607818156790447,
+              0.40226348709720045,
+              0.8884917745419625,
+              -0.6758278859138835
+            ],
+            "planned": [
+              -0.7244530369537313,
+              0.32632919756228423,
+              0.41263232464707705,
+              0.8392714957743104,
+              -0.6757735216380313
+            ],
+            "step": 3472
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3472
+          }
+        },
+        "confirm_response": {
+          "gap": 3858,
+          "slow": 3473
+        },
+        "confirmation": {
+          "force_N": [
+            0.015732805027195967,
+            0.015032504904008693
+          ],
+          "gap_mm": 40.90047845748604,
+          "phase": "place",
+          "prefix": "1de91816599277549e2e50cf9a948d1d6c62d9bcd55e85393cd6a4b9c4a06d73",
+          "signals": [
+            true,
+            true,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3451,
+          "step": 3471
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.015732805027195967,
+                0.015032504904008693
+              ],
+              "gap_mm": 40.90047845748604,
+              "phase": "place",
+              "signals": [
+                true,
+                true,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3451,
+              "step": 3471
+            },
+            "resolution": "immediate",
+            "step": 3471
+          }
+        ],
+        "high": [
+          true,
+          true,
+          true
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7246082128003029,
+              0.26607818156790447,
+              0.40226348709720045,
+              0.8884917745419625,
+              -0.6758278859138835
+            ],
+            "planned": [
+              -0.7244530369537313,
+              0.32632919756228423,
+              0.41263232464707705,
+              0.8392714957743104,
+              -0.6757735216380313
+            ],
+            "step": 3472
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3472
+          }
+        },
+        "immediate_response": {
+          "gap": 3858,
+          "slow": 3473
+        },
+        "no_intervention_collision": null,
+        "original_alarm": {
+          "force_N": [
+            0.015732805027195967,
+            0.015032504904008693
+          ],
+          "gap_mm": 40.90047845748604,
+          "phase": "place",
+          "prefix": "1de91816599277549e2e50cf9a948d1d6c62d9bcd55e85393cd6a4b9c4a06d73",
+          "signals": [
+            true,
+            true,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3451,
+          "step": 3471
+        },
+        "released": [
+          true,
+          false,
+          false
+        ],
+        "safe": [
+          false,
+          false,
+          false
+        ],
+        "strict": [
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          55,
+          56,
+          6260106,
+          145
+        ],
+        "base_strict": true,
+        "collisions": [
+          false,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244796764695566,
+              0.24443666527508337,
+              0.391519691104356,
+              0.9334908807956961,
+              -0.6757901726092986
+            ],
+            "planned": [
+              -0.7244530341786747,
+              0.29015547900128186,
+              0.40650642935348985,
+              0.8819492428725587,
+              -0.6757735187222107
+            ],
+            "step": 3452
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3452
+          }
+        },
+        "confirm_response": {
+          "gap": 4081,
+          "slow": 3453
+        },
+        "confirmation": {
+          "candidate_step": 3441,
+          "confirmation": "boundary_or_gap",
+          "force_N": [
+            0.028593244511473333,
+            0.007894202155186408
+          ],
+          "gap_mm": 50.02176546885549,
+          "phase": "place",
+          "prefix": "f6c55b05d2f0e4b8a07487bf3e151ab23b91c62c803e58eef283ae3302e9c30c",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3421,
+          "step": 3451
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.028593244511473333,
+                0.007894202155186408
+              ],
+              "gap_mm": 50.02176546885549,
+              "phase": "place",
+              "signals": [
+                true,
+                false,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3421,
+              "step": 3441
+            },
+            "packet": {
+              "arrival_step": 3451,
+              "force_N": [
+                0.025475499820532224,
+                0.0438595888088491
+              ],
+              "gap_mm": 47.78090546558296,
+              "phase": "place",
+              "source_step": 3431
+            },
+            "resolution": "boundary_or_gap",
+            "step": 3451
+          }
+        ],
+        "high": [
+          true,
+          false,
+          true
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244425832566181,
+              0.23213295795567473,
+              0.3864816698865358,
+              0.9520968220474334,
+              -0.6757728860506903
+            ],
+            "planned": [
+              -0.7244530332078262,
+              0.2760561680685519,
+              0.4038413597178536,
+              0.8989202571073851,
+              -0.6757735176805967
+            ],
+            "step": 3442
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3442
+          }
+        },
+        "immediate_response": {
+          "gap": 3482,
+          "slow": 3444
+        },
+        "no_intervention_collision": null,
+        "original_alarm": {
+          "force_N": [
+            0.028593244511473333,
+            0.007894202155186408
+          ],
+          "gap_mm": 50.02176546885549,
+          "phase": "place",
+          "prefix": "f0bad92a33073fcfb9364727066849d9bd9708294725634c8cde521cf710d4fa",
+          "signals": [
+            true,
+            false,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3421,
+          "step": 3441
+        },
+        "released": [
+          true,
+          true,
+          false
+        ],
+        "safe": [
+          false,
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          "holdout",
+          "cylinder",
+          55,
+          56,
+          6260107,
+          145
+        ],
+        "base_strict": true,
+        "collisions": [
+          false,
+          false,
+          false
+        ],
+        "confirm_command": {
+          "arm": {
+            "actual": [
+              -0.7244414989395468,
+              0.20451115522217944,
+              0.3749857593439816,
+              0.9915376732179568,
+              -0.6757727217277273
+            ],
+            "planned": [
+              -0.7244530311387801,
+              0.24686669663913086,
+              0.39726672878880165,
+              0.935007320439114,
+              -0.6757735154597685
+            ],
+            "step": 3422
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3422
+          }
+        },
+        "confirm_response": {
+          "gap": 3462,
+          "slow": 3424
+        },
+        "confirmation": {
+          "force_N": [
+            0.012132746415699926,
+            0.03169568721562174
+          ],
+          "gap_mm": 48.891948466946644,
+          "phase": "place",
+          "prefix": "41c0234ec1ba8df724a60187d29acdea9ef2dda9492c77cee7114eaba994a33e",
+          "signals": [
+            true,
+            true,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3401,
+          "step": 3421
+        },
+        "events": [
+          {
+            "candidate": {
+              "force_N": [
+                0.012132746415699926,
+                0.03169568721562174
+              ],
+              "gap_mm": 48.891948466946644,
+              "phase": "place",
+              "signals": [
+                true,
+                true,
+                false
+              ],
+              "source_phase": "place",
+              "source_step": 3401,
+              "step": 3421
+            },
+            "resolution": "immediate",
+            "step": 3421
+          }
+        ],
+        "high": [
+          true,
+          false,
+          false
+        ],
+        "immediate_command": {
+          "arm": {
+            "actual": [
+              -0.7244414989395468,
+              0.20451115522217944,
+              0.3749857593439816,
+              0.9915376732179568,
+              -0.6757727217277273
+            ],
+            "planned": [
+              -0.7244530311387801,
+              0.24686669663913086,
+              0.39726672878880165,
+              0.935007320439114,
+              -0.6757735154597685
+            ],
+            "step": 3422
+          },
+          "jaw": {
+            "actual": -0.7999999999999999,
+            "planned": -0.85,
+            "step": 3422
+          }
+        },
+        "immediate_response": {
+          "gap": 3462,
+          "slow": 3424
+        },
+        "no_intervention_collision": null,
+        "original_alarm": {
+          "force_N": [
+            0.012132746415699926,
+            0.03169568721562174
+          ],
+          "gap_mm": 48.891948466946644,
+          "phase": "place",
+          "prefix": "41c0234ec1ba8df724a60187d29acdea9ef2dda9492c77cee7114eaba994a33e",
+          "signals": [
+            true,
+            true,
+            false
+          ],
+          "source_phase": "place",
+          "source_step": 3401,
+          "step": 3421
+        },
+        "released": [
+          true,
+          true,
+          true
+        ],
+        "safe": [
+          false,
+          false,
+          false
+        ],
+        "strict": [
+          true,
+          false,
+          false
+        ]
+      }
+    ],
+    "command_delay_ms": {
+      "base": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "confirm": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 444
+      },
+      "withdraw": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 444
+      }
+    },
+    "counts": {
+      "boundary_or_gap": 2,
+      "candidate_carry": 153,
+      "candidate_place": 69,
+      "confirmed_later": 14,
+      "confirmed_same_step": 208,
+      "immediate": 208,
+      "never_confirmed": 0,
+      "original_alarms": 222,
+      "timeout": 12
+    },
+    "measured_response_ms": {
+      "base": {
+        "gap": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "slow": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      },
+      "confirm": {
+        "gap": {
+          "max": 1260,
+          "median": 80.0,
+          "min": 52,
+          "n": 222
+        },
+        "slow": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 220
+        }
+      },
+      "withdraw": {
+        "gap": {
+          "max": 1168,
+          "median": 80.0,
+          "min": 52,
+          "n": 222
+        },
+        "slow": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 220
+        }
+      }
+    },
+    "seed_block_delta": {
+      "collision_95": [
+        0.0,
+        0.004166666666666667
+      ],
+      "n_seeds": 12,
+      "strict_95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
