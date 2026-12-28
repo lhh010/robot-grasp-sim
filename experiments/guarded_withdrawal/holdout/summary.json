@@ -1,0 +1,1483 @@
+{
+  "actual": 1440,
+  "all": {
+    "cases": {
+      "new_collision": [],
+      "new_high": [],
+      "new_release_failure": [],
+      "safe_gain": [
+        "box/34/32/6250102/135",
+        "box/34/32/6250105/135",
+        "box/34/32/6250108/135",
+        "box/34/32/6250111/135",
+        "box/40/41/6250106/135",
+        "box/40/41/6250108/135",
+        "box/45/44/6250100/135",
+        "box/49/51/6250100/145",
+        "box/49/51/6250103/145",
+        "box/49/51/6250104/145",
+        "box/49/51/6250110/145",
+        "box/54/55/6250100/145",
+        "box/54/55/6250108/145",
+        "box/54/55/6250110/145",
+        "box/54/55/6250111/145",
+        "cylinder/40/41/6250100/145",
+        "cylinder/45/44/6250100/145",
+        "cylinder/45/44/6250103/145",
+        "cylinder/45/44/6250104/145",
+        "cylinder/45/44/6250105/145",
+        "cylinder/45/44/6250108/145",
+        "cylinder/45/44/6250109/145",
+        "cylinder/49/51/6250102/145",
+        "cylinder/49/51/6250106/145",
+        "cylinder/49/51/6250107/145",
+        "cylinder/49/51/6250109/145",
+        "cylinder/54/55/6250102/145"
+      ],
+      "safe_loss": []
+    },
+    "counts": {
+      "aborts": 235,
+      "both_collision": 14,
+      "both_high": 47,
+      "both_release_failure": 21,
+      "both_safe": 185,
+      "both_safe_low": 185,
+      "both_strict": 224,
+      "collision_before_withdrawal": 4,
+      "lost_strict": 0,
+      "motion": 37,
+      "motion_collision": 0,
+      "motion_completed": 22,
+      "motion_jaw_object_contact": 0,
+      "new_collision": 0,
+      "new_high": 0,
+      "new_release_failure": 0,
+      "safe_gain": 27,
+      "safe_loss": 0,
+      "withdraw_collision": 14,
+      "withdraw_high": 47,
+      "withdraw_release_failure": 21,
+      "withdraw_safe": 212,
+      "withdraw_safe_low": 212,
+      "withdraw_strict": 224
+    },
+    "motion_response_ms": {
+      "max": 54,
+      "median": 50.0,
+      "min": 50,
+      "n": 37
+    },
+    "n": 720,
+    "peak_N": [
+      68.37492848543472,
+      68.37492848543472
+    ],
+    "status": {
+      "completed": 22,
+      "ik": 190,
+      "interrupted": 15,
+      "joint_margin": 1,
+      "no_alarm": 485,
+      "no_eligible_window": 7
+    },
+    "sweep_desk_mm": {
+      "max": 91.90647509677216,
+      "median": 74.76967656726234,
+      "min": 45.21246349311676,
+      "n": 37
+    },
+    "sweep_object_mm": {
+      "max": 59.293473604897265,
+      "median": 30.59966065508554,
+      "min": 1.5321345027350115,
+      "n": 37
+    },
+    "terminal_separation_mm": {
+      "both": {
+        "max": 100.0,
+        "median": 97.27344822512836,
+        "min": -1.1882666689367851,
+        "n": 235
+      },
+      "withdraw": {
+        "max": 100.0,
+        "median": 100.0,
+        "min": -1.1882666689367851,
+        "n": 235
+      }
+    }
+  },
+  "by_mass": {
+    "135": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [
+          "box/34/32/6250102/135",
+          "box/34/32/6250105/135",
+          "box/34/32/6250108/135",
+          "box/34/32/6250111/135",
+          "box/40/41/6250106/135",
+          "box/40/41/6250108/135",
+          "box/45/44/6250100/135"
+        ],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 16,
+        "both_collision": 2,
+        "both_high": 25,
+        "both_release_failure": 7,
+        "both_safe": 6,
+        "both_safe_low": 6,
+        "both_strict": 96,
+        "collision_before_withdrawal": 1,
+        "lost_strict": 0,
+        "motion": 11,
+        "motion_collision": 0,
+        "motion_completed": 6,
+        "motion_jaw_object_contact": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 7,
+        "safe_loss": 0,
+        "withdraw_collision": 2,
+        "withdraw_high": 25,
+        "withdraw_release_failure": 7,
+        "withdraw_safe": 13,
+        "withdraw_safe_low": 13,
+        "withdraw_strict": 96
+      },
+      "motion_response_ms": {
+        "max": 52,
+        "median": 50.0,
+        "min": 50,
+        "n": 11
+      },
+      "n": 120,
+      "peak_N": [
+        27.632356025784357,
+        27.632356025784357
+      ],
+      "status": {
+        "completed": 6,
+        "ik": 4,
+        "interrupted": 5,
+        "joint_margin": 1,
+        "no_alarm": 104
+      },
+      "sweep_desk_mm": {
+        "max": 89.34125885372833,
+        "median": 74.76967656726234,
+        "min": 45.21246349311676,
+        "n": 11
+      },
+      "sweep_object_mm": {
+        "max": 59.293473604897265,
+        "median": 37.89298021146949,
+        "min": 8.978412522410052,
+        "n": 11
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 47.73806128260797,
+          "min": 9.362867633487543,
+          "n": 16
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 88.43690000275254,
+          "min": 42.857356928662554,
+          "n": 16
+        }
+      }
+    },
+    "145": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [
+          "box/49/51/6250100/145",
+          "box/49/51/6250103/145",
+          "box/49/51/6250104/145",
+          "box/49/51/6250110/145",
+          "box/54/55/6250100/145",
+          "box/54/55/6250108/145",
+          "box/54/55/6250110/145",
+          "box/54/55/6250111/145",
+          "cylinder/40/41/6250100/145",
+          "cylinder/45/44/6250100/145",
+          "cylinder/45/44/6250103/145",
+          "cylinder/45/44/6250104/145",
+          "cylinder/45/44/6250105/145",
+          "cylinder/45/44/6250108/145",
+          "cylinder/45/44/6250109/145",
+          "cylinder/49/51/6250102/145",
+          "cylinder/49/51/6250106/145",
+          "cylinder/49/51/6250107/145",
+          "cylinder/49/51/6250109/145",
+          "cylinder/54/55/6250102/145"
+        ],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 105,
+        "both_collision": 10,
+        "both_high": 22,
+        "both_release_failure": 14,
+        "both_safe": 67,
+        "both_safe_low": 67,
+        "both_strict": 8,
+        "collision_before_withdrawal": 3,
+        "lost_strict": 0,
+        "motion": 26,
+        "motion_collision": 0,
+        "motion_completed": 16,
+        "motion_jaw_object_contact": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 20,
+        "safe_loss": 0,
+        "withdraw_collision": 10,
+        "withdraw_high": 22,
+        "withdraw_release_failure": 14,
+        "withdraw_safe": 87,
+        "withdraw_safe_low": 87,
+        "withdraw_strict": 8
+      },
+      "motion_response_ms": {
+        "max": 54,
+        "median": 50.0,
+        "min": 50,
+        "n": 26
+      },
+      "n": 120,
+      "peak_N": [
+        68.37492848543472,
+        68.37492848543472
+      ],
+      "status": {
+        "completed": 16,
+        "ik": 72,
+        "interrupted": 10,
+        "no_alarm": 15,
+        "no_eligible_window": 7
+      },
+      "sweep_desk_mm": {
+        "max": 91.90647509677216,
+        "median": 73.48000730704929,
+        "min": 51.89867024399216,
+        "n": 26
+      },
+      "sweep_object_mm": {
+        "max": 48.145744016009985,
+        "median": 27.574094878769074,
+        "min": 1.5321345027350115,
+        "n": 26
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 92.83331113273861,
+          "min": -1.1882666689367851,
+          "n": 105
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 96.63244332790403,
+          "min": -1.1882666689367851,
+          "n": 105
+        }
+      }
+    },
+    "155": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 114,
+        "both_collision": 2,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 112,
+        "both_safe_low": 112,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 2,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 112,
+        "withdraw_safe_low": 112,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 120,
+      "peak_N": [
+        1.5210238756469372,
+        1.5210238756469372
+      ],
+      "status": {
+        "ik": 114,
+        "no_alarm": 6
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": 76.36545824184299,
+          "n": 114
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": 76.36545824184299,
+          "n": 114
+        }
+      }
+    },
+    "175": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 120,
+      "peak_N": [
+        1.7498879444511861,
+        1.7498879444511861
+      ],
+      "status": {
+        "no_alarm": 120
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "210": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 120,
+      "peak_N": [
+        1.857092484835024,
+        1.857092484835024
+      ],
+      "status": {
+        "no_alarm": 120
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "90": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 120,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 120
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 120,
+      "peak_N": [
+        1.151595824832892,
+        1.151595824832892
+      ],
+      "status": {
+        "no_alarm": 120
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    }
+  },
+  "by_shape_mass": {
+    "box_135": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [
+          "box/34/32/6250102/135",
+          "box/34/32/6250105/135",
+          "box/34/32/6250108/135",
+          "box/34/32/6250111/135",
+          "box/40/41/6250106/135",
+          "box/40/41/6250108/135",
+          "box/45/44/6250100/135"
+        ],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 16,
+        "both_collision": 2,
+        "both_high": 16,
+        "both_release_failure": 7,
+        "both_safe": 6,
+        "both_safe_low": 6,
+        "both_strict": 36,
+        "collision_before_withdrawal": 1,
+        "lost_strict": 0,
+        "motion": 11,
+        "motion_collision": 0,
+        "motion_completed": 6,
+        "motion_jaw_object_contact": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 7,
+        "safe_loss": 0,
+        "withdraw_collision": 2,
+        "withdraw_high": 16,
+        "withdraw_release_failure": 7,
+        "withdraw_safe": 13,
+        "withdraw_safe_low": 13,
+        "withdraw_strict": 36
+      },
+      "motion_response_ms": {
+        "max": 52,
+        "median": 50.0,
+        "min": 50,
+        "n": 11
+      },
+      "n": 60,
+      "peak_N": [
+        24.575714124887078,
+        24.575714124887078
+      ],
+      "status": {
+        "completed": 6,
+        "ik": 4,
+        "interrupted": 5,
+        "joint_margin": 1,
+        "no_alarm": 44
+      },
+      "sweep_desk_mm": {
+        "max": 89.34125885372833,
+        "median": 74.76967656726234,
+        "min": 45.21246349311676,
+        "n": 11
+      },
+      "sweep_object_mm": {
+        "max": 59.293473604897265,
+        "median": 37.89298021146949,
+        "min": 8.978412522410052,
+        "n": 11
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 47.73806128260797,
+          "min": 9.362867633487543,
+          "n": 16
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 88.43690000275254,
+          "min": 42.857356928662554,
+          "n": 16
+        }
+      }
+    },
+    "box_145": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [
+          "box/49/51/6250100/145",
+          "box/49/51/6250103/145",
+          "box/49/51/6250104/145",
+          "box/49/51/6250110/145",
+          "box/54/55/6250100/145",
+          "box/54/55/6250108/145",
+          "box/54/55/6250110/145",
+          "box/54/55/6250111/145"
+        ],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 58,
+        "both_collision": 3,
+        "both_high": 3,
+        "both_release_failure": 3,
+        "both_safe": 44,
+        "both_safe_low": 44,
+        "both_strict": 0,
+        "collision_before_withdrawal": 0,
+        "lost_strict": 0,
+        "motion": 8,
+        "motion_collision": 0,
+        "motion_completed": 5,
+        "motion_jaw_object_contact": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 8,
+        "safe_loss": 0,
+        "withdraw_collision": 3,
+        "withdraw_high": 3,
+        "withdraw_release_failure": 3,
+        "withdraw_safe": 52,
+        "withdraw_safe_low": 52,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": 54,
+        "median": 50.0,
+        "min": 50,
+        "n": 8
+      },
+      "n": 60,
+      "peak_N": [
+        29.58336879630479,
+        29.58336879630479
+      ],
+      "status": {
+        "completed": 5,
+        "ik": 49,
+        "interrupted": 3,
+        "no_alarm": 2,
+        "no_eligible_window": 1
+      },
+      "sweep_desk_mm": {
+        "max": 86.67201326804845,
+        "median": 81.9055357694235,
+        "min": 61.82524694536294,
+        "n": 8
+      },
+      "sweep_object_mm": {
+        "max": 35.83028196255408,
+        "median": 29.405439658138548,
+        "min": 7.053639025348142,
+        "n": 8
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": -1.1194595106567549,
+          "n": 58
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": -1.1194595106567549,
+          "n": 58
+        }
+      }
+    },
+    "box_155": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 56,
+        "both_collision": 1,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 55,
+        "both_safe_low": 55,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 1,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 55,
+        "withdraw_safe_low": 55,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.5210238756469372,
+        1.5210238756469372
+      ],
+      "status": {
+        "ik": 56,
+        "no_alarm": 4
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": 92.74240836535307,
+          "n": 56
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": 92.74240836535307,
+          "n": 56
+        }
+      }
+    },
+    "box_175": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.7498879444511861,
+        1.7498879444511861
+      ],
+      "status": {
+        "no_alarm": 60
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "box_210": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.8499816623947867,
+        1.8499816623947867
+      ],
+      "status": {
+        "no_alarm": 60
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "box_90": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 60,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 60
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.151595824832892,
+        1.151595824832892
+      ],
+      "status": {
+        "no_alarm": 60
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "cylinder_135": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 9,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 60,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 9,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 60
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        27.632356025784357,
+        27.632356025784357
+      ],
+      "status": {
+        "no_alarm": 60
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "cylinder_145": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [
+          "cylinder/40/41/6250100/145",
+          "cylinder/45/44/6250100/145",
+          "cylinder/45/44/6250103/145",
+          "cylinder/45/44/6250104/145",
+          "cylinder/45/44/6250105/145",
+          "cylinder/45/44/6250108/145",
+          "cylinder/45/44/6250109/145",
+          "cylinder/49/51/6250102/145",
+          "cylinder/49/51/6250106/145",
+          "cylinder/49/51/6250107/145",
+          "cylinder/49/51/6250109/145",
+          "cylinder/54/55/6250102/145"
+        ],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 47,
+        "both_collision": 7,
+        "both_high": 19,
+        "both_release_failure": 11,
+        "both_safe": 23,
+        "both_safe_low": 23,
+        "both_strict": 8,
+        "collision_before_withdrawal": 3,
+        "lost_strict": 0,
+        "motion": 18,
+        "motion_collision": 0,
+        "motion_completed": 11,
+        "motion_jaw_object_contact": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 12,
+        "safe_loss": 0,
+        "withdraw_collision": 7,
+        "withdraw_high": 19,
+        "withdraw_release_failure": 11,
+        "withdraw_safe": 35,
+        "withdraw_safe_low": 35,
+        "withdraw_strict": 8
+      },
+      "motion_response_ms": {
+        "max": 52,
+        "median": 50.0,
+        "min": 50,
+        "n": 18
+      },
+      "n": 60,
+      "peak_N": [
+        68.37492848543472,
+        68.37492848543472
+      ],
+      "status": {
+        "completed": 11,
+        "ik": 23,
+        "interrupted": 7,
+        "no_alarm": 13,
+        "no_eligible_window": 6
+      },
+      "sweep_desk_mm": {
+        "max": 91.90647509677216,
+        "median": 71.00148797796618,
+        "min": 51.89867024399216,
+        "n": 18
+      },
+      "sweep_object_mm": {
+        "max": 48.145744016009985,
+        "median": 26.724438559478173,
+        "min": 1.5321345027350115,
+        "n": 18
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 48.19348937321311,
+          "min": -1.1882666689367851,
+          "n": 47
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 87.58571765090637,
+          "min": -1.1882666689367851,
+          "n": 47
+        }
+      }
+    },
+    "cylinder_155": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 58,
+        "both_collision": 1,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 57,
+        "both_safe_low": 57,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 1,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 57,
+        "withdraw_safe_low": 57,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.5119813119202083,
+        1.5119813119202083
+      ],
+      "status": {
+        "ik": 58,
+        "no_alarm": 2
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": 76.36545824184299,
+          "n": 58
+        },
+        "withdraw": {
+          "max": 100.0,
+          "median": 100.0,
+          "min": 76.36545824184299,
+          "n": 58
+        }
+      }
+    },
+    "cylinder_175": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.6745766399990951,
+        1.6745766399990951
+      ],
+      "status": {
+        "no_alarm": 60
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "cylinder_210": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 0,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 0
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.857092484835024,
+        1.857092484835024
+      ],
+      "status": {
+        "no_alarm": 60
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    },
+    "cylinder_90": {
+      "cases": {
+        "new_collision": [],
+        "new_high": [],
+        "new_release_failure": [],
+        "safe_gain": [],
+        "safe_loss": []
+      },
+      "counts": {
+        "aborts": 0,
+        "both_collision": 0,
+        "both_high": 0,
+        "both_release_failure": 0,
+        "both_safe": 0,
+        "both_safe_low": 0,
+        "both_strict": 60,
+        "lost_strict": 0,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "safe_gain": 0,
+        "safe_loss": 0,
+        "withdraw_collision": 0,
+        "withdraw_high": 0,
+        "withdraw_release_failure": 0,
+        "withdraw_safe": 0,
+        "withdraw_safe_low": 0,
+        "withdraw_strict": 60
+      },
+      "motion_response_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "n": 60,
+      "peak_N": [
+        1.0993632515045095,
+        1.0993632515045095
+      ],
+      "status": {
+        "no_alarm": 60
+      },
+      "sweep_desk_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "sweep_object_mm": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "terminal_separation_mm": {
+        "both": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "withdraw": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        }
+      }
+    }
+  },
+  "rule": "phase"
+}
