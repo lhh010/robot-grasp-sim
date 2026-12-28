@@ -1,0 +1,398 @@
+{
+  "actual": 1416,
+  "all": {
+    "counts": {
+      "abort": 211,
+      "collision": 33,
+      "exact_pair": 708,
+      "high": 38,
+      "observation_reject_missing_proposal": 12,
+      "reject": 12,
+      "release_failure": 19,
+      "safe": 185,
+      "strict": 240,
+      "unsafe": 26
+    },
+    "n": 720,
+    "status": {
+      "clean_observation_reject": 12,
+      "completed": 22,
+      "ik": 177,
+      "interrupted": 9,
+      "joint_margin": 1,
+      "no_alarm": 497,
+      "no_eligible_window": 2
+    },
+    "unsafe_flags": {
+      "collision": 19,
+      "short_clearance": 11,
+      "unreleased": 2
+    },
+    "unsafe_status": {
+      "completed": 2,
+      "ik": 15,
+      "interrupted": 6,
+      "joint_margin": 1,
+      "no_eligible_window": 2
+    },
+    "window_cases": {
+      "never_opening": 2,
+      "never_packet_force": 2,
+      "never_packet_gap": 2,
+      "never_packets": 2,
+      "never_physical": 2,
+      "never_physical_and_packets": 2,
+      "release_aperture_ge60_unreleased": 0,
+      "release_aperture_lt60": 2,
+      "release_distance_le1": 2,
+      "release_load_ge01": 2,
+      "unreleased": 2,
+      "window_cases": 2
+    }
+  },
+  "by_shape_mass": {
+    "box_135": {
+      "counts": {
+        "abort": 6,
+        "collision": 4,
+        "exact_pair": 58,
+        "high": 13,
+        "observation_reject_missing_proposal": 2,
+        "reject": 2,
+        "release_failure": 7,
+        "safe": 5,
+        "strict": 43,
+        "unsafe": 1
+      },
+      "n": 60,
+      "status": {
+        "clean_observation_reject": 2,
+        "completed": 3,
+        "ik": 2,
+        "interrupted": 1,
+        "no_alarm": 52
+      },
+      "unsafe_flags": {
+        "collision": 1
+      },
+      "unsafe_status": {
+        "interrupted": 1
+      },
+      "window_cases": {}
+    },
+    "box_145": {
+      "counts": {
+        "abort": 52,
+        "collision": 4,
+        "exact_pair": 58,
+        "high": 7,
+        "observation_reject_missing_proposal": 2,
+        "reject": 2,
+        "release_failure": 5,
+        "safe": 47,
+        "strict": 2,
+        "unsafe": 5
+      },
+      "n": 60,
+      "status": {
+        "clean_observation_reject": 2,
+        "completed": 8,
+        "ik": 43,
+        "no_alarm": 6,
+        "no_eligible_window": 1
+      },
+      "unsafe_flags": {
+        "collision": 2,
+        "short_clearance": 3,
+        "unreleased": 1
+      },
+      "unsafe_status": {
+        "completed": 1,
+        "ik": 3,
+        "no_eligible_window": 1
+      },
+      "window_cases": {
+        "never_opening": 1,
+        "never_packet_force": 1,
+        "never_packet_gap": 1,
+        "never_packets": 1,
+        "never_physical": 1,
+        "never_physical_and_packets": 1,
+        "release_aperture_ge60_unreleased": 0,
+        "release_aperture_lt60": 1,
+        "release_distance_le1": 1,
+        "release_load_ge01": 1,
+        "unreleased": 1,
+        "window_cases": 1
+      }
+    },
+    "box_155": {
+      "counts": {
+        "abort": 57,
+        "collision": 8,
+        "exact_pair": 58,
+        "high": 0,
+        "observation_reject_missing_proposal": 2,
+        "reject": 2,
+        "release_failure": 0,
+        "safe": 49,
+        "strict": 0,
+        "unsafe": 8
+      },
+      "n": 60,
+      "status": {
+        "clean_observation_reject": 2,
+        "ik": 56,
+        "joint_margin": 1,
+        "no_alarm": 1
+      },
+      "unsafe_flags": {
+        "collision": 8,
+        "short_clearance": 1
+      },
+      "unsafe_status": {
+        "ik": 7,
+        "joint_margin": 1
+      },
+      "window_cases": {}
+    },
+    "box_175": {
+      "counts": {
+        "abort": 1,
+        "collision": 2,
+        "exact_pair": 58,
+        "high": 0,
+        "observation_reject_missing_proposal": 2,
+        "reject": 2,
+        "release_failure": 0,
+        "safe": 1,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "n": 60,
+      "status": {
+        "clean_observation_reject": 2,
+        "ik": 1,
+        "no_alarm": 57
+      },
+      "unsafe_flags": {},
+      "unsafe_status": {},
+      "window_cases": {}
+    },
+    "box_210": {
+      "counts": {
+        "abort": 0,
+        "collision": 2,
+        "exact_pair": 58,
+        "high": 0,
+        "observation_reject_missing_proposal": 2,
+        "reject": 2,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "n": 60,
+      "status": {
+        "clean_observation_reject": 2,
+        "no_alarm": 58
+      },
+      "unsafe_flags": {},
+      "unsafe_status": {},
+      "window_cases": {}
+    },
+    "box_90": {
+      "counts": {
+        "abort": 0,
+        "collision": 2,
+        "exact_pair": 58,
+        "high": 0,
+        "observation_reject_missing_proposal": 2,
+        "reject": 2,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 56,
+        "unsafe": 0
+      },
+      "n": 60,
+      "status": {
+        "clean_observation_reject": 2,
+        "no_alarm": 58
+      },
+      "unsafe_flags": {},
+      "unsafe_status": {},
+      "window_cases": {}
+    },
+    "cylinder_135": {
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 60,
+        "high": 0,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "n": 60,
+      "status": {
+        "no_alarm": 60
+      },
+      "unsafe_flags": {},
+      "unsafe_status": {},
+      "window_cases": {}
+    },
+    "cylinder_145": {
+      "counts": {
+        "abort": 35,
+        "collision": 5,
+        "exact_pair": 60,
+        "high": 18,
+        "release_failure": 7,
+        "safe": 30,
+        "strict": 19,
+        "unsafe": 5
+      },
+      "n": 60,
+      "status": {
+        "completed": 10,
+        "ik": 17,
+        "interrupted": 7,
+        "no_alarm": 25,
+        "no_eligible_window": 1
+      },
+      "unsafe_flags": {
+        "collision": 2,
+        "short_clearance": 5,
+        "unreleased": 1
+      },
+      "unsafe_status": {
+        "interrupted": 4,
+        "no_eligible_window": 1
+      },
+      "window_cases": {
+        "never_opening": 1,
+        "never_packet_force": 1,
+        "never_packet_gap": 1,
+        "never_packets": 1,
+        "never_physical": 1,
+        "never_physical_and_packets": 1,
+        "release_aperture_ge60_unreleased": 0,
+        "release_aperture_lt60": 1,
+        "release_distance_le1": 1,
+        "release_load_ge01": 1,
+        "unreleased": 1,
+        "window_cases": 1
+      }
+    },
+    "cylinder_155": {
+      "counts": {
+        "abort": 60,
+        "collision": 6,
+        "exact_pair": 60,
+        "high": 0,
+        "release_failure": 0,
+        "safe": 53,
+        "strict": 0,
+        "unsafe": 7
+      },
+      "n": 60,
+      "status": {
+        "completed": 1,
+        "ik": 58,
+        "interrupted": 1
+      },
+      "unsafe_flags": {
+        "collision": 6,
+        "short_clearance": 2
+      },
+      "unsafe_status": {
+        "completed": 1,
+        "ik": 5,
+        "interrupted": 1
+      },
+      "window_cases": {}
+    },
+    "cylinder_175": {
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 60,
+        "high": 0,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "n": 60,
+      "status": {
+        "no_alarm": 60
+      },
+      "unsafe_flags": {},
+      "unsafe_status": {},
+      "window_cases": {}
+    },
+    "cylinder_210": {
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 60,
+        "high": 0,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "n": 60,
+      "status": {
+        "no_alarm": 60
+      },
+      "unsafe_flags": {},
+      "unsafe_status": {},
+      "window_cases": {}
+    },
+    "cylinder_90": {
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 60,
+        "high": 0,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "n": 60,
+      "status": {
+        "no_alarm": 60
+      },
+      "unsafe_flags": {},
+      "unsafe_status": {},
+      "window_cases": {}
+    }
+  },
+  "gates": [
+    "elapsed",
+    "history",
+    "net_speed",
+    "instant_speed",
+    "opening",
+    "budget",
+    "packet_count",
+    "packet_force",
+    "packet_gap"
+  ],
+  "post_columns": [
+    "step",
+    "phase",
+    "opening_m",
+    "jaw_qpos_rad_or_m",
+    "jaw_qvel_rad_or_m_s",
+    "jaw_ctrl",
+    "normal_N",
+    "desk_N",
+    "rise_m",
+    "bad_contact"
+  ],
+  "rule": "phase"
+}

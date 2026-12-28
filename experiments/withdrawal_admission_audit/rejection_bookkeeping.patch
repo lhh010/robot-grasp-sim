@@ -1,0 +1,40 @@
+--- a/robot_grasp/so101/withdrawal_admission_audit.py
++++ b/robot_grasp/so101/withdrawal_admission_audit.py
+@@ -122,7 +122,12 @@
+     frames,_=f.a.frames_of(obs,exposures,"clean",0)
+     _,old=f.a.observe_plan(frames)
+     plan,reason=f.fresh(old,frames[old["frame"]])
+-    if reason!="complete" or plan["frame"]!=0:raise ValueError("unexpected clean observation")
++    if reason!="complete" or plan["frame"]!=0:
++        # Preserve fixed clean-frame requirement and denominator; no arm motion.
++        # A failed perception gate is a rejection in BOTH lanes, not a crash.
++        return dict(args=list(args),status="clean_observation_reject",path=None,
++                    depth=f.a.sha(frames[old["frame"]]),model=f.s.DIGEST,rule=g.RULE,runs=[],
++                    observation_reject=dict(reason=reason,frame=old["frame"]))
+     obs.update(candidate=plan["candidate"],observation=f.vision.propose(plan["image"]),depth_sha256=f.a.sha(plan["image"]))
+     trial=Trial("so101",item)
+     trial.models=f.s.frozen();trial.args=tuple(args[1:]);trial.scene_args=args;trial.rule=g.RULE;trial.loss_channel="mixed"
+@@ -171,6 +176,9 @@
+ def verify(row):
+     if row["status"]!="admitted":
+         assert not row["runs"]
++        if row["status"]=="clean_observation_reject":
++            p=row["observation_reject"]
++            assert p["reason"]!="complete" or p["frame"]!=0
+         return
+     assert len(row["runs"])==2 and row["path"] and row["model"]==f.s.DIGEST
+     a,b=row["runs"]
+@@ -210,7 +218,12 @@
+ def describe(rows):
+     n=Counter();status=Counter();unsafe_status=Counter();unsafe_flags=Counter();gates=Counter();cases=[]
+     for row in rows:
+-        if not row["runs"]:n["reject"]+=1;continue
++        if not row["runs"]:
++            n["reject"]+=1
++            status[row["status"]]+=1
++            if row["status"]=="clean_observation_reject":
++                n["observation_reject_"+row["observation_reject"]["reason"]]+=1
++            continue
+         a,b=row["runs"];z=b["admission_audit"];w=b["withdrawal"]
+         status[w["status"]]+=1
+         aborted=b["intervention"]["abort"] is not None

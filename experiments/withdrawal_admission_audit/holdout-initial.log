@@ -1,0 +1,79 @@
+holdout box 0 0 complete
+holdout box 0 4 complete
+holdout box 0 2 complete
+holdout box 0 6 complete
+holdout box 0 8 complete
+holdout box 1 2 complete
+holdout box 0 10 complete
+holdout box 1 0 complete
+holdout box 1 4 complete
+holdout box 1 6 complete
+holdout box 1 8 complete
+holdout box 1 10 complete
+holdout box 2 0 complete
+holdout box 2 2 complete
+holdout box 2 4 complete
+holdout box 2 6 complete
+holdout box 2 8 complete
+holdout box 2 10 complete
+holdout box 3 0 complete
+holdout box 3 2 complete
+holdout box 3 4 complete
+holdout box 3 6 complete
+holdout box 3 8 complete
+holdout box 3 10 complete
+holdout box 4 0 complete
+holdout box 4 4 complete
+holdout box 4 6 complete
+holdout box 4 10 complete
+holdout cylinder 0 0 complete
+holdout cylinder 0 2 complete
+holdout cylinder 0 4 complete
+holdout cylinder 0 6 complete
+concurrent.futures.process._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "./robot_grasp/so101/withdrawal_admission_audit.py", line 143, in shard
+    rows=[simulate((split,shape,w,h,seed,mass)) for seed in SEEDS[split][j:j+2] for mass in MASSES]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./robot_grasp/so101/withdrawal_admission_audit.py", line 125, in simulate
+    if reason!="complete" or plan["frame"]!=0:raise ValueError("unexpected clean observation")
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: unexpected clean observation
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./robot_grasp/so101/withdrawal_admission_audit.py", line 269, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "./robot_grasp/so101/withdrawal_admission_audit.py", line 263, in main
+    if not a.read:collect(a.split,a.out,a.workers)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./robot_grasp/so101/withdrawal_admission_audit.py", line 166, in collect
+    with ProcessPoolExecutor(max_workers=workers,max_tasks_per_child=1) as pool:list(pool.map(shard,tasks))
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: unexpected clean observation
