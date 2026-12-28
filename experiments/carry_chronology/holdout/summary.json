@@ -1,0 +1,5022 @@
+{
+  "actual": 1440,
+  "all": {
+    "by_event": {
+      "bilateral_loss5": {
+        "n": 254,
+        "phases": {
+          "carry": 165,
+          "place": 89
+        }
+      },
+      "high_load": {
+        "n": 187,
+        "phases": {
+          "place": 173,
+          "release": 14
+        }
+      },
+      "jaw_collision": {
+        "n": 208,
+        "phases": {
+          "carry": 111,
+          "lift": 1,
+          "place": 96
+        }
+      },
+      "relative_move5mm": {
+        "n": 465,
+        "phases": {
+          "carry": 382,
+          "place": 83
+        }
+      }
+    },
+    "collision": 208,
+    "high": 187,
+    "lead": {
+      "clean": {
+        "any": {
+          "alarms": 270,
+          "false_on_strict": 29,
+          "high_load": {
+            "at_least100ms": 146,
+            "at_or_after": 11,
+            "before": 160,
+            "max_ms": 1888,
+            "median_ms": 656.0,
+            "min_ms": -200,
+            "n": 187,
+            "no_alarm": 16
+          },
+          "jaw_collision": {
+            "at_least100ms": 207,
+            "at_or_after": 0,
+            "before": 207,
+            "max_ms": 988,
+            "median_ms": 358.0,
+            "min_ms": 232,
+            "n": 208,
+            "no_alarm": 1
+          },
+          "no_reference": 247
+        },
+        "bilateral": {
+          "alarms": 247,
+          "false_on_strict": 9,
+          "high_load": {
+            "at_least100ms": 146,
+            "at_or_after": 0,
+            "before": 159,
+            "max_ms": 1888,
+            "median_ms": 702.0,
+            "min_ms": 8,
+            "n": 187,
+            "no_alarm": 28
+          },
+          "jaw_collision": {
+            "at_least100ms": 207,
+            "at_or_after": 0,
+            "before": 207,
+            "max_ms": 494,
+            "median_ms": 358.0,
+            "min_ms": 232,
+            "n": 208,
+            "no_alarm": 1
+          },
+          "no_reference": 247
+        },
+        "gap": {
+          "alarms": 253,
+          "false_on_strict": 12,
+          "high_load": {
+            "at_least100ms": 145,
+            "at_or_after": 8,
+            "before": 157,
+            "max_ms": 1888,
+            "median_ms": 662.0,
+            "min_ms": -22,
+            "n": 187,
+            "no_alarm": 22
+          },
+          "jaw_collision": {
+            "at_least100ms": 207,
+            "at_or_after": 0,
+            "before": 207,
+            "max_ms": 492,
+            "median_ms": 352.0,
+            "min_ms": 230,
+            "n": 208,
+            "no_alarm": 1
+          },
+          "no_reference": 247
+        },
+        "unilateral": {
+          "alarms": 87,
+          "false_on_strict": 24,
+          "high_load": {
+            "at_least100ms": 1,
+            "at_or_after": 73,
+            "before": 2,
+            "max_ms": 1642,
+            "median_ms": -168.0,
+            "min_ms": -358,
+            "n": 187,
+            "no_alarm": 112
+          },
+          "jaw_collision": {
+            "at_least100ms": 2,
+            "at_or_after": 43,
+            "before": 2,
+            "max_ms": 988,
+            "median_ms": -826.0,
+            "min_ms": -1162,
+            "n": 208,
+            "no_alarm": 163
+          },
+          "no_reference": 247
+        }
+      },
+      "mixed": {
+        "any": {
+          "alarms": 253,
+          "false_on_strict": 15,
+          "high_load": {
+            "at_least100ms": 136,
+            "at_or_after": 18,
+            "before": 143,
+            "max_ms": 1832,
+            "median_ms": 596.0,
+            "min_ms": -240,
+            "n": 187,
+            "no_alarm": 26
+          },
+          "jaw_collision": {
+            "at_least100ms": 188,
+            "at_or_after": 2,
+            "before": 203,
+            "max_ms": 450,
+            "median_ms": 270.0,
+            "min_ms": -84,
+            "n": 208,
+            "no_alarm": 3
+          },
+          "no_reference": 335
+        },
+        "bilateral": {
+          "alarms": 227,
+          "false_on_strict": 5,
+          "high_load": {
+            "at_least100ms": 123,
+            "at_or_after": 7,
+            "before": 132,
+            "max_ms": 1792,
+            "median_ms": 632.0,
+            "min_ms": -38,
+            "n": 187,
+            "no_alarm": 48
+          },
+          "jaw_collision": {
+            "at_least100ms": 144,
+            "at_or_after": 32,
+            "before": 170,
+            "max_ms": 450,
+            "median_ms": 197.0,
+            "min_ms": -626,
+            "n": 208,
+            "no_alarm": 6
+          },
+          "no_reference": 335
+        },
+        "gap": {
+          "alarms": 211,
+          "false_on_strict": 5,
+          "high_load": {
+            "at_least100ms": 119,
+            "at_or_after": 12,
+            "before": 126,
+            "max_ms": 1832,
+            "median_ms": 596.0,
+            "min_ms": -180,
+            "n": 187,
+            "no_alarm": 49
+          },
+          "jaw_collision": {
+            "at_least100ms": 164,
+            "at_or_after": 1,
+            "before": 173,
+            "max_ms": 450,
+            "median_ms": 272.0,
+            "min_ms": -84,
+            "n": 208,
+            "no_alarm": 34
+          },
+          "no_reference": 335
+        },
+        "unilateral": {
+          "alarms": 42,
+          "false_on_strict": 11,
+          "high_load": {
+            "at_least100ms": 0,
+            "at_or_after": 38,
+            "before": 0,
+            "max_ms": -88,
+            "median_ms": -223.0,
+            "min_ms": -366,
+            "n": 187,
+            "no_alarm": 149
+          },
+          "jaw_collision": {
+            "at_least100ms": 0,
+            "at_or_after": 21,
+            "before": 0,
+            "max_ms": -424,
+            "median_ms": -934.0,
+            "min_ms": -1212,
+            "n": 208,
+            "no_alarm": 187
+          },
+          "no_reference": 335
+        }
+      }
+    },
+    "n": 720,
+    "peak_N": 76.29418886053806,
+    "reject": 0,
+    "release_failure": 162,
+    "safe": 246,
+    "stop": 247,
+    "success": 232,
+    "truth_before_collision": {
+      "bilateral_loss5": {
+        "at_least100ms": 207,
+        "before": 207,
+        "median_ms": 398.0,
+        "n": 208,
+        "observed": 207
+      },
+      "high_load": {
+        "at_least100ms": 0,
+        "before": 1,
+        "median_ms": -606.0,
+        "n": 208,
+        "observed": 119
+      },
+      "relative_move5mm": {
+        "at_least100ms": 207,
+        "before": 207,
+        "median_ms": 914.0,
+        "n": 208,
+        "observed": 207
+      }
+    }
+  },
+  "by_mass": {
+    "135": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 26,
+          "phases": {
+            "place": 26
+          }
+        },
+        "high_load": {
+          "n": 43,
+          "phases": {
+            "place": 43
+          }
+        },
+        "jaw_collision": {
+          "n": 15,
+          "phases": {
+            "place": 15
+          }
+        },
+        "relative_move5mm": {
+          "n": 120,
+          "phases": {
+            "carry": 119,
+            "place": 1
+          }
+        }
+      },
+      "collision": 15,
+      "high": 43,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 41,
+            "false_on_strict": 19,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 6,
+              "before": 24,
+              "max_ms": 702,
+              "median_ms": 252.0,
+              "min_ms": -200,
+              "n": 43,
+              "no_alarm": 13
+            },
+            "jaw_collision": {
+              "at_least100ms": 15,
+              "at_or_after": 0,
+              "before": 15,
+              "max_ms": 308,
+              "median_ms": 252.0,
+              "min_ms": 240,
+              "n": 15,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "bilateral": {
+            "alarms": 23,
+            "false_on_strict": 4,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 0,
+              "before": 23,
+              "max_ms": 702,
+              "median_ms": 322.0,
+              "min_ms": 12,
+              "n": 43,
+              "no_alarm": 20
+            },
+            "jaw_collision": {
+              "at_least100ms": 15,
+              "at_or_after": 0,
+              "before": 15,
+              "max_ms": 308,
+              "median_ms": 252.0,
+              "min_ms": 240,
+              "n": 15,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "gap": {
+            "alarms": 26,
+            "false_on_strict": 4,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 4,
+              "before": 22,
+              "max_ms": 702,
+              "median_ms": 292.0,
+              "min_ms": -12,
+              "n": 43,
+              "no_alarm": 17
+            },
+            "jaw_collision": {
+              "at_least100ms": 15,
+              "at_or_after": 0,
+              "before": 15,
+              "max_ms": 294,
+              "median_ms": 248.0,
+              "min_ms": 232,
+              "n": 15,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "unilateral": {
+            "alarms": 19,
+            "false_on_strict": 16,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 7,
+              "before": 1,
+              "max_ms": 20,
+              "median_ms": -166.0,
+              "min_ms": -258,
+              "n": 43,
+              "no_alarm": 35
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 1,
+              "before": 0,
+              "max_ms": -396,
+              "median_ms": -396.0,
+              "min_ms": -396,
+              "n": 15,
+              "no_alarm": 14
+            },
+            "no_reference": 0
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 30,
+            "false_on_strict": 9,
+            "high_load": {
+              "at_least100ms": 15,
+              "at_or_after": 8,
+              "before": 18,
+              "max_ms": 582,
+              "median_ms": 152.0,
+              "min_ms": -240,
+              "n": 43,
+              "no_alarm": 17
+            },
+            "jaw_collision": {
+              "at_least100ms": 11,
+              "at_or_after": 0,
+              "before": 14,
+              "max_ms": 254,
+              "median_ms": 166.0,
+              "min_ms": 26,
+              "n": 15,
+              "no_alarm": 1
+            },
+            "no_reference": 27
+          },
+          "bilateral": {
+            "alarms": 15,
+            "false_on_strict": 2,
+            "high_load": {
+              "at_least100ms": 10,
+              "at_or_after": 3,
+              "before": 12,
+              "max_ms": 522,
+              "median_ms": 322.0,
+              "min_ms": -38,
+              "n": 43,
+              "no_alarm": 28
+            },
+            "jaw_collision": {
+              "at_least100ms": 5,
+              "at_or_after": 3,
+              "before": 9,
+              "max_ms": 192,
+              "median_ms": 71.0,
+              "min_ms": -194,
+              "n": 15,
+              "no_alarm": 3
+            },
+            "no_reference": 27
+          },
+          "gap": {
+            "alarms": 22,
+            "false_on_strict": 3,
+            "high_load": {
+              "at_least100ms": 13,
+              "at_or_after": 6,
+              "before": 16,
+              "max_ms": 582,
+              "median_ms": 152.0,
+              "min_ms": -130,
+              "n": 43,
+              "no_alarm": 21
+            },
+            "jaw_collision": {
+              "at_least100ms": 9,
+              "at_or_after": 0,
+              "before": 12,
+              "max_ms": 254,
+              "median_ms": 160.0,
+              "min_ms": 26,
+              "n": 15,
+              "no_alarm": 3
+            },
+            "no_reference": 27
+          },
+          "unilateral": {
+            "alarms": 8,
+            "false_on_strict": 6,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 4,
+              "before": 0,
+              "max_ms": -90,
+              "median_ms": -264.0,
+              "min_ms": -292,
+              "n": 43,
+              "no_alarm": 39
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 15,
+              "no_alarm": 15
+            },
+            "no_reference": 27
+          }
+        }
+      },
+      "n": 120,
+      "peak_N": 28.494680975424508,
+      "reject": 0,
+      "release_failure": 22,
+      "safe": 0,
+      "stop": 0,
+      "success": 98,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 15,
+          "before": 15,
+          "median_ms": 286.0,
+          "n": 15,
+          "observed": 15
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 1,
+          "median_ms": -156.0,
+          "n": 15,
+          "observed": 15
+        },
+        "relative_move5mm": {
+          "at_least100ms": 15,
+          "before": 15,
+          "median_ms": 1364.0,
+          "n": 15,
+          "observed": 15
+        }
+      }
+    },
+    "145": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 113,
+          "phases": {
+            "carry": 50,
+            "place": 63
+          }
+        },
+        "high_load": {
+          "n": 94,
+          "phases": {
+            "place": 92,
+            "release": 2
+          }
+        },
+        "jaw_collision": {
+          "n": 77,
+          "phases": {
+            "carry": 34,
+            "place": 43
+          }
+        },
+        "relative_move5mm": {
+          "n": 118,
+          "phases": {
+            "carry": 118
+          }
+        }
+      },
+      "collision": 77,
+      "high": 94,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 114,
+            "false_on_strict": 10,
+            "high_load": {
+              "at_least100ms": 79,
+              "at_or_after": 5,
+              "before": 86,
+              "max_ms": 1664,
+              "median_ms": 536.0,
+              "min_ms": -124,
+              "n": 94,
+              "no_alarm": 3
+            },
+            "jaw_collision": {
+              "at_least100ms": 77,
+              "at_or_after": 0,
+              "before": 77,
+              "max_ms": 560,
+              "median_ms": 334.0,
+              "min_ms": 266,
+              "n": 77,
+              "no_alarm": 0
+            },
+            "no_reference": 2
+          },
+          "bilateral": {
+            "alarms": 109,
+            "false_on_strict": 5,
+            "high_load": {
+              "at_least100ms": 79,
+              "at_or_after": 0,
+              "before": 86,
+              "max_ms": 1664,
+              "median_ms": 566.0,
+              "min_ms": 8,
+              "n": 94,
+              "no_alarm": 8
+            },
+            "jaw_collision": {
+              "at_least100ms": 77,
+              "at_or_after": 0,
+              "before": 77,
+              "max_ms": 492,
+              "median_ms": 334.0,
+              "min_ms": 266,
+              "n": 77,
+              "no_alarm": 0
+            },
+            "no_reference": 2
+          },
+          "gap": {
+            "alarms": 112,
+            "false_on_strict": 8,
+            "high_load": {
+              "at_least100ms": 78,
+              "at_or_after": 4,
+              "before": 85,
+              "max_ms": 1644,
+              "median_ms": 536.0,
+              "min_ms": -22,
+              "n": 94,
+              "no_alarm": 5
+            },
+            "jaw_collision": {
+              "at_least100ms": 77,
+              "at_or_after": 0,
+              "before": 77,
+              "max_ms": 492,
+              "median_ms": 330.0,
+              "min_ms": 254,
+              "n": 77,
+              "no_alarm": 0
+            },
+            "no_reference": 2
+          },
+          "unilateral": {
+            "alarms": 45,
+            "false_on_strict": 8,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 44,
+              "before": 0,
+              "max_ms": -48,
+              "median_ms": -178.0,
+              "min_ms": -358,
+              "n": 94,
+              "no_alarm": 50
+            },
+            "jaw_collision": {
+              "at_least100ms": 1,
+              "at_or_after": 20,
+              "before": 1,
+              "max_ms": 560,
+              "median_ms": -920.0,
+              "min_ms": -1162,
+              "n": 77,
+              "no_alarm": 56
+            },
+            "no_reference": 2
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 108,
+            "false_on_strict": 6,
+            "high_load": {
+              "at_least100ms": 71,
+              "at_or_after": 10,
+              "before": 75,
+              "max_ms": 1624,
+              "median_ms": 462.0,
+              "min_ms": -180,
+              "n": 94,
+              "no_alarm": 9
+            },
+            "jaw_collision": {
+              "at_least100ms": 72,
+              "at_or_after": 1,
+              "before": 75,
+              "max_ms": 428,
+              "median_ms": 248.0,
+              "min_ms": -28,
+              "n": 77,
+              "no_alarm": 1
+            },
+            "no_reference": 20
+          },
+          "bilateral": {
+            "alarms": 97,
+            "false_on_strict": 3,
+            "high_load": {
+              "at_least100ms": 63,
+              "at_or_after": 4,
+              "before": 70,
+              "max_ms": 1624,
+              "median_ms": 439.0,
+              "min_ms": -38,
+              "n": 94,
+              "no_alarm": 20
+            },
+            "jaw_collision": {
+              "at_least100ms": 54,
+              "at_or_after": 12,
+              "before": 63,
+              "max_ms": 402,
+              "median_ms": 216.0,
+              "min_ms": -626,
+              "n": 77,
+              "no_alarm": 2
+            },
+            "no_reference": 20
+          },
+          "gap": {
+            "alarms": 93,
+            "false_on_strict": 2,
+            "high_load": {
+              "at_least100ms": 64,
+              "at_or_after": 6,
+              "before": 68,
+              "max_ms": 1604,
+              "median_ms": 466.0,
+              "min_ms": -180,
+              "n": 94,
+              "no_alarm": 20
+            },
+            "jaw_collision": {
+              "at_least100ms": 65,
+              "at_or_after": 0,
+              "before": 66,
+              "max_ms": 428,
+              "median_ms": 252.0,
+              "min_ms": 62,
+              "n": 77,
+              "no_alarm": 11
+            },
+            "no_reference": 20
+          },
+          "unilateral": {
+            "alarms": 22,
+            "false_on_strict": 5,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 22,
+              "before": 0,
+              "max_ms": -88,
+              "median_ms": -217.0,
+              "min_ms": -366,
+              "n": 94,
+              "no_alarm": 72
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 9,
+              "before": 0,
+              "max_ms": -424,
+              "median_ms": -960.0,
+              "min_ms": -1212,
+              "n": 77,
+              "no_alarm": 68
+            },
+            "no_reference": 20
+          }
+        }
+      },
+      "n": 120,
+      "peak_N": 76.29418886053806,
+      "reject": 0,
+      "release_failure": 84,
+      "safe": 2,
+      "stop": 2,
+      "success": 14,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 77,
+          "before": 77,
+          "median_ms": 374.0,
+          "n": 77,
+          "observed": 77
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": -439.0,
+          "n": 77,
+          "observed": 54
+        },
+        "relative_move5mm": {
+          "at_least100ms": 77,
+          "before": 77,
+          "median_ms": 1000.0,
+          "n": 77,
+          "observed": 77
+        }
+      }
+    },
+    "155": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 115,
+          "phases": {
+            "carry": 115
+          }
+        },
+        "high_load": {
+          "n": 50,
+          "phases": {
+            "place": 38,
+            "release": 12
+          }
+        },
+        "jaw_collision": {
+          "n": 115,
+          "phases": {
+            "carry": 77,
+            "place": 38
+          }
+        },
+        "relative_move5mm": {
+          "n": 115,
+          "phases": {
+            "carry": 115
+          }
+        }
+      },
+      "collision": 115,
+      "high": 50,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 115,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 50,
+              "at_or_after": 0,
+              "before": 50,
+              "max_ms": 1888,
+              "median_ms": 1159.0,
+              "min_ms": 872,
+              "n": 50,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 115,
+              "at_or_after": 0,
+              "before": 115,
+              "max_ms": 988,
+              "median_ms": 412.0,
+              "min_ms": 232,
+              "n": 115,
+              "no_alarm": 0
+            },
+            "no_reference": 5
+          },
+          "bilateral": {
+            "alarms": 115,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 50,
+              "at_or_after": 0,
+              "before": 50,
+              "max_ms": 1888,
+              "median_ms": 1149.0,
+              "min_ms": 872,
+              "n": 50,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 115,
+              "at_or_after": 0,
+              "before": 115,
+              "max_ms": 494,
+              "median_ms": 412.0,
+              "min_ms": 232,
+              "n": 115,
+              "no_alarm": 0
+            },
+            "no_reference": 5
+          },
+          "gap": {
+            "alarms": 115,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 50,
+              "at_or_after": 0,
+              "before": 50,
+              "max_ms": 1888,
+              "median_ms": 1135.0,
+              "min_ms": 872,
+              "n": 50,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 115,
+              "at_or_after": 0,
+              "before": 115,
+              "max_ms": 488,
+              "median_ms": 406.0,
+              "min_ms": 230,
+              "n": 115,
+              "no_alarm": 0
+            },
+            "no_reference": 5
+          },
+          "unilateral": {
+            "alarms": 23,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 1,
+              "at_or_after": 22,
+              "before": 1,
+              "max_ms": 1642,
+              "median_ms": -148.0,
+              "min_ms": -328,
+              "n": 50,
+              "no_alarm": 27
+            },
+            "jaw_collision": {
+              "at_least100ms": 1,
+              "at_or_after": 22,
+              "before": 1,
+              "max_ms": 988,
+              "median_ms": -824.0,
+              "min_ms": -1054,
+              "n": 115,
+              "no_alarm": 92
+            },
+            "no_reference": 5
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 115,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 50,
+              "at_or_after": 0,
+              "before": 50,
+              "max_ms": 1832,
+              "median_ms": 1037.0,
+              "min_ms": 592,
+              "n": 50,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 105,
+              "at_or_after": 1,
+              "before": 114,
+              "max_ms": 450,
+              "median_ms": 302.0,
+              "min_ms": -84,
+              "n": 115,
+              "no_alarm": 0
+            },
+            "no_reference": 24
+          },
+          "bilateral": {
+            "alarms": 115,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 50,
+              "at_or_after": 0,
+              "before": 50,
+              "max_ms": 1792,
+              "median_ms": 997.0,
+              "min_ms": 332,
+              "n": 50,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 85,
+              "at_or_after": 17,
+              "before": 98,
+              "max_ms": 450,
+              "median_ms": 212.0,
+              "min_ms": -478,
+              "n": 115,
+              "no_alarm": 0
+            },
+            "no_reference": 24
+          },
+          "gap": {
+            "alarms": 96,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 42,
+              "at_or_after": 0,
+              "before": 42,
+              "max_ms": 1832,
+              "median_ms": 1047.0,
+              "min_ms": 592,
+              "n": 50,
+              "no_alarm": 8
+            },
+            "jaw_collision": {
+              "at_least100ms": 90,
+              "at_or_after": 1,
+              "before": 95,
+              "max_ms": 450,
+              "median_ms": 307.0,
+              "min_ms": -84,
+              "n": 115,
+              "no_alarm": 19
+            },
+            "no_reference": 24
+          },
+          "unilateral": {
+            "alarms": 12,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 12,
+              "before": 0,
+              "max_ms": -88,
+              "median_ms": -213.0,
+              "min_ms": -358,
+              "n": 50,
+              "no_alarm": 38
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 12,
+              "before": 0,
+              "max_ms": -770,
+              "median_ms": -933.0,
+              "min_ms": -1012,
+              "n": 115,
+              "no_alarm": 103
+            },
+            "no_reference": 24
+          }
+        }
+      },
+      "n": 120,
+      "peak_N": 68.36654061926497,
+      "reject": 0,
+      "release_failure": 56,
+      "safe": 5,
+      "stop": 5,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 115,
+          "before": 115,
+          "median_ms": 452.0,
+          "n": 115,
+          "observed": 115
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": -681.0,
+          "n": 115,
+          "observed": 50
+        },
+        "relative_move5mm": {
+          "at_least100ms": 115,
+          "before": 115,
+          "median_ms": 796.0,
+          "n": 115,
+          "observed": 115
+        }
+      }
+    },
+    "175": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 1,
+          "phases": {
+            "lift": 1
+          }
+        },
+        "relative_move5mm": {
+          "n": 0,
+          "phases": {}
+        }
+      },
+      "collision": 1,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 120
+          }
+        }
+      },
+      "n": 120,
+      "peak_N": 1.681620935244052,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 119,
+      "stop": 120,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 1,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 1,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 1,
+          "observed": 0
+        }
+      }
+    },
+    "210": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 0,
+          "phases": {}
+        }
+      },
+      "collision": 0,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 120
+          }
+        }
+      },
+      "n": 120,
+      "peak_N": 1.8616677197515372,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 120,
+      "stop": 120,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    },
+    "90": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 112,
+          "phases": {
+            "carry": 30,
+            "place": 82
+          }
+        }
+      },
+      "collision": 0,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 24
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 24
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 24
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 24
+          }
+        }
+      },
+      "n": 120,
+      "peak_N": 1.1561179158451926,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 0,
+      "stop": 0,
+      "success": 120,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    }
+  },
+  "by_shape_mass": {
+    "box_135": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 22,
+          "phases": {
+            "place": 22
+          }
+        },
+        "high_load": {
+          "n": 34,
+          "phases": {
+            "place": 34
+          }
+        },
+        "jaw_collision": {
+          "n": 15,
+          "phases": {
+            "place": 15
+          }
+        },
+        "relative_move5mm": {
+          "n": 60,
+          "phases": {
+            "carry": 60
+          }
+        }
+      },
+      "collision": 15,
+      "high": 34,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 30,
+            "false_on_strict": 8,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 4,
+              "before": 20,
+              "max_ms": 702,
+              "median_ms": 312.0,
+              "min_ms": -200,
+              "n": 34,
+              "no_alarm": 10
+            },
+            "jaw_collision": {
+              "at_least100ms": 15,
+              "at_or_after": 0,
+              "before": 15,
+              "max_ms": 308,
+              "median_ms": 252.0,
+              "min_ms": 240,
+              "n": 15,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "bilateral": {
+            "alarms": 19,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 0,
+              "before": 19,
+              "max_ms": 702,
+              "median_ms": 402.0,
+              "min_ms": 12,
+              "n": 34,
+              "no_alarm": 15
+            },
+            "jaw_collision": {
+              "at_least100ms": 15,
+              "at_or_after": 0,
+              "before": 15,
+              "max_ms": 308,
+              "median_ms": 252.0,
+              "min_ms": 240,
+              "n": 15,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "gap": {
+            "alarms": 22,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 4,
+              "before": 18,
+              "max_ms": 702,
+              "median_ms": 312.0,
+              "min_ms": -12,
+              "n": 34,
+              "no_alarm": 12
+            },
+            "jaw_collision": {
+              "at_least100ms": 15,
+              "at_or_after": 0,
+              "before": 15,
+              "max_ms": 294,
+              "median_ms": 248.0,
+              "min_ms": 232,
+              "n": 15,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "unilateral": {
+            "alarms": 11,
+            "false_on_strict": 8,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 4,
+              "before": 1,
+              "max_ms": 20,
+              "median_ms": -228.0,
+              "min_ms": -258,
+              "n": 34,
+              "no_alarm": 29
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 1,
+              "before": 0,
+              "max_ms": -396,
+              "median_ms": -396.0,
+              "min_ms": -396,
+              "n": 15,
+              "no_alarm": 14
+            },
+            "no_reference": 0
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 23,
+            "false_on_strict": 2,
+            "high_load": {
+              "at_least100ms": 15,
+              "at_or_after": 6,
+              "before": 16,
+              "max_ms": 582,
+              "median_ms": 182.0,
+              "min_ms": -240,
+              "n": 34,
+              "no_alarm": 12
+            },
+            "jaw_collision": {
+              "at_least100ms": 11,
+              "at_or_after": 0,
+              "before": 14,
+              "max_ms": 254,
+              "median_ms": 166.0,
+              "min_ms": 26,
+              "n": 15,
+              "no_alarm": 1
+            },
+            "no_reference": 10
+          },
+          "bilateral": {
+            "alarms": 13,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 10,
+              "at_or_after": 2,
+              "before": 11,
+              "max_ms": 522,
+              "median_ms": 342.0,
+              "min_ms": -38,
+              "n": 34,
+              "no_alarm": 21
+            },
+            "jaw_collision": {
+              "at_least100ms": 5,
+              "at_or_after": 3,
+              "before": 9,
+              "max_ms": 192,
+              "median_ms": 71.0,
+              "min_ms": -194,
+              "n": 15,
+              "no_alarm": 3
+            },
+            "no_reference": 10
+          },
+          "gap": {
+            "alarms": 19,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 13,
+              "at_or_after": 5,
+              "before": 14,
+              "max_ms": 582,
+              "median_ms": 182.0,
+              "min_ms": -130,
+              "n": 34,
+              "no_alarm": 15
+            },
+            "jaw_collision": {
+              "at_least100ms": 9,
+              "at_or_after": 0,
+              "before": 12,
+              "max_ms": 254,
+              "median_ms": 160.0,
+              "min_ms": 26,
+              "n": 15,
+              "no_alarm": 3
+            },
+            "no_reference": 10
+          },
+          "unilateral": {
+            "alarms": 4,
+            "false_on_strict": 2,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 3,
+              "before": 0,
+              "max_ms": -240,
+              "median_ms": -288.0,
+              "min_ms": -292,
+              "n": 34,
+              "no_alarm": 31
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 15,
+              "no_alarm": 15
+            },
+            "no_reference": 10
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 25.78740625165375,
+      "reject": 0,
+      "release_failure": 22,
+      "safe": 0,
+      "stop": 0,
+      "success": 38,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 15,
+          "before": 15,
+          "median_ms": 286.0,
+          "n": 15,
+          "observed": 15
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 1,
+          "median_ms": -156.0,
+          "n": 15,
+          "observed": 15
+        },
+        "relative_move5mm": {
+          "at_least100ms": 15,
+          "before": 15,
+          "median_ms": 1364.0,
+          "n": 15,
+          "observed": 15
+        }
+      }
+    },
+    "box_145": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 58,
+          "phases": {
+            "carry": 34,
+            "place": 24
+          }
+        },
+        "high_load": {
+          "n": 40,
+          "phases": {
+            "place": 39,
+            "release": 1
+          }
+        },
+        "jaw_collision": {
+          "n": 44,
+          "phases": {
+            "carry": 22,
+            "place": 22
+          }
+        },
+        "relative_move5mm": {
+          "n": 58,
+          "phases": {
+            "carry": 58
+          }
+        }
+      },
+      "collision": 44,
+      "high": 40,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 58,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 37,
+              "at_or_after": 0,
+              "before": 40,
+              "max_ms": 1664,
+              "median_ms": 589.0,
+              "min_ms": 40,
+              "n": 40,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 44,
+              "at_or_after": 0,
+              "before": 44,
+              "max_ms": 560,
+              "median_ms": 360.0,
+              "min_ms": 266,
+              "n": 44,
+              "no_alarm": 0
+            },
+            "no_reference": 2
+          },
+          "bilateral": {
+            "alarms": 58,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 37,
+              "at_or_after": 0,
+              "before": 40,
+              "max_ms": 1664,
+              "median_ms": 589.0,
+              "min_ms": 40,
+              "n": 40,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 44,
+              "at_or_after": 0,
+              "before": 44,
+              "max_ms": 492,
+              "median_ms": 360.0,
+              "min_ms": 266,
+              "n": 44,
+              "no_alarm": 0
+            },
+            "no_reference": 2
+          },
+          "gap": {
+            "alarms": 58,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 36,
+              "at_or_after": 0,
+              "before": 40,
+              "max_ms": 1644,
+              "median_ms": 589.0,
+              "min_ms": 40,
+              "n": 40,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 44,
+              "at_or_after": 0,
+              "before": 44,
+              "max_ms": 492,
+              "median_ms": 354.0,
+              "min_ms": 254,
+              "n": 44,
+              "no_alarm": 0
+            },
+            "no_reference": 2
+          },
+          "unilateral": {
+            "alarms": 10,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 9,
+              "before": 0,
+              "max_ms": -48,
+              "median_ms": -298.0,
+              "min_ms": -358,
+              "n": 40,
+              "no_alarm": 31
+            },
+            "jaw_collision": {
+              "at_least100ms": 1,
+              "at_or_after": 5,
+              "before": 1,
+              "max_ms": 560,
+              "median_ms": -973.0,
+              "min_ms": -1142,
+              "n": 44,
+              "no_alarm": 38
+            },
+            "no_reference": 2
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 58,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 35,
+              "at_or_after": 4,
+              "before": 36,
+              "max_ms": 1624,
+              "median_ms": 549.0,
+              "min_ms": -180,
+              "n": 40,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 42,
+              "at_or_after": 1,
+              "before": 43,
+              "max_ms": 428,
+              "median_ms": 255.0,
+              "min_ms": -28,
+              "n": 44,
+              "no_alarm": 0
+            },
+            "no_reference": 7
+          },
+          "bilateral": {
+            "alarms": 54,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 32,
+              "at_or_after": 1,
+              "before": 35,
+              "max_ms": 1624,
+              "median_ms": 549.0,
+              "min_ms": -24,
+              "n": 40,
+              "no_alarm": 4
+            },
+            "jaw_collision": {
+              "at_least100ms": 32,
+              "at_or_after": 8,
+              "before": 36,
+              "max_ms": 402,
+              "median_ms": 219.0,
+              "min_ms": -418,
+              "n": 44,
+              "no_alarm": 0
+            },
+            "no_reference": 7
+          },
+          "gap": {
+            "alarms": 53,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 34,
+              "at_or_after": 4,
+              "before": 35,
+              "max_ms": 1604,
+              "median_ms": 542.0,
+              "min_ms": -180,
+              "n": 40,
+              "no_alarm": 1
+            },
+            "jaw_collision": {
+              "at_least100ms": 38,
+              "at_or_after": 0,
+              "before": 39,
+              "max_ms": 428,
+              "median_ms": 282.0,
+              "min_ms": 62,
+              "n": 44,
+              "no_alarm": 5
+            },
+            "no_reference": 7
+          },
+          "unilateral": {
+            "alarms": 3,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 3,
+              "before": 0,
+              "max_ms": -88,
+              "median_ms": -98.0,
+              "min_ms": -346,
+              "n": 40,
+              "no_alarm": 37
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 2,
+              "before": 0,
+              "max_ms": -772,
+              "median_ms": -866.0,
+              "min_ms": -960,
+              "n": 44,
+              "no_alarm": 42
+            },
+            "no_reference": 7
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 34.87967724167865,
+      "reject": 0,
+      "release_failure": 42,
+      "safe": 2,
+      "stop": 2,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 44,
+          "before": 44,
+          "median_ms": 398.0,
+          "n": 44,
+          "observed": 44
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": -577.0,
+          "n": 44,
+          "observed": 26
+        },
+        "relative_move5mm": {
+          "at_least100ms": 44,
+          "before": 44,
+          "median_ms": 992.0,
+          "n": 44,
+          "observed": 44
+        }
+      }
+    },
+    "box_155": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 56,
+          "phases": {
+            "carry": 56
+          }
+        },
+        "high_load": {
+          "n": 17,
+          "phases": {
+            "place": 12,
+            "release": 5
+          }
+        },
+        "jaw_collision": {
+          "n": 56,
+          "phases": {
+            "carry": 44,
+            "place": 12
+          }
+        },
+        "relative_move5mm": {
+          "n": 56,
+          "phases": {
+            "carry": 56
+          }
+        }
+      },
+      "collision": 56,
+      "high": 17,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 56,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 0,
+              "before": 17,
+              "max_ms": 1870,
+              "median_ms": 1192.0,
+              "min_ms": 934,
+              "n": 17,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 56,
+              "at_or_after": 0,
+              "before": 56,
+              "max_ms": 492,
+              "median_ms": 410.0,
+              "min_ms": 232,
+              "n": 56,
+              "no_alarm": 0
+            },
+            "no_reference": 4
+          },
+          "bilateral": {
+            "alarms": 56,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 0,
+              "before": 17,
+              "max_ms": 1870,
+              "median_ms": 1192.0,
+              "min_ms": 934,
+              "n": 17,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 56,
+              "at_or_after": 0,
+              "before": 56,
+              "max_ms": 492,
+              "median_ms": 410.0,
+              "min_ms": 232,
+              "n": 56,
+              "no_alarm": 0
+            },
+            "no_reference": 4
+          },
+          "gap": {
+            "alarms": 56,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 0,
+              "before": 17,
+              "max_ms": 1870,
+              "median_ms": 1172.0,
+              "min_ms": 934,
+              "n": 17,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 56,
+              "at_or_after": 0,
+              "before": 56,
+              "max_ms": 484,
+              "median_ms": 407.0,
+              "min_ms": 230,
+              "n": 56,
+              "no_alarm": 0
+            },
+            "no_reference": 4
+          },
+          "unilateral": {
+            "alarms": 4,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 4,
+              "before": 0,
+              "max_ms": -58,
+              "median_ms": -78.0,
+              "min_ms": -328,
+              "n": 17,
+              "no_alarm": 13
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 4,
+              "before": 0,
+              "max_ms": -824,
+              "median_ms": -884.0,
+              "min_ms": -1028,
+              "n": 56,
+              "no_alarm": 52
+            },
+            "no_reference": 4
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 56,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 0,
+              "before": 17,
+              "max_ms": 1750,
+              "median_ms": 1052.0,
+              "min_ms": 894,
+              "n": 17,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 51,
+              "at_or_after": 1,
+              "before": 55,
+              "max_ms": 450,
+              "median_ms": 314.0,
+              "min_ms": -84,
+              "n": 56,
+              "no_alarm": 0
+            },
+            "no_reference": 13
+          },
+          "bilateral": {
+            "alarms": 56,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 17,
+              "at_or_after": 0,
+              "before": 17,
+              "max_ms": 1730,
+              "median_ms": 1032.0,
+              "min_ms": 332,
+              "n": 17,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 43,
+              "at_or_after": 6,
+              "before": 50,
+              "max_ms": 450,
+              "median_ms": 194.0,
+              "min_ms": -368,
+              "n": 56,
+              "no_alarm": 0
+            },
+            "no_reference": 13
+          },
+          "gap": {
+            "alarms": 47,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 14,
+              "at_or_after": 0,
+              "before": 14,
+              "max_ms": 1750,
+              "median_ms": 1052.0,
+              "min_ms": 952,
+              "n": 17,
+              "no_alarm": 3
+            },
+            "jaw_collision": {
+              "at_least100ms": 44,
+              "at_or_after": 1,
+              "before": 46,
+              "max_ms": 450,
+              "median_ms": 314.0,
+              "min_ms": -84,
+              "n": 56,
+              "no_alarm": 9
+            },
+            "no_reference": 13
+          },
+          "unilateral": {
+            "alarms": 2,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 2,
+              "before": 0,
+              "max_ms": -158,
+              "median_ms": -178.0,
+              "min_ms": -198,
+              "n": 17,
+              "no_alarm": 15
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 2,
+              "before": 0,
+              "max_ms": -932,
+              "median_ms": -948.0,
+              "min_ms": -964,
+              "n": 56,
+              "no_alarm": 54
+            },
+            "no_reference": 13
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 39.478325924584915,
+      "reject": 0,
+      "release_failure": 20,
+      "safe": 4,
+      "stop": 4,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 56,
+          "before": 56,
+          "median_ms": 448.0,
+          "n": 56,
+          "observed": 56
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": -700.0,
+          "n": 56,
+          "observed": 17
+        },
+        "relative_move5mm": {
+          "at_least100ms": 56,
+          "before": 56,
+          "median_ms": 780.0,
+          "n": 56,
+          "observed": 56
+        }
+      }
+    },
+    "box_175": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 1,
+          "phases": {
+            "lift": 1
+          }
+        },
+        "relative_move5mm": {
+          "n": 0,
+          "phases": {}
+        }
+      },
+      "collision": 1,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 1,
+              "no_alarm": 1
+            },
+            "no_reference": 60
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 1.681620935244052,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 59,
+      "stop": 60,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 1,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 1,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 1,
+          "observed": 0
+        }
+      }
+    },
+    "box_210": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 0,
+          "phases": {}
+        }
+      },
+      "collision": 0,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 1.8616677197515372,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 60,
+      "stop": 60,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    },
+    "box_90": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 58,
+          "phases": {
+            "carry": 30,
+            "place": 28
+          }
+        }
+      },
+      "collision": 0,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 8
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 8
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 8
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 8
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 1.1561179158451926,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 0,
+      "stop": 0,
+      "success": 60,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    },
+    "cylinder_135": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 4,
+          "phases": {
+            "place": 4
+          }
+        },
+        "high_load": {
+          "n": 9,
+          "phases": {
+            "place": 9
+          }
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 60,
+          "phases": {
+            "carry": 59,
+            "place": 1
+          }
+        }
+      },
+      "collision": 0,
+      "high": 9,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 11,
+            "false_on_strict": 11,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 2,
+              "before": 4,
+              "max_ms": 66,
+              "median_ms": 48.0,
+              "min_ms": -86,
+              "n": 9,
+              "no_alarm": 3
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "bilateral": {
+            "alarms": 4,
+            "false_on_strict": 4,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 4,
+              "max_ms": 66,
+              "median_ms": 48.0,
+              "min_ms": 48,
+              "n": 9,
+              "no_alarm": 5
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "gap": {
+            "alarms": 4,
+            "false_on_strict": 4,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 4,
+              "max_ms": 66,
+              "median_ms": 48.0,
+              "min_ms": 28,
+              "n": 9,
+              "no_alarm": 5
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "unilateral": {
+            "alarms": 8,
+            "false_on_strict": 8,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 3,
+              "before": 0,
+              "max_ms": -30,
+              "median_ms": -86.0,
+              "min_ms": -132,
+              "n": 9,
+              "no_alarm": 6
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 7,
+            "false_on_strict": 7,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 2,
+              "before": 2,
+              "max_ms": 26,
+              "median_ms": -2.0,
+              "min_ms": -90,
+              "n": 9,
+              "no_alarm": 5
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 17
+          },
+          "bilateral": {
+            "alarms": 2,
+            "false_on_strict": 2,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 1,
+              "before": 1,
+              "max_ms": 6,
+              "median_ms": -13.0,
+              "min_ms": -32,
+              "n": 9,
+              "no_alarm": 7
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 17
+          },
+          "gap": {
+            "alarms": 3,
+            "false_on_strict": 3,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 1,
+              "before": 2,
+              "max_ms": 26,
+              "median_ms": 8.0,
+              "min_ms": -12,
+              "n": 9,
+              "no_alarm": 6
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 17
+          },
+          "unilateral": {
+            "alarms": 4,
+            "false_on_strict": 4,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 1,
+              "before": 0,
+              "max_ms": -90,
+              "median_ms": -90.0,
+              "min_ms": -90,
+              "n": 9,
+              "no_alarm": 8
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 17
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 28.494680975424508,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 0,
+      "stop": 0,
+      "success": 60,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    },
+    "cylinder_145": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 55,
+          "phases": {
+            "carry": 16,
+            "place": 39
+          }
+        },
+        "high_load": {
+          "n": 54,
+          "phases": {
+            "place": 53,
+            "release": 1
+          }
+        },
+        "jaw_collision": {
+          "n": 33,
+          "phases": {
+            "carry": 12,
+            "place": 21
+          }
+        },
+        "relative_move5mm": {
+          "n": 60,
+          "phases": {
+            "carry": 60
+          }
+        }
+      },
+      "collision": 33,
+      "high": 54,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 56,
+            "false_on_strict": 10,
+            "high_load": {
+              "at_least100ms": 42,
+              "at_or_after": 5,
+              "before": 46,
+              "max_ms": 1654,
+              "median_ms": 442.0,
+              "min_ms": -124,
+              "n": 54,
+              "no_alarm": 3
+            },
+            "jaw_collision": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 416,
+              "median_ms": 300.0,
+              "min_ms": 274,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "bilateral": {
+            "alarms": 51,
+            "false_on_strict": 5,
+            "high_load": {
+              "at_least100ms": 42,
+              "at_or_after": 0,
+              "before": 46,
+              "max_ms": 1654,
+              "median_ms": 536.0,
+              "min_ms": 8,
+              "n": 54,
+              "no_alarm": 8
+            },
+            "jaw_collision": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 416,
+              "median_ms": 300.0,
+              "min_ms": 274,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "gap": {
+            "alarms": 54,
+            "false_on_strict": 8,
+            "high_load": {
+              "at_least100ms": 42,
+              "at_or_after": 4,
+              "before": 45,
+              "max_ms": 1634,
+              "median_ms": 456.0,
+              "min_ms": -22,
+              "n": 54,
+              "no_alarm": 5
+            },
+            "jaw_collision": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 416,
+              "median_ms": 298.0,
+              "min_ms": 254,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "unilateral": {
+            "alarms": 35,
+            "false_on_strict": 8,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 35,
+              "before": 0,
+              "max_ms": -50,
+              "median_ms": -176.0,
+              "min_ms": -298,
+              "n": 54,
+              "no_alarm": 19
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 15,
+              "before": 0,
+              "max_ms": -208,
+              "median_ms": -902.0,
+              "min_ms": -1162,
+              "n": 33,
+              "no_alarm": 18
+            },
+            "no_reference": 0
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 50,
+            "false_on_strict": 6,
+            "high_load": {
+              "at_least100ms": 36,
+              "at_or_after": 6,
+              "before": 39,
+              "max_ms": 1394,
+              "median_ms": 442.0,
+              "min_ms": -164,
+              "n": 54,
+              "no_alarm": 9
+            },
+            "jaw_collision": {
+              "at_least100ms": 30,
+              "at_or_after": 0,
+              "before": 32,
+              "max_ms": 376,
+              "median_ms": 244.0,
+              "min_ms": 38,
+              "n": 33,
+              "no_alarm": 1
+            },
+            "no_reference": 13
+          },
+          "bilateral": {
+            "alarms": 43,
+            "false_on_strict": 3,
+            "high_load": {
+              "at_least100ms": 31,
+              "at_or_after": 3,
+              "before": 35,
+              "max_ms": 1394,
+              "median_ms": 362.0,
+              "min_ms": -38,
+              "n": 54,
+              "no_alarm": 16
+            },
+            "jaw_collision": {
+              "at_least100ms": 22,
+              "at_or_after": 4,
+              "before": 27,
+              "max_ms": 332,
+              "median_ms": 164.0,
+              "min_ms": -626,
+              "n": 33,
+              "no_alarm": 2
+            },
+            "no_reference": 13
+          },
+          "gap": {
+            "alarms": 40,
+            "false_on_strict": 2,
+            "high_load": {
+              "at_least100ms": 30,
+              "at_or_after": 2,
+              "before": 33,
+              "max_ms": 1182,
+              "median_ms": 442.0,
+              "min_ms": -46,
+              "n": 54,
+              "no_alarm": 19
+            },
+            "jaw_collision": {
+              "at_least100ms": 27,
+              "at_or_after": 0,
+              "before": 27,
+              "max_ms": 376,
+              "median_ms": 244.0,
+              "min_ms": 158,
+              "n": 33,
+              "no_alarm": 6
+            },
+            "no_reference": 13
+          },
+          "unilateral": {
+            "alarms": 19,
+            "false_on_strict": 5,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 19,
+              "before": 0,
+              "max_ms": -90,
+              "median_ms": -218.0,
+              "min_ms": -366,
+              "n": 54,
+              "no_alarm": 35
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 7,
+              "before": 0,
+              "max_ms": -424,
+              "median_ms": -1102.0,
+              "min_ms": -1212,
+              "n": 33,
+              "no_alarm": 26
+            },
+            "no_reference": 13
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 76.29418886053806,
+      "reject": 0,
+      "release_failure": 42,
+      "safe": 0,
+      "stop": 0,
+      "success": 14,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 33,
+          "before": 33,
+          "median_ms": 342.0,
+          "n": 33,
+          "observed": 33
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": -339.0,
+          "n": 33,
+          "observed": 28
+        },
+        "relative_move5mm": {
+          "at_least100ms": 33,
+          "before": 33,
+          "median_ms": 1220.0,
+          "n": 33,
+          "observed": 33
+        }
+      }
+    },
+    "cylinder_155": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 59,
+          "phases": {
+            "carry": 59
+          }
+        },
+        "high_load": {
+          "n": 33,
+          "phases": {
+            "place": 26,
+            "release": 7
+          }
+        },
+        "jaw_collision": {
+          "n": 59,
+          "phases": {
+            "carry": 33,
+            "place": 26
+          }
+        },
+        "relative_move5mm": {
+          "n": 59,
+          "phases": {
+            "carry": 59
+          }
+        }
+      },
+      "collision": 59,
+      "high": 33,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 59,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 1888,
+              "median_ms": 1156.0,
+              "min_ms": 872,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 59,
+              "at_or_after": 0,
+              "before": 59,
+              "max_ms": 988,
+              "median_ms": 414.0,
+              "min_ms": 242,
+              "n": 59,
+              "no_alarm": 0
+            },
+            "no_reference": 1
+          },
+          "bilateral": {
+            "alarms": 59,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 1888,
+              "median_ms": 1142.0,
+              "min_ms": 872,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 59,
+              "at_or_after": 0,
+              "before": 59,
+              "max_ms": 494,
+              "median_ms": 414.0,
+              "min_ms": 242,
+              "n": 59,
+              "no_alarm": 0
+            },
+            "no_reference": 1
+          },
+          "gap": {
+            "alarms": 59,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 1888,
+              "median_ms": 1122.0,
+              "min_ms": 872,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 59,
+              "at_or_after": 0,
+              "before": 59,
+              "max_ms": 488,
+              "median_ms": 406.0,
+              "min_ms": 240,
+              "n": 59,
+              "no_alarm": 0
+            },
+            "no_reference": 1
+          },
+          "unilateral": {
+            "alarms": 19,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 1,
+              "at_or_after": 18,
+              "before": 1,
+              "max_ms": 1642,
+              "median_ms": -158.0,
+              "min_ms": -318,
+              "n": 33,
+              "no_alarm": 14
+            },
+            "jaw_collision": {
+              "at_least100ms": 1,
+              "at_or_after": 18,
+              "before": 1,
+              "max_ms": 988,
+              "median_ms": -772.0,
+              "min_ms": -1054,
+              "n": 59,
+              "no_alarm": 40
+            },
+            "no_reference": 1
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 59,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 1832,
+              "median_ms": 1032.0,
+              "min_ms": 592,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 54,
+              "at_or_after": 0,
+              "before": 59,
+              "max_ms": 432,
+              "median_ms": 302.0,
+              "min_ms": 10,
+              "n": 59,
+              "no_alarm": 0
+            },
+            "no_reference": 11
+          },
+          "bilateral": {
+            "alarms": 59,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 33,
+              "at_or_after": 0,
+              "before": 33,
+              "max_ms": 1792,
+              "median_ms": 972.0,
+              "min_ms": 522,
+              "n": 33,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 42,
+              "at_or_after": 11,
+              "before": 48,
+              "max_ms": 432,
+              "median_ms": 234.0,
+              "min_ms": -478,
+              "n": 59,
+              "no_alarm": 0
+            },
+            "no_reference": 11
+          },
+          "gap": {
+            "alarms": 49,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 28,
+              "at_or_after": 0,
+              "before": 28,
+              "max_ms": 1832,
+              "median_ms": 1037.0,
+              "min_ms": 592,
+              "n": 33,
+              "no_alarm": 5
+            },
+            "jaw_collision": {
+              "at_least100ms": 46,
+              "at_or_after": 0,
+              "before": 49,
+              "max_ms": 424,
+              "median_ms": 306.0,
+              "min_ms": 46,
+              "n": 59,
+              "no_alarm": 10
+            },
+            "no_reference": 11
+          },
+          "unilateral": {
+            "alarms": 10,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 10,
+              "before": 0,
+              "max_ms": -88,
+              "median_ms": -243.0,
+              "min_ms": -358,
+              "n": 33,
+              "no_alarm": 23
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 10,
+              "before": 0,
+              "max_ms": -770,
+              "median_ms": -920.0,
+              "min_ms": -1012,
+              "n": 59,
+              "no_alarm": 49
+            },
+            "no_reference": 11
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 68.36654061926497,
+      "reject": 0,
+      "release_failure": 36,
+      "safe": 1,
+      "stop": 1,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 59,
+          "before": 59,
+          "median_ms": 454.0,
+          "n": 59,
+          "observed": 59
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": -676.0,
+          "n": 59,
+          "observed": 33
+        },
+        "relative_move5mm": {
+          "at_least100ms": 59,
+          "before": 59,
+          "median_ms": 818.0,
+          "n": 59,
+          "observed": 59
+        }
+      }
+    },
+    "cylinder_175": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 0,
+          "phases": {}
+        }
+      },
+      "collision": 0,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 1.6263379920356913,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 60,
+      "stop": 60,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    },
+    "cylinder_210": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 0,
+          "phases": {}
+        }
+      },
+      "collision": 0,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 60
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 1.7841751502543852,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 60,
+      "stop": 60,
+      "success": 0,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    },
+    "cylinder_90": {
+      "by_event": {
+        "bilateral_loss5": {
+          "n": 0,
+          "phases": {}
+        },
+        "high_load": {
+          "n": 0,
+          "phases": {}
+        },
+        "jaw_collision": {
+          "n": 0,
+          "phases": {}
+        },
+        "relative_move5mm": {
+          "n": 54,
+          "phases": {
+            "place": 54
+          }
+        }
+      },
+      "collision": 0,
+      "high": 0,
+      "lead": {
+        "clean": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 0
+          }
+        },
+        "mixed": {
+          "any": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 16
+          },
+          "bilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 16
+          },
+          "gap": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 16
+          },
+          "unilateral": {
+            "alarms": 0,
+            "false_on_strict": 0,
+            "high_load": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "jaw_collision": {
+              "at_least100ms": 0,
+              "at_or_after": 0,
+              "before": 0,
+              "max_ms": null,
+              "median_ms": null,
+              "min_ms": null,
+              "n": 0,
+              "no_alarm": 0
+            },
+            "no_reference": 16
+          }
+        }
+      },
+      "n": 60,
+      "peak_N": 1.099289004840923,
+      "reject": 0,
+      "release_failure": 0,
+      "safe": 0,
+      "stop": 0,
+      "success": 60,
+      "truth_before_collision": {
+        "bilateral_loss5": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "high_load": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        },
+        "relative_move5mm": {
+          "at_least100ms": 0,
+          "before": 0,
+          "median_ms": null,
+          "n": 0,
+          "observed": 0
+        }
+      }
+    }
+  },
+  "model": "18cd1085252b0202bc56473e661b6f73557c1b439ba9e58586ccd4504f34de77"
+}

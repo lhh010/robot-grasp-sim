@@ -1,0 +1,5 @@
+Frozen after dev. No policy or threshold tuning; no cohort changes.
+cc60f1806a9f02876bb491e42415a4d64672cb6f186c23f8ebb8ed34da6d91fd  robot_grasp/so101/carry_chronology.py
+097c31df47ed44e38d206e612d2910a1f6a815470fb121715b03df37eff9a43a  experiments/carry_chronology/PROTOCOL.md
+0b88361061d68fc31fcbc909a753f2a37d2a2b89c0f8181b1996096f9722ad3d  robot_grasp/so101/loss_sensor.py
+Dev: 48 contexts, 96 actual physical executions, pair exact. 16 strict, 15 collisions (including one lift at 210g), 15/16 high-mass stops safe. Mixed any shadow had 11/15 >=100ms lead on jaw collision, zero warnings on 16 strict, but not a controller.
