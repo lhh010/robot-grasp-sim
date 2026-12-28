@@ -1,0 +1,3994 @@
+{
+  "actual": 2880,
+  "all": {
+    "base": {
+      "abort": 0,
+      "alarm": 226,
+      "alarm_carry": 163,
+      "alarm_place": 63,
+      "arm_changed_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "arm_half_speed_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "avoided_collision": 0,
+      "baseline_collision_lead_ms": {
+        "max": 444,
+        "median": 259.0,
+        "min": -262,
+        "n": 210
+      },
+      "collision": 212,
+      "false_alarm": 4,
+      "gap_plus1mm_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "high": 179,
+      "jaw_changed_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "lift_safe": 245,
+      "lift_stop": 245,
+      "lost": 0,
+      "n": 720,
+      "new_collision": 0,
+      "new_high": 0,
+      "new_release_failure": 0,
+      "nominal": 234,
+      "peak_N": 74.00241563376714,
+      "release_failure": 164,
+      "safe": 0,
+      "strict": 234,
+      "unsafe": 0
+    },
+    "both": {
+      "abort": 226,
+      "alarm": 226,
+      "alarm_carry": 163,
+      "alarm_place": 63,
+      "arm_changed_ms": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 226
+      },
+      "arm_half_speed_ms": {
+        "max": 10,
+        "median": 6.0,
+        "min": 2,
+        "n": 224
+      },
+      "avoided_collision": 197,
+      "baseline_collision_lead_ms": {
+        "max": 444,
+        "median": 259.0,
+        "min": -262,
+        "n": 210
+      },
+      "collision": 15,
+      "false_alarm": 4,
+      "gap_plus1mm_ms": {
+        "max": 1014,
+        "median": 82.0,
+        "min": 52,
+        "n": 226
+      },
+      "high": 45,
+      "jaw_changed_ms": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 226
+      },
+      "lift_safe": 245,
+      "lift_stop": 245,
+      "lost": 4,
+      "n": 720,
+      "new_collision": 0,
+      "new_high": 0,
+      "new_release_failure": 3,
+      "nominal": 339,
+      "peak_N": 74.00241563376714,
+      "release_failure": 25,
+      "safe": 190,
+      "strict": 230,
+      "unsafe": 36
+    },
+    "open": {
+      "abort": 226,
+      "alarm": 226,
+      "alarm_carry": 163,
+      "alarm_place": 63,
+      "arm_changed_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "arm_half_speed_ms": {
+        "max": 1410,
+        "median": 328.0,
+        "min": 10,
+        "n": 226
+      },
+      "avoided_collision": 197,
+      "baseline_collision_lead_ms": {
+        "max": 444,
+        "median": 259.0,
+        "min": -262,
+        "n": 210
+      },
+      "collision": 15,
+      "false_alarm": 4,
+      "gap_plus1mm_ms": {
+        "max": 698,
+        "median": 82.0,
+        "min": 24,
+        "n": 226
+      },
+      "high": 134,
+      "jaw_changed_ms": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 226
+      },
+      "lift_safe": 245,
+      "lift_stop": 245,
+      "lost": 4,
+      "n": 720,
+      "new_collision": 0,
+      "new_high": 7,
+      "new_release_failure": 2,
+      "nominal": 295,
+      "peak_N": 74.47828177486122,
+      "release_failure": 100,
+      "safe": 139,
+      "strict": 230,
+      "unsafe": 87
+    },
+    "stop": {
+      "abort": 226,
+      "alarm": 226,
+      "alarm_carry": 163,
+      "alarm_place": 63,
+      "arm_changed_ms": {
+        "max": 2,
+        "median": 2.0,
+        "min": 2,
+        "n": 226
+      },
+      "arm_half_speed_ms": {
+        "max": 10,
+        "median": 6.0,
+        "min": 2,
+        "n": 224
+      },
+      "avoided_collision": 0,
+      "baseline_collision_lead_ms": {
+        "max": 444,
+        "median": 259.0,
+        "min": -262,
+        "n": 210
+      },
+      "collision": 223,
+      "false_alarm": 4,
+      "gap_plus1mm_ms": {
+        "max": 2714,
+        "median": 1552.0,
+        "min": 306,
+        "n": 226
+      },
+      "high": 45,
+      "jaw_changed_ms": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      },
+      "lift_safe": 245,
+      "lift_stop": 245,
+      "lost": 4,
+      "n": 720,
+      "new_collision": 11,
+      "new_high": 0,
+      "new_release_failure": 3,
+      "nominal": 230,
+      "peak_N": 74.00241563376714,
+      "release_failure": 25,
+      "safe": 0,
+      "strict": 230,
+      "unsafe": 226
+    }
+  },
+  "by_mass": {
+    "135": {
+      "base": {
+        "abort": 0,
+        "alarm": 17,
+        "alarm_carry": 3,
+        "alarm_place": 14,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 138.0,
+          "min": -230,
+          "n": 13
+        },
+        "collision": 13,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 33,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 98,
+        "peak_N": 40.630352869953974,
+        "release_failure": 21,
+        "safe": 0,
+        "strict": 98,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 17,
+        "alarm": 17,
+        "alarm_carry": 3,
+        "alarm_place": 14,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 17
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 4,
+          "n": 17
+        },
+        "avoided_collision": 9,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 138.0,
+          "min": -230,
+          "n": 13
+        },
+        "collision": 4,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": 1014,
+          "median": 82.0,
+          "min": 58,
+          "n": 17
+        },
+        "high": 21,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 17
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 1,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 1,
+        "nominal": 106,
+        "peak_N": 34.052148792826685,
+        "release_failure": 9,
+        "safe": 5,
+        "strict": 97,
+        "unsafe": 12
+      },
+      "open": {
+        "abort": 17,
+        "alarm": 17,
+        "alarm_carry": 3,
+        "alarm_place": 14,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 544,
+          "median": 262.0,
+          "min": 34,
+          "n": 17
+        },
+        "avoided_collision": 9,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 138.0,
+          "min": -230,
+          "n": 13
+        },
+        "collision": 4,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": 698,
+          "median": 82.0,
+          "min": 24,
+          "n": 17
+        },
+        "high": 27,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 17
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 1,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 105,
+        "peak_N": 40.39118248696333,
+        "release_failure": 13,
+        "safe": 9,
+        "strict": 97,
+        "unsafe": 8
+      },
+      "stop": {
+        "abort": 17,
+        "alarm": 17,
+        "alarm_carry": 3,
+        "alarm_place": 14,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 17
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 4,
+          "n": 17
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 138.0,
+          "min": -230,
+          "n": 13
+        },
+        "collision": 15,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": 1812,
+          "median": 660.0,
+          "min": 306,
+          "n": 17
+        },
+        "high": 21,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 1,
+        "n": 120,
+        "new_collision": 2,
+        "new_high": 0,
+        "new_release_failure": 1,
+        "nominal": 97,
+        "peak_N": 34.052148792826685,
+        "release_failure": 9,
+        "safe": 0,
+        "strict": 97,
+        "unsafe": 17
+      }
+    },
+    "145": {
+      "base": {
+        "abort": 0,
+        "alarm": 92,
+        "alarm_carry": 45,
+        "alarm_place": 47,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 238.0,
+          "min": -262,
+          "n": 80
+        },
+        "collision": 82,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 102,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 16,
+        "peak_N": 74.00241563376714,
+        "release_failure": 94,
+        "safe": 0,
+        "strict": 16,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 92,
+        "alarm": 92,
+        "alarm_carry": 45,
+        "alarm_place": 47,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 92
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 91
+        },
+        "avoided_collision": 74,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 238.0,
+          "min": -262,
+          "n": 80
+        },
+        "collision": 8,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": 776,
+          "median": 82.0,
+          "min": 54,
+          "n": 92
+        },
+        "high": 24,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 92
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 3,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 2,
+        "nominal": 81,
+        "peak_N": 74.00241563376714,
+        "release_failure": 16,
+        "safe": 71,
+        "strict": 13,
+        "unsafe": 21
+      },
+      "open": {
+        "abort": 92,
+        "alarm": 92,
+        "alarm_carry": 45,
+        "alarm_place": 47,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 926,
+          "median": 314.0,
+          "min": 10,
+          "n": 92
+        },
+        "avoided_collision": 74,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 238.0,
+          "min": -262,
+          "n": 80
+        },
+        "collision": 8,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": 314,
+          "median": 82.0,
+          "min": 36,
+          "n": 92
+        },
+        "high": 67,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 92
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 3,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 4,
+        "new_release_failure": 2,
+        "nominal": 58,
+        "peak_N": 74.00241563376714,
+        "release_failure": 51,
+        "safe": 52,
+        "strict": 13,
+        "unsafe": 40
+      },
+      "stop": {
+        "abort": 92,
+        "alarm": 92,
+        "alarm_carry": 45,
+        "alarm_place": 47,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 92
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 91
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 238.0,
+          "min": -262,
+          "n": 80
+        },
+        "collision": 91,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": 2020,
+          "median": 1174.0,
+          "min": 396,
+          "n": 92
+        },
+        "high": 24,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 3,
+        "n": 120,
+        "new_collision": 9,
+        "new_high": 0,
+        "new_release_failure": 2,
+        "nominal": 13,
+        "peak_N": 74.00241563376714,
+        "release_failure": 16,
+        "safe": 0,
+        "strict": 13,
+        "unsafe": 92
+      }
+    },
+    "155": {
+      "base": {
+        "abort": 0,
+        "alarm": 117,
+        "alarm_carry": 115,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 292.0,
+          "min": -252,
+          "n": 117
+        },
+        "collision": 117,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 44,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 3,
+        "lift_stop": 3,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 64.76417226452492,
+        "release_failure": 49,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 117,
+        "alarm": 117,
+        "alarm_carry": 115,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 117
+        },
+        "arm_half_speed_ms": {
+          "max": 10,
+          "median": 6.0,
+          "min": 2,
+          "n": 116
+        },
+        "avoided_collision": 114,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 292.0,
+          "min": -252,
+          "n": 117
+        },
+        "collision": 3,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 84,
+          "median": 80.0,
+          "min": 52,
+          "n": 117
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 117
+        },
+        "lift_safe": 3,
+        "lift_stop": 3,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 32,
+        "peak_N": 1.5718491457015626,
+        "release_failure": 0,
+        "safe": 114,
+        "strict": 0,
+        "unsafe": 3
+      },
+      "open": {
+        "abort": 117,
+        "alarm": 117,
+        "alarm_carry": 115,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 1410,
+          "median": 336.0,
+          "min": 10,
+          "n": 117
+        },
+        "avoided_collision": 114,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 292.0,
+          "min": -252,
+          "n": 117
+        },
+        "collision": 3,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 84,
+          "median": 82.0,
+          "min": 58,
+          "n": 117
+        },
+        "high": 40,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 117
+        },
+        "lift_safe": 3,
+        "lift_stop": 3,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 3,
+        "new_release_failure": 0,
+        "nominal": 12,
+        "peak_N": 74.47828177486122,
+        "release_failure": 36,
+        "safe": 78,
+        "strict": 0,
+        "unsafe": 39
+      },
+      "stop": {
+        "abort": 117,
+        "alarm": 117,
+        "alarm_carry": 115,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 117
+        },
+        "arm_half_speed_ms": {
+          "max": 10,
+          "median": 6.0,
+          "min": 2,
+          "n": 116
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 292.0,
+          "min": -252,
+          "n": 117
+        },
+        "collision": 117,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 2714,
+          "median": 1756.0,
+          "min": 1094,
+          "n": 117
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 3,
+        "lift_stop": 3,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.5718491457015626,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 117
+      }
+    },
+    "175": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      }
+    },
+    "210": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 120,
+        "lift_stop": 120,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      }
+    },
+    "90": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 120,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 120,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 120,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 120,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 120,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 120,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 120,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 120,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 120,
+        "unsafe": 0
+      }
+    }
+  },
+  "by_shape_mass": {
+    "box_135": {
+      "base": {
+        "abort": 0,
+        "alarm": 14,
+        "alarm_carry": 3,
+        "alarm_place": 11,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 167.0,
+          "min": -230,
+          "n": 12
+        },
+        "collision": 12,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 24,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 40,
+        "peak_N": 34.052148792826685,
+        "release_failure": 19,
+        "safe": 0,
+        "strict": 40,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 14,
+        "alarm": 14,
+        "alarm_carry": 3,
+        "alarm_place": 11,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 14
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 4,
+          "n": 14
+        },
+        "avoided_collision": 8,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 167.0,
+          "min": -230,
+          "n": 12
+        },
+        "collision": 4,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 1014,
+          "median": 82.0,
+          "min": 58,
+          "n": 14
+        },
+        "high": 14,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 14
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 47,
+        "peak_N": 34.052148792826685,
+        "release_failure": 8,
+        "safe": 5,
+        "strict": 40,
+        "unsafe": 9
+      },
+      "open": {
+        "abort": 14,
+        "alarm": 14,
+        "alarm_carry": 3,
+        "alarm_place": 11,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 544,
+          "median": 328.0,
+          "min": 34,
+          "n": 14
+        },
+        "avoided_collision": 8,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 167.0,
+          "min": -230,
+          "n": 12
+        },
+        "collision": 4,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 698,
+          "median": 82.0,
+          "min": 56,
+          "n": 14
+        },
+        "high": 18,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 14
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 46,
+        "peak_N": 38.358259991762914,
+        "release_failure": 12,
+        "safe": 7,
+        "strict": 40,
+        "unsafe": 7
+      },
+      "stop": {
+        "abort": 14,
+        "alarm": 14,
+        "alarm_carry": 3,
+        "alarm_place": 11,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 14
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 4,
+          "n": 14
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 260,
+          "median": 167.0,
+          "min": -230,
+          "n": 12
+        },
+        "collision": 13,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 1812,
+          "median": 677.0,
+          "min": 354,
+          "n": 14
+        },
+        "high": 14,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 1,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 40,
+        "peak_N": 34.052148792826685,
+        "release_failure": 8,
+        "safe": 0,
+        "strict": 40,
+        "unsafe": 14
+      }
+    },
+    "box_145": {
+      "base": {
+        "abort": 0,
+        "alarm": 50,
+        "alarm_carry": 30,
+        "alarm_place": 20,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 260.0,
+          "min": -262,
+          "n": 45
+        },
+        "collision": 46,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 49,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 1,
+        "peak_N": 35.01288303747104,
+        "release_failure": 51,
+        "safe": 0,
+        "strict": 1,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 50,
+        "alarm": 50,
+        "alarm_carry": 30,
+        "alarm_place": 20,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 50
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 49
+        },
+        "avoided_collision": 43,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 260.0,
+          "min": -262,
+          "n": 45
+        },
+        "collision": 3,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 776,
+          "median": 82.0,
+          "min": 62,
+          "n": 50
+        },
+        "high": 8,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 50
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 37,
+        "peak_N": 32.49927547994861,
+        "release_failure": 8,
+        "safe": 43,
+        "strict": 1,
+        "unsafe": 7
+      },
+      "open": {
+        "abort": 50,
+        "alarm": 50,
+        "alarm_carry": 30,
+        "alarm_place": 20,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 926,
+          "median": 296.0,
+          "min": 10,
+          "n": 50
+        },
+        "avoided_collision": 43,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 260.0,
+          "min": -262,
+          "n": 45
+        },
+        "collision": 3,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 314,
+          "median": 82.0,
+          "min": 58,
+          "n": 50
+        },
+        "high": 32,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 50
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 2,
+        "new_release_failure": 0,
+        "nominal": 22,
+        "peak_N": 43.59111824117278,
+        "release_failure": 30,
+        "safe": 27,
+        "strict": 1,
+        "unsafe": 23
+      },
+      "stop": {
+        "abort": 50,
+        "alarm": 50,
+        "alarm_carry": 30,
+        "alarm_place": 20,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 50
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 49
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 444,
+          "median": 260.0,
+          "min": -262,
+          "n": 45
+        },
+        "collision": 50,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 2020,
+          "median": 1382.0,
+          "min": 456,
+          "n": 50
+        },
+        "high": 8,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 4,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 1,
+        "peak_N": 32.49927547994861,
+        "release_failure": 8,
+        "safe": 0,
+        "strict": 1,
+        "unsafe": 50
+      }
+    },
+    "box_155": {
+      "base": {
+        "abort": 0,
+        "alarm": 58,
+        "alarm_carry": 58,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 303.0,
+          "min": -252,
+          "n": 58
+        },
+        "collision": 58,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 15,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 29.766380715083685,
+        "release_failure": 18,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 58,
+        "alarm": 58,
+        "alarm_carry": 58,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 58
+        },
+        "arm_half_speed_ms": {
+          "max": 10,
+          "median": 6.0,
+          "min": 2,
+          "n": 58
+        },
+        "avoided_collision": 57,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 303.0,
+          "min": -252,
+          "n": 58
+        },
+        "collision": 1,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 84,
+          "median": 80.0,
+          "min": 56,
+          "n": 58
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 58
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 8,
+        "peak_N": 1.5378187787977051,
+        "release_failure": 0,
+        "safe": 57,
+        "strict": 0,
+        "unsafe": 1
+      },
+      "open": {
+        "abort": 58,
+        "alarm": 58,
+        "alarm_carry": 58,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 1410,
+          "median": 402.0,
+          "min": 74,
+          "n": 58
+        },
+        "avoided_collision": 57,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 303.0,
+          "min": -252,
+          "n": 58
+        },
+        "collision": 1,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 82,
+          "median": 82.0,
+          "min": 62,
+          "n": 58
+        },
+        "high": 16,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 58
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 3,
+        "new_release_failure": 0,
+        "nominal": 3,
+        "peak_N": 40.19529790301606,
+        "release_failure": 15,
+        "safe": 42,
+        "strict": 0,
+        "unsafe": 16
+      },
+      "stop": {
+        "abort": 58,
+        "alarm": 58,
+        "alarm_carry": 58,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 58
+        },
+        "arm_half_speed_ms": {
+          "max": 10,
+          "median": 6.0,
+          "min": 2,
+          "n": 58
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 442,
+          "median": 303.0,
+          "min": -252,
+          "n": 58
+        },
+        "collision": 58,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 2714,
+          "median": 1884.0,
+          "min": 1438,
+          "n": 58
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 2,
+        "lift_stop": 2,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.5378187787977051,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 58
+      }
+    },
+    "box_175": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.736360101984039,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      }
+    },
+    "box_210": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8145912368384334,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      }
+    },
+    "box_90": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.1398299355471213,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      }
+    },
+    "cylinder_135": {
+      "base": {
+        "abort": 0,
+        "alarm": 3,
+        "alarm_place": 3,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 44,
+          "median": 44.0,
+          "min": 44,
+          "n": 1
+        },
+        "collision": 1,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 9,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 58,
+        "peak_N": 40.630352869953974,
+        "release_failure": 2,
+        "safe": 0,
+        "strict": 58,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 3,
+        "alarm": 3,
+        "alarm_place": 3,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3
+        },
+        "arm_half_speed_ms": {
+          "max": 6,
+          "median": 4.0,
+          "min": 4,
+          "n": 3
+        },
+        "avoided_collision": 1,
+        "baseline_collision_lead_ms": {
+          "max": 44,
+          "median": 44.0,
+          "min": 44,
+          "n": 1
+        },
+        "collision": 0,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": 764,
+          "median": 82.0,
+          "min": 82,
+          "n": 3
+        },
+        "high": 7,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 1,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 1,
+        "nominal": 59,
+        "peak_N": 30.85241987861169,
+        "release_failure": 1,
+        "safe": 0,
+        "strict": 57,
+        "unsafe": 3
+      },
+      "open": {
+        "abort": 3,
+        "alarm": 3,
+        "alarm_place": 3,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 208,
+          "median": 178.0,
+          "min": 66,
+          "n": 3
+        },
+        "avoided_collision": 1,
+        "baseline_collision_lead_ms": {
+          "max": 44,
+          "median": 44.0,
+          "min": 44,
+          "n": 1
+        },
+        "collision": 0,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": 122,
+          "median": 82.0,
+          "min": 24,
+          "n": 3
+        },
+        "high": 9,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 1,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 59,
+        "peak_N": 40.39118248696333,
+        "release_failure": 1,
+        "safe": 2,
+        "strict": 57,
+        "unsafe": 1
+      },
+      "stop": {
+        "abort": 3,
+        "alarm": 3,
+        "alarm_place": 3,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 3
+        },
+        "arm_half_speed_ms": {
+          "max": 6,
+          "median": 4.0,
+          "min": 4,
+          "n": 3
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 44,
+          "median": 44.0,
+          "min": 44,
+          "n": 1
+        },
+        "collision": 2,
+        "false_alarm": 1,
+        "gap_plus1mm_ms": {
+          "max": 1022,
+          "median": 450.0,
+          "min": 306,
+          "n": 3
+        },
+        "high": 7,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 1,
+        "n": 60,
+        "new_collision": 1,
+        "new_high": 0,
+        "new_release_failure": 1,
+        "nominal": 57,
+        "peak_N": 30.85241987861169,
+        "release_failure": 1,
+        "safe": 0,
+        "strict": 57,
+        "unsafe": 3
+      }
+    },
+    "cylinder_145": {
+      "base": {
+        "abort": 0,
+        "alarm": 42,
+        "alarm_carry": 15,
+        "alarm_place": 27,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 328,
+          "median": 204.0,
+          "min": -216,
+          "n": 35
+        },
+        "collision": 36,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 53,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 15,
+        "peak_N": 74.00241563376714,
+        "release_failure": 43,
+        "safe": 0,
+        "strict": 15,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 42,
+        "alarm": 42,
+        "alarm_carry": 15,
+        "alarm_place": 27,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 42
+        },
+        "arm_half_speed_ms": {
+          "max": 6,
+          "median": 6.0,
+          "min": 2,
+          "n": 42
+        },
+        "avoided_collision": 31,
+        "baseline_collision_lead_ms": {
+          "max": 328,
+          "median": 204.0,
+          "min": -216,
+          "n": 35
+        },
+        "collision": 5,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": 772,
+          "median": 82.0,
+          "min": 54,
+          "n": 42
+        },
+        "high": 16,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 42
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 3,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 2,
+        "nominal": 44,
+        "peak_N": 74.00241563376714,
+        "release_failure": 8,
+        "safe": 28,
+        "strict": 12,
+        "unsafe": 14
+      },
+      "open": {
+        "abort": 42,
+        "alarm": 42,
+        "alarm_carry": 15,
+        "alarm_place": 27,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 896,
+          "median": 325.0,
+          "min": 20,
+          "n": 42
+        },
+        "avoided_collision": 31,
+        "baseline_collision_lead_ms": {
+          "max": 328,
+          "median": 204.0,
+          "min": -216,
+          "n": 35
+        },
+        "collision": 5,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": 116,
+          "median": 82.0,
+          "min": 36,
+          "n": 42
+        },
+        "high": 35,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 42
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 3,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 2,
+        "new_release_failure": 2,
+        "nominal": 36,
+        "peak_N": 74.00241563376714,
+        "release_failure": 21,
+        "safe": 25,
+        "strict": 12,
+        "unsafe": 17
+      },
+      "stop": {
+        "abort": 42,
+        "alarm": 42,
+        "alarm_carry": 15,
+        "alarm_place": 27,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 42
+        },
+        "arm_half_speed_ms": {
+          "max": 6,
+          "median": 6.0,
+          "min": 2,
+          "n": 42
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 328,
+          "median": 204.0,
+          "min": -216,
+          "n": 35
+        },
+        "collision": 41,
+        "false_alarm": 3,
+        "gap_plus1mm_ms": {
+          "max": 1720,
+          "median": 938.0,
+          "min": 396,
+          "n": 42
+        },
+        "high": 16,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 3,
+        "n": 60,
+        "new_collision": 5,
+        "new_high": 0,
+        "new_release_failure": 2,
+        "nominal": 12,
+        "peak_N": 74.00241563376714,
+        "release_failure": 8,
+        "safe": 0,
+        "strict": 12,
+        "unsafe": 42
+      }
+    },
+    "cylinder_155": {
+      "base": {
+        "abort": 0,
+        "alarm": 59,
+        "alarm_carry": 57,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 440,
+          "median": 282.0,
+          "min": -50,
+          "n": 59
+        },
+        "collision": 59,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 29,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 1,
+        "lift_stop": 1,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 64.76417226452492,
+        "release_failure": 31,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 59,
+        "alarm": 59,
+        "alarm_carry": 57,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 59
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 58
+        },
+        "avoided_collision": 57,
+        "baseline_collision_lead_ms": {
+          "max": 440,
+          "median": 282.0,
+          "min": -50,
+          "n": 59
+        },
+        "collision": 2,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 84,
+          "median": 80.0,
+          "min": 52,
+          "n": 59
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 59
+        },
+        "lift_safe": 1,
+        "lift_stop": 1,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 24,
+        "peak_N": 1.5718491457015626,
+        "release_failure": 0,
+        "safe": 57,
+        "strict": 0,
+        "unsafe": 2
+      },
+      "open": {
+        "abort": 59,
+        "alarm": 59,
+        "alarm_carry": 57,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": 1296,
+          "median": 294.0,
+          "min": 10,
+          "n": 59
+        },
+        "avoided_collision": 57,
+        "baseline_collision_lead_ms": {
+          "max": 440,
+          "median": 282.0,
+          "min": -50,
+          "n": 59
+        },
+        "collision": 2,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 84,
+          "median": 82.0,
+          "min": 58,
+          "n": 59
+        },
+        "high": 24,
+        "jaw_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 59
+        },
+        "lift_safe": 1,
+        "lift_stop": 1,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 9,
+        "peak_N": 74.47828177486122,
+        "release_failure": 21,
+        "safe": 36,
+        "strict": 0,
+        "unsafe": 23
+      },
+      "stop": {
+        "abort": 59,
+        "alarm": 59,
+        "alarm_carry": 57,
+        "alarm_place": 2,
+        "arm_changed_ms": {
+          "max": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 59
+        },
+        "arm_half_speed_ms": {
+          "max": 8,
+          "median": 6.0,
+          "min": 2,
+          "n": 58
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": 440,
+          "median": 282.0,
+          "min": -50,
+          "n": 59
+        },
+        "collision": 59,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": 2580,
+          "median": 1690.0,
+          "min": 1094,
+          "n": 59
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 1,
+        "lift_stop": 1,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.5718491457015626,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 59
+      }
+    },
+    "cylinder_175": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.6333770321399514,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.6333770321399514,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.6333770321399514,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.6333770321399514,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      }
+    },
+    "cylinder_210": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8110170138873651,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8110170138873651,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8110170138873651,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 60,
+        "lift_stop": 60,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 0,
+        "peak_N": 1.8110170138873651,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      }
+    },
+    "cylinder_90": {
+      "base": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.0979721079781348,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "both": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.0979721079781348,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "open": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.0979721079781348,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      },
+      "stop": {
+        "abort": 0,
+        "alarm": 0,
+        "arm_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "arm_half_speed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "avoided_collision": 0,
+        "baseline_collision_lead_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "collision": 0,
+        "false_alarm": 0,
+        "gap_plus1mm_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "high": 0,
+        "jaw_changed_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "lift_safe": 0,
+        "lift_stop": 0,
+        "lost": 0,
+        "n": 60,
+        "new_collision": 0,
+        "new_high": 0,
+        "new_release_failure": 0,
+        "nominal": 60,
+        "peak_N": 1.0979721079781348,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 60,
+        "unsafe": 0
+      }
+    }
+  },
+  "rule": "phase"
+}

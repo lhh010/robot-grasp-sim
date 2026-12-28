@@ -1,0 +1,59 @@
+{
+  "rules": {
+    "agree": {
+      "alarms": 32,
+      "before": 26,
+      "carry": 64,
+      "collision": 34,
+      "false": 0,
+      "missing_reference": 6,
+      "timely": 22
+    },
+    "carry": {
+      "alarms": 23,
+      "before": 23,
+      "carry": 64,
+      "collision": 34,
+      "false": 0,
+      "missing_reference": 6,
+      "timely": 21
+    },
+    "grace": {
+      "alarms": 38,
+      "before": 33,
+      "carry": 64,
+      "collision": 34,
+      "false": 1,
+      "missing_reference": 6,
+      "timely": 31
+    },
+    "original": {
+      "alarms": 40,
+      "before": 33,
+      "carry": 64,
+      "collision": 34,
+      "false": 3,
+      "missing_reference": 11,
+      "timely": 30
+    },
+    "phase": {
+      "alarms": 35,
+      "before": 32,
+      "carry": 64,
+      "collision": 34,
+      "false": 0,
+      "missing_reference": 6,
+      "timely": 29
+    },
+    "union": {
+      "alarms": 38,
+      "before": 33,
+      "carry": 64,
+      "collision": 34,
+      "false": 1,
+      "missing_reference": 11,
+      "timely": 30
+    }
+  },
+  "selected": "phase"
+}
