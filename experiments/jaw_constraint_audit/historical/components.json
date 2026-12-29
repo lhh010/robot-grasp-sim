@@ -1,0 +1,122 @@
+{
+  "cases": [
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        49,
+        6291000,
+        145
+      ],
+      "group": "abort_unreleased",
+      "release": {
+        "normal_N": [
+          2.640823371811572e-14,
+          4.0761127628442784e-15
+        ],
+        "tangent_N": [
+          -1.9411464052971743,
+          -1.9705170895180046
+        ]
+      },
+      "sat_tangent_dominant_any": 92,
+      "sat_tangent_dominant_both": 92,
+      "saturated_samples": 92,
+      "status": "no_eligible_window",
+      "terminal": {
+        "normal_N": [
+          3.141972131912679e-14,
+          -3.649448152351654e-15
+        ],
+        "tangent_N": [
+          -1.9879271534654408,
+          -1.9224948002472781
+        ]
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        58,
+        59,
+        6290103,
+        145
+      ],
+      "group": "abort_unreleased",
+      "release": {
+        "normal_N": [
+          -0.0037489460919507356,
+          0.0032244705393390228
+        ],
+        "tangent_N": [
+          -1.9386208705771761,
+          -1.941527277690515
+        ]
+      },
+      "sat_tangent_dominant_any": 96,
+      "sat_tangent_dominant_both": 96,
+      "saturated_samples": 96,
+      "status": "no_eligible_window",
+      "terminal": {
+        "normal_N": [
+          -0.003698393782232052,
+          0.0031781107805654123
+        ],
+        "tangent_N": [
+          -1.938570762987058,
+          -1.9416018303560296
+        ]
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        38,
+        36,
+        6290103,
+        145
+      ],
+      "group": "abort_unreleased",
+      "release": {
+        "normal_N": [
+          5.893109904668439e-14,
+          -9.328587076690381e-14
+        ],
+        "tangent_N": [
+          -1.9206656639869242,
+          -2.2123710379316672
+        ]
+      },
+      "sat_tangent_dominant_any": 90,
+      "sat_tangent_dominant_both": 90,
+      "saturated_samples": 90,
+      "status": "no_eligible_window",
+      "terminal": {
+        "normal_N": [
+          3.223928528425115e-14,
+          -4.5995635377158775e-14
+        ],
+        "tangent_N": [
+          -1.9887303635122944,
+          -1.92052296587381
+        ]
+      }
+    }
+  ],
+  "groups": {
+    "abort_unreleased": {
+      "episodes": 3,
+      "episodes_with_saturation": 3,
+      "episodes_with_tangent_dominant": 3,
+      "release_tangent_dominant_both": 3,
+      "sat_tangent_dominant_any": 278,
+      "sat_tangent_dominant_both": 278,
+      "saturated_samples": 278
+    }
+  },
+  "max_contact_projection_error_N": 4.440892098500626e-16,
+  "sample_count": 296
+}

@@ -1,0 +1,1909 @@
+{
+  "all": {
+    "actual": 192,
+    "counts": {
+      "abort": 27,
+      "abort_released": 26,
+      "abort_unreleased": 1,
+      "collision": 3,
+      "exact_pair": 96,
+      "high": 7,
+      "no_abort_released": 67,
+      "no_abort_unreleased": 2,
+      "release_failure": 3,
+      "safe": 22,
+      "strict": 34,
+      "unsafe": 5
+    },
+    "groups": {
+      "abort_released": {
+        "actuator_left": {
+          "max": 0.0003039433072851705,
+          "median": 7.791905870524474e-08,
+          "min": -1.011653892740716e-05,
+          "n": 26
+        },
+        "actuator_right": {
+          "max": 0.0003039433072851705,
+          "median": 7.791905870524474e-08,
+          "min": -1.011653892740716e-05,
+          "n": 26
+        },
+        "constraint_left": {
+          "max": 0.1,
+          "median": -8.452527011384336e-05,
+          "min": -0.1,
+          "n": 26
+        },
+        "constraint_right": {
+          "max": 0.1,
+          "median": -2.1373496737949107e-05,
+          "min": -0.1,
+          "n": 26
+        },
+        "normal": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 26
+        },
+        "obj_left": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 26
+        },
+        "obj_right": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 26
+        },
+        "opening": {
+          "max": 64.00006744359285,
+          "median": 63.99999948053961,
+          "min": 63.997973711284764,
+          "n": 26
+        },
+        "release_sat": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 26
+        },
+        "sat_count": {
+          "max": 8,
+          "median": 3.0,
+          "min": 0,
+          "n": 26
+        },
+        "sat_dual": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 26
+        },
+        "sat_exceed": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 26
+        },
+        "sat_oppose": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 26
+        }
+      },
+      "abort_unreleased": {
+        "actuator_left": {
+          "max": 2.0,
+          "median": 2.0,
+          "min": 2.0,
+          "n": 1
+        },
+        "actuator_right": {
+          "max": 2.0,
+          "median": 2.0,
+          "min": 2.0,
+          "n": 1
+        },
+        "constraint_left": {
+          "max": -1.9859987618700015,
+          "median": -1.9859987618700015,
+          "min": -1.9859987618700015,
+          "n": 1
+        },
+        "constraint_right": {
+          "max": -1.990553068268293,
+          "median": -1.990553068268293,
+          "min": -1.990553068268293,
+          "n": 1
+        },
+        "normal": {
+          "max": 19.832077537582602,
+          "median": 19.832077537582602,
+          "min": 19.832077537582602,
+          "n": 1
+        },
+        "obj_left": {
+          "max": -1.9357652896691162,
+          "median": -1.9357652896691162,
+          "min": -1.9357652896691162,
+          "n": 1
+        },
+        "obj_right": {
+          "max": -1.9777817707299494,
+          "median": -1.9777817707299494,
+          "min": -1.9777817707299494,
+          "n": 1
+        },
+        "opening": {
+          "max": 44.65304269839966,
+          "median": 44.65304269839966,
+          "min": 44.65304269839966,
+          "n": 1
+        },
+        "release_sat": {
+          "max": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 1
+        },
+        "sat_count": {
+          "max": 93,
+          "median": 93.0,
+          "min": 93,
+          "n": 1
+        },
+        "sat_dual": {
+          "max": 93,
+          "median": 93.0,
+          "min": 93,
+          "n": 1
+        },
+        "sat_exceed": {
+          "max": 7,
+          "median": 7.0,
+          "min": 7,
+          "n": 1
+        },
+        "sat_oppose": {
+          "max": 93,
+          "median": 93.0,
+          "min": 93,
+          "n": 1
+        }
+      },
+      "no_abort_released": {
+        "actuator_left": {
+          "max": 0.010512871321036177,
+          "median": 0.0079084925417916,
+          "min": 2.1594761187571088e-07,
+          "n": 67
+        },
+        "actuator_right": {
+          "max": 0.010512871321036177,
+          "median": 0.0079084925417916,
+          "min": 2.1594761187571088e-07,
+          "n": 67
+        },
+        "constraint_left": {
+          "max": -6.956299049198023e-07,
+          "median": -0.0056464368135392485,
+          "min": -0.0075058222903764005,
+          "n": 67
+        },
+        "constraint_right": {
+          "max": 4.3272654811036126e-07,
+          "median": -0.00564642923031092,
+          "min": -0.007505944735679546,
+          "n": 67
+        },
+        "normal": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 67
+        },
+        "obj_left": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 67
+        },
+        "obj_right": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 67
+        },
+        "opening": {
+          "max": 63.999998560349255,
+          "median": 63.94727671638806,
+          "min": 63.92991419119309,
+          "n": 67
+        },
+        "release_sat": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 67
+        },
+        "sat_count": {
+          "max": 3,
+          "median": 0.0,
+          "min": 0,
+          "n": 67
+        },
+        "sat_dual": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 67
+        },
+        "sat_exceed": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 67
+        },
+        "sat_oppose": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 67
+        }
+      },
+      "no_abort_unreleased": {
+        "actuator_left": {
+          "max": 1.2756177037226064,
+          "median": 0.890023240372493,
+          "min": 0.5044287770223796,
+          "n": 2
+        },
+        "actuator_right": {
+          "max": 1.2756177037226064,
+          "median": 0.890023240372493,
+          "min": 0.5044287770223796,
+          "n": 2
+        },
+        "constraint_left": {
+          "max": -0.5184791983549821,
+          "median": -0.9077443805183326,
+          "min": -1.297009562681683,
+          "n": 2
+        },
+        "constraint_right": {
+          "max": -0.502036745891718,
+          "median": -0.8797321304198569,
+          "min": -1.2574275149479959,
+          "n": 2
+        },
+        "normal": {
+          "max": 11.408885894365161,
+          "median": 11.327316455566303,
+          "min": 11.245747016767444,
+          "n": 2
+        },
+        "obj_left": {
+          "max": -0.5492877713897537,
+          "median": -0.9076797589659508,
+          "min": -1.2660717465421478,
+          "n": 2
+        },
+        "obj_right": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 2
+        },
+        "opening": {
+          "max": 60.63714148651747,
+          "median": 58.06651173085005,
+          "min": 55.49588197518263,
+          "n": 2
+        },
+        "release_sat": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2
+        },
+        "sat_count": {
+          "max": 15,
+          "median": 12.0,
+          "min": 9,
+          "n": 2
+        },
+        "sat_dual": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2
+        },
+        "sat_exceed": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2
+        },
+        "sat_oppose": {
+          "max": 15,
+          "median": 12.0,
+          "min": 9,
+          "n": 2
+        }
+      }
+    },
+    "max_full_projection": 0.0,
+    "max_reconciliation": 1.0658141036401503e-14,
+    "n": 96,
+    "status": {
+      "completed": 4,
+      "ik": 19,
+      "interrupted": 3,
+      "no_alarm": 69,
+      "no_eligible_window": 1
+    }
+  },
+  "by_shape_mass": {
+    "box_135": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 2,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 8,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.010443785592119392,
+            "median": 0.009176818152708752,
+            "min": 0.00790047941380545,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 0.010443785592119392,
+            "median": 0.009176818152708752,
+            "min": 0.00790047941380545,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -0.005640572158015787,
+            "median": -0.006551952766223544,
+            "min": -0.0074564098218584726,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": -0.005640851606475008,
+            "median": -0.006552008268027147,
+            "min": -0.007456706813102061,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.947330137241295,
+            "median": 63.938821212315275,
+            "min": 63.930374762719204,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 3,
+            "median": 1.5,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 7.8087519243503e-18,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    },
+    "box_145": {
+      "actual": 16,
+      "counts": {
+        "abort": 8,
+        "abort_released": 8,
+        "collision": 1,
+        "exact_pair": 8,
+        "high": 0,
+        "release_failure": 0,
+        "safe": 6,
+        "strict": 0,
+        "unsafe": 2
+      },
+      "groups": {
+        "abort_released": {
+          "actuator_left": {
+            "max": 0.0003039433072851705,
+            "median": 1.5206549870347419e-05,
+            "min": -2.4110609342375966e-08,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 0.0003039433072851705,
+            "median": 1.5206549870347419e-05,
+            "min": -2.4110609342375966e-08,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": 0.0047241442135919146,
+            "median": -0.00036106350810837526,
+            "min": -0.1,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": 0.1,
+            "median": 0.0002865673000897079,
+            "min": -0.005159847420762131,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 64.0000001607374,
+            "median": 63.99989862300086,
+            "min": 63.997973711284764,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 8,
+            "median": 4.5,
+            "min": 2,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 8.346495964347813e-18,
+      "n": 8,
+      "status": {
+        "completed": 3,
+        "ik": 3,
+        "interrupted": 2
+      }
+    },
+    "box_155": {
+      "actual": 16,
+      "counts": {
+        "abort": 7,
+        "abort_released": 7,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 1,
+        "release_failure": 0,
+        "safe": 7,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "groups": {
+        "abort_released": {
+          "actuator_left": {
+            "max": 2.8465146906242467e-07,
+            "median": -6.288128378412194e-06,
+            "min": -1.011653892740716e-05,
+            "n": 7
+          },
+          "actuator_right": {
+            "max": 2.8465146906242467e-07,
+            "median": -6.288128378412194e-06,
+            "min": -1.011653892740716e-05,
+            "n": 7
+          },
+          "constraint_left": {
+            "max": 0.1,
+            "median": 0.01639208614651227,
+            "min": -0.1,
+            "n": 7
+          },
+          "constraint_right": {
+            "max": 0.1,
+            "median": -0.016392310379359135,
+            "min": -0.1,
+            "n": 7
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 7
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 7
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 7
+          },
+          "opening": {
+            "max": 64.00006744359285,
+            "median": 64.00004192085586,
+            "min": 63.99999810232354,
+            "n": 7
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 7
+          },
+          "sat_count": {
+            "max": 8,
+            "median": 3.0,
+            "min": 0,
+            "n": 7
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 7
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 7
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 7
+          }
+        },
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.009689441334448379,
+            "median": 0.009689441334448379,
+            "min": 0.009689441334448379,
+            "n": 1
+          },
+          "actuator_right": {
+            "max": 0.009689441334448379,
+            "median": 0.009689441334448379,
+            "min": 0.009689441334448379,
+            "n": 1
+          },
+          "constraint_left": {
+            "max": -0.006918505650666311,
+            "median": -0.006918505650666311,
+            "min": -0.006918505650666311,
+            "n": 1
+          },
+          "constraint_right": {
+            "max": -0.006917451385578104,
+            "median": -0.006917451385578104,
+            "min": -0.006917451385578104,
+            "n": 1
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 1
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 1
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 1
+          },
+          "opening": {
+            "max": 63.93540372443701,
+            "median": 63.93540372443701,
+            "min": 63.93540372443701,
+            "n": 1
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "sat_count": {
+            "max": 2,
+            "median": 2.0,
+            "min": 2,
+            "n": 1
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 1.5612511283791264e-17,
+      "n": 8,
+      "status": {
+        "ik": 7,
+        "no_alarm": 1
+      }
+    },
+    "box_175": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.00031315489754865644,
+            "median": 1.6451088526853175e-05,
+            "min": 4.9299314630602e-07,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 0.00031315489754865644,
+            "median": 1.6451088526853175e-05,
+            "min": 4.9299314630602e-07,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -8.809911883824874e-07,
+            "median": -1.2180709169038913e-05,
+            "min": -0.00022372732780529396,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": 1.7702572457776524e-07,
+            "median": -1.1310485653337576e-05,
+            "min": -0.00022343959943321067,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.999996713379026,
+            "median": 63.99989032607649,
+            "min": 63.99791230068301,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 8.484924936318802e-18,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    },
+    "box_210": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 9.634579507533658e-05,
+            "median": 2.9772513621129093e-06,
+            "min": 2.1594761187571088e-07,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 9.634579507533658e-05,
+            "median": 2.9772513621129093e-06,
+            "min": 2.1594761187571088e-07,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -6.956299049198023e-07,
+            "median": -2.589186849328003e-06,
+            "min": -6.892875916551237e-05,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": 4.3272654811036126e-07,
+            "median": -1.6621544378283389e-06,
+            "min": -6.864741631053275e-05,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.999998560349255,
+            "median": 63.99998015165759,
+            "min": 63.9993576946995,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 8.518910379910469e-18,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    },
+    "box_90": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 8,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.010443725989738029,
+            "median": 0.009184350859949009,
+            "min": 0.007922611704738736,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 0.010443725989738029,
+            "median": 0.009184350859949009,
+            "min": 0.007922611704738736,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -0.005656487459725401,
+            "median": -0.006557313963510022,
+            "min": -0.007456457706648724,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": -0.005656539925238384,
+            "median": -0.006557403337294222,
+            "min": -0.007456573819590781,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.94718258863507,
+            "median": 63.938770994267,
+            "min": 63.930375160068415,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 3,
+            "median": 1.5,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 1.214306433183765e-17,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    },
+    "cylinder_135": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 8,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.010486231031157922,
+            "median": 0.00921319000810189,
+            "min": 0.007944474011878366,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 0.010486231031157922,
+            "median": 0.00921319000810189,
+            "min": 0.007944474011878366,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -0.005671978450609728,
+            "median": -0.006577856014324837,
+            "min": -0.0074867461545818316,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": -0.005672267033706206,
+            "median": -0.006578041907839531,
+            "min": -0.007486980091465551,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.94703683992081,
+            "median": 63.93857873327932,
+            "min": 63.93009179312561,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 3,
+            "median": 1.5,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 5.671732614814795e-18,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    },
+    "cylinder_145": {
+      "actual": 16,
+      "counts": {
+        "abort": 4,
+        "abort_released": 3,
+        "abort_unreleased": 1,
+        "collision": 1,
+        "exact_pair": 8,
+        "high": 5,
+        "no_abort_released": 2,
+        "no_abort_unreleased": 2,
+        "release_failure": 3,
+        "safe": 2,
+        "strict": 2,
+        "unsafe": 2
+      },
+      "groups": {
+        "abort_released": {
+          "actuator_left": {
+            "max": 5.9592712801925796e-05,
+            "median": 2.5504569081680195e-07,
+            "min": -3.728384188883549e-06,
+            "n": 3
+          },
+          "actuator_right": {
+            "max": 5.9592712801925796e-05,
+            "median": 2.5504569081680195e-07,
+            "min": -3.728384188883549e-06,
+            "n": 3
+          },
+          "constraint_left": {
+            "max": 0.003985613649135022,
+            "median": -4.254752612592325e-05,
+            "min": -0.0015389612838598479,
+            "n": 3
+          },
+          "constraint_right": {
+            "max": 0.001538598521753919,
+            "median": -4.254739168650597e-05,
+            "min": -0.003982997937814665,
+            "n": 3
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "opening": {
+            "max": 64.0000248558946,
+            "median": 63.9999982996954,
+            "min": 63.99960271524799,
+            "n": 3
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 3
+          },
+          "sat_count": {
+            "max": 8,
+            "median": 4.0,
+            "min": 3,
+            "n": 3
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 3
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 3
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 3
+          }
+        },
+        "abort_unreleased": {
+          "actuator_left": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 1
+          },
+          "actuator_right": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 1
+          },
+          "constraint_left": {
+            "max": -1.9859987618700015,
+            "median": -1.9859987618700015,
+            "min": -1.9859987618700015,
+            "n": 1
+          },
+          "constraint_right": {
+            "max": -1.990553068268293,
+            "median": -1.990553068268293,
+            "min": -1.990553068268293,
+            "n": 1
+          },
+          "normal": {
+            "max": 19.832077537582602,
+            "median": 19.832077537582602,
+            "min": 19.832077537582602,
+            "n": 1
+          },
+          "obj_left": {
+            "max": -1.9357652896691162,
+            "median": -1.9357652896691162,
+            "min": -1.9357652896691162,
+            "n": 1
+          },
+          "obj_right": {
+            "max": -1.9777817707299494,
+            "median": -1.9777817707299494,
+            "min": -1.9777817707299494,
+            "n": 1
+          },
+          "opening": {
+            "max": 44.65304269839966,
+            "median": 44.65304269839966,
+            "min": 44.65304269839966,
+            "n": 1
+          },
+          "release_sat": {
+            "max": 1,
+            "median": 1.0,
+            "min": 1,
+            "n": 1
+          },
+          "sat_count": {
+            "max": 93,
+            "median": 93.0,
+            "min": 93,
+            "n": 1
+          },
+          "sat_dual": {
+            "max": 93,
+            "median": 93.0,
+            "min": 93,
+            "n": 1
+          },
+          "sat_exceed": {
+            "max": 7,
+            "median": 7.0,
+            "min": 7,
+            "n": 1
+          },
+          "sat_oppose": {
+            "max": 93,
+            "median": 93.0,
+            "min": 93,
+            "n": 1
+          }
+        },
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.007952291109378923,
+            "median": 0.007941261972120237,
+            "min": 0.00793023283486155,
+            "n": 2
+          },
+          "actuator_right": {
+            "max": 0.007952291109378923,
+            "median": 0.007941261972120237,
+            "min": 0.00793023283486155,
+            "n": 2
+          },
+          "constraint_left": {
+            "max": -0.005662908771721746,
+            "median": -0.0056705455499102865,
+            "min": -0.005678182328098828,
+            "n": 2
+          },
+          "constraint_right": {
+            "max": -0.005661001142521157,
+            "median": -0.005669113328999989,
+            "min": -0.00567722551547882,
+            "n": 2
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 2
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 2
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 2
+          },
+          "opening": {
+            "max": 63.94713178110092,
+            "median": 63.9470582535192,
+            "min": 63.946984725937476,
+            "n": 2
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          },
+          "sat_count": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          }
+        },
+        "no_abort_unreleased": {
+          "actuator_left": {
+            "max": 1.2756177037226064,
+            "median": 0.890023240372493,
+            "min": 0.5044287770223796,
+            "n": 2
+          },
+          "actuator_right": {
+            "max": 1.2756177037226064,
+            "median": 0.890023240372493,
+            "min": 0.5044287770223796,
+            "n": 2
+          },
+          "constraint_left": {
+            "max": -0.5184791983549821,
+            "median": -0.9077443805183326,
+            "min": -1.297009562681683,
+            "n": 2
+          },
+          "constraint_right": {
+            "max": -0.502036745891718,
+            "median": -0.8797321304198569,
+            "min": -1.2574275149479959,
+            "n": 2
+          },
+          "normal": {
+            "max": 11.408885894365161,
+            "median": 11.327316455566303,
+            "min": 11.245747016767444,
+            "n": 2
+          },
+          "obj_left": {
+            "max": -0.5492877713897537,
+            "median": -0.9076797589659508,
+            "min": -1.2660717465421478,
+            "n": 2
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 2
+          },
+          "opening": {
+            "max": 60.63714148651747,
+            "median": 58.06651173085005,
+            "min": 55.49588197518263,
+            "n": 2
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          },
+          "sat_count": {
+            "max": 15,
+            "median": 12.0,
+            "min": 9,
+            "n": 2
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 2
+          },
+          "sat_oppose": {
+            "max": 15,
+            "median": 12.0,
+            "min": 9,
+            "n": 2
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 1.0658141036401503e-14,
+      "n": 8,
+      "status": {
+        "completed": 1,
+        "ik": 1,
+        "interrupted": 1,
+        "no_alarm": 4,
+        "no_eligible_window": 1
+      }
+    },
+    "cylinder_155": {
+      "actual": 16,
+      "counts": {
+        "abort": 8,
+        "abort_released": 8,
+        "collision": 1,
+        "exact_pair": 8,
+        "high": 0,
+        "release_failure": 0,
+        "safe": 7,
+        "strict": 0,
+        "unsafe": 1
+      },
+      "groups": {
+        "abort_released": {
+          "actuator_left": {
+            "max": 7.0617952360740865e-06,
+            "median": -1.4448885775342202e-06,
+            "min": -7.941947358092172e-06,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 7.0617952360740865e-06,
+            "median": -1.4448885775342202e-06,
+            "min": -7.941947358092172e-06,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": 0.1,
+            "median": -0.013046923216967491,
+            "min": -0.1,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": 0.1,
+            "median": 0.013040002396044203,
+            "min": -0.1,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 64.00005294631572,
+            "median": 64.00000963259052,
+            "min": 63.99995292136509,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 8,
+            "median": 3.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 1.1102230246251565e-16,
+      "n": 8,
+      "status": {
+        "ik": 8
+      }
+    },
+    "cylinder_175": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.00019454219449335786,
+            "median": 3.630699527482073e-06,
+            "min": 1.314799279866774e-06,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 0.00019454219449335786,
+            "median": 3.630699527482073e-06,
+            "min": 1.314799279866774e-06,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -1.400190613233563e-06,
+            "median": -3.0303177302486526e-06,
+            "min": -0.00013934357721582787,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": -4.772660721052812e-07,
+            "median": -2.1541094206452436e-06,
+            "min": -0.0001384513287950059,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.99999123467147,
+            "median": 63.99997579533648,
+            "min": 63.99870305203671,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 6.816921159502609e-18,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    },
+    "cylinder_210": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 0,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 9.856317545048343e-05,
+            "median": 1.5005689919800336e-06,
+            "min": 7.052544069574562e-07,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 9.856317545048343e-05,
+            "median": 1.5005689919800336e-06,
+            "min": 7.052544069574562e-07,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -9.552446536059532e-07,
+            "median": -1.5171674878904455e-06,
+            "min": -7.080925145020306e-05,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": -5.181750784726024e-08,
+            "median": -6.255575093021572e-07,
+            "min": -6.993321386492667e-05,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.99999529830396,
+            "median": 63.99998999620672,
+            "min": 63.99934291216366,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 1.4446993948369347e-17,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    },
+    "cylinder_90": {
+      "actual": 16,
+      "counts": {
+        "abort": 0,
+        "collision": 0,
+        "exact_pair": 8,
+        "high": 0,
+        "no_abort_released": 8,
+        "release_failure": 0,
+        "safe": 0,
+        "strict": 8,
+        "unsafe": 0
+      },
+      "groups": {
+        "no_abort_released": {
+          "actuator_left": {
+            "max": 0.010512871321036177,
+            "median": 0.009245836397202278,
+            "min": 0.007978522178835046,
+            "n": 8
+          },
+          "actuator_right": {
+            "max": 0.010512871321036177,
+            "median": 0.009245836397202278,
+            "min": 0.007978522178835046,
+            "n": 8
+          },
+          "constraint_left": {
+            "max": -0.0056963813791973015,
+            "median": -0.006601202335120664,
+            "min": -0.0075058222903764005,
+            "n": 8
+          },
+          "constraint_right": {
+            "max": -0.005696482901490403,
+            "median": -0.006601312726401732,
+            "min": -0.007505944735679546,
+            "n": 8
+          },
+          "normal": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_left": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "obj_right": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8
+          },
+          "opening": {
+            "max": 63.9468098521411,
+            "median": 63.93836109068532,
+            "min": 63.92991419119309,
+            "n": 8
+          },
+          "release_sat": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_count": {
+            "max": 3,
+            "median": 1.5,
+            "min": 0,
+            "n": 8
+          },
+          "sat_dual": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_exceed": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          },
+          "sat_oppose": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 8
+          }
+        }
+      },
+      "max_full_projection": 0.0,
+      "max_reconciliation": 5.637851296924623e-18,
+      "n": 8,
+      "status": {
+        "no_alarm": 8
+      }
+    }
+  },
+  "rule": "phase"
+}

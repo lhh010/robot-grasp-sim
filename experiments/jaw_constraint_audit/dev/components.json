@@ -1,0 +1,149 @@
+{
+  "cases": [
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        40,
+        42,
+        6301003,
+        145
+      ],
+      "group": "no_abort_unreleased",
+      "release": {
+        "normal_N": [
+          -9.890954101559967e-15,
+          0.0
+        ],
+        "tangent_N": [
+          -1.266071746542138,
+          0.0
+        ]
+      },
+      "sat_tangent_dominant_any": 15,
+      "sat_tangent_dominant_both": 0,
+      "saturated_samples": 15,
+      "status": "no_alarm",
+      "terminal": {
+        "normal_N": [
+          0.0,
+          0.0
+        ],
+        "tangent_N": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        6301001,
+        145
+      ],
+      "group": "abort_unreleased",
+      "release": {
+        "normal_N": [
+          2.2237969097986667e-14,
+          -2.191109240198462e-17
+        ],
+        "tangent_N": [
+          -1.9357652896691382,
+          -1.977781770729949
+        ]
+      },
+      "sat_tangent_dominant_any": 93,
+      "sat_tangent_dominant_both": 93,
+      "saturated_samples": 93,
+      "status": "no_eligible_window",
+      "terminal": {
+        "normal_N": [
+          -3.704272627956912e-14,
+          -1.0181304072230571e-13
+        ],
+        "tangent_N": [
+          -1.9669366901124818,
+          -1.9446231707847585
+        ]
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        6301002,
+        145
+      ],
+      "group": "no_abort_unreleased",
+      "release": {
+        "normal_N": [
+          4.954431836470975e-16,
+          0.0
+        ],
+        "tangent_N": [
+          -0.549287771389754,
+          0.0
+        ]
+      },
+      "sat_tangent_dominant_any": 9,
+      "sat_tangent_dominant_both": 0,
+      "saturated_samples": 9,
+      "status": "no_alarm",
+      "terminal": {
+        "normal_N": [
+          0.0,
+          0.0
+        ],
+        "tangent_N": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "groups": {
+    "abort_released": {
+      "episodes": 26,
+      "episodes_with_saturation": 24,
+      "episodes_with_tangent_dominant": 0,
+      "release_tangent_dominant_both": 0,
+      "sat_tangent_dominant_any": 0,
+      "sat_tangent_dominant_both": 0,
+      "saturated_samples": 99
+    },
+    "abort_unreleased": {
+      "episodes": 1,
+      "episodes_with_saturation": 1,
+      "episodes_with_tangent_dominant": 1,
+      "release_tangent_dominant_both": 1,
+      "sat_tangent_dominant_any": 93,
+      "sat_tangent_dominant_both": 93,
+      "saturated_samples": 93
+    },
+    "no_abort_released": {
+      "episodes": 67,
+      "episodes_with_saturation": 17,
+      "episodes_with_tangent_dominant": 0,
+      "release_tangent_dominant_both": 0,
+      "sat_tangent_dominant_any": 0,
+      "sat_tangent_dominant_both": 0,
+      "saturated_samples": 50
+    },
+    "no_abort_unreleased": {
+      "episodes": 2,
+      "episodes_with_saturation": 2,
+      "episodes_with_tangent_dominant": 2,
+      "release_tangent_dominant_both": 0,
+      "sat_tangent_dominant_any": 24,
+      "sat_tangent_dominant_both": 0,
+      "saturated_samples": 24
+    }
+  },
+  "max_contact_projection_error_N": 2.220446049250313e-16,
+  "sample_count": 9322
+}
