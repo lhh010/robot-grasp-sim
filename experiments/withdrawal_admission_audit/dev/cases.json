@@ -1,0 +1,339 @@
+[
+  {
+    "alarm": 3001,
+    "args": [
+      "dev",
+      "box",
+      50,
+      49,
+      6291000,
+      155
+    ],
+    "attempt": 3182,
+    "flags": {
+      "collision": true,
+      "not_rest": false,
+      "short_clearance": false,
+      "unreleased": false
+    },
+    "gate_windows": {
+      "late": {
+        "first_full_step": null,
+        "longest_full_steps": 0
+      },
+      "within_budget": {
+        "budget": 181,
+        "elapsed": 82,
+        "first_full_step": 3182,
+        "history": 181,
+        "instant_speed": 179,
+        "longest_full_steps": 1,
+        "net_speed": 145,
+        "only_missing_elapsed": 0,
+        "only_missing_history": 0,
+        "only_missing_instant_speed": 0,
+        "only_missing_net_speed": 0,
+        "only_missing_opening": 0,
+        "only_missing_packets": 27,
+        "opening": 28,
+        "packet_count": 62,
+        "packet_force": 62,
+        "packet_gap": 1,
+        "packets": 1,
+        "physical": 28,
+        "physical_and_packets": 1,
+        "steps": 181
+      }
+    },
+    "max_sampled_normal_N": 0.0,
+    "max_sampled_opening_mm": 64.00004891604941,
+    "peak_N": 1.5225071752069643,
+    "release": {
+      "sample": [
+        3945,
+        "release",
+        0.06400004891561364,
+        [
+          0.03227574138373236,
+          0.031724307531881275
+        ],
+        [
+          0.0037416751779100815,
+          -0.0037416752713206264
+        ],
+        [
+          -7.337370067778126e-06,
+          -7.337370067778126e-06
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        1.52055000000001,
+        4.579669976578771e-16,
+        false
+      ],
+      "separation_m": 0.1
+    },
+    "safe": false,
+    "status": "ik",
+    "terminal": {
+      "sample": [
+        4405,
+        "retreat",
+        0.06400004891605324,
+        [
+          0.03227369335438311,
+          0.03172635556167013
+        ],
+        [
+          0.0037416194428280406,
+          -0.003741619536234333
+        ],
+        [
+          -7.337436008780784e-06,
+          -7.337436008780784e-06
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        1.5205499999999823,
+        4.579669976578771e-16,
+        false
+      ],
+      "separation_m": 0.1
+    }
+  },
+  {
+    "alarm": 3481,
+    "args": [
+      "dev",
+      "cylinder",
+      50,
+      49,
+      6291000,
+      145
+    ],
+    "attempt": null,
+    "flags": {
+      "collision": false,
+      "not_rest": false,
+      "short_clearance": true,
+      "unreleased": true
+    },
+    "gate_windows": {
+      "late": {
+        "budget": 0,
+        "elapsed": 400,
+        "first_full_step": null,
+        "history": 400,
+        "instant_speed": 400,
+        "longest_full_steps": 0,
+        "net_speed": 400,
+        "only_missing_elapsed": 0,
+        "only_missing_history": 0,
+        "only_missing_instant_speed": 0,
+        "only_missing_net_speed": 0,
+        "only_missing_opening": 0,
+        "only_missing_packets": 0,
+        "opening": 0,
+        "packet_count": 143,
+        "packet_force": 0,
+        "packet_gap": 0,
+        "packets": 0,
+        "physical": 0,
+        "physical_and_packets": 0,
+        "steps": 400
+      },
+      "within_budget": {
+        "budget": 524,
+        "elapsed": 425,
+        "first_full_step": null,
+        "history": 524,
+        "instant_speed": 522,
+        "longest_full_steps": 0,
+        "net_speed": 476,
+        "only_missing_elapsed": 0,
+        "only_missing_history": 0,
+        "only_missing_instant_speed": 0,
+        "only_missing_net_speed": 0,
+        "only_missing_opening": 0,
+        "only_missing_packets": 0,
+        "opening": 0,
+        "packet_count": 432,
+        "packet_force": 0,
+        "packet_gap": 0,
+        "packets": 0,
+        "physical": 0,
+        "physical_and_packets": 0,
+        "steps": 524
+      }
+    },
+    "max_sampled_normal_N": 20.822050247259234,
+    "max_sampled_opening_mm": 39.21239848197548,
+    "peak_N": 21.89322083306465,
+    "release": {
+      "sample": [
+        3945,
+        "release",
+        0.03763734202118969,
+        [
+          0.022133699945582716,
+          0.015503642075606979
+        ],
+        [
+          0.0009973155149995195,
+          0.0007148314043954544
+        ],
+        [
+          2.0,
+          2.0
+        ],
+        [
+          12.637031226172178,
+          8.066033978828273
+        ],
+        22.06773852754311,
+        -0.0007376447541147697,
+        false
+      ],
+      "separation_m": -0.0013062417289704798
+    },
+    "safe": false,
+    "status": "no_eligible_window",
+    "terminal": {
+      "sample": [
+        4405,
+        "retreat",
+        0.039226349740726,
+        [
+          0.02298882083996889,
+          0.01623752890075711
+        ],
+        [
+          0.0008293694532792502,
+          0.0009133331851020517
+        ],
+        [
+          2.0,
+          2.0
+        ],
+        [
+          12.52011689529816,
+          6.782548470941805
+        ],
+        20.720989628490514,
+        -0.000693514017790605,
+        false
+      ],
+      "separation_m": -0.001187848708330502
+    }
+  },
+  {
+    "alarm": 3411,
+    "args": [
+      "dev",
+      "cylinder",
+      50,
+      49,
+      6291002,
+      145
+    ],
+    "attempt": 3552,
+    "flags": {
+      "collision": false,
+      "not_rest": false,
+      "short_clearance": true,
+      "unreleased": false
+    },
+    "gate_windows": {
+      "late": {
+        "first_full_step": null,
+        "longest_full_steps": 0
+      },
+      "within_budget": {
+        "budget": 141,
+        "elapsed": 42,
+        "first_full_step": 3552,
+        "history": 141,
+        "instant_speed": 136,
+        "longest_full_steps": 1,
+        "net_speed": 81,
+        "only_missing_elapsed": 0,
+        "only_missing_history": 0,
+        "only_missing_instant_speed": 0,
+        "only_missing_net_speed": 0,
+        "only_missing_opening": 0,
+        "only_missing_packets": 23,
+        "opening": 24,
+        "packet_count": 101,
+        "packet_force": 101,
+        "packet_gap": 1,
+        "packets": 1,
+        "physical": 24,
+        "physical_and_packets": 1,
+        "steps": 141
+      }
+    },
+    "max_sampled_normal_N": 0.0,
+    "max_sampled_opening_mm": 64.0000001185413,
+    "peak_N": 1.3303895204706109,
+    "release": {
+      "sample": [
+        3945,
+        "release",
+        0.06399999987563293,
+        [
+          0.03133634906874427,
+          0.03266365080688866
+        ],
+        [
+          -0.0020854764389318637,
+          0.0020854824376310235
+        ],
+        [
+          2.045467129008216e-08,
+          2.045467129008216e-08
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        1.4228835930993342,
+        -1.1280628756868416e-06,
+        false
+      ],
+      "separation_m": 0.03515958834198413
+    },
+    "safe": false,
+    "status": "interrupted",
+    "terminal": {
+      "sample": [
+        4405,
+        "retreat",
+        0.06400000011854048,
+        [
+          0.031336413444285026,
+          0.032663586674255465
+        ],
+        [
+          -0.0020864313050783056,
+          0.002086431304615797
+        ],
+        [
+          -1.778121191953197e-08,
+          -1.778121191953197e-08
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        1.4221749325749455,
+        -1.2701731393650884e-06,
+        false
+      ],
+      "separation_m": 0.03515565176580903
+    }
+  }
+]
