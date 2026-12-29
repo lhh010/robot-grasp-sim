@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.33 | 相对抬升开度鉴别（诊断） | [冻结协议、独立留出、原始包与复现](lift_relative_aperture/) |
 | v1.0-alpha.32 | 双指冲击延迟确认 | [协议、数据与复现](pending_impact/) |
 | v1.0-alpha.31 | 双指瞬态误警鉴别 | [协议、数据与复现](bilateral_confirm/) |
 | v1.0-alpha.30 | 突发缺包压力测试 | [协议、数据与复现](burst_warning/) |
