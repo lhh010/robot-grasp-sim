@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.27 | 持续高载预警 | [协议、数据与复现](sustained/) |
 | v1.0-alpha.26 | 开爪前预载 | [协议、数据与复现](place_preload/) |
 | v1.0-alpha.25 | 正常释放延迟与物体运动 | [新初态配对、接触运动与复现](normal_release_motion/) |
 | R5 平行实验 | 受限微卸载 | [与 alpha.21 的重叠复核](micro_unload/) |

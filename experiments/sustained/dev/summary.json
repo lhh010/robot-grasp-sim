@@ -1,0 +1,209 @@
+{
+  "actual": 12,
+  "cases": [
+    {
+      "2": 188,
+      "3": null,
+      "actual": 3,
+      "args": [
+        "dev",
+        "box",
+        38,
+        37,
+        8371000,
+        135
+      ],
+      "group": "failed"
+    },
+    {
+      "2": null,
+      "3": null,
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        38,
+        37,
+        8371001,
+        145
+      ],
+      "group": "alarm"
+    },
+    {
+      "2": 228,
+      "3": 208,
+      "actual": 3,
+      "args": [
+        "dev",
+        "box",
+        38,
+        37,
+        8371002,
+        135
+      ],
+      "group": "failed"
+    },
+    {
+      "2": null,
+      "3": null,
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        38,
+        37,
+        8371003,
+        145
+      ],
+      "group": "alarm"
+    },
+    {
+      "2": null,
+      "3": null,
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        37,
+        8371000,
+        135
+      ],
+      "group": "released"
+    },
+    {
+      "2": null,
+      "3": null,
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        37,
+        8371001,
+        145
+      ],
+      "group": "alarm"
+    },
+    {
+      "2": null,
+      "3": null,
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        37,
+        8371002,
+        135
+      ],
+      "group": "released"
+    },
+    {
+      "2": null,
+      "3": null,
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        37,
+        8371003,
+        145
+      ],
+      "group": "alarm"
+    }
+  ],
+  "groups": {
+    "alarm": {
+      "2": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "3": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "n": 4,
+      "removed": 0
+    },
+    "early": {
+      "2": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "3": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "n": 0,
+      "removed": 0
+    },
+    "failed": {
+      "2": {
+        "hits": 2,
+        "min_ms": 188,
+        "short": 0
+      },
+      "3": {
+        "hits": 1,
+        "min_ms": 208,
+        "short": 0
+      },
+      "interval": [
+        0.0,
+        3.0
+      ],
+      "n": 2,
+      "removed": 1
+    },
+    "reject": {
+      "2": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "3": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "n": 0,
+      "removed": 0
+    },
+    "released": {
+      "2": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "3": {
+        "hits": 0,
+        "min_ms": null,
+        "short": 0
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "n": 2,
+      "removed": 0
+    }
+  }
+}
