@@ -23,6 +23,12 @@
 
 全部 11 次在截止时同时不满足两项条件。首次满足后都保持分离至退出末，延迟 188–336 ms，中位 246 ms。3 个 35 mm 方箱场景存在碰撞。退出末已分开不能改写此前失败，也未证明等待可以解决问题，因为退出时机械臂在运动。下一步应区分退臂运动、放置预载和松爪驱动的作用。
 
+### 保持原放置目标的配对反事实
+
+对上述 11 例各跑两次原控制，仅把第二组的退出轨迹替换为末次放置目标的重复指令。两组使用相同的开爪反馈律，保留 920 ms 退出时长。每对核对原释放末状态前缀和当步间距、合力。控制目标相同不代表实际关节完全静止。
+
+[逐例结果](hold.json)中，正常退臂组 11/11 在退出末持续分离，保持放置目标组 0/11。后者终点的有符号指物间距为 −3.73 至 −2.05 mm。两组均有 3 例碰撞。这 22 次追加模拟表明，在这些既有失败案例中，维持原目标继续等待同样时长未能替代退臂运动。未更改原评分，也不据此推荐带载强行退臂。后续需要在独立初态核对物体位移和接触风险。
+
 ## 复现
 
 ```powershell
@@ -34,6 +40,8 @@ foreach ($k in "dev","holdout") {
 }
 & $py -m robot_grasp.so101.release_lag --read experiments/relief_replication/lag.json.xz --out __pycache__/audit24
 & $py -m robot_grasp.so101.release_lag --out __pycache__/new24
+& $py -m robot_grasp.so101.release_hold --read experiments/relief_replication/hold.json.xz --out __pycache__/audit24
+& $py -m robot_grasp.so101.release_hold --out __pycache__/new24
 & $py -m unittest tests.test_relief_replication
 ```
 

@@ -6,11 +6,22 @@ import unittest
 
 from robot_grasp.so101 import relief_replication as r
 from robot_grasp.so101 import release_lag as lag
+from robot_grasp.so101 import release_hold as hold
 
 ROOT = Path("experiments/relief_replication")
 
 
 class ReplicationTests(unittest.TestCase):
+    def test_historical_hold(self):
+        rows = json.loads(lzma.decompress((ROOT/"hold.json.xz").read_bytes()))
+        summary = hold.check(rows)
+        self.assertEqual(summary,json.loads((ROOT/"hold.json").read_bytes()))
+        self.assertTrue(all(r["pair"][0]["sustained_ms"] is not None and
+                            r["pair"][1]["sustained_ms"] is None for r in summary))
+        rows[0]["runs"][1]["before_retreat"] = "changed"
+        with self.assertRaises(ValueError):
+            hold.check(rows)
+
     def test_lag_archive(self):
         rows = json.loads(lzma.decompress((ROOT/"lag.json.xz").read_bytes()))
         self.assertEqual(lag.summarize(rows),json.loads((ROOT/"lag.json").read_bytes()))

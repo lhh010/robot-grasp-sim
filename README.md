@@ -12,6 +12,12 @@
 |---|---|
 | ![WidowX 250S 搬运马克杯](experiments/transfer/wx250s.png) | ![SO-101 搬运马克杯](experiments/transfer/so101.png) |
 
+## 最新复验 · 多等一会儿能松开吗？
+
+[alpha.24 的 60 个新初态](experiments/relief_replication/)中，11 次未报警的抓取在释放截止时仍然接触。把这 11 个案例各重放两次，保持相同的松爪反馈和退出时长。按原轨迹退臂时，11 次都在截止后 188–336 ms 分开。保持放置目标再等 920 ms 时，0 次持续分离。
+
+这些都是原评分中的失败案例，两组各有 3 次碰撞。结论仅适用于这批重放，仍需核对退臂时是否带动物体。[查看逐例对照](experiments/relief_replication/hold.json)
+
 ## 放置后夹指打不开时，轻抬是否有用？
 
 [alpha.21 配对实验](experiments/load_relief/)中，720 个留出初态有 3 次实际执行微量卸载。1 次恢复了安全退出，另有 1 次物体被带高 2.025 mm，超过 2 mm 上限。默认控制不变。
