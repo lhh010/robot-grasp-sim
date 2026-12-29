@@ -1,5 +1,24 @@
 # R5 · 有限竖直卸载（独立并行复核，开工时 alpha.21）
 
+## 合并时的重叠复核
+
+本实验和 [alpha.21](../load_relief/) 分别开发，采用不同触发条件和运动控制。两者留出集有 144 个同形状、尺寸、种子与质量的配置，均为 55 × 57 mm。原始深度摘要有 80 对相同，规划路径和执行轨迹摘要没有完全一致的配对。不能将两批结果相加或直接比较。
+
+去除重复配置后，本实验剩 576 对，168 次报警。触发 3 次，安全退出 147 → 150，释放失败 18 → 15，严格成功均为 190，碰撞均为 32，高载均为 39。样本量不足以确认默认采用。以下代码只重算本实验。
+
+```python
+from robot_grasp.so101 import micro_unload as b,load_relief as a
+from pathlib import Path
+import json
+root=Path("experiments/micro_unload/holdout")
+modes=tuple(json.loads((root/"summary.json").read_bytes())["counts"])
+rows=b.load(root,"holdout",modes)
+shared=set(a.jobs('holdout')) & set(b.jobs('holdout'))
+print(modes,len(shared))
+s,cases=b.describe([x for x in rows if tuple(x["args"]) not in shared],modes)
+print(s['n'],s['counts'])
+```
+
 [协议](PROTOCOL.md) · [冻结选择](FROZEN.md) · [开发](dev/summary.json) · [留出](holdout/summary.json) · [历史回放](historical/summary.json)
 
 基于最新已审核主线 `8ddc54e`，保持 alpha.15 的原即时停臂开爪、触觉延迟

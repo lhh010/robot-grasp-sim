@@ -6,6 +6,30 @@ from robot_grasp.so101 import normal_release_motion as r
 
 
 class NormalReleaseMotionTests(unittest.TestCase):
+    def assert_summary(self,actual,expected,path=()):
+        # Cross-platform arccos rounding affects only angle diagnostics.
+        if actual==expected:
+            return
+        if isinstance(expected,dict):
+            self.assertEqual(actual.keys(),expected.keys(),path)
+            for k in expected:
+                self.assert_summary(actual[k],expected[k],path+(k,))
+        elif isinstance(expected,list):
+            self.assertEqual(len(actual),len(expected),path)
+            for i,(a,b) in enumerate(zip(actual,expected)):
+                self.assert_summary(a,b,path+(i,))
+        elif ("rotation_deg" in path and isinstance(expected,float)
+              and isinstance(actual,float)):
+            self.assertAlmostEqual(actual,expected,delta=1e-14,msg=path)
+        else:
+            self.assertEqual(actual,expected,path)
+
+    def test_rotation_tolerance_is_local(self):
+        self.assert_summary({"rotation_deg":1.+1e-15},{"rotation_deg":1.})
+        for k,d in (("rotation_deg",1e-10),("rise_mm",1e-15),("collision",1.)):
+            with self.assertRaises(AssertionError):
+                self.assert_summary({k:1.+d},{k:1.})
+
     def test_eligibility_includes_earlier_stop_but_not_alarm(self):
         base=dict(released=False,intervention=dict(abort=None),stop=True)
         self.assertTrue(r.eligible(base))
@@ -41,7 +65,7 @@ class NormalReleaseMotionTests(unittest.TestCase):
                 self.assertTrue((path/"summary.json").is_file())
                 import json
                 rows=r.load(path,split)
-                self.assertEqual(r.summarize(rows),json.loads((path/"summary.json").read_text()))
+                self.assert_summary(r.summarize(rows),json.loads((path/"summary.json").read_text()))
                 for row in rows:
                     for lane in row["runs"][1:]:
                         s=lane["motion"]["samples"]
