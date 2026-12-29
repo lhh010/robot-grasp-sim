@@ -1,0 +1,16 @@
+--- a/robot_grasp/so101/burst_warning.py
++++ b/robot_grasp/so101/burst_warning.py
+@@ -54,8 +54,11 @@
+         received = mask(trace,keep,deadline,ms)
+         hits = [b.detect(trace,received,noise,end,i) for i in (0,1)]
+         times = [(hit or {}).get("usable") for hit in hits]
+-        if not ms and hits!=[ref["adjacent"],ref["gap1"]]:
+-            raise ValueError("unmodified channel changed")
++        if not ms:
++            for hit,key in zip(hits,MODES[:2]):
++                scored = dict(hit,lead_ms=2*(deadline+1-hit["usable"])) if hit else None
++                if scored!=ref[key]:
++                    raise ValueError("unmodified channel changed")
+         single = bilateral(trace,received,noise,end)
+         times.append(min((x for x in (single,times[1]) if x is not None),default=None))
+         report[str(ms)] = {key:2*(deadline+1-t) if t is not None else None
