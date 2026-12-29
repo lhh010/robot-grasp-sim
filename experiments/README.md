@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.31 | 双指瞬态误警鉴别 | [协议、数据与复现](bilateral_confirm/) |
 | v1.0-alpha.30 | 突发缺包压力测试 | [协议、数据与复现](burst_warning/) |
 | v1.0-alpha.29 | 有界缺包预警 | [协议、数据与复现](bounded_gap/) |
 | v1.0-alpha.28 | 双包载荷与开度证据（未采用） | [冻结规则、独立留出、历史及短窗复核](dual_packet_evidence/) |
