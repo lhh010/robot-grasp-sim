@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.24 | 新种子复验 | [协议、数据与复现](relief_replication/) |
 | v1.0-alpha.23 | 卸载时序复核 | [协议、数据与复现](relief_timing/) |
 | v1.0-alpha.22 | 卸载幅度对照 | [协议、数据与复现](relief_amplitude/) |
 | v1.0-alpha.21 | 放置后微量卸载 | [协议、数据与复现](load_relief/) |
