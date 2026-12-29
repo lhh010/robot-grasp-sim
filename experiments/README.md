@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.32 | 双指冲击延迟确认 | [协议、数据与复现](pending_impact/) |
 | v1.0-alpha.31 | 双指瞬态误警鉴别 | [协议、数据与复现](bilateral_confirm/) |
 | v1.0-alpha.30 | 突发缺包压力测试 | [协议、数据与复现](burst_warning/) |
 | v1.0-alpha.29 | 有界缺包预警 | [协议、数据与复现](bounded_gap/) |
