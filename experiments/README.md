@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.25 | 正常释放延迟与物体运动 | [新初态配对、接触运动与复现](normal_release_motion/) |
 | v1.0-alpha.24 | 新种子复验 | [协议、数据与复现](relief_replication/) |
 | v1.0-alpha.23 | 卸载时序复核 | [协议、数据与复现](relief_timing/) |
 | v1.0-alpha.22 | 卸载幅度对照 | [协议、数据与复现](relief_amplitude/) |

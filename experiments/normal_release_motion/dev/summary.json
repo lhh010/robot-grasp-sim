@@ -1,0 +1,801 @@
+{
+  "actual": 98,
+  "counts": {
+    "abort": 29,
+    "collision": 2,
+    "eligible": 1,
+    "high": 5,
+    "release_failure": 2,
+    "safe": 26,
+    "strict": 34
+  },
+  "groups": {
+    "all": {
+      "hold": {
+        "before_separation": {
+          "rise_mm": {
+            "max": 0.010819689706488556,
+            "median": 0.010819689706488556,
+            "min": 0.010819689706488556,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 0.4246674209473992,
+            "median": 0.4246674209473992,
+            "min": 0.4246674209473992,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 0.5941072861927261,
+            "median": 0.5941072861927261,
+            "min": 0.5941072861927261,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 0.18084439496169039,
+            "median": 0.18084439496169039,
+            "min": 0.18084439496169039,
+            "n": 1
+          }
+        },
+        "coherent_sustained": 0,
+        "collision": 0,
+        "contact_motion": {
+          "rise_mm": {
+            "max": 0.010819689706488556,
+            "median": 0.010819689706488556,
+            "min": 0.010819689706488556,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 0.424462227493303,
+            "median": 0.424462227493303,
+            "min": 0.424462227493303,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 0.5937530698567887,
+            "median": 0.5937530698567887,
+            "min": 0.5937530698567887,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 0.1806786894961255,
+            "median": 0.1806786894961255,
+            "min": 0.1806786894961255,
+            "n": 1
+          }
+        },
+        "n": 1,
+        "retreat_bad": 0,
+        "sustained": 0,
+        "sustained_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "whole": {
+          "rise_mm": {
+            "max": 0.010819689706488556,
+            "median": 0.010819689706488556,
+            "min": 0.010819689706488556,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 0.4246674209473992,
+            "median": 0.4246674209473992,
+            "min": 0.4246674209473992,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 0.5941072861927261,
+            "median": 0.5941072861927261,
+            "min": 0.5941072861927261,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 0.18084439496169039,
+            "median": 0.18084439496169039,
+            "min": 0.18084439496169039,
+            "n": 1
+          }
+        }
+      },
+      "reference": {
+        "before_separation": {
+          "rise_mm": {
+            "max": 2.008445485391124,
+            "median": 2.008445485391124,
+            "min": 2.008445485391124,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 7.121999265995488,
+            "median": 7.121999265995488,
+            "min": 7.121999265995488,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 15.026889146450745,
+            "median": 15.026889146450745,
+            "min": 15.026889146450745,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 3.865568468221322,
+            "median": 3.865568468221322,
+            "min": 3.865568468221322,
+            "n": 1
+          }
+        },
+        "coherent_sustained": 1,
+        "collision": 0,
+        "contact_motion": {
+          "rise_mm": {
+            "max": 2.008445485391124,
+            "median": 2.008445485391124,
+            "min": 2.008445485391124,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 7.121999265995488,
+            "median": 7.121999265995488,
+            "min": 7.121999265995488,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 13.451715757067989,
+            "median": 13.451715757067989,
+            "min": 13.451715757067989,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 3.865568468221322,
+            "median": 3.865568468221322,
+            "min": 3.865568468221322,
+            "n": 1
+          }
+        },
+        "n": 1,
+        "retreat_bad": 0,
+        "sustained": 1,
+        "sustained_ms": {
+          "max": 268,
+          "median": 268.0,
+          "min": 268,
+          "n": 1
+        },
+        "whole": {
+          "rise_mm": {
+            "max": 2.008445485391124,
+            "median": 2.008445485391124,
+            "min": 2.008445485391124,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 7.121999265995488,
+            "median": 7.121999265995488,
+            "min": 7.121999265995488,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 101.60642043297076,
+            "median": 101.60642043297076,
+            "min": 101.60642043297076,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 3.865568468221322,
+            "median": 3.865568468221322,
+            "min": 3.865568468221322,
+            "n": 1
+          }
+        }
+      }
+    },
+    "no_prior_collision": {
+      "hold": {
+        "before_separation": {
+          "rise_mm": {
+            "max": 0.010819689706488556,
+            "median": 0.010819689706488556,
+            "min": 0.010819689706488556,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 0.4246674209473992,
+            "median": 0.4246674209473992,
+            "min": 0.4246674209473992,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 0.5941072861927261,
+            "median": 0.5941072861927261,
+            "min": 0.5941072861927261,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 0.18084439496169039,
+            "median": 0.18084439496169039,
+            "min": 0.18084439496169039,
+            "n": 1
+          }
+        },
+        "coherent_sustained": 0,
+        "collision": 0,
+        "contact_motion": {
+          "rise_mm": {
+            "max": 0.010819689706488556,
+            "median": 0.010819689706488556,
+            "min": 0.010819689706488556,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 0.424462227493303,
+            "median": 0.424462227493303,
+            "min": 0.424462227493303,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 0.5937530698567887,
+            "median": 0.5937530698567887,
+            "min": 0.5937530698567887,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 0.1806786894961255,
+            "median": 0.1806786894961255,
+            "min": 0.1806786894961255,
+            "n": 1
+          }
+        },
+        "n": 1,
+        "retreat_bad": 0,
+        "sustained": 0,
+        "sustained_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "whole": {
+          "rise_mm": {
+            "max": 0.010819689706488556,
+            "median": 0.010819689706488556,
+            "min": 0.010819689706488556,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 0.4246674209473992,
+            "median": 0.4246674209473992,
+            "min": 0.4246674209473992,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 0.5941072861927261,
+            "median": 0.5941072861927261,
+            "min": 0.5941072861927261,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 0.18084439496169039,
+            "median": 0.18084439496169039,
+            "min": 0.18084439496169039,
+            "n": 1
+          }
+        }
+      },
+      "reference": {
+        "before_separation": {
+          "rise_mm": {
+            "max": 2.008445485391124,
+            "median": 2.008445485391124,
+            "min": 2.008445485391124,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 7.121999265995488,
+            "median": 7.121999265995488,
+            "min": 7.121999265995488,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 15.026889146450745,
+            "median": 15.026889146450745,
+            "min": 15.026889146450745,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 3.865568468221322,
+            "median": 3.865568468221322,
+            "min": 3.865568468221322,
+            "n": 1
+          }
+        },
+        "coherent_sustained": 1,
+        "collision": 0,
+        "contact_motion": {
+          "rise_mm": {
+            "max": 2.008445485391124,
+            "median": 2.008445485391124,
+            "min": 2.008445485391124,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 7.121999265995488,
+            "median": 7.121999265995488,
+            "min": 7.121999265995488,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 13.451715757067989,
+            "median": 13.451715757067989,
+            "min": 13.451715757067989,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 3.865568468221322,
+            "median": 3.865568468221322,
+            "min": 3.865568468221322,
+            "n": 1
+          }
+        },
+        "n": 1,
+        "retreat_bad": 0,
+        "sustained": 1,
+        "sustained_ms": {
+          "max": 268,
+          "median": 268.0,
+          "min": 268,
+          "n": 1
+        },
+        "whole": {
+          "rise_mm": {
+            "max": 2.008445485391124,
+            "median": 2.008445485391124,
+            "min": 2.008445485391124,
+            "n": 1
+          },
+          "rotation_deg": {
+            "max": 7.121999265995488,
+            "median": 7.121999265995488,
+            "min": 7.121999265995488,
+            "n": 1
+          },
+          "tool_motion_mm": {
+            "max": 101.60642043297076,
+            "median": 101.60642043297076,
+            "min": 101.60642043297076,
+            "n": 1
+          },
+          "unsupported_steps": {
+            "max": 0,
+            "median": 0.0,
+            "min": 0,
+            "n": 1
+          },
+          "xy_mm": {
+            "max": 3.865568468221322,
+            "median": 3.865568468221322,
+            "min": 3.865568468221322,
+            "n": 1
+          }
+        }
+      }
+    },
+    "prior_collision": {
+      "hold": {
+        "before_separation": {
+          "rise_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "rotation_deg": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "tool_motion_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "unsupported_steps": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "xy_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          }
+        },
+        "coherent_sustained": 0,
+        "collision": 0,
+        "contact_motion": {
+          "rise_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "rotation_deg": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "tool_motion_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "unsupported_steps": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "xy_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          }
+        },
+        "n": 0,
+        "retreat_bad": 0,
+        "sustained": 0,
+        "sustained_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "whole": {
+          "rise_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "rotation_deg": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "tool_motion_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "unsupported_steps": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "xy_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          }
+        }
+      },
+      "reference": {
+        "before_separation": {
+          "rise_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "rotation_deg": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "tool_motion_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "unsupported_steps": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "xy_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          }
+        },
+        "coherent_sustained": 0,
+        "collision": 0,
+        "contact_motion": {
+          "rise_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "rotation_deg": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "tool_motion_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "unsupported_steps": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "xy_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          }
+        },
+        "n": 0,
+        "retreat_bad": 0,
+        "sustained": 0,
+        "sustained_ms": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "whole": {
+          "rise_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "rotation_deg": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "tool_motion_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "unsupported_steps": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          },
+          "xy_mm": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "n": 0
+          }
+        }
+      }
+    }
+  },
+  "n": 96,
+  "pairs": [
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        54,
+        53,
+        8351001,
+        145
+      ],
+      "pair": {
+        "hold": {
+          "actual_target_changed": false,
+          "coherent": {
+            "first_ms": null,
+            "recontact": false,
+            "sustained_ms": null
+          },
+          "coherent_contact_motion": {
+            "min_desk_N": 18.17581492639063,
+            "relative_motion_mm": 0.7176832960297718,
+            "rise_mm": 0.010819689706488556,
+            "rotation_deg": 0.424462227493303,
+            "tool_motion_mm": 0.5937530698567887,
+            "unsupported_steps": 0,
+            "xy_mm": 0.1806786894961255
+          },
+          "collision": false,
+          "collision_before_retreat": false,
+          "cutoff_open_mm": 48.42463929606831,
+          "first_ms": null,
+          "first_retreat_bad_ms": null,
+          "max_jaw_normal_N": 18.040535893464664,
+          "recontact": false,
+          "retreat_bad_steps": 0,
+          "stop": false,
+          "sustained_ms": null,
+          "terminal_gap_mm": -5.335518522807304,
+          "terminal_open_mm": 49.06636225509117,
+          "through_separation": {
+            "min_desk_N": 18.17581492639063,
+            "relative_motion_mm": 0.7181260039508841,
+            "rise_mm": 0.010819689706488556,
+            "rotation_deg": 0.4246674209473992,
+            "tool_motion_mm": 0.5941072861927261,
+            "unsupported_steps": 0,
+            "xy_mm": 0.18084439496169039
+          },
+          "while_normal_contact": {
+            "min_desk_N": 18.17581492639063,
+            "relative_motion_mm": 0.7181260039508841,
+            "rise_mm": 0.010819689706488556,
+            "rotation_deg": 0.4246674209473992,
+            "tool_motion_mm": 0.5941072861927261,
+            "unsupported_steps": 0,
+            "xy_mm": 0.18084439496169039
+          },
+          "whole": {
+            "min_desk_N": 18.17581492639063,
+            "relative_motion_mm": 0.7181260039508841,
+            "rise_mm": 0.010819689706488556,
+            "rotation_deg": 0.4246674209473992,
+            "tool_motion_mm": 0.5941072861927261,
+            "unsupported_steps": 0,
+            "xy_mm": 0.18084439496169039
+          }
+        },
+        "reference": {
+          "actual_target_changed": true,
+          "coherent": {
+            "first_ms": 268,
+            "recontact": false,
+            "sustained_ms": 268
+          },
+          "coherent_contact_motion": {
+            "min_desk_N": 6.612286760749257,
+            "relative_motion_mm": 9.669374528369296,
+            "rise_mm": 2.008445485391124,
+            "rotation_deg": 7.121999265995488,
+            "tool_motion_mm": 13.451715757067989,
+            "unsupported_steps": 0,
+            "xy_mm": 3.865568468221322
+          },
+          "collision": false,
+          "collision_before_retreat": false,
+          "cutoff_open_mm": 48.42463929606831,
+          "first_ms": 268,
+          "first_retreat_bad_ms": null,
+          "max_jaw_normal_N": 17.808118577098906,
+          "recontact": false,
+          "retreat_bad_steps": 0,
+          "stop": false,
+          "sustained_ms": 268,
+          "terminal_gap_mm": 95.18436372421614,
+          "terminal_open_mm": 63.98610767676338,
+          "through_separation": {
+            "min_desk_N": 1.1578501157840038,
+            "relative_motion_mm": 11.533750082703138,
+            "rise_mm": 2.008445485391124,
+            "rotation_deg": 7.121999265995488,
+            "tool_motion_mm": 15.026889146450745,
+            "unsupported_steps": 0,
+            "xy_mm": 3.865568468221322
+          },
+          "while_normal_contact": {
+            "min_desk_N": 6.612286760749257,
+            "relative_motion_mm": 9.994209016341863,
+            "rise_mm": 2.008445485391124,
+            "rotation_deg": 7.121999265995488,
+            "tool_motion_mm": 13.759066797768233,
+            "unsupported_steps": 0,
+            "xy_mm": 3.865568468221322
+          },
+          "whole": {
+            "min_desk_N": 1.1578501157840038,
+            "relative_motion_mm": 100.76923748767197,
+            "rise_mm": 2.008445485391124,
+            "rotation_deg": 7.121999265995488,
+            "tool_motion_mm": 101.60642043297076,
+            "unsupported_steps": 0,
+            "xy_mm": 3.865568468221322
+          }
+        }
+      }
+    }
+  ]
+}
