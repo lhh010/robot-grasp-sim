@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.23 | 卸载时序复核 | [协议、数据与复现](relief_timing/) |
 | v1.0-alpha.22 | 卸载幅度对照 | [协议、数据与复现](relief_amplitude/) |
 | v1.0-alpha.21 | 放置后微量卸载 | [协议、数据与复现](load_relief/) |
 | v1.0-alpha.20 | 开爪受阻的法向/切向广义约束归因 | [协议、双时间戳、配对与力投影](jaw_constraint_audit/) |
