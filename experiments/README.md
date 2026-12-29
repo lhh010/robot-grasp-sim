@@ -5,6 +5,8 @@
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
 | v1.0-alpha.20 | 开爪受阻的法向/切向广义约束归因 | [协议、双时间戳、配对与力投影](jaw_constraint_audit/) |
+| v1.0-alpha.19 | 撤离准入窗口与实际释放失败归因 | [协议、实际配对、门槛与接触证据](withdrawal_admission_audit/) |
+| v1.0-alpha.18 | 撤离首段 IK 归因与有限前缀 | [协议、配对、关节审计](withdrawal_ik_prefix/) |
 | v1.0-alpha.17 | 撤离传感超时后一次有限恢复 | [协议、配对和因果审计](withdrawal_timeout_recovery/) |
 | v1.0-alpha.16 | 选择性误警确认（未采用） | [协议、三组实跑与反例](selective_confirmation/) |
 | v1.0-alpha.15 | 有界失载撤离 | [冻结协议、配对和复现](guarded_withdrawal/) |

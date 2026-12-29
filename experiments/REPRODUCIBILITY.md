@@ -1,6 +1,14 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.17。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.20。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.18 至 alpha.20
+
+三组独立实验沿用 alpha.15 的即时报警和撤离控制。依次复核[逆运动学](withdrawal_ik_prefix/)、[撤离条件](withdrawal_admission_audit/)和[开爪约束](jaw_constraint_audit/)。alpha.19 保留未进入物理执行的感知拒绝，见[冻结后记账修订](withdrawal_admission_audit/FROZEN_AMENDMENT.md)。
+
+```powershell
+& .\.venv\Scripts\python.exe -m unittest tests.test_withdrawal_ik_prefix tests.test_withdrawal_admission_audit tests.test_jaw_constraint_audit
+```
 
 ## v1.0-alpha.12 至 alpha.17
 

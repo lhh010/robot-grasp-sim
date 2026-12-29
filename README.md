@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.17
+# 五机械臂桌面抓取仿真 · v1.0-alpha.20
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.17 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.20 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -12,7 +12,7 @@
 |---|---|
 | ![WidowX 250S 搬运马克杯](experiments/transfer/wx250s.png) | ![SO-101 搬运马克杯](experiments/transfer/so101.png) |
 
-## 最新实验 · SO-101 撤离超时后怎么办？
+## 实验重放 · SO-101 撤离超时后怎么办？
 
 夹爪撤离时如果触觉数据中断，机械臂先停住。等到关节稳定，并收到停下后采集的两组有效读数，才允许向原终点重新规划一次。再次超时就停止。
 
@@ -65,6 +65,9 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.20 开爪受阻](experiments/jaw_constraint_audit/) | 28 次释放失败中有 24 次出现切向阻力主导的饱和样本，692 次成功释放中未观察到。属于事后诊断。 |
+| [alpha.19 撤离条件](experiments/withdrawal_admission_audit/) | 720 个初态中保留 12 次感知拒绝，708 对执行结果一致。两次报警后开爪受阻。 |
+| [alpha.18 逆运动学](experiments/withdrawal_ik_prefix/) | 16 次使用原路径的可达部分，安全退出仍为 198/222，未启用。 |
 | [alpha.17 超时恢复](experiments/withdrawal_timeout_recovery/) | 超时后最多重规划一次，9 次超时中的安全退出从 5 次增至 7 次。 |
 | [alpha.16 报警确认](experiments/selective_confirmation/) | 等待确认没有减少误警，碰撞从 15 次增至 16 次，未采用。 |
 | [alpha.15 有界撤离](experiments/guarded_withdrawal/) | 停臂松爪后增加一次受限撤离，235 次中止中的安全退出从 185 次增至 212 次。 |
