@@ -1,0 +1,3421 @@
+{
+  "actual": 96,
+  "cases": [
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451000,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451001,
+        145
+      ],
+      "collision": true,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": 0.2733715261301981,
+        "min_N": 15.919154433633516,
+        "ratio": 0.8987359622610106
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 188,
+      "pair": {
+        "first": {
+          "arrival": 3531,
+          "force_N": [
+            18.143721551220036,
+            16.15178135073125
+          ],
+          "opening_mm": 23.93937935481931,
+          "source": 3511
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3541,
+          "force_N": [
+            17.71282679462901,
+            15.919154433633516
+          ],
+          "opening_mm": 24.212750880949507,
+          "source": 3521
+        },
+        "usable": 3542
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451002,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        37,
+        38,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451000,
+        145
+      ],
+      "collision": true,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": 0.22415514062683256,
+        "min_N": 10.768694336017983,
+        "ratio": 0.5134221155171056
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 268,
+      "pair": {
+        "first": {
+          "arrival": 3491,
+          "force_N": [
+            18.306432916888966,
+            11.590444786938676
+          ],
+          "opening_mm": -0.08867573639260305,
+          "source": 3471
+        },
+        "predecessor": "low",
+        "second": {
+          "arrival": 3501,
+          "force_N": [
+            20.97434841732914,
+            10.768694336017983
+          ],
+          "opening_mm": 0.1354794042342295,
+          "source": 3481
+        },
+        "usable": 3502
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451001,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451002,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        46,
+        47,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451000,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451001,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": 0.0848521711099437,
+        "min_N": 11.69238709770049,
+        "ratio": 0.5742475684856972
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 188,
+      "pair": {
+        "first": {
+          "arrival": 3531,
+          "force_N": [
+            20.80821965251787,
+            11.284914934825423
+          ],
+          "opening_mm": 24.404896858325984,
+          "source": 3511
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3541,
+          "force_N": [
+            20.36123048554399,
+            11.69238709770049
+          ],
+          "opening_mm": 24.489749029435927,
+          "source": 3521
+        },
+        "usable": 3542
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451002,
+        145
+      ],
+      "collision": true,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        52,
+        51,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451000,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451001,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": -0.2525199195847989,
+        "min_N": 2.1000165327787466,
+        "ratio": 0.08033758040588236
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 308,
+      "pair": {
+        "first": {
+          "arrival": 3471,
+          "force_N": [
+            21.4957069261798,
+            17.75152511018151
+          ],
+          "opening_mm": 51.02796230249987,
+          "source": 3451
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3481,
+          "force_N": [
+            2.1000165327787466,
+            26.13990267280918
+          ],
+          "opening_mm": 50.775442382915074,
+          "source": 3461
+        },
+        "usable": 3482
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451002,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "box",
+        56,
+        57,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": 0.2822818163231524,
+        "min_N": 12.746781897061759,
+        "ratio": 0.6844542493692524
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 228,
+      "pair": {
+        "first": {
+          "arrival": 3511,
+          "force_N": [
+            18.78929140134503,
+            12.703530936657495
+          ],
+          "opening_mm": 29.440527477600924,
+          "source": 3491
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3521,
+          "force_N": [
+            18.623278193989368,
+            12.746781897061759
+          ],
+          "opening_mm": 29.722809293924076,
+          "source": 3501
+        },
+        "usable": 3522
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451000,
+        145
+      ],
+      "collision": true,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": -0.25796355147773836,
+        "min_N": 14.752414665163487,
+        "ratio": 0.7737082001818387
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 228,
+      "pair": {
+        "first": {
+          "arrival": 3511,
+          "force_N": [
+            14.254103828166746,
+            14.865737351685603
+          ],
+          "opening_mm": -0.18130072041857054,
+          "source": 3491
+        },
+        "predecessor": "low",
+        "second": {
+          "arrival": 3521,
+          "force_N": [
+            19.067155630115256,
+            14.752414665163487
+          ],
+          "opening_mm": -0.4392642718963089,
+          "source": 3501
+        },
+        "usable": 3522
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451001,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451002,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        37,
+        38,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451000,
+        145
+      ],
+      "collision": true,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451001,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": -0.10271017179446673,
+        "min_N": 11.386522783215524,
+        "ratio": 0.5365042210267752
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 268,
+      "pair": {
+        "first": {
+          "arrival": 3491,
+          "force_N": [
+            18.919852942267994,
+            11.834204941328458
+          ],
+          "opening_mm": 15.410320185932127,
+          "source": 3471
+        },
+        "predecessor": "low",
+        "second": {
+          "arrival": 3501,
+          "force_N": [
+            21.223547433464198,
+            11.386522783215524
+          ],
+          "opening_mm": 15.30761001413766,
+          "source": 3481
+        },
+        "usable": 3502
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451002,
+        145
+      ],
+      "collision": true,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": -4.234965539077905,
+        "min_N": 0.5913025755012107,
+        "ratio": 0.18846869357083781
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 228,
+      "pair": {
+        "first": {
+          "arrival": 3511,
+          "force_N": [
+            21.01115475925146,
+            12.18738320725108
+          ],
+          "opening_mm": 12.263677259903279,
+          "source": 3491
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3521,
+          "force_N": [
+            0.5913025755012107,
+            3.13740475565489
+          ],
+          "opening_mm": 8.028711720825374,
+          "source": 3501
+        },
+        "usable": 3522
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        47,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451000,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": 4.871537707336017,
+        "min_N": 1.9221937444184873,
+        "ratio": 0.09736939365276281
+      },
+      "group": "released",
+      "high": true,
+      "lead_ms": 228,
+      "pair": {
+        "first": {
+          "arrival": 3511,
+          "force_N": [
+            26.76300587869185,
+            0.9315466879713782
+          ],
+          "opening_mm": 38.43351621000225,
+          "source": 3491
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3521,
+          "force_N": [
+            19.74125207427484,
+            1.9221937444184873
+          ],
+          "opening_mm": 43.30505391733827,
+          "source": 3501
+        },
+        "usable": 3522
+      },
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451001,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": -0.7365201367809959,
+        "min_N": 11.611048188271806,
+        "ratio": 0.5193816898568729
+      },
+      "group": "released",
+      "high": true,
+      "lead_ms": 268,
+      "pair": {
+        "first": {
+          "arrival": 3491,
+          "force_N": [
+            23.13491625911191,
+            14.122180596594207
+          ],
+          "opening_mm": 46.15899737201591,
+          "source": 3471
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3501,
+          "force_N": [
+            22.35552083376579,
+            11.611048188271806
+          ],
+          "opening_mm": 45.422477235234915,
+          "source": 3481
+        },
+        "usable": 3502
+      },
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451002,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        52,
+        51,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": -0.7457855429663027,
+        "min_N": 11.055005762606436,
+        "ratio": 0.5163633719518398
+      },
+      "group": "released",
+      "high": true,
+      "lead_ms": 288,
+      "pair": {
+        "first": {
+          "arrival": 3481,
+          "force_N": [
+            17.561296464480765,
+            12.624419830193666
+          ],
+          "opening_mm": 39.89827588269566,
+          "source": 3461
+        },
+        "predecessor": "low",
+        "second": {
+          "arrival": 3491,
+          "force_N": [
+            21.409353108875266,
+            11.055005762606436
+          ],
+          "opening_mm": 39.152490339729354,
+          "source": 3471
+        },
+        "usable": 3492
+      },
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451000,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451000,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": -0.18309341089449305,
+        "min_N": 0.02010780662694957,
+        "ratio": 0.0007590638334612075
+      },
+      "group": "released",
+      "high": true,
+      "lead_ms": 308,
+      "pair": {
+        "first": {
+          "arrival": 3471,
+          "force_N": [
+            21.132338035355417,
+            13.634193008195474
+          ],
+          "opening_mm": 46.975265803037125,
+          "source": 3451
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3481,
+          "force_N": [
+            26.490270963459352,
+            0.02010780662694957
+          ],
+          "opening_mm": 46.79217239214263,
+          "source": 3461
+        },
+        "usable": 3482
+      },
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451001,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451001,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451002,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451002,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451003,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451003,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "alarm",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451004,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451004,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": true,
+        "min_0.25": true,
+        "min_0.5_or_gap_0": true
+      },
+      "features": {
+        "aperture_delta_mm": 0.1902239939528556,
+        "min_N": 9.246924845561498,
+        "ratio": 0.6286526132229743
+      },
+      "group": "failed",
+      "high": true,
+      "lead_ms": 288,
+      "pair": {
+        "first": {
+          "arrival": 3481,
+          "force_N": [
+            18.414686877933637,
+            10.146278874255884
+          ],
+          "opening_mm": 35.024861926149484,
+          "source": 3461
+        },
+        "predecessor": "missing",
+        "second": {
+          "arrival": 3491,
+          "force_N": [
+            14.709117008445082,
+            9.246924845561498
+          ],
+          "opening_mm": 35.21508592010234,
+          "source": 3471
+        },
+        "usable": 3492
+      },
+      "strict": false
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451005,
+        135
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": false,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    },
+    {
+      "actual": 1,
+      "args": [
+        "dev",
+        "cylinder",
+        56,
+        57,
+        8451005,
+        145
+      ],
+      "collision": false,
+      "decisions": {
+        "baseline": false,
+        "min_0.25": false,
+        "min_0.5_or_gap_0": false
+      },
+      "features": null,
+      "group": "released",
+      "high": true,
+      "lead_ms": null,
+      "pair": null,
+      "strict": true
+    }
+  ],
+  "fixed": "min_0.5_or_gap_0",
+  "groups": {
+    "all": {
+      "baseline": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 37,
+            "n": 37,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 9,
+            "max_ms": 308,
+            "median_ms": 228.0,
+            "min_ms": 188,
+            "miss": 0,
+            "n": 9,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 4,
+            "max_ms": 308,
+            "median_ms": 278.0,
+            "min_ms": 228,
+            "miss": 46,
+            "n": 50,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          }
+        }
+      },
+      "min_0.25": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 37,
+            "n": 37,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 9,
+            "max_ms": 308,
+            "median_ms": 228.0,
+            "min_ms": 188,
+            "miss": 0,
+            "n": 9,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 3,
+            "max_ms": 288,
+            "median_ms": 268.0,
+            "min_ms": 228,
+            "miss": 47,
+            "n": 50,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              3.0
+            ],
+            "removed": 1
+          }
+        }
+      },
+      "min_0.5_or_gap_0": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 37,
+            "n": 37,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 9,
+            "max_ms": 308,
+            "median_ms": 228.0,
+            "min_ms": 188,
+            "miss": 0,
+            "n": 9,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 4,
+            "max_ms": 308,
+            "median_ms": 278.0,
+            "min_ms": 228,
+            "miss": 46,
+            "n": 50,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          }
+        }
+      }
+    },
+    "cylinder_145": {
+      "baseline": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 14,
+            "n": 14,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 4,
+            "max_ms": 288,
+            "median_ms": 248.0,
+            "min_ms": 228,
+            "miss": 0,
+            "n": 4,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 4,
+            "max_ms": 308,
+            "median_ms": 278.0,
+            "min_ms": 228,
+            "miss": 2,
+            "n": 6,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          }
+        }
+      },
+      "min_0.25": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 14,
+            "n": 14,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 4,
+            "max_ms": 288,
+            "median_ms": 248.0,
+            "min_ms": 228,
+            "miss": 0,
+            "n": 4,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 3,
+            "max_ms": 288,
+            "median_ms": 268.0,
+            "min_ms": 228,
+            "miss": 3,
+            "n": 6,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              3.0
+            ],
+            "removed": 1
+          }
+        }
+      },
+      "min_0.5_or_gap_0": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 14,
+            "n": 14,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 4,
+            "max_ms": 288,
+            "median_ms": 248.0,
+            "min_ms": 228,
+            "miss": 0,
+            "n": 4,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 4,
+            "max_ms": 308,
+            "median_ms": 278.0,
+            "min_ms": 228,
+            "miss": 2,
+            "n": 6,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          }
+        }
+      }
+    },
+    "other": {
+      "baseline": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 23,
+            "n": 23,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 5,
+            "max_ms": 308,
+            "median_ms": 228.0,
+            "min_ms": 188,
+            "miss": 0,
+            "n": 5,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 44,
+            "n": 44,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          }
+        }
+      },
+      "min_0.25": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 23,
+            "n": 23,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 5,
+            "max_ms": 308,
+            "median_ms": 228.0,
+            "min_ms": 188,
+            "miss": 0,
+            "n": 5,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 44,
+            "n": 44,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          }
+        }
+      },
+      "min_0.5_or_gap_0": {
+        "groups": {
+          "alarm": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 23,
+            "n": 23,
+            "short": 0
+          },
+          "early": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "failed": {
+            "hits": 5,
+            "max_ms": 308,
+            "median_ms": 228.0,
+            "min_ms": 188,
+            "miss": 0,
+            "n": 5,
+            "short": 0
+          },
+          "reject": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 0,
+            "n": 0,
+            "short": 0
+          },
+          "released": {
+            "hits": 0,
+            "max_ms": null,
+            "median_ms": null,
+            "min_ms": null,
+            "miss": 44,
+            "n": 44,
+            "short": 0
+          }
+        },
+        "paired": {
+          "alarm": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "failed": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          },
+          "released": {
+            "by_seed": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "removed": 0
+          }
+        }
+      }
+    }
+  },
+  "n": 96,
+  "seeds": [
+    8451000,
+    8451001,
+    8451002,
+    8451003,
+    8451004,
+    8451005
+  ],
+  "selected": "min_0.25"
+}
