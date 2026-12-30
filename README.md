@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.36
+# 五机械臂桌面抓取仿真 · v1.0-alpha.37
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.36 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.37 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -83,6 +83,7 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.37 深度候选宽度边界](experiments/width_boundary/) | 60 mm 的 48 个初态均拒绝，44 个因像素补偿改变判定。58、59 mm 另有 6 次方盒拒绝。 |
 | [alpha.36 闭合与接触时序](experiments/contact_closure/) | 压力下单包联合在 10/15 次失败稳定提前，成功提前 4/142。连续确认漏掉一次原本可救回的预警。 |
 | [alpha.35 放置闭合时序](experiments/placement_closure_chronology/) | 20 次静默失败中 15 次提前至少 60 ms，153 次成功释放中 3 次也提前。另有 72 次感知拒绝。 |
 | [alpha.34 搬运开度参考](experiments/carry_reference_audit/) | 37 个补充事件中可用参考从 33 增至 37，配对 AUC 仍为 0.670。 |
