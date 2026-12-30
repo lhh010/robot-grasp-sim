@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.56
+# 五机械臂桌面抓取仿真 · v1.0-alpha.57
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.56 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.57 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -11,6 +11,14 @@
 | WidowX 250S | SO-101 + Parallel80 |
 |---|---|
 | ![WidowX 250S 搬运马克杯](experiments/transfer/wx250s.png) | ![SO-101 搬运马克杯](experiments/transfer/so101.png) |
+
+## SO-101 触觉与夹持力
+
+[刚性件夹力对照](experiments/rigid_drive/)中，0.95 N 严格成功 120/120。[跨表面复验](experiments/surface_drive/)发现，摩擦较大时 0.85 N 也能达到 72/72，且累计接触载荷更低。
+
+[闭合触觉选档](experiments/tactile_drive/)在另一组 120 个初态上有 6 次退步，全部发生在 155 g 物品上。[抬升时机分析](experiments/tactile_timing/)显示，等到 400 ms 仍有 26/60 件重物被误判为轻物。保持原演示默认控制，两个近邻模型仅用于离线分析。
+
+![固定夹持力下不同时刻的轻重分类结果](experiments/tactile_timing/timing.svg)
 
 ## SO-101 八路放置对照
 
@@ -95,6 +103,7 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.57 触觉辨识时机](experiments/tactile_timing/) | 历史交叉验证正确数从闭合时的 62 增至抬升 400 ms 后的 78/120，仍将 26/60 重物误判为轻物，不用于降档。 |
 | [alpha.56 闭合触觉选档](experiments/tactile_drive/) | 两个离线近邻模型均 114/120，固定 0.95 N 为 120/120。六维模型共同成功冲量低 2.3%，六次退步均在重物组，不采用。 |
 | [alpha.55 重物夹力跨表面复验](experiments/surface_drive/) | 原表面三档严格成功 37、67、72/72。较高摩擦上三档均 72/72，0.85 N 冲量最低。 |
 | [alpha.54 刚性重盒夹持力](experiments/rigid_drive/) | 0.85、0.90、0.95 N 严格成功 49、103、120/120。最高档无碰撞，49 个共同成功初态平均法向冲量增加 10.6%。 |
