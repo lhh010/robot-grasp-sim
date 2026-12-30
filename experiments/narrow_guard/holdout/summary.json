@@ -1,0 +1,7904 @@
+{
+  "cases": [
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100100,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4451459306468517,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4451459306468517,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100100,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244560978639348,
+            0.03086478475400858,
+            0.09124336668550816,
+            1.4491602105000694,
+            -0.8652539482619631
+          ],
+          "planned": [
+            -0.7244529865782448,
+            0.034051654191793054,
+            0.11693078688987324,
+            1.4230305385692696,
+            -0.8652536270174512
+          ],
+          "step": 3342
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3342
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 64.15968698247033,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3465
+        },
+        "other": false,
+        "peak": 1.384411688301879,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 91.31792051939023,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.384411688301879,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.028499068867444702,
+          0.011748353719792956
+        ],
+        "gap_mm": 30.48935507541423,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 34.51475338930517,
+        "source_phase": "place",
+        "source_step": 3321,
+        "step": 3341,
+        "usable": 3342
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100100,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3898610617239087,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3898610617239087,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100101,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4477974747476976,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4477974747476976,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100101,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.724452445901016,
+            0.04289112157286299,
+            0.16006736895178952,
+            1.3683495300690662,
+            -0.8693954230731314
+          ],
+          "planned": [
+            -0.7244529976539127,
+            0.049329237290330265,
+            0.18700195353200985,
+            1.3382715762661126,
+            -0.8693954734560438
+          ],
+          "step": 3422
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3422
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 23.032585652641085,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3541
+        },
+        "other": false,
+        "peak": 1.379998763529677,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 80.48807942810302,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.379998763529677,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.048430032168285835,
+          0.0
+        ],
+        "gap_mm": 29.706418251876837,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 34.925078734139134,
+        "source_phase": "place",
+        "source_step": 3401,
+        "step": 3421,
+        "usable": 3422
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100101,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.40062477353554,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.40062477353554,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100102,
+        145
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244484173379505,
+            0.06568006914291129,
+            0.22727460697172713,
+            1.2783973113639093,
+            -0.6757733063026204
+          ],
+          "planned": [
+            -0.7244530073316682,
+            0.0770877071271804,
+            0.25211602140001904,
+            1.245879432879077,
+            -0.675773490704421
+          ],
+          "step": 3502
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3502
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4427601128313459,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 67.6885701711928,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4427601128313459,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.022883090714381514,
+          0.03812694606287177
+        ],
+        "gap_mm": 30.808282923889557,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 34.6337912699154,
+        "source_phase": "place",
+        "source_step": 3481,
+        "step": 3501,
+        "usable": 3502
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100102,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.475482043421009,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.475482043421009,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100102,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4541488149809834,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4541488149809834,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100103,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4819702928475273,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4819702928475273,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100103,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4307174968078538,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4307174968078538,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100103,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3815011295183217,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3815011295183217,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100104,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4031312350942975,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4031312350942975,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100104,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4652193817978185,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4652193817978185,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100104,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4293034668628715,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4293034668628715,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100105,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4333739779430337,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4333739779430337,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100105,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7245143756038569,
+            0.028178914739406077,
+            -0.04629775434340378,
+            1.5890000923323704,
+            -0.5587260005746901
+          ],
+          "planned": [
+            -0.7244550670738288,
+            0.02778629908656166,
+            -0.03781448891069043,
+            1.5816196469745962,
+            -0.5586675200107382
+          ],
+          "step": 3122
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3122
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3164
+        },
+        "other": false,
+        "peak": 1.3912997107179388,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3912997107179388,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.03303838352410169,
+          0.024385377465352878
+        ],
+        "gap_mm": 10.61900760236752,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 34.51335442709122,
+        "source_phase": "place",
+        "source_step": 3101,
+        "step": 3121,
+        "usable": 3122
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100105,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4496437136551406,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4496437136551406,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100106,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4908772889997026,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4908772889997026,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100106,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244642135951677,
+            0.026688599006025587,
+            0.02053824083127079,
+            1.5239774418807928,
+            -0.8323782628274276
+          ],
+          "planned": [
+            -0.7244529733338128,
+            0.027232933640281475,
+            0.041935738856254456,
+            1.5040183104594937,
+            -0.832375332514879
+          ],
+          "step": 3252
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3252
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 73.92317716079907,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3366
+        },
+        "other": false,
+        "peak": 1.4126015983082763,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4126015983082763,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.0,
+          0.021058221994774216
+        ],
+        "gap_mm": 28.56857223194722,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 34.710108879067214,
+        "source_phase": "place",
+        "source_step": 3231,
+        "step": 3251,
+        "usable": 3252
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100106,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3527326431206488,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3527326431206488,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100107,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4161472943439697,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4161472943439697,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100107,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4736503255386944,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4736503255386944,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100107,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5086492008636954,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5086492008636954,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100108,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5608971248405519,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5608971248405519,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100108,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4375273779691786,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4375273779691786,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100108,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4503225010475669,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4503225010475669,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100109,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.470695896895127,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.470695896895127,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100109,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7245309667440335,
+            0.028315218399817377,
+            -0.048828160940328796,
+            1.5913996494752263,
+            -1.0398278584748395
+          ],
+          "planned": [
+            -0.7244554150618417,
+            0.027931267639670156,
+            -0.04163625399074386,
+            1.585150173240634,
+            -1.039755615833646
+          ],
+          "step": 3112
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3112
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3226
+        },
+        "other": false,
+        "peak": 1.3751841866059489,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3751841866059489,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.017798880727790907,
+          0.01627897973151534
+        ],
+        "gap_mm": 28.77461733887443,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 34.738694738562764,
+        "source_phase": "place",
+        "source_step": 3091,
+        "step": 3111,
+        "usable": 3112
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100109,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.302479730701599,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.302479730701599,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100110,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4384099852889367,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4384099852889367,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100110,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4042075231904585,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4042075231904585,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100110,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3407745204425772,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3407745204425772,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100111,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4964511431683931,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4964511431683931,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100111,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7246202757017703,
+            0.02859866319706066,
+            -0.05389125779542843,
+            1.5960742841277207,
+            -0.9839676306152244
+          ],
+          "planned": [
+            -0.724456949560034,
+            0.02824275977484808,
+            -0.05061278340828441,
+            1.5933639197755287,
+            -0.983831361092259
+          ],
+          "step": 3082
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3082
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.382371317290737,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.382371317290737,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.0,
+          0.03381826407073782
+        ],
+        "gap_mm": 24.066602834992274,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 30.502508106727547,
+        "source_phase": "place",
+        "source_step": 3061,
+        "step": 3081,
+        "usable": 3082
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        35,
+        37,
+        9100111,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4757756403512272,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4757756403512272,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100100,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5027705169109442,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5027705169109442,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100100,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7245141878124689,
+            0.028169378395828736,
+            -0.0463379510716993,
+            1.589048787924129,
+            -0.8650330179227518
+          ],
+          "planned": [
+            -0.724455278947073,
+            0.02778111730665722,
+            -0.03792512635211263,
+            1.5817267468872858,
+            -0.8649756004864727
+          ],
+          "step": 3122
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3122
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4123322924349129,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4123322924349129,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.03009627023591186,
+          0.027923857639533617
+        ],
+        "gap_mm": 9.584173216771383,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 25.08613171611833,
+        "source_phase": "place",
+        "source_step": 3101,
+        "step": 3121,
+        "usable": 3122
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100100,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4430640003416895,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4430640003416895,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100101,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4896741184195674,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4896741184195674,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100101,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244622207224157,
+            0.027221373376939844,
+            0.04200883423166607,
+            1.5019982546423187,
+            -0.8704605495131381
+          ],
+          "planned": [
+            -0.7244529782267809,
+            0.02780145421261249,
+            0.06583183857262731,
+            1.479815694193457,
+            -0.8704589998919579
+          ],
+          "step": 3282
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3282
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 90.8672619239912,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3827091557306455,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 96.40576091313669,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3827091557306455,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.0038002260907333725,
+          0.006035386707851932
+        ],
+        "gap_mm": 31.691550676694156,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.67578041419935,
+        "source_phase": "place",
+        "source_step": 3261,
+        "step": 3281,
+        "usable": 3282
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100101,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4433295495220453,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4433295495220453,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100102,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4688651437090463,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4688651437090463,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100102,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7245169399302643,
+            0.0282013292412963,
+            -0.046333992517326,
+            1.5890546395492888,
+            -0.6758358037036827
+          ],
+          "planned": [
+            -0.7244551218051364,
+            0.027788117374061963,
+            -0.0379371233048848,
+            1.5817334865157129,
+            -0.6757763426817398
+          ],
+          "step": 3122
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3122
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4350883397081216,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4350883397081216,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.00649049647160033,
+          0.01956094222415913
+        ],
+        "gap_mm": 31.936584987207965,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 37.17399689378726,
+        "source_phase": "place",
+        "source_step": 3101,
+        "step": 3121,
+        "usable": 3122
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100102,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4792201584182634,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4792201584182634,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100103,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4608377102555254,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4608377102555254,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100103,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.455661369465994,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.455661369465994,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100103,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.437003148860736,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.437003148860736,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100104,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4295774213243377,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4295774213243377,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100104,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244453867298993,
+            0.12050605858903805,
+            0.31247561451809763,
+            1.1383519612529864,
+            -0.7698345575505574
+          ],
+          "planned": [
+            -0.7244530196564842,
+            0.13830557527343212,
+            0.3322371518964845,
+            1.1048989923470458,
+            -0.7698347382351097
+          ],
+          "step": 3622
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3622
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 71.74986157388871,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3706146711404223,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 51.54091872869765,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3706146711404223,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.023668853242838548,
+          0.0076664061247772
+        ],
+        "gap_mm": 25.6222600660393,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.54679148039688,
+        "source_phase": "place",
+        "source_step": 3601,
+        "step": 3621,
+        "usable": 3622
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100104,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4019182626616027,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4019182626616027,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100105,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4485666378319972,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4485666378319972,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100105,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244614687110468,
+            0.02719980715586254,
+            0.04198943156038247,
+            1.5019987446986132,
+            -0.5586661440512435
+          ],
+          "planned": [
+            -0.7244529782279329,
+            0.02780145167607327,
+            0.06583184242319322,
+            1.4798156924746197,
+            -0.5586647159418876
+          ],
+          "step": 3282
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3282
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 57.63295164302649,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3356
+        },
+        "other": false,
+        "peak": 1.402925940768187,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 96.45474702446802,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.402925940768187,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.0032992802140763555,
+          0.014422822641530901
+        ],
+        "gap_mm": 19.572187298919086,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.87240486556877,
+        "source_phase": "place",
+        "source_step": 3261,
+        "step": 3281,
+        "usable": 3282
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100105,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.429220826211105,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.429220826211105,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100106,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4907240887528985,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4907240887528985,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100106,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244621315728987,
+            0.02721015585948439,
+            0.04199849140696788,
+            1.5019986358516668,
+            -0.8331917873021486
+          ],
+          "planned": [
+            -0.7244529782273831,
+            0.027801452886198563,
+            0.06583184058609759,
+            1.4798156932947195,
+            -0.833190333235938
+          ],
+          "step": 3282
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3282
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 68.97364575361736,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3393
+        },
+        "other": false,
+        "peak": 1.4142074075726865,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 96.41937513020025,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4142074075726865,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.0,
+          0.02696862363395915
+        ],
+        "gap_mm": 28.151997074317528,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.64202182527471,
+        "source_phase": "place",
+        "source_step": 3261,
+        "step": 3281,
+        "usable": 3282
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100106,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3549570754607787,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3549570754607787,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100107,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.444725748666051,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.444725748666051,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100107,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7245009295220592,
+            0.028052370738879607,
+            -0.0434192826123762,
+            1.5862745673782763,
+            -0.4694995677846647
+          ],
+          "planned": [
+            -0.7244546791202362,
+            0.027632281177113232,
+            -0.03375887891883583,
+            1.5778559434110107,
+            -0.46945193484168835
+          ],
+          "step": 3132
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3132
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3158
+        },
+        "other": false,
+        "peak": 1.4267620149520375,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4267620149520375,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.018067606623709376,
+          0.021860073248087017
+        ],
+        "gap_mm": 7.5506877054786425,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.77947106705189,
+        "source_phase": "place",
+        "source_step": 3111,
+        "step": 3131,
+        "usable": 3132
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100107,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4459531486718573,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4459531486718573,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100108,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5992636015283062,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5992636015283062,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100108,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244470474841558,
+            0.07634281693322131,
+            0.2492828600257416,
+            1.245694132440021,
+            -1.0868378181536016
+          ],
+          "planned": [
+            -0.724453010505037,
+            0.08926605556224977,
+            0.2730933680292197,
+            1.2128231441991548,
+            -1.0868380414222845
+          ],
+          "step": 3532
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3532
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3369475393890125,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 61.68183548461308,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3369475393890125,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.035953188301692335,
+          0.004281636294892897
+        ],
+        "gap_mm": 27.244270467779213,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.41265125537173,
+        "source_phase": "place",
+        "source_step": 3511,
+        "step": 3531,
+        "usable": 3532
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100108,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.408865745159933,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.408865745159933,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100109,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4439820115867372,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4439820115867372,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100109,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244490328234858,
+            0.06146547566953735,
+            0.21764064825196572,
+            1.2922405621296493,
+            -1.039752175879781
+          ],
+          "planned": [
+            -0.724453005913071,
+            0.07260491964756746,
+            0.2421673068804146,
+            1.2602392689764128,
+            -1.0397524457633676
+          ],
+          "step": 3492
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3492
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 65.02386962936286,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3302902730744723,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 68.23555358253557,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3302902730744723,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.015213956677819777,
+          0.011350050794970198
+        ],
+        "gap_mm": 32.199313467864876,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.84568322126616,
+        "source_phase": "place",
+        "source_step": 3471,
+        "step": 3491,
+        "usable": 3492
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100109,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3711437016250878,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3711437016250878,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100110,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3858936961532549,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3858936961532549,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100110,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7245264203941109,
+            0.028297628472436807,
+            -0.04884230653755011,
+            1.5914227454496357,
+            -0.38687093184831206
+          ],
+          "planned": [
+            -0.7244557842212469,
+            0.027917171090456647,
+            -0.0417049118446341,
+            1.585223408277068,
+            -0.3868017878837582
+          ],
+          "step": 3112
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3112
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3234
+        },
+        "other": false,
+        "peak": 1.413663649316692,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.413663649316692,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.018201373336198458,
+          0.03971906245072668
+        ],
+        "gap_mm": 29.287368070207865,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 36.83633900662933,
+        "source_phase": "place",
+        "source_step": 3091,
+        "step": 3111,
+        "usable": 3112
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100110,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.335693487420353,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.335693487420353,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100111,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5018166811847056,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5018166811847056,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100111,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3971954586794166,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3971954586794166,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9100111,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4859201428460143,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4859201428460143,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100100,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3972886664399033,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3972886664399033,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100100,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244494500340237,
+            0.06772293345584646,
+            0.2321038065896048,
+            1.2715145194273278,
+            -0.8657615179581202
+          ],
+          "planned": [
+            -0.724453008177814,
+            0.0788419159764171,
+            0.25700597580631607,
+            1.2391999892545067,
+            -0.865761779523544
+          ],
+          "step": 3512
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3512
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 59.25390776955575,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3518044803655627,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 62.52923307959873,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3518044803655627,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.015047912471147673,
+          0.0029510851885971925
+        ],
+        "gap_mm": 33.5310471042616,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.64231253931179,
+        "source_phase": "place",
+        "source_step": 3491,
+        "step": 3511,
+        "usable": 3512
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100100,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5703970942562024,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5703970942562024,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100101,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3487158426677328,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3487158426677328,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100101,
+        150
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": -0.5411920400478943,
+        "high": true,
+        "jaw": null,
+        "other": false,
+        "peak": 12.312628054413501,
+        "place": true,
+        "released": false,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_eligible_window"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": -0.5411920400478943,
+        "high": true,
+        "jaw": null,
+        "other": false,
+        "peak": 12.312628054413501,
+        "place": true,
+        "released": false,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_eligible_window"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100101,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3562490537384417,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3562490537384417,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100102,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5222361992814473,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5222361992814473,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100102,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244590197280807,
+            0.0279363552209328,
+            0.056760688076892066,
+            1.486517091203969,
+            -0.675774414066508
+          ],
+          "planned": [
+            -0.7244529809461108,
+            0.029636055213845734,
+            0.08075866932680947,
+            1.46322684628824,
+            -0.6757734633638572
+          ],
+          "step": 3302
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3302
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 89.62839156333544,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.392591447347837,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 92.233337570836,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.392591447347837,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.011265799949494554,
+          0.016303899023125113
+        ],
+        "gap_mm": 29.406518251158403,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.72995522804113,
+        "source_phase": "place",
+        "source_step": 3281,
+        "step": 3301,
+        "usable": 3302
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100102,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4420404175918695,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4420404175918695,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100103,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4379795160207391,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4379795160207391,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100103,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244545481096893,
+            0.03389005169449249,
+            0.11461407254120845,
+            1.4227839619371603,
+            -0.49183017553081104
+          ],
+          "planned": [
+            -0.7244529907139542,
+            0.03838915774917716,
+            0.14036021934467896,
+            1.3954550436957078,
+            -0.4918300169219075
+          ],
+          "step": 3372
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3372
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 82.32795949738517,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3943347889795472,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 83.20099856773459,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3943347889795472,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.02938739797860762,
+          0.015053828224719606
+        ],
+        "gap_mm": 34.80195133223049,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.68620348209279,
+        "source_phase": "place",
+        "source_step": 3351,
+        "step": 3371,
+        "usable": 3372
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100103,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.420587553417904,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.420587553417904,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100104,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3848854666570278,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3848854666570278,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100104,
+        150
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5365371150416731,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5365371150416731,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100104,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4286769597686275,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4286769597686275,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100105,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4939999545900617,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4939999545900617,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100105,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7245862014468873,
+            0.028501088374424655,
+            -0.05268433399743175,
+            1.5949862338761325,
+            -0.5587844158780148
+          ],
+          "planned": [
+            -0.7244562651861204,
+            0.0281677873979459,
+            -0.0481512985108177,
+            1.5911242643874524,
+            -0.5586689393789517
+          ],
+          "step": 3092
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3092
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4023042732902953,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4023042732902953,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.011795741605598474,
+          0.0039961536003231615
+        ],
+        "gap_mm": 22.54738009769187,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 30.791980997935433,
+        "source_phase": "place",
+        "source_step": 3071,
+        "step": 3091,
+        "usable": 3092
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100105,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4312400884954986,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4312400884954986,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100106,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5575467246221848,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5575467246221848,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100106,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244542068151476,
+            0.036760289128804434,
+            0.131707563201074,
+            1.4028334635207669,
+            -0.8331903830684327
+          ],
+          "planned": [
+            -0.7244529936357038,
+            0.04141297836425244,
+            0.15847198431789938,
+            1.3744496110716222,
+            -0.8331903491765869
+          ],
+          "step": 3392
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3392
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 75.01128233753384,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4637899550345133,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 80.83354089466815,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4637899550345133,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.02650921455657889,
+          0.013235084799233417
+        ],
+        "gap_mm": 35.13347033814052,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.81921844959043,
+        "source_phase": "place",
+        "source_step": 3371,
+        "step": 3391,
+        "usable": 3392
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100106,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.388529021628636,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.388529021628636,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100107,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.434138402118423,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.434138402118423,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100107,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244740429500088,
+            0.02731653253700749,
+            -0.02311583904452364,
+            1.5669197975639015,
+            -0.4694657663735516
+          ],
+          "planned": [
+            -0.7244513865600483,
+            0.02668265843601568,
+            -0.007709543848663864,
+            1.5534594790659113,
+            -0.4694479177106761
+          ],
+          "step": 3182
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3182
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4533757608851985,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4533757608851985,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.011067639887320952,
+          0.01264522419775906
+        ],
+        "gap_mm": 34.588360545787815,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.75997582393444,
+        "source_phase": "place",
+        "source_step": 3161,
+        "step": 3181,
+        "usable": 3182
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100107,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4440772070694674,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4440772070694674,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100108,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5146629146493438,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5146629146493438,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100108,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244571847475426,
+            0.029693349686911476,
+            0.08111530828774823,
+            1.4604446118360805,
+            -1.0881843625027987
+          ],
+          "planned": [
+            -0.7244529851500586,
+            0.03268930710852912,
+            0.1058784138845672,
+            1.4353195673051398,
+            -1.088183909311025
+          ],
+          "step": 3332
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3332
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 71.99341250040068,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3621292029469048,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 89.05565314585921,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3621292029469048,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.01969731199081835,
+          0.010429806219643342
+        ],
+        "gap_mm": 33.88144993499418,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.97537236998117,
+        "source_phase": "place",
+        "source_step": 3311,
+        "step": 3331,
+        "usable": 3332
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100108,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4702349725673645,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4702349725673645,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100109,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4492645042069736,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4492645042069736,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100109,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244488572095998,
+            0.07947055876927558,
+            0.25535660453902054,
+            1.2365395365130047,
+            -1.0397521323759784
+          ],
+          "planned": [
+            -0.7244530114136991,
+            0.09247070780815753,
+            0.2789766511686582,
+            1.2037321550585216,
+            -1.0397524515002365
+          ],
+          "step": 3542
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3542
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 82.14578374428135,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3691
+        },
+        "other": false,
+        "peak": 1.3329322657312384,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 58.03562927782997,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3329322657312384,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.029123395996590196,
+          0.04048906982327144
+        ],
+        "gap_mm": 35.4629390011476,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.726499636076746,
+        "source_phase": "place",
+        "source_step": 3521,
+        "step": 3541,
+        "usable": 3542
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100109,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3687236903247992,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3687236903247992,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100110,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4502700799388764,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4502700799388764,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100110,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.7244641240814108,
+            0.02671999385240126,
+            0.0058299359619866705,
+            1.5386012725082168,
+            -0.3868023435439586
+          ],
+          "planned": [
+            -0.7244529696215248,
+            0.026333180476255588,
+            0.02616649911264284,
+            1.52043987854617,
+            -0.3867980419767604
+          ],
+          "step": 3232
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3232
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 97.84238124586952,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4336137558234814,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 99.27550081275817,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4336137558234814,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.027625679171117263,
+          0.009149613361076498
+        ],
+        "gap_mm": 21.558018755211357,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 38.40060667512623,
+        "source_phase": "place",
+        "source_step": 3211,
+        "step": 3231,
+        "usable": 3232
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100110,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3700303437551051,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3700303437551051,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100111,
+        145
+      ],
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5377282842770652,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.5377282842770652,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "trigger": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100111,
+        150
+      ],
+      "commands": {
+        "arm": {
+          "actual": [
+            -0.724549797153969,
+            0.028394168662757305,
+            -0.05098369610458196,
+            1.5934247187571329,
+            -0.9839174440060234
+          ],
+          "planned": [
+            -0.7244562211952482,
+            0.028043332050051186,
+            -0.045164220221344,
+            1.5884048933003758,
+            -0.9838305006629392
+          ],
+          "step": 3102
+        },
+        "jaw": {
+          "actual": -0.7999999999999999,
+          "planned": -0.85,
+          "step": 3102
+        }
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "gap_mm": 98.29195643039104,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3214
+        },
+        "other": false,
+        "peak": 1.437296769990927,
+        "place": true,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.437296769990927,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": {
+        "force_N": [
+          0.04115005203428803,
+          0.025937075578755776
+        ],
+        "gap_mm": 26.602370048207717,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 35.13111312509146,
+        "source_phase": "place",
+        "source_step": 3081,
+        "step": 3101,
+        "usable": 3102
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        39,
+        41,
+        9100111,
+        155
+      ],
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4530104248293234,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4530104248293234,
+        "place": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "trigger": null
+    }
+  ],
+  "effects": {
+    "early_slow": {
+      "alarm": 72,
+      "collision": 11,
+      "high": 1,
+      "jaw": 11,
+      "other": 0,
+      "place": 108,
+      "released": 107,
+      "safe": 60,
+      "stop": 0,
+      "strict": 36,
+      "success": 36,
+      "withdrawal": {
+        "completed": 3,
+        "ik": 66,
+        "interrupted": 2,
+        "no_alarm": 36,
+        "no_eligible_window": 1
+      }
+    },
+    "false_stops": 0,
+    "guard": {
+      "alarm": 72,
+      "collision": 0,
+      "high": 1,
+      "jaw": 0,
+      "other": 0,
+      "place": 108,
+      "released": 107,
+      "safe": 71,
+      "stop": 0,
+      "strict": 36,
+      "success": 36,
+      "withdrawal": {
+        "ik": 70,
+        "interrupted": 1,
+        "no_alarm": 36,
+        "no_eligible_window": 1
+      }
+    },
+    "jaw_delta": {
+      "added": [],
+      "interval": [
+        -16.0,
+        -6.0
+      ],
+      "removed": [
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100100,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100101,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100105,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100106,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100109,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100105,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100106,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100107,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100110,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          39,
+          41,
+          9100109,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          39,
+          41,
+          9100111,
+          150
+        ]
+      ]
+    },
+    "n": 108,
+    "other_delta": {
+      "added": [],
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "removed": []
+    },
+    "paired": 108,
+    "safe_delta": {
+      "added": [
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100100,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100101,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100105,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100106,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          35,
+          37,
+          9100109,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100105,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100106,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100107,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          37,
+          39,
+          9100110,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          39,
+          41,
+          9100109,
+          150
+        ],
+        [
+          "holdout",
+          "box",
+          39,
+          41,
+          9100111,
+          150
+        ]
+      ],
+      "interval": [
+        6.0,
+        16.0
+      ],
+      "removed": []
+    },
+    "triggered": 27
+  },
+  "groups": {
+    "box_145": {
+      "actual": 72,
+      "changes": {
+        "guard_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 36,
+      "paired": 36,
+      "totals": {
+        "early_slow": {
+          "alarm": 1,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.5992636015283062,
+          "released": 36,
+          "seconds": 358.56,
+          "stages": {
+            "alarm_place": 1,
+            "success": 35
+          },
+          "stop": 0,
+          "strict": 35,
+          "success": 35
+        },
+        "guard": {
+          "alarm": 1,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.5992636015283062,
+          "released": 36,
+          "seconds": 358.56,
+          "stages": {
+            "alarm_place": 1,
+            "success": 35
+          },
+          "stop": 0,
+          "strict": 35,
+          "success": 35
+        }
+      }
+    },
+    "box_150": {
+      "actual": 72,
+      "changes": {
+        "guard_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              -16.0,
+              -6.0
+            ],
+            "removed": [
+              [
+                "holdout",
+                "box",
+                35,
+                37,
+                9100100,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                35,
+                37,
+                9100101,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                35,
+                37,
+                9100105,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                35,
+                37,
+                9100106,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                35,
+                37,
+                9100109,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                37,
+                39,
+                9100105,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                37,
+                39,
+                9100106,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                37,
+                39,
+                9100107,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                37,
+                39,
+                9100110,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                39,
+                41,
+                9100109,
+                150
+              ],
+              [
+                "holdout",
+                "box",
+                39,
+                41,
+                9100111,
+                150
+              ]
+            ]
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 36,
+      "paired": 36,
+      "totals": {
+        "early_slow": {
+          "alarm": 35,
+          "collision": 11,
+          "high": 1,
+          "peak": 12.312628054413501,
+          "released": 35,
+          "seconds": 358.56,
+          "stages": {
+            "alarm_carry": 6,
+            "alarm_place": 29,
+            "success": 1
+          },
+          "stop": 0,
+          "strict": 1,
+          "success": 1
+        },
+        "guard": {
+          "alarm": 35,
+          "collision": 0,
+          "high": 1,
+          "peak": 12.312628054413501,
+          "released": 35,
+          "seconds": 358.56,
+          "stages": {
+            "alarm_carry": 6,
+            "alarm_place": 29,
+            "success": 1
+          },
+          "stop": 0,
+          "strict": 1,
+          "success": 1
+        }
+      }
+    },
+    "box_155": {
+      "actual": 72,
+      "changes": {
+        "guard_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 36,
+      "paired": 36,
+      "totals": {
+        "early_slow": {
+          "alarm": 36,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.5703970942562024,
+          "released": 36,
+          "seconds": 358.56,
+          "stages": {
+            "alarm_carry": 36
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0
+        },
+        "guard": {
+          "alarm": 36,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.5703970942562024,
+          "released": 36,
+          "seconds": 358.56,
+          "stages": {
+            "alarm_carry": 36
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0
+        }
+      }
+    }
+  },
+  "mass": {
+    "145": {
+      "early_slow": {
+        "alarm": 1,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 1,
+        "stop": 0,
+        "strict": 35,
+        "success": 35,
+        "withdrawal": {
+          "completed": 1,
+          "no_alarm": 35
+        }
+      },
+      "false_stops": 0,
+      "guard": {
+        "alarm": 1,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 1,
+        "stop": 0,
+        "strict": 35,
+        "success": 35,
+        "withdrawal": {
+          "ik": 1,
+          "no_alarm": 35
+        }
+      },
+      "jaw_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "n": 36,
+      "other_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "paired": 36,
+      "safe_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "triggered": 1
+    },
+    "150": {
+      "early_slow": {
+        "alarm": 35,
+        "collision": 11,
+        "high": 1,
+        "jaw": 11,
+        "other": 0,
+        "place": 36,
+        "released": 35,
+        "safe": 23,
+        "stop": 0,
+        "strict": 1,
+        "success": 1,
+        "withdrawal": {
+          "completed": 2,
+          "ik": 30,
+          "interrupted": 2,
+          "no_alarm": 1,
+          "no_eligible_window": 1
+        }
+      },
+      "false_stops": 0,
+      "guard": {
+        "alarm": 35,
+        "collision": 0,
+        "high": 1,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 35,
+        "safe": 34,
+        "stop": 0,
+        "strict": 1,
+        "success": 1,
+        "withdrawal": {
+          "ik": 33,
+          "interrupted": 1,
+          "no_alarm": 1,
+          "no_eligible_window": 1
+        }
+      },
+      "jaw_delta": {
+        "added": [],
+        "interval": [
+          -16.0,
+          -6.0
+        ],
+        "removed": [
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100100,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100101,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100109,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100107,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100110,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100109,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100111,
+            150
+          ]
+        ]
+      },
+      "n": 36,
+      "other_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "paired": 36,
+      "safe_delta": {
+        "added": [
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100100,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100101,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100109,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100107,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100110,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100109,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100111,
+            150
+          ]
+        ],
+        "interval": [
+          6.0,
+          16.0
+        ],
+        "removed": []
+      },
+      "triggered": 26
+    },
+    "155": {
+      "early_slow": {
+        "alarm": 36,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 36,
+        "stop": 0,
+        "strict": 0,
+        "success": 0,
+        "withdrawal": {
+          "ik": 36
+        }
+      },
+      "false_stops": 0,
+      "guard": {
+        "alarm": 36,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 36,
+        "stop": 0,
+        "strict": 0,
+        "success": 0,
+        "withdrawal": {
+          "ik": 36
+        }
+      },
+      "jaw_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "n": 36,
+      "other_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "paired": 36,
+      "safe_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "triggered": 0
+    }
+  },
+  "total": {
+    "actual": 216,
+    "changes": {
+      "guard_vs_early_slow": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            -16.0,
+            -6.0
+          ],
+          "removed": [
+            [
+              "holdout",
+              "box",
+              35,
+              37,
+              9100100,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              35,
+              37,
+              9100101,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              35,
+              37,
+              9100105,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              35,
+              37,
+              9100106,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              35,
+              37,
+              9100109,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              37,
+              39,
+              9100105,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              37,
+              39,
+              9100106,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              37,
+              39,
+              9100107,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              37,
+              39,
+              9100110,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              39,
+              41,
+              9100109,
+              150
+            ],
+            [
+              "holdout",
+              "box",
+              39,
+              41,
+              9100111,
+              150
+            ]
+          ]
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        }
+      }
+    },
+    "n": 108,
+    "paired": 108,
+    "totals": {
+      "early_slow": {
+        "alarm": 72,
+        "collision": 11,
+        "high": 1,
+        "peak": 12.312628054413501,
+        "released": 107,
+        "seconds": 1075.68,
+        "stages": {
+          "alarm_carry": 42,
+          "alarm_place": 30,
+          "success": 36
+        },
+        "stop": 0,
+        "strict": 36,
+        "success": 36
+      },
+      "guard": {
+        "alarm": 72,
+        "collision": 0,
+        "high": 1,
+        "peak": 12.312628054413501,
+        "released": 107,
+        "seconds": 1075.68,
+        "stages": {
+          "alarm_carry": 42,
+          "alarm_place": 30,
+          "success": 36
+        },
+        "stop": 0,
+        "strict": 36,
+        "success": 36
+      }
+    }
+  },
+  "width": {
+    "35": {
+      "early_slow": {
+        "alarm": 25,
+        "collision": 5,
+        "high": 0,
+        "jaw": 5,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 20,
+        "stop": 0,
+        "strict": 11,
+        "success": 11,
+        "withdrawal": {
+          "completed": 1,
+          "ik": 23,
+          "interrupted": 1,
+          "no_alarm": 11
+        }
+      },
+      "false_stops": 0,
+      "guard": {
+        "alarm": 25,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 25,
+        "stop": 0,
+        "strict": 11,
+        "success": 11,
+        "withdrawal": {
+          "ik": 25,
+          "no_alarm": 11
+        }
+      },
+      "jaw_delta": {
+        "added": [],
+        "interval": [
+          -8.0,
+          -2.0
+        ],
+        "removed": [
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100100,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100101,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100109,
+            150
+          ]
+        ]
+      },
+      "n": 36,
+      "other_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "paired": 36,
+      "safe_delta": {
+        "added": [
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100100,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100101,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            35,
+            37,
+            9100109,
+            150
+          ]
+        ],
+        "interval": [
+          2.0,
+          8.0
+        ],
+        "removed": []
+      },
+      "triggered": 7
+    },
+    "37": {
+      "early_slow": {
+        "alarm": 24,
+        "collision": 4,
+        "high": 0,
+        "jaw": 4,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 20,
+        "stop": 0,
+        "strict": 12,
+        "success": 12,
+        "withdrawal": {
+          "completed": 1,
+          "ik": 22,
+          "interrupted": 1,
+          "no_alarm": 12
+        }
+      },
+      "false_stops": 0,
+      "guard": {
+        "alarm": 24,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 36,
+        "safe": 24,
+        "stop": 0,
+        "strict": 12,
+        "success": 12,
+        "withdrawal": {
+          "ik": 23,
+          "interrupted": 1,
+          "no_alarm": 12
+        }
+      },
+      "jaw_delta": {
+        "added": [],
+        "interval": [
+          -7.0,
+          -1.0
+        ],
+        "removed": [
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100107,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100110,
+            150
+          ]
+        ]
+      },
+      "n": 36,
+      "other_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "paired": 36,
+      "safe_delta": {
+        "added": [
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100105,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100106,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100107,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            37,
+            39,
+            9100110,
+            150
+          ]
+        ],
+        "interval": [
+          1.0,
+          7.0
+        ],
+        "removed": []
+      },
+      "triggered": 10
+    },
+    "39": {
+      "early_slow": {
+        "alarm": 23,
+        "collision": 2,
+        "high": 1,
+        "jaw": 2,
+        "other": 0,
+        "place": 36,
+        "released": 35,
+        "safe": 20,
+        "stop": 0,
+        "strict": 13,
+        "success": 13,
+        "withdrawal": {
+          "completed": 1,
+          "ik": 21,
+          "no_alarm": 13,
+          "no_eligible_window": 1
+        }
+      },
+      "false_stops": 0,
+      "guard": {
+        "alarm": 23,
+        "collision": 0,
+        "high": 1,
+        "jaw": 0,
+        "other": 0,
+        "place": 36,
+        "released": 35,
+        "safe": 22,
+        "stop": 0,
+        "strict": 13,
+        "success": 13,
+        "withdrawal": {
+          "ik": 22,
+          "no_alarm": 13,
+          "no_eligible_window": 1
+        }
+      },
+      "jaw_delta": {
+        "added": [],
+        "interval": [
+          -5.0,
+          0.0
+        ],
+        "removed": [
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100109,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100111,
+            150
+          ]
+        ]
+      },
+      "n": 36,
+      "other_delta": {
+        "added": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "removed": []
+      },
+      "paired": 36,
+      "safe_delta": {
+        "added": [
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100109,
+            150
+          ],
+          [
+            "holdout",
+            "box",
+            39,
+            41,
+            9100111,
+            150
+          ]
+        ],
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "removed": []
+      },
+      "triggered": 10
+    }
+  }
+}
