@@ -1,0 +1,6251 @@
+{
+  "cases": [
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229778998319204,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.754170004937838,
+        "peak": 1.7352946105671727,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179778998095506,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.714435087633256,
+        "peak": 1.8737687120167201,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        41.89798126760834,
+        37.892246842384345,
+        1.0003399656131597,
+        0.9856179775278571,
+        -0.1689887640463018,
+        0.6334604671274147,
+        0.022415377245070534,
+        36.65933597947149,
+        0.2963148470395751
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 2
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.434177184351622,
+        "high": false,
+        "high_steps": 1666,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.743333645710411,
+        "peak": 1.3745395037903057,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 3.692177184351565,
+        "high": false,
+        "high_steps": 796,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 2.9996776640040594,
+        "peak": 1.2945909108304443,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        41.89798126760834,
+        37.892246842384345,
+        1.0003399656131597,
+        0.9856179775278571,
+        -0.1689887640463018,
+        0.6274042968354449,
+        0.014821611854840988,
+        36.99064152160297,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 7
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230185537587242,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.777582295622469,
+        "peak": 1.7980336354157123,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180185537208323,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.719722554472551,
+        "peak": 1.8039020581182537,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        41.89639038758304,
+        37.892246842384345,
+        1.0005746551752945,
+        0.9740053050397407,
+        0.22652519893919462,
+        0.6297323387694683,
+        0.00623770567957956,
+        36.828716944796334,
+        0.42070273098113375
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230184485271877,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 34.4980079618192,
+        "peak": 20.940632429425506,
+        "released": false,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.806584485271848,
+        "high": false,
+        "high_steps": 1446,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.043207945024226,
+        "peak": 1.323837727229753,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.89639038758304,
+        37.892246842384345,
+        1.0005746551752945,
+        0.9740053050397407,
+        0.22652519893919462,
+        0.6245243420236569,
+        0.01756830798146895,
+        36.758812927294784,
+        -0.12374484648898942
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 8
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230029268306871,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.775520737736912,
+        "peak": 1.8819568487217662,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.746427787531781,
+        "high": false,
+        "high_steps": 1106,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 3.9648387085028296,
+        "peak": 1.2860281579706048,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        42.33881633368996,
+        37.892246842384345,
+        0.9650028686173253,
+        1.0,
+        0.0,
+        0.6238441918316631,
+        0.015169852625548819,
+        37.01013852803017,
+        -0.3785479658631914
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.434427787531816,
+        "high": false,
+        "high_steps": 1666,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.511454060350402,
+        "peak": 1.3519323762929283,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.650427787531779,
+        "high": false,
+        "high_steps": 1106,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.008130682177721,
+        "peak": 1.387164320287654,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        42.33881633368996,
+        37.892246842384345,
+        0.9650028686173253,
+        1.0,
+        0.0,
+        0.6261733669963899,
+        0.01608556309700034,
+        37.201297512087145,
+        0.08673255353595266
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230012568488047,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.767962365626773,
+        "peak": 1.8919895493302166,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.316411087845877,
+        "high": false,
+        "high_steps": 1596,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.529822551826387,
+        "peak": 1.324700801989192,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        43.240906129776796,
+        37.892246842384345,
+        0.9316262975778543,
+        1.0,
+        0.0,
+        0.6244570021729342,
+        0.010133205066339857,
+        37.532567797962216,
+        -0.17230746134238473
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.264411087845877,
+        "high": false,
+        "high_steps": 1616,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.379221983228409,
+        "peak": 1.355025554864161,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.058411087845851,
+        "high": false,
+        "high_steps": 1226,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.351710755985955,
+        "peak": 1.3662895300771296,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        43.240906129776796,
+        37.892246842384345,
+        0.9316262975778543,
+        1.0,
+        0.0,
+        0.6222825802420044,
+        0.009251849460973868,
+        37.49525731283683,
+        -0.2256221223138013
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.22972206142937,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.752640425398037,
+        "peak": 1.7551982422899277,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.62211910663968,
+        "high": false,
+        "high_steps": 1686,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.996823842477483,
+        "peak": 1.3231091253981058,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.89240612440323,
+        37.892246842384345,
+        1.000218059885719,
+        0.7065989847714965,
+        -0.7076142131980465,
+        0.6238678251644524,
+        0.009857227544796343,
+        37.202578294061446,
+        -0.5464213074445468
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.060119106639669,
+        "high": false,
+        "high_steps": 1556,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.4380823060108545,
+        "peak": 1.4075480851475937,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.262119106639652,
+        "high": false,
+        "high_steps": 1286,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.319394430246317,
+        "peak": 1.344623475972755,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.89240612440323,
+        37.892246842384345,
+        1.000218059885719,
+        0.7065989847714965,
+        -0.7076142131980465,
+        0.6313059906924149,
+        0.01266355569384107,
+        36.95186387880676,
+        -0.16664420400052649
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230006363936526,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.750724842984063,
+        "peak": 1.5928899007398343,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.18000488304697,
+        "high": true,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 36.26482457481898,
+        "peak": 21.55302339575075,
+        "released": false,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.436726537603136,
+        37.892246842384345,
+        1.0248437738149663,
+        1.0,
+        0.0,
+        0.6253486466450368,
+        0.01035151913757367,
+        36.54124031701179,
+        0.5334343324928881
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        38,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.468404883046956,
+        "high": false,
+        "high_steps": 1676,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.8417157227872885,
+        "peak": 1.3861777274194211,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.480404883046915,
+        "high": false,
+        "high_steps": 1056,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 3.705596079271567,
+        "peak": 1.420008386968001,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.436726537603136,
+        37.892246842384345,
+        1.0248437738149663,
+        1.0,
+        0.0,
+        0.6368773656149099,
+        0.033330869640754414,
+        36.67420987740837,
+        -0.2885893752067119
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229778483825191,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.859059154734719,
+        "peak": 1.7676372174231707,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179778483120351,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.854486270316124,
+        "peak": 1.7176137987307836,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229778483040959,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.878091931127283,
+        "peak": 1.9372556587737195,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.372176886242841,
+        "high": false,
+        "high_steps": 996,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 3.7904702273510122,
+        "peak": 1.3128314000975991,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        48.87072294575091,
+        44.8922610282898,
+        0.9999678492256887,
+        0.9855307839953151,
+        -0.16949653034082876,
+        0.6176543935501405,
+        0.008238683719842673,
+        43.561569886741715,
+        0.06571945723303685
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230184688969674,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.86972786039292,
+        "peak": 1.660130960542973,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180184688805224,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.847566689726685,
+        "peak": 1.9929086992042573,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.869468217293644,
+        44.8922610282898,
+        1.0002220525398295,
+        0.9739209805708405,
+        0.2268874690324093,
+        0.6204226617431406,
+        0.0036697270907873336,
+        43.99005548840522,
+        0.6695376353364253
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.2301846886317085,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.911598921646334,
+        "peak": 1.7429038383219464,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.112583864778107,
+        "high": false,
+        "high_steps": 1536,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.497282677601064,
+        "peak": 1.3240587626584055,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        48.869468217293644,
+        44.8922610282898,
+        1.0002220525398295,
+        0.9739209805708405,
+        0.2268874690324093,
+        0.6305915259784965,
+        0.01039860244197488,
+        43.55116068910159,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230026705104582,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.867137289440304,
+        "peak": 1.9554388914218306,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180026704501924,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.834268405391977,
+        "peak": 1.9946467706318078,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        49.86711141514823,
+        44.8922610282898,
+        0.956263549816194,
+        1.0,
+        0.0,
+        0.5908845142449286,
+        0.03151524852400078,
+        43.873700586614184,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.502425425403689,
+        "high": false,
+        "high_steps": 1686,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.923419585126485,
+        "peak": 1.3884149770633152,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 3.964425425403636,
+        "high": false,
+        "high_steps": 876,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 3.4776320182953886,
+        "peak": 1.1936331966593157,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        49.86711141514823,
+        44.8922610282898,
+        0.956263549816194,
+        1.0,
+        0.0,
+        0.6166505041577731,
+        0.007774090065609658,
+        44.135515733579595,
+        -0.11999671749680374
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230011187618031,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.8567317149222164,
+        "peak": 1.8239895239537394,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1800111077153685,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.842335962635861,
+        "peak": 2.4288117929137014,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        50.740770680198665,
+        44.8922610282898,
+        0.9288461538461541,
+        1.0,
+        0.0,
+        0.6177920360759124,
+        0.01736344026520764,
+        44.528844117656334,
+        0.11320769666575359
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.638409908170802,
+        "high": false,
+        "high_steps": 1726,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.056676236320133,
+        "peak": 1.3586089439655245,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.010409908170788,
+        "high": false,
+        "high_steps": 1506,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.4502144857440005,
+        "peak": 1.3404178493547556,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        50.740770680198665,
+        44.8922610282898,
+        0.9288461538461541,
+        1.0,
+        0.0,
+        0.6104023857281368,
+        0.016944706155629263,
+        44.64674491336429,
+        -0.3278972748965856
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229722319522084,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.857377650274891,
+        "peak": 1.8781661633970448,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179722319850994,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.8335062964542,
+        "peak": 1.80406759515551,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.86517443638694,
+        44.8922610282898,
+        1.0002201106379234,
+        0.7060431217724178,
+        -0.7081688430013416,
+        0.6156992118337066,
+        0.0011895542213891108,
+        43.91171223309968,
+        0.013858020925361814
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.2297198073830895,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 38.3045691708593,
+        "peak": 31.763394160911325,
+        "released": false,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": true,
+        "drive_Ns": 6.1801198073830665,
+        "high": false,
+        "high_steps": 1556,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.124108244362163,
+        "peak": 1.3706470645142315,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        48.86517443638694,
+        44.8922610282898,
+        1.0002201106379234,
+        0.7060431217724178,
+        -0.7081688430013416,
+        0.6182618164189853,
+        0.021001244735255997,
+        43.66744837817483,
+        0.29841151164100665
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 5
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230006746073573,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.871706745578026,
+        "peak": 1.5949284596986113,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1800067455650805,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.845617814499502,
+        "peak": 1.8808671607208112,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.55662251757255,
+        44.8922610282898,
+        1.016100000000001,
+        1.0,
+        0.0,
+        0.6275549707726744,
+        0.006613307394086887,
+        43.82664800606384,
+        -0.5115799531983498
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        44,
+        45,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230006746064817,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.887829628459894,
+        "peak": 1.9262710074855667,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 3.998405466769952,
+        "high": false,
+        "high_steps": 886,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 3.470229224195086,
+        "peak": 1.3282931235412554,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        48.55662251757255,
+        44.8922610282898,
+        1.016100000000001,
+        1.0,
+        0.0,
+        0.6252279959951699,
+        0.004752522575951601,
+        43.664660890945626,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229785351791211,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.97146685409989,
+        "peak": 1.53312994876323,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179785350909972,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.949488612677863,
+        "peak": 1.6113344568022787,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.833554313873904,
+        52.89226233959199,
+        1.000298391478125,
+        0.9855307839953151,
+        -0.16949653034082876,
+        0.6350145257339295,
+        0.013222627954834476,
+        50.88611108119632,
+        -0.06038819854219213
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229785350520472,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.012061655327465,
+        "peak": 2.0833142291300932,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.508183996670395,
+        "high": false,
+        "high_steps": 1036,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.12118867040863,
+        "peak": 1.2794049522702715,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        55.833554313873904,
+        52.89226233959199,
+        1.000298391478125,
+        0.9855307839953151,
+        -0.16949653034082876,
+        0.6297832771934518,
+        0.0040352663708840275,
+        50.565915876937424,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.23018522668849,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.981917856787666,
+        "peak": 1.8748750201781923,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180185227017243,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.971280724436728,
+        "peak": 2.249538611505888,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.846315895714326,
+        52.89226233959199,
+        1.0001129965711972,
+        0.9737226277370514,
+        0.2277372262781198,
+        0.6145966358488727,
+        0.018171947406405597,
+        50.567404443372894,
+        0.015904713289131678
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 12
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 11
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230185227344343,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.00198143713906,
+        "peak": 1.839904083941234,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180184460443194,
+        "high": true,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 30.737328695318794,
+        "peak": 23.573047102748355,
+        "released": false,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        55.846315895714326,
+        52.89226233959199,
+        1.0001129965711972,
+        0.9737226277370514,
+        0.2277372262781198,
+        0.6286497925021359,
+        0.019698982159758904,
+        50.38565586675987,
+        0.11867536231558518
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230026177629524,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.979922880304578,
+        "peak": 1.8050902464871623,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180026177231618,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.940261505418352,
+        "peak": 1.7324147800767187,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        56.99353927638208,
+        52.89226233959199,
+        0.9563605619146713,
+        1.0,
+        0.0,
+        0.6106711207982777,
+        0.01675108633922129,
+        50.824473449663465,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.23002617818112,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.0103190700053934,
+        "peak": 1.8351236352239468,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.282425111488432,
+        "high": false,
+        "high_steps": 1586,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.605890969592251,
+        "peak": 1.365176795619823,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009883241359,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.961668029029966,
+        "peak": 1.8664655186546382,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180009883263674,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.967467869506637,
+        "peak": 2.0536206568896396,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        57.83470656648339,
+        52.89226233959199,
+        0.9261778785588298,
+        1.0,
+        0.0,
+        0.61031370387435,
+        0.0034307410665421756,
+        51.26766655626059,
+        0.23412060491599362
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009881790605,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.349455515920239,
+        "peak": 34.10040192543545,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.282408817146885,
+        "high": false,
+        "high_steps": 1586,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.8136492953383945,
+        "peak": 1.4123078843606025,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        57.83470656648339,
+        52.89226233959199,
+        0.9261778785588298,
+        1.0,
+        0.0,
+        0.6186268856995717,
+        0.02406207431873597,
+        51.564480485991595,
+        0.18702422613139902
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229722404380387,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.962427130051209,
+        "peak": 1.6940366072465138,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179722404469585,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.940333047760838,
+        "peak": 1.8758517404594048,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.83040491337434,
+        52.89226233959199,
+        1.0002101563973227,
+        0.7060431217724178,
+        -0.7081688430013416,
+        0.6155063474056346,
+        0.02526516781735244,
+        50.801972305761986,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229722403421322,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.018381946346444,
+        "peak": 1.7930726668814096,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.1801199921067065,
+        "high": false,
+        "high_steps": 1556,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.206161687529462,
+        "peak": 1.5227353045654595,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        55.83040491337434,
+        52.89226233959199,
+        1.0002101563973227,
+        0.7060431217724178,
+        -0.7081688430013416,
+        0.6185580111019807,
+        0.02007620767160956,
+        50.82971076539139,
+        0.18803871820523455
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 10
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 12
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230004230848228,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.969758590987667,
+        "peak": 1.7201167063746192,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180004230342536,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.953067501948173,
+        "peak": 1.9390945787595824,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.311204696179466,
+        52.89226233959199,
+        1.0167361111111104,
+        1.0,
+        0.0,
+        0.6118073325569112,
+        0.009049860553405231,
+        50.97171879991491,
+        -0.05171147641444662
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 6
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 11
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230004230548614,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.021041520052118,
+        "peak": 1.8444000857570975,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.528403163921926,
+        "high": false,
+        "high_steps": 1336,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.778520300012661,
+        "peak": 1.3742367972990424,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        55.311204696179466,
+        52.89226233959199,
+        1.0167361111111104,
+        1.0,
+        0.0,
+        0.6151543983140427,
+        0.014818845242881054,
+        51.073007067044095,
+        0.2088296034156727
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229789461134274,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.067854277936754,
+        "peak": 1.7781247594319365,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179789460802097,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.045317308566894,
+        "peak": 1.6786773809645614,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.81847722636347,
+        57.892257571220405,
+        1.0001192983961507,
+        0.9855307839953151,
+        -0.16949653034082876,
+        0.6197533156818856,
+        0.01289309801571529,
+        56.65903081779054,
+        -0.2700437733237848
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.2297894608458835,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.103970898208338,
+        "peak": 2.0455237633179513,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.17978946084482,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.075898295910377,
+        "peak": 1.8749018699542788,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.81847722636347,
+        57.892257571220405,
+        1.0001192983961507,
+        0.9855307839953151,
+        -0.16949653034082876,
+        0.6134778680422439,
+        0.0063983649955488,
+        56.90071260330018,
+        -0.4241140182752261
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 2
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 2
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230186849399854,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.08548460143333,
+        "peak": 1.8464238677559939,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180186850455178,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.044708846134918,
+        "peak": 1.8067052557073726,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.82391543162401,
+        57.892257571220405,
+        1.0001517836656109,
+        0.9737226277370514,
+        0.2277372262781198,
+        0.6204352608593511,
+        0.02300407175111918,
+        56.75869614538004,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230186851091373,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.1141715389034195,
+        "peak": 1.9568548542539301,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180186853117655,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.081726058648457,
+        "peak": 2.182836931194317,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.82391543162401,
+        57.892257571220405,
+        1.0001517836656109,
+        0.9737226277370514,
+        0.2277372262781198,
+        0.6186921858671871,
+        0.005344897131878856,
+        56.890108280354845,
+        -0.2672804372639348
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.2300292687880265,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.079580739570931,
+        "peak": 1.838507760799458,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180029268915276,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.039656836679245,
+        "peak": 1.7649651044644568,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        63.101907648649785,
+        57.892257571220405,
+        0.9566058321761551,
+        1.0,
+        0.0,
+        0.6214160322870761,
+        0.027455281849325053,
+        57.474745941686635,
+        0.37644403754159583
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230029268865609,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.086513845477017,
+        "peak": 2.084062602069471,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180028283416308,
+        "high": true,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 32.56755070506153,
+        "peak": 26.606953106355324,
+        "released": false,
+        "success": false,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230010148077061,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.051299132402977,
+        "peak": 1.830126417782877,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180010146622607,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.03979597710494,
+        "peak": 2.046988324413564,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        63.92276747710325,
+        57.892257571220405,
+        0.9300250771604933,
+        1.0,
+        0.0,
+        0.6215962107851292,
+        0.020222829486191585,
+        57.32537515194248,
+        0.03910620201823889
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230010146308128,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.112669660595512,
+        "peak": 2.0109151971520474,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.316409161763683,
+        "high": false,
+        "high_steps": 1596,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.8948234396274515,
+        "peak": 1.4124448304339499,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        63.92276747710325,
+        57.892257571220405,
+        0.9300250771604933,
+        1.0,
+        0.0,
+        0.6187685965945685,
+        0.0026058231881264846,
+        57.84607844105209,
+        0.18084679987964591
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229720880322195,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.0839571226171705,
+        "peak": 1.6273606071597566,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179720879966028,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.041810146690261,
+        "peak": 1.833473517541981,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.817199805512175,
+        57.892257571220405,
+        1.0002159831250756,
+        0.7060431217724178,
+        -0.7081688430013416,
+        0.6156100043206869,
+        0.0016643023821073522,
+        56.96079768942842,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229720879399262,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.132737816715212,
+        "peak": 1.977968580626868,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.494118703228338,
+        "high": false,
+        "high_steps": 1326,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.18153344324052,
+        "peak": 1.3825024351301625,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        61.817199805512175,
+        57.892257571220405,
+        1.0002159831250756,
+        0.7060431217724178,
+        -0.7081688430013416,
+        0.616216081296107,
+        0.01590137455911463,
+        56.64704916744235,
+        -0.004471026148607393
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 10
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 11
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230003487398648,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.100411209175344,
+        "peak": 1.6113756563951935,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1800034868179035,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.060131183041607,
+        "peak": 1.869209397794067,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.87061790596957,
+        57.892257571220405,
+        1.0029715358148266,
+        1.0,
+        0.0,
+        0.6208802001679041,
+        0.015927373723164717,
+        56.54418487420767,
+        -0.03049149698214393
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        58,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 7
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230003486746624,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.110342198731755,
+        "peak": 1.9042643899600593,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180003486778869,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.0690383690304,
+        "peak": 2.143891143930208,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.87061790596957,
+        57.892257571220405,
+        1.0029715358148266,
+        1.0,
+        0.0,
+        0.6248137987646981,
+        0.018877582243912228,
+        56.87633293448847,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 7
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229924109555029,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.699191586611095,
+        "peak": 1.446036780812418,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179924114370939,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.666441884594939,
+        "peak": 1.699927922771792,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        40.98568163955972,
+        37.892246842384345,
+        0.8075617283950621,
+        1.0,
+        0.0,
+        0.6410346156897628,
+        0.003353690818823807,
+        36.45069002401548,
+        0.6873183814051629
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 9
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229924109580288,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 8.372748441582825,
+        "peak": 24.71958137597823,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.704322633127032,
+        "high": false,
+        "high_steps": 1416,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.06565332066986,
+        "peak": 1.335935002922201,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        40.98568163955972,
+        37.892246842384345,
+        0.8075617283950621,
+        1.0,
+        0.0,
+        0.6380995401950826,
+        0.019004513780479182,
+        36.477119113855224,
+        -0.02356924709621211
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229904803926854,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.692361481976365,
+        "peak": 1.5093744151067805,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1799048037441615,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.66902535219206,
+        "peak": 1.7682804608141194,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        40.985681639559736,
+        37.892246842384345,
+        0.8081790123456791,
+        1.0,
+        0.0,
+        0.6291729758636483,
+        0.0164884278258004,
+        36.29413666713389,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229904805180777,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 8.626231933769708,
+        "peak": 24.23460915364231,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.8403033275213225,
+        "high": false,
+        "high_steps": 1456,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.955794538561008,
+        "peak": 1.3259119303373148,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        40.985681639559736,
+        37.892246842384345,
+        0.8081790123456791,
+        1.0,
+        0.0,
+        0.6362294966558041,
+        0.01692628292892273,
+        36.38393429710636,
+        0.020549363523272746
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230027517218764,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.705193222979604,
+        "peak": 1.6602172566134379,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180027517323641,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.685199207284389,
+        "peak": 2.0796239139764285,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        41.436443753185756,
+        37.89106965065003,
+        0.7988081654787158,
+        1.0,
+        0.0,
+        0.6367629943723376,
+        0.02990152584560507,
+        36.492451776824694,
+        0.7052130403330636
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 6
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.638426039494616,
+        "high": false,
+        "high_steps": 1726,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.828911867401742,
+        "peak": 1.3642818380672637,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.126426039494585,
+        "high": false,
+        "high_steps": 1246,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.481743222847931,
+        "peak": 1.3659788317626966,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.43632731076326,
+        37.890965342521675,
+        0.798657032318167,
+        1.0,
+        0.0,
+        0.6414307912529714,
+        0.04305293921031361,
+        36.479343096356374,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230012580245008,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.704301602080882,
+        "peak": 1.7560047496694995,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180012580291734,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.668677398558873,
+        "peak": 1.8331289396796984,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        41.43694141744775,
+        37.89074182510377,
+        0.7992634574132721,
+        1.0,
+        0.0,
+        0.6328471191075443,
+        0.02197202294745726,
+        36.66537671370107,
+        0.13835527542420323
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230012574863317,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 8.716675656737964,
+        "peak": 24.48874892525925,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.058411099338379,
+        "high": false,
+        "high_steps": 1226,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.398127750003568,
+        "peak": 1.3454839561844838,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.43694141744775,
+        37.89074182510377,
+        0.7992634574132721,
+        1.0,
+        0.0,
+        0.6305491773017934,
+        0.026323740012319574,
+        36.56726254180208,
+        -0.3543479501097906
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230010910661274,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.720570084808075,
+        "peak": 1.6671413321181112,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180010910978858,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.669979198574156,
+        "peak": 1.6889649442797676,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        41.437240784621785,
+        37.89058536291123,
+        0.7998758247989097,
+        1.0,
+        0.0,
+        0.6341854605377664,
+        0.00923721679845907,
+        36.72484653223459,
+        -0.5767373261125783
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 4
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230010912017962,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 8.686676618916636,
+        "peak": 24.30126914736007,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.956409436213569,
+        "high": false,
+        "high_steps": 1196,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 4.269801482641821,
+        "peak": 1.4777171451813094,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.4372817573453,
+        37.89051830768586,
+        0.7998743311804521,
+        1.0,
+        0.0,
+        0.6298744131190894,
+        0.015367906243277163,
+        36.82209059347994,
+        -0.487351769449873
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230006363961117,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.715928514596025,
+        "peak": 1.8043182282967098,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180006363715185,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.672866980317785,
+        "peak": 1.8150280174647602,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        41.436726537603136,
+        37.892246842384345,
+        0.7983539094650196,
+        1.0,
+        0.0,
+        0.6337564450487085,
+        0.014171816970641515,
+        36.557242114589485,
+        -0.10674044821242035
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        38,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.332404883046953,
+        "high": false,
+        "high_steps": 1636,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 5.575535004173126,
+        "peak": 1.566021920663135,
+        "released": true,
+        "success": false,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.6164048830469175,
+        "high": false,
+        "high_steps": 1096,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 3.9850092528340237,
+        "peak": 1.3791252019968177,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        41.436726537603136,
+        37.892246842384345,
+        0.7983539094650196,
+        1.0,
+        0.0,
+        0.6262826789180282,
+        0.015987598447791334,
+        36.58582592295283,
+        0.3555449826635666
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229925147488488,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.826263837688402,
+        "peak": 1.4850740467982195,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179925147498738,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.786969174247581,
+        "peak": 1.7364622407501498,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229925147258046,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.851362656551204,
+        "peak": 1.897852616230128,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.214323868174193,
+        "high": false,
+        "high_steps": 1566,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.5635846745547,
+        "peak": 1.3357315018442903,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        48.11979288504734,
+        44.8922610282898,
+        0.8067544128150196,
+        1.0,
+        0.0,
+        0.6139158959687699,
+        0.014172195720069558,
+        43.27363541234471,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.22990655558162,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.8166840711675505,
+        "peak": 1.4886689928083312,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179906555982921,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.7900330027608025,
+        "peak": 1.5970836626142972,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.119792885047346,
+        44.8922610282898,
+        0.8059381695745337,
+        1.0,
+        0.0,
+        0.6289455736283533,
+        0.010766861303649455,
+        43.87048090051243,
+        0.14679735366102165
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229906555416405,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.850499608945924,
+        "peak": 1.8029519314819975,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": true,
+        "drive_Ns": 7.179905276663736,
+        "high": true,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 20.864948897380597,
+        "peak": 42.53137039899334,
+        "released": false,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        48.119792885047346,
+        44.8922610282898,
+        0.8059381695745337,
+        1.0,
+        0.0,
+        0.6193506882693359,
+        0.006457074763953778,
+        43.34035909603953,
+        0.31978582419002777
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230028802570777,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.825664826667013,
+        "peak": 1.6774308583519209,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180028801651497,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.809129898776803,
+        "peak": 1.7030755044460744,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.556323044486774,
+        44.89100933074952,
+        0.7981790609299143,
+        1.0,
+        0.0,
+        0.622758375688405,
+        0.012438913708787691,
+        43.72107853663097,
+        0.3128048738082967
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230028799885047,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.8371648544024595,
+        "peak": 1.675294807130018,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 4.4744275212736895,
+        "high": false,
+        "high_steps": 1026,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 3.9448662330408752,
+        "peak": 1.283372340232741,
+        "released": true,
+        "success": false,
+        "switch": 90
+      },
+      "x": [
+        48.55634486231072,
+        44.89100933074952,
+        0.7981817619302551,
+        1.0,
+        0.0,
+        0.6082353475353933,
+        0.02282112066674813,
+        43.30916810205965,
+        0.26785575273545703
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230011200001134,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.828145691977813,
+        "peak": 1.5423494411259695,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180011200076559,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.7905196370304655,
+        "peak": 1.727566011214073,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.120063292918275,
+        44.89096462726594,
+        0.7982815486602444,
+        1.0,
+        0.0,
+        0.6262678315681303,
+        0.019821433935230226,
+        43.73932555479784,
+        0.13880709821441428
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 1
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230011120504025,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.555306525999644,
+        "peak": 30.23278024348715,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.14640992147324,
+        "high": false,
+        "high_steps": 1546,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.5117221088031485,
+        "peak": 1.353888812222231,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        48.120063292918275,
+        44.89096462726594,
+        0.7982815486602444,
+        1.0,
+        0.0,
+        0.6020536158966782,
+        0.000509498904532002,
+        43.43311889040081,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009284845789,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.839901410182294,
+        "peak": 1.7607346190816235,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180009284495764,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.791461480261797,
+        "peak": 1.678299902686374,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.12041867228668,
+        44.890815615654,
+        0.7983820863630544,
+        1.0,
+        0.0,
+        0.6220911379777581,
+        0.01790768380278357,
+        43.70047456916389,
+        -1.2481652408877721
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009283143866,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.837908064700517,
+        "peak": 1.6797503265153686,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.84040800405424,
+        "high": false,
+        "high_steps": 1456,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.26392679623178,
+        "peak": 1.4254278509106033,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        48.12035217482737,
+        44.89095717668534,
+        0.7983822373423674,
+        1.0,
+        0.0,
+        0.6288582157704665,
+        0.01759724432751708,
+        43.52865818526986,
+        -0.0525801632457501
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230006757255895,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.830760076780821,
+        "peak": 1.7010189671204816,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1800067574193935,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.801738124596914,
+        "peak": 1.8735955857413362,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        48.55741523688664,
+        44.8910540342331,
+        0.7897975205728573,
+        1.0,
+        0.0,
+        0.6190549111552981,
+        0.010561837018384682,
+        43.336707549432575,
+        0.03200817578151316
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        44,
+        45,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230006677009799,
+        "high": true,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 8.413358361468793,
+        "peak": 24.06314105968675,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 5.670405477726495,
+        "high": false,
+        "high_steps": 1406,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.120508115114251,
+        "peak": 1.3596561300290095,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        48.55741523688664,
+        44.8910540342331,
+        0.7897975205728573,
+        1.0,
+        0.0,
+        0.6104564466422429,
+        0.0014397395834337967,
+        43.645890005079615,
+        -0.35185033358781936
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 12
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229925834679045,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.939434866952989,
+        "peak": 1.5269594166382991,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1799258338137335,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.912978760563935,
+        "peak": 1.4590190824926141,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.2299258352355205,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.964739875757211,
+        "peak": 2.0132696941243657,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179925833397666,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.9321176908725795,
+        "peak": 1.924503000907145,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.31095569761568,
+        52.89089143276215,
+        0.7956336491800226,
+        1.0,
+        0.0,
+        0.6260145790102425,
+        0.011808150116872121,
+        50.517918667957325,
+        0.2666165483782095
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229906277212896,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.937756351235653,
+        "peak": 1.3968340825798218,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179906277751898,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.907971349052334,
+        "peak": 1.4873190029687469,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        54.890621051128825,
+        52.89226233959199,
+        0.8019607843137256,
+        1.0,
+        0.0,
+        0.6264183349832644,
+        0.004304156412673843,
+        50.553533102514976,
+        -0.17012487393235887
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 5
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229906278092482,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.961674032985368,
+        "peak": 1.8170973442525864,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1799062768098,
+        "high": true,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.0123736261420655,
+        "peak": 16.161042400310368,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        54.890621051128825,
+        52.89226233959199,
+        0.8019607843137256,
+        1.0,
+        0.0,
+        0.6130350904816598,
+        0.0030254863982750457,
+        50.45026084265166,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230027839422391,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.946076033345588,
+        "peak": 1.5272220630469546,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.1800278388441825,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.916270048143833,
+        "peak": 1.743441983051518,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.31091994482927,
+        52.89069771766663,
+        0.7884999834012961,
+        1.0,
+        0.0,
+        0.6107575546412488,
+        0.007308704280816092,
+        50.610608231425275,
+        0.18088164346464453
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230027837210833,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.969956364610519,
+        "peak": 1.805599480155947,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.18002677111177,
+        "high": true,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 23.68025238390864,
+        "peak": 78.54307073662936,
+        "released": false,
+        "success": false,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009896245984,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.948948626844142,
+        "peak": 1.4989969985325866,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180009896196508,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.923602931845807,
+        "peak": 1.7445185011215096,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.31140978675078,
+        52.891129851341255,
+        0.7954850208085269,
+        1.0,
+        0.0,
+        0.6164250635794982,
+        0.021631566797706874,
+        50.75862305966354,
+        -0.6564207239069901
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009895547191,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.978474669178347,
+        "peak": 1.889675160384424,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.316408829843797,
+        "high": false,
+        "high_steps": 1596,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.792743876194636,
+        "peak": 1.3845320533044077,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        55.31137571342237,
+        52.891204357147224,
+        0.7954157867757446,
+        1.0,
+        0.0,
+        0.6128306870090454,
+        0.004229151804158893,
+        50.697894029451206,
+        0.19169300374851161
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.2300074128150635,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.956791010526185,
+        "peak": 1.6494769959087558,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180007412597057,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.929676097554495,
+        "peak": 1.7139025827474055,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.31120469617945,
+        52.89226233959199,
+        0.795069444444445,
+        1.0,
+        0.0,
+        0.6073962834652818,
+        0.008821974733983218,
+        50.40546809075063,
+        -0.42013514382118444
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230007412868645,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.9796181345243395,
+        "peak": 2.0480815155302117,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.3164063463226015,
+        "high": false,
+        "high_steps": 1596,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.672554590262802,
+        "peak": 1.468737810482389,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.2300042460005365,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.962274932904075,
+        "peak": 1.801975856262655,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.18000424580354,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.911361433520617,
+        "peak": 1.8577493073182207,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        55.31230604238206,
+        52.89089143276215,
+        0.7954769962799919,
+        1.0,
+        0.0,
+        0.6166116891572359,
+        0.014447220354699327,
+        51.03831368251274,
+        -0.764089937882602
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230004246617701,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 6.94986238759051,
+        "peak": 1.9032956346260996,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.248403179779318,
+        "high": false,
+        "high_steps": 1576,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 5.810402182181483,
+        "peak": 1.4691775162855183,
+        "released": true,
+        "success": false,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960100,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229925321034464,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.036857047496145,
+        "peak": 1.4679478695451977,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179925320265861,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.021925111750489,
+        "peak": 1.8806530994339619,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960100,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 12
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 12
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.22992532062509,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.0587525253496475,
+        "peak": 1.7903074547198,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179925319924732,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.031172282115689,
+        "peak": 1.8276638725715089,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.04975807751613,
+        57.892257571220405,
+        0.8003622995364695,
+        1.0,
+        0.0,
+        0.6307252072720734,
+        0.007708659054538214,
+        56.636415091223604,
+        -0.020661583637092917
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960101,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229904902244841,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.0379312458162,
+        "peak": 1.499194977538639,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179904873545982,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.015507402451883,
+        "peak": 1.7219417467818892,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.0497580775161,
+        57.892257571220405,
+        0.8004155788800684,
+        1.0,
+        0.0,
+        0.613404627999514,
+        0.014157853481679528,
+        56.4142999677768,
+        0.5625564536437082
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960101,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.229904874058177,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.051533964042892,
+        "peak": 2.1125971037896085,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.179904873779691,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.043502265206659,
+        "peak": 1.8890849825263447,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.0497580775161,
+        57.892257571220405,
+        0.8004155788800684,
+        1.0,
+        0.0,
+        0.6154976179477928,
+        0.013472842139769107,
+        56.61097787049818,
+        0.4366443758984033
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960102,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 12
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230029267568959,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.056691138928655,
+        "peak": 1.7928320001109876,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180029267537077,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.0148399910149175,
+        "peak": 1.6784257993677367,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.46018799174284,
+        57.892257571220405,
+        0.7888573829027516,
+        1.0,
+        0.0,
+        0.6138752155367866,
+        0.025486578199726512,
+        56.70785191298193,
+        0.283072793941173
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960102,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 12
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 0
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230029267196852,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.072678180480962,
+        "peak": 1.9127563574111117,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180029267205685,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.018151111588998,
+        "peak": 1.8313042676754385,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960103,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.23001015906362,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.053013241517723,
+        "peak": 1.6692341214227644,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 3,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180010159307393,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.008308247314805,
+        "peak": 1.7770960006347318,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.46033142653562,
+        57.89127409458161,
+        0.7885957257942823,
+        1.0,
+        0.0,
+        0.6140179306554092,
+        0.019850547826435656,
+        56.5417817460323,
+        0.0522174239708022
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960103,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "stock",
+          "full": "stock",
+          "votes": 5
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230010159712023,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.060081726419597,
+        "peak": 2.042235901053124,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 1,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180010168480596,
+        "high": true,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 9.335405099678475,
+        "peak": 26.666282058271058,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.46033142653562,
+        57.89127409458161,
+        0.7885957257942823,
+        1.0,
+        0.0,
+        0.6497675832869046,
+        0.012279551352796236,
+        56.51114619568147,
+        0.0
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960104,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009731107251,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.048927007068392,
+        "peak": 1.6262886331994557,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180009707357548,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.995808674597177,
+        "peak": 1.795589220456421,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.04975807751612,
+        57.892257571220405,
+        0.7945625727282344,
+        1.0,
+        0.0,
+        0.6196088348224416,
+        0.023690248918983914,
+        56.544047678608024,
+        -0.12428505394707656
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960104,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230009706719321,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.076360361812153,
+        "peak": 1.911451046740123,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "drive_Ns": 6.554408723075664,
+        "high": true,
+        "high_steps": 1666,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 6.731944445522564,
+        "peak": 19.896651310448892,
+        "released": false,
+        "success": false,
+        "switch": 50
+      },
+      "x": [
+        61.04975807751612,
+        57.892257571220405,
+        0.7945625727282344,
+        1.0,
+        0.0,
+        0.6267131939993639,
+        0.01169895572623525,
+        56.63385851521656,
+        0.10668365029127358
+      ]
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960105,
+        135
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.230003506000576,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.0482252174144895,
+        "peak": 1.8079050903792124,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 0,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180003505521353,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.007713816495384,
+        "peak": 1.7724872065178134,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": null
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        58,
+        8960105,
+        145
+      ],
+      "decisions": {
+        "arrival100": {
+          "consensus": "stock",
+          "full": "early",
+          "votes": 13
+        },
+        "arrival40": {
+          "consensus": "early",
+          "full": "early",
+          "votes": 14
+        }
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.23000349905375,
+        "high": false,
+        "high_steps": 1900,
+        "initial_Ns": 0.16999999999999993,
+        "normal_Ns": 7.055251529398172,
+        "peak": 1.8612433021222903,
+        "released": true,
+        "success": true,
+        "switch": 0
+      },
+      "gate": "admitted",
+      "packets": 2,
+      "paired": true,
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "drive_Ns": 7.180003499540502,
+        "high": false,
+        "high_steps": 1850,
+        "initial_Ns": 0.11999999999999998,
+        "normal_Ns": 7.011298722359989,
+        "peak": 1.902639781168749,
+        "released": true,
+        "success": true,
+        "switch": 50
+      },
+      "x": [
+        61.05069538152215,
+        57.891095280647285,
+        0.7943972383308214,
+        1.0,
+        0.0,
+        0.6210432646719737,
+        0.012815100885029074,
+        56.631462014735895,
+        0.6335007983894911
+      ]
+    }
+  ],
+  "paired": 96,
+  "reports": {
+    "arrival100": {
+      "consensus": {
+        "collision": 2,
+        "collision_delta95": [
+          0.0,
+          0.0
+        ],
+        "collision_worse": [],
+        "early": 24,
+        "high": 6,
+        "high_delta95": [
+          -3.0,
+          3.0
+        ],
+        "high_worse": [
+          [
+            "holdout",
+            "box",
+            51,
+            53,
+            8960103,
+            145
+          ]
+        ],
+        "peak": 42.53137039899334,
+        "success": 62,
+        "success_delta95": [
+          -11.0,
+          -3.0
+        ],
+        "success_worse": []
+      },
+      "early": {
+        "collision": 0,
+        "collision_worse": [],
+        "early": 96,
+        "high": 9,
+        "high_worse": [
+          [
+            "holdout",
+            "box",
+            37,
+            38,
+            8960101,
+            145
+          ],
+          [
+            "holdout",
+            "box",
+            44,
+            45,
+            8960104,
+            145
+          ],
+          [
+            "holdout",
+            "box",
+            51,
+            53,
+            8960103,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960100,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960101,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960103,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960104,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            44,
+            45,
+            8960103,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            44,
+            45,
+            8960105,
+            145
+          ]
+        ],
+        "peak": 34.10040192543545,
+        "success": 85,
+        "success_worse": []
+      },
+      "full": {
+        "collision": 2,
+        "collision_worse": [],
+        "early": 49,
+        "high": 6,
+        "high_worse": [
+          [
+            "holdout",
+            "box",
+            37,
+            38,
+            8960101,
+            145
+          ],
+          [
+            "holdout",
+            "box",
+            51,
+            53,
+            8960103,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960100,
+            145
+          ]
+        ],
+        "peak": 42.53137039899334,
+        "success": 69,
+        "success_worse": []
+      },
+      "stock": {
+        "collision": 2,
+        "collision_worse": [],
+        "early": 0,
+        "high": 8,
+        "high_worse": [],
+        "peak": 78.54307073662936,
+        "success": 54,
+        "success_worse": []
+      }
+    },
+    "arrival40": {
+      "consensus": {
+        "collision": 2,
+        "collision_delta95": [
+          0.0,
+          0.0
+        ],
+        "collision_worse": [],
+        "early": 22,
+        "high": 6,
+        "high_delta95": [
+          0.0,
+          3.0
+        ],
+        "high_worse": [
+          [
+            "holdout",
+            "box",
+            51,
+            53,
+            8960103,
+            145
+          ]
+        ],
+        "peak": 78.54307073662936,
+        "success": 60,
+        "success_delta95": [
+          -9.0,
+          -3.0
+        ],
+        "success_worse": []
+      },
+      "early": {
+        "collision": 0,
+        "collision_worse": [],
+        "early": 96,
+        "high": 9,
+        "high_worse": [
+          [
+            "holdout",
+            "box",
+            37,
+            38,
+            8960101,
+            145
+          ],
+          [
+            "holdout",
+            "box",
+            44,
+            45,
+            8960104,
+            145
+          ],
+          [
+            "holdout",
+            "box",
+            51,
+            53,
+            8960103,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960100,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960101,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960103,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            37,
+            38,
+            8960104,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            44,
+            45,
+            8960103,
+            145
+          ],
+          [
+            "holdout",
+            "cylinder",
+            44,
+            45,
+            8960105,
+            145
+          ]
+        ],
+        "peak": 34.10040192543545,
+        "success": 85,
+        "success_worse": []
+      },
+      "full": {
+        "collision": 2,
+        "collision_worse": [],
+        "early": 41,
+        "high": 5,
+        "high_worse": [
+          [
+            "holdout",
+            "box",
+            51,
+            53,
+            8960103,
+            145
+          ]
+        ],
+        "peak": 78.54307073662936,
+        "success": 66,
+        "success_worse": []
+      },
+      "stock": {
+        "collision": 2,
+        "collision_worse": [],
+        "early": 0,
+        "high": 8,
+        "high_worse": [],
+        "peak": 78.54307073662936,
+        "success": 54,
+        "success_worse": []
+      }
+    }
+  }
+}

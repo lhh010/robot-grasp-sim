@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.46 | 训练种子敏感性 | [协议、数据与复现](seed_consensus/) |
 | v1.0-alpha.45 | 到达时钟与选择器覆盖 | [协议、数据与复现](arrival_window/) |
 | v1.0-alpha.44 | 选择器延迟与缺包 | [协议、数据与复现](selector_delay/) |
 | v1.0-alpha.43 | 抬升前夹力风险选择 | [协议、数据与复现](prelift_choice/) |
