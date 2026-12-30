@@ -51,3 +51,19 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -m robot_grasp.so101.narrow_guard --split history --out __pycache__/narrow_guard/history
 & $py -m robot_grasp.so101.narrow_guard --split holdout --read experiments/narrow_guard/holdout --out __pycache__/narrow_guard/check
 ```
+
+## 证据范围
+
+本轮留出包含 12 个独立种子，同种子下多个物品配置的结果有关联。本轮仅包含三种几何，属于专项压力测试。见 [八路统一留出](../common_placement/) 的独立对照，各批次不合并计算。
+
+## 事后诊断 · 提前加力
+
+在三个已知失败初态上，将 0.85 的夹持驱动提前到闭合末段约 100 ms，其他保护保持开启。项目根目录执行 `python -m experiments.narrow_guard.preload_probe`。输出为种子、版本、成功、碰撞、释放、单指峰值 N、首次报警阶段。
+
+| 种子 | 初态 | 原峰值 N | 提前加力峰值 N | 变化 |
+|---|---|---:|---:|---|
+| 9060102 | 37×39 mm，145 g | 1.578 | 1.381 | 仍在放置报警 |
+| 9060104 | 37×39 mm，145 g | 1.352 | 28.049 | 报警消失，但未释放且超出高载阈值 |
+| 9101000 | 36×38 mm，155 g | 1.417 | 1.389 | 仍在搬运报警 |
+
+三对均失败且无碰撞。该诊断专挑失败样本，不能估计总体收益，也不用于选留出参数。保留原驱动时机。

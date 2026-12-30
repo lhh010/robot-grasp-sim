@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.52
+# 五机械臂桌面抓取仿真 · v1.0-alpha.53
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.52 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.53 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -12,9 +12,15 @@
 |---|---|
 | ![WidowX 250S 搬运马克杯](experiments/transfer/wx250s.png) | ![SO-101 搬运马克杯](experiments/transfer/so101.png) |
 
-## SO-101 放置速度对照
+## SO-101 八路放置对照
 
-[等时停留与分段降速](experiments/descent_timing/)和[全程均匀降速](experiments/uniform_descent/)各有 96 个独立留出初态。两轮均以全程半速严格成功最多，代价是每次比原速多用 1.15 秒。默认策略未变。
+[统一留出实验](experiments/common_placement/)在相同的 96 个初态上比较八种控制。半速加保护严格成功 70 次，比原控制多 38 次，未发生碰撞。150 g 和 155 g 的 24 个窄盒仍全部失败。
+
+![八路控制在不同物品上的严格成功次数](experiments/common_placement/comparison.svg)
+
+### 放置速度对照
+
+[等时停留与分段降速](experiments/descent_timing/)和[全程均匀降速](experiments/uniform_descent/)各有 96 个留出初态。两轮均以全程半速严格成功最多，代价是每次比原速多用 1.15 秒。默认策略未变。
 
 ![SO-101 放置严格成功、碰撞、高载与周期](experiments/uniform_descent/timing.svg)
 
@@ -89,6 +95,7 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.53 八路统一留出](experiments/common_placement/) | 12 种子 × 8 配置。原控制与半速保护严格成功 32→70/96，碰撞 12→0。保护相对半速消除 2 次互碰。 |
 | [alpha.52 窄重盒保护压力验证](experiments/narrow_guard/) | 108 对互碰 11→0，严格成功均为 36。42 个初态在放置前已停止。 |
 | [alpha.51 全程均匀降速](experiments/uniform_descent/) | 863 与 1007 步各严格成功 92/96，半速 93/96。两档在同一重方盒分别新增碰撞和未释放。 |
 | [alpha.50 下降早段失持保护](experiments/descent_guard/) | 128 对留出均严格成功且无触发。两个历史互碰复跑均避免碰撞，未完成主动撤离，不计成功。 |

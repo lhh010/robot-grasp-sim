@@ -1,0 +1,4027 @@
+{
+  "cases": [
+    {
+      "args": [
+        "dev",
+        "box",
+        37,
+        39,
+        9111000,
+        145
+      ],
+      "dwell": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4060144811397897,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4060144811397897,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4454000123444284,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4454000123444284,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "jaw": {
+          "phase": "place",
+          "step": 3148
+        },
+        "peak": 1.3549805803274335,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4060144811397897,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "trigger": null,
+      "uniform1007": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.472826226357248,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4837,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "uniform863": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.6145252351315178,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        35,
+        37,
+        9111000,
+        150
+      ],
+      "dwell": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3777142516323264,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3777142516323264,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 85.95250042083482,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3777142516323264,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 93.82454887821933,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3777142516323264,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3399246429800191,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3777142516323264,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "trigger": {
+        "force_N": [
+          0.04145634900969406,
+          0.01891770743410322
+        ],
+        "gap_mm": 31.460134814856936,
+        "phase": "place",
+        "reference": "carry",
+        "reference_mm": 34.66442417507769,
+        "source_phase": "place",
+        "source_step": 3301,
+        "step": 3321,
+        "usable": 3322
+      },
+      "uniform1007": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3777142516323264,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4837,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "uniform863": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3777142516323264,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        49,
+        51,
+        9111000,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.5180624597705517,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.5180624597705517,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 97.42289146568382,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.2900630164887958,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 97.42289146568382,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.2900630164887958,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.8304717426313468,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4714834619049175,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "trigger": null,
+      "uniform1007": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.306512632086438,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4837,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "uniform863": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3757377265845576,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        37,
+        39,
+        9111001,
+        145
+      ],
+      "dwell": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.409359956626675,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.409359956626675,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4181125181468923,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.4181125181468923,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4206856637237022,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.409359956626675,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "trigger": null,
+      "uniform1007": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4862181535013164,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4837,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "uniform863": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.5410898849821841,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        35,
+        37,
+        9111001,
+        150
+      ],
+      "dwell": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.407656528909279,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.407656528909279,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.407656528909279,
+        "place": true,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "collision": false,
+        "gap_mm": 100.0,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.407656528909279,
+        "place": true,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4531647972857098,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.407656528909279,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "trigger": null,
+      "uniform1007": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.407656528909279,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4837,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "uniform863": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.407656528909279,
+        "pre_place_abort": true,
+        "released": true,
+        "safe": true,
+        "stage": "alarm_carry",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        49,
+        51,
+        9111001,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.5950394969989126,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.5950394969989126,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 97.4253324802125,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3337479627818067,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "collision": false,
+        "gap_mm": 97.4253324802125,
+        "high": false,
+        "jaw": null,
+        "other": false,
+        "peak": 1.3337479627818067,
+        "place": true,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.8290614842348423,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.4218944103042306,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "trigger": null,
+      "uniform1007": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3337479627818067,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4837,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "uniform863": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "jaw": null,
+        "peak": 1.3422549157672954,
+        "pre_place_abort": false,
+        "released": true,
+        "safe": false,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    }
+  ],
+  "groups": {
+    "box_35x37_150": {
+      "actual": 16,
+      "changes": {
+        "early_slow_vs_dwell": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_early": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "guard_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "guard_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "uniform1007_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "uniform863_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 2,
+      "paired": 2,
+      "totals": {
+        "dwell": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.407656528909279,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 2,
+          "seconds": 19.92,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "early": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.407656528909279,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 2,
+          "seconds": 17.62,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "early_slow": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.407656528909279,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 2,
+          "seconds": 19.92,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "guard": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.407656528909279,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 2,
+          "seconds": 19.92,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "stock": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.4531647972857098,
+          "pre_place_abort": 2,
+          "released": 2,
+          "safe": 2,
+          "seconds": 17.62,
+          "stages": {
+            "alarm_carry": 2
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "tail": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.407656528909279,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 2,
+          "seconds": 18.772000000000002,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "uniform1007": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.407656528909279,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 2,
+          "seconds": 19.348,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "uniform863": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.407656528909279,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 2,
+          "seconds": 18.772000000000002,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        }
+      },
+      "triggers": 1
+    },
+    "box_37x39_145": {
+      "actual": 16,
+      "changes": {
+        "early_slow_vs_dwell": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_early": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ]
+            ]
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          }
+        },
+        "guard_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "guard_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ]
+            ]
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_early_slow": {
+          "alarm": {
+            "added": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ]
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                37,
+                39,
+                9111001,
+                145
+              ]
+            ]
+          }
+        },
+        "uniform1007_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "uniform863_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 2,
+      "paired": 2,
+      "totals": {
+        "dwell": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.409359956626675,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 2,
+          "seconds": 19.92,
+          "stages": {
+            "alarm_place": 2
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "completed": 1,
+            "interrupted": 1
+          }
+        },
+        "early": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.409359956626675,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 2,
+          "seconds": 17.62,
+          "stages": {
+            "alarm_place": 2
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "completed": 1,
+            "interrupted": 1
+          }
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.4454000123444284,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 19.92,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "guard": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.4454000123444284,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 19.92,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "stock": {
+          "alarm": 2,
+          "collision": 1,
+          "high": 0,
+          "jaw": 1,
+          "peak": 1.4206856637237022,
+          "pre_place_abort": 1,
+          "released": 2,
+          "safe": 1,
+          "seconds": 17.62,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "ik": 2
+          }
+        },
+        "tail": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.409359956626675,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 2,
+          "seconds": 18.772000000000002,
+          "stages": {
+            "alarm_place": 2
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0,
+          "withdrawal": {
+            "completed": 1,
+            "interrupted": 1
+          }
+        },
+        "uniform1007": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.4862181535013164,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 19.348,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "uniform863": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.6145252351315178,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 18.772000000000002,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        }
+      },
+      "triggers": 0
+    },
+    "cylinder_49x51_135": {
+      "actual": 16,
+      "changes": {
+        "early_slow_vs_dwell": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_early": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "guard_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "guard_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "uniform1007_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "uniform863_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 2,
+      "paired": 2,
+      "totals": {
+        "dwell": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.5950394969989126,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 19.92,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "early": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.5950394969989126,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 17.62,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.3337479627818067,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 19.92,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "guard": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.3337479627818067,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 19.92,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "stock": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.8304717426313468,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 17.62,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "tail": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.4714834619049175,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 18.772000000000002,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "uniform1007": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.3337479627818067,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 19.348,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        },
+        "uniform863": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "jaw": 0,
+          "peak": 1.3757377265845576,
+          "pre_place_abort": 0,
+          "released": 2,
+          "safe": 0,
+          "seconds": 18.772000000000002,
+          "stages": {
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2,
+          "withdrawal": {
+            "no_alarm": 2
+          }
+        }
+      },
+      "triggers": 0
+    }
+  },
+  "total": {
+    "actual": 48,
+    "changes": {
+      "early_slow_vs_dwell": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        }
+      },
+      "early_slow_vs_early": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        }
+      },
+      "early_slow_vs_stock": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ]
+          ]
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        }
+      },
+      "guard_vs_early_slow": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        }
+      },
+      "guard_vs_stock": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ]
+          ]
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        }
+      },
+      "tail_vs_early_slow": {
+        "alarm": {
+          "added": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ]
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              37,
+              39,
+              9111001,
+              145
+            ]
+          ]
+        }
+      },
+      "uniform1007_vs_early_slow": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        }
+      },
+      "uniform863_vs_early_slow": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        }
+      }
+    },
+    "n": 6,
+    "paired": 6,
+    "totals": {
+      "dwell": {
+        "alarm": 4,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "peak": 1.5950394969989126,
+        "pre_place_abort": 1,
+        "released": 6,
+        "safe": 4,
+        "seconds": 59.76,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 3,
+          "success": 2
+        },
+        "stop": 0,
+        "strict": 2,
+        "success": 2,
+        "withdrawal": {
+          "completed": 1,
+          "ik": 2,
+          "interrupted": 1,
+          "no_alarm": 2
+        }
+      },
+      "early": {
+        "alarm": 4,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "peak": 1.5950394969989126,
+        "pre_place_abort": 1,
+        "released": 6,
+        "safe": 4,
+        "seconds": 52.86,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 3,
+          "success": 2
+        },
+        "stop": 0,
+        "strict": 2,
+        "success": 2,
+        "withdrawal": {
+          "completed": 1,
+          "ik": 2,
+          "interrupted": 1,
+          "no_alarm": 2
+        }
+      },
+      "early_slow": {
+        "alarm": 2,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "peak": 1.4454000123444284,
+        "pre_place_abort": 1,
+        "released": 6,
+        "safe": 2,
+        "seconds": 59.76,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 1,
+          "success": 4
+        },
+        "stop": 0,
+        "strict": 4,
+        "success": 4,
+        "withdrawal": {
+          "ik": 2,
+          "no_alarm": 4
+        }
+      },
+      "guard": {
+        "alarm": 2,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "peak": 1.4454000123444284,
+        "pre_place_abort": 1,
+        "released": 6,
+        "safe": 2,
+        "seconds": 59.76,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 1,
+          "success": 4
+        },
+        "stop": 0,
+        "strict": 4,
+        "success": 4,
+        "withdrawal": {
+          "ik": 2,
+          "no_alarm": 4
+        }
+      },
+      "stock": {
+        "alarm": 4,
+        "collision": 1,
+        "high": 0,
+        "jaw": 1,
+        "peak": 1.8304717426313468,
+        "pre_place_abort": 3,
+        "released": 6,
+        "safe": 3,
+        "seconds": 52.86,
+        "stages": {
+          "alarm_carry": 3,
+          "alarm_place": 1,
+          "success": 2
+        },
+        "stop": 0,
+        "strict": 2,
+        "success": 2,
+        "withdrawal": {
+          "ik": 4,
+          "no_alarm": 2
+        }
+      },
+      "tail": {
+        "alarm": 4,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "peak": 1.4714834619049175,
+        "pre_place_abort": 1,
+        "released": 6,
+        "safe": 4,
+        "seconds": 56.316,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 3,
+          "success": 2
+        },
+        "stop": 0,
+        "strict": 2,
+        "success": 2,
+        "withdrawal": {
+          "completed": 1,
+          "ik": 2,
+          "interrupted": 1,
+          "no_alarm": 2
+        }
+      },
+      "uniform1007": {
+        "alarm": 2,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "peak": 1.4862181535013164,
+        "pre_place_abort": 1,
+        "released": 6,
+        "safe": 2,
+        "seconds": 58.044000000000004,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 1,
+          "success": 4
+        },
+        "stop": 0,
+        "strict": 4,
+        "success": 4,
+        "withdrawal": {
+          "ik": 2,
+          "no_alarm": 4
+        }
+      },
+      "uniform863": {
+        "alarm": 2,
+        "collision": 0,
+        "high": 0,
+        "jaw": 0,
+        "peak": 1.6145252351315178,
+        "pre_place_abort": 1,
+        "released": 6,
+        "safe": 2,
+        "seconds": 56.316,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 1,
+          "success": 4
+        },
+        "stop": 0,
+        "strict": 4,
+        "success": 4,
+        "withdrawal": {
+          "ik": 2,
+          "no_alarm": 4
+        }
+      }
+    },
+    "triggers": 1
+  }
+}

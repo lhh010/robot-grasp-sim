@@ -72,3 +72,7 @@ foreach ($k in "dev","holdout") {
 ### 测试核验
 
 新增 5 项定向测试全部通过；全量主线 670 项、实验分支 675 项，均仅同一项 `tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs` 失败（55/120 误差、最大绝对差 0.00401751，失败回溯完全一致），没有新增失败。见 [原主线日志](base.log)、[分支全量日志](final.log)、[定向测试](focused.log) 与 [物理入口复跑](parity.log)。
+
+## 证据范围
+
+本轮留出包含 6 个独立种子，同种子下多个物品配置的结果有关联。少于路线图要求的 12 个种子。见 [八路统一留出](../common_placement/) 的独立对照，各批次不合并计算。

@@ -54,3 +54,7 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -m robot_grasp.so101.uniform_descent --split history --out __pycache__/uniform_descent/history
 & $py -m robot_grasp.so101.uniform_descent --split holdout --read experiments/uniform_descent/holdout --out __pycache__/uniform_descent/check
 ```
+
+## 证据范围
+
+本轮留出包含 6 个独立种子，同种子下多个物品配置的结果有关联。少于路线图要求的 12 个种子。见 [八路统一留出](../common_placement/) 的独立对照，各批次不合并计算。
