@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.40 | 异步低载与偏载复核 | [协议、数据与复现](asymmetric_closure/) |
 | v1.0-alpha.39 | 多帧方向复核 | [协议、数据与复现](contour_retry/) |
 | v1.0-alpha.38 | 单包联合独立复核 | [协议、数据与复现](joint_replication/) |
 | v1.0-alpha.37 | 深度候选宽度边界 | [协议、数据与复现](width_boundary/) |
