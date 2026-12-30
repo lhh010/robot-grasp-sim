@@ -1,0 +1,195 @@
+[
+  {
+    "actual": 72,
+    "changes": [],
+    "local": {
+      "early": {
+        "alarm": 3,
+        "collision": 0,
+        "high": 4,
+        "peak_max": 29.42803306500048,
+        "released": 21,
+        "seconds": 211.44,
+        "stages": {
+          "alarm_place": 3,
+          "not_released": 1,
+          "success": 20
+        },
+        "strict": 19,
+        "success": 20
+      },
+      "early_slow": {
+        "alarm": 1,
+        "collision": 0,
+        "high": 0,
+        "peak_max": 1.5230928627473417,
+        "released": 24,
+        "seconds": 239.04,
+        "stages": {
+          "alarm_place": 1,
+          "success": 23
+        },
+        "strict": 23,
+        "success": 23
+      },
+      "stock": {
+        "alarm": 11,
+        "collision": 2,
+        "high": 3,
+        "peak_max": 21.752977514761618,
+        "released": 21,
+        "seconds": 211.44,
+        "stages": {
+          "alarm_carry": 2,
+          "alarm_place": 9,
+          "not_released": 1,
+          "success": 12
+        },
+        "strict": 12,
+        "success": 12
+      }
+    },
+    "split": "dev"
+  },
+  {
+    "actual": 288,
+    "changes": [
+      {
+        "archive_to_local": {
+          "stock": {
+            "collision": [
+              false,
+              true
+            ]
+          }
+        },
+        "args": [
+          "holdout",
+          "cylinder",
+          37,
+          39,
+          9060103,
+          145
+        ],
+        "local_baseline_equal": true
+      },
+      {
+        "archive_to_local": {
+          "stock": {
+            "collision": [
+              true,
+              false
+            ]
+          }
+        },
+        "args": [
+          "holdout",
+          "cylinder",
+          37,
+          39,
+          9060104,
+          145
+        ],
+        "local_baseline_equal": true
+      },
+      {
+        "archive_to_local": {
+          "stock": {
+            "alarm": [
+              true,
+              false
+            ],
+            "strict": [
+              false,
+              true
+            ],
+            "success": [
+              false,
+              true
+            ]
+          }
+        },
+        "args": [
+          "holdout",
+          "cylinder",
+          57,
+          59,
+          9060102,
+          145
+        ],
+        "local_baseline_equal": true
+      },
+      {
+        "archive_to_local": {
+          "stock": {
+            "released": [
+              true,
+              false
+            ],
+            "success": [
+              true,
+              false
+            ]
+          }
+        },
+        "args": [
+          "holdout",
+          "cylinder",
+          57,
+          59,
+          9060105,
+          145
+        ],
+        "local_baseline_equal": true
+      }
+    ],
+    "local": {
+      "early": {
+        "alarm": 9,
+        "collision": 5,
+        "high": 9,
+        "peak_max": 34.096032855276746,
+        "released": 91,
+        "seconds": 845.76,
+        "stages": {
+          "alarm_place": 9,
+          "not_released": 5,
+          "success": 82
+        },
+        "strict": 78,
+        "success": 82
+      },
+      "early_slow": {
+        "alarm": 2,
+        "collision": 2,
+        "high": 0,
+        "peak_max": 1.6233721667508116,
+        "released": 96,
+        "seconds": 956.16,
+        "stages": {
+          "alarm_place": 2,
+          "success": 94
+        },
+        "strict": 94,
+        "success": 94
+      },
+      "stock": {
+        "alarm": 38,
+        "collision": 3,
+        "high": 12,
+        "peak_max": 74.21883714558558,
+        "released": 87,
+        "seconds": 845.76,
+        "stages": {
+          "alarm_carry": 12,
+          "alarm_place": 26,
+          "not_released": 8,
+          "success": 50
+        },
+        "strict": 47,
+        "success": 50
+      }
+    },
+    "split": "holdout"
+  }
+]

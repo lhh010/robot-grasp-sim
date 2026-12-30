@@ -1,6 +1,23 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.47。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.48。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.48 放置降速
+
+[Windows 复跑记录](placement_descent/windows.json)与[原实验](placement_descent/)分开保存。38 项 SHA-256 和历史、开发、留出三个归档汇总逐字节复算一致。Windows 全量回归 675 项通过。Linux 上旧版马克杯权重重训的数值偏差同时出现在合并前后，未调整测试容限。
+
+在 Windows 重跑 360 次物理执行。开发 24 个初态、留出 96 个初态的提前加力与半速组，成功、严格成功、碰撞、高载、释放和报警逐例一致。原控制留出严格成功 47 次，Linux 为 46 次；原成功均为 50 次。差异仅涉及四个 145 g 圆柱。以 alpha.42 原入口复跑这四个初态，两条原有路线均与本机 alpha.48 对应结果一致。不可用平台间的逐例差异替代同平台配对。
+
+以下命令在项目根目录执行，读取归档见实验说明。对照脚本会自动复跑出现差异的原入口。
+
+```powershell
+$py = ".\.venv\Scripts\python.exe"
+$env:OPENBLAS_NUM_THREADS = "1"
+foreach ($k in "dev","holdout") {
+    & $py -m robot_grasp.so101.placement_descent --split $k --out "__pycache__/win48/$k" --workers 4
+}
+& $py -m experiments.placement_descent.windows_check --root __pycache__/win48 --out __pycache__/audit48
+```
 
 ## v1.0-alpha.47 配对动作可达结果
 
