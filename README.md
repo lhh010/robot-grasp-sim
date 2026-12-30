@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.32
+# 五机械臂桌面抓取仿真 · v1.0-alpha.35
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.32 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.35 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -83,6 +83,9 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.35 放置闭合时序](experiments/placement_closure_chronology/) | 20 次静默失败中 15 次提前至少 60 ms，153 次成功释放中 3 次也提前。另有 72 次感知拒绝。 |
+| [alpha.34 搬运开度参考](experiments/carry_reference_audit/) | 37 个补充事件中可用参考从 33 增至 37，配对 AUC 仍为 0.670。 |
+| [alpha.33 相对抬升开度](experiments/lift_relative_aperture/) | 相同完整样本中相对开度 AUC 为 0.833，原始开度为 0.667，成功释放仅 3 例。 |
 | [alpha.32 双指冲击延迟确认](experiments/pending_impact/) | 回放 960 初态，恢复直接否决的两次漏警，压力误警仍为 20/488。 |
 | [alpha.31 双指瞬态误警鉴别](experiments/bilateral_confirm/) | 新留出误警 8→7/68，历史压力下新增两次漏警，放弃直接否决。 |
 | [alpha.30 突发缺包压力测试](experiments/burst_warning/) | 120 初态中双指补充将短窗或漏警从 1 降至 0，历史复核新增 1 次误警，保留默认。 |

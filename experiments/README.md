@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.35 | 放置闭合时序与搬运缺包（诊断） | [冻结协议、独立留出、原始包与复现](placement_closure_chronology/) |
 | v1.0-alpha.34 | 搬运开度参考新鲜度与漂移（诊断） | [协议、原始轨迹、独立留出与复现](carry_reference_audit/) |
 | v1.0-alpha.33 | 相对抬升开度鉴别（诊断） | [冻结协议、独立留出、原始包与复现](lift_relative_aperture/) |
 | v1.0-alpha.32 | 双指冲击延迟确认 | [协议、数据与复现](pending_impact/) |

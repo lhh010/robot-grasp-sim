@@ -1,6 +1,23 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.32。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.35。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.33 至 alpha.35
+
+Windows 项目虚拟环境逐组复算[抬升开度](lift_relative_aperture/)、[搬运参考](carry_reference_audit/)和[放置时序](placement_closure_chronology/)的 dev、holdout、history，九份汇总和六份独立压缩的逐例记录均与归档一致。三个清单的 SHA-256 全部匹配。Linux 基线与三个分支均记录旧马克杯 PPO 重训测试 test_saved_policy_and_pairs 的数值偏差，本机 Windows 通过，未修改权重或容限。
+
+三个分支现已合并。在根目录运行下列命令，输出写入缓存。dev 可将 holdout 同步替换为 dev。alpha.33 历史回放省略 --read，alpha.34、.35 历史回放分别指定上个实验目录。
+
+```powershell
+$py = ".\.venv\Scripts\python.exe"
+$env:OPENBLAS_NUM_THREADS = "1"
+foreach ($n in "lift_relative_aperture","carry_reference_audit","placement_closure_chronology") {
+    & $py -m "robot_grasp.so101.$n" --split holdout --read "experiments/$n/holdout" --out "__pycache__/$n/holdout"
+}
+& $py -m robot_grasp.so101.lift_relative_aperture --split history --out __pycache__/h33
+& $py -m robot_grasp.so101.carry_reference_audit --split history --read experiments/lift_relative_aperture --out __pycache__/h34
+& $py -m robot_grasp.so101.placement_closure_chronology --split history --read experiments/carry_reference_audit --out __pycache__/h35
+```
 
 ## v1.0-alpha.32 双指冲击延迟确认
 
