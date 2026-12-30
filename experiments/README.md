@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.42 | 首帧物体夹力迁移 | [协议、数据与复现](grip_transfer/) |
 | v1.0-alpha.41 | 重方盒加力时机 | [协议、数据与复现](early_grip/) |
 | v1.0-alpha.40 | 异步低载与偏载复核 | [协议、数据与复现](asymmetric_closure/) |
 | v1.0-alpha.39 | 多帧方向复核 | [协议、数据与复现](contour_retry/) |
