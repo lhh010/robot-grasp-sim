@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.54 | 刚性重盒夹持力 | [协议、数据与复现](rigid_drive/) |
 | v1.0-alpha.53 | 八路统一留出 | [协议、数据与复现](common_placement/) |
 | v1.0-alpha.52 | 窄重盒保护压力验证 | [协议、数据与复现](narrow_guard/) |
 | v1.0-alpha.51 | 全程均匀降速 | [协议、数据与复现](uniform_descent/) |

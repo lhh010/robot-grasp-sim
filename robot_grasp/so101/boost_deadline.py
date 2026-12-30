@@ -94,6 +94,7 @@ def decision_record(mode,late,samples,channel):
 
 
 class Trial(p.PhysicalTrial):
+    expected_high_drive = .85
     late=None
     draw_index=0
 
@@ -131,7 +132,7 @@ class Trial(p.PhysicalTrial):
         count=self.count["lift"]
         if phase in ("lift","carry","place"):
             high=self.switch is not None and (phase!="lift" or count>self.switch)
-            target=.85 if high else .60
+            target=self.expected_high_drive if high else .60
             if not np.allclose(drive,target,atol=1e-12,rtol=0):
                 raise ValueError("wrong actual drive")
             self.high_steps+=int(high)
