@@ -6,6 +6,8 @@
 
 Windows 项目虚拟环境逐组复算[抬升开度](lift_relative_aperture/)、[搬运参考](carry_reference_audit/)和[放置时序](placement_closure_chronology/)的 dev、holdout、history，九份汇总和六份独立压缩的逐例记录均与归档一致。三个清单的 SHA-256 全部匹配。Linux 基线与三个分支均记录旧马克杯 PPO 重训测试 test_saved_policy_and_pairs 的数值偏差，本机 Windows 通过，未修改权重或容限。
 
+另在 Windows 重新仿真 alpha.33 的 48 个开发初态。按初态核对，25 次原报警、4 次静默失败、19 次成功释放，分组和事件时刻全部一致。逐例记录中力与开度的最大绝对差分别为 1.076108 N 和 1.117 mm，不能假定重新仿真的浮点轨迹逐值相同。复跑命令为 `python -m robot_grasp.so101.lift_relative_aperture --split dev --out __pycache__/alpha33win --workers 2`，使用空目录。
+
 三个分支现已合并。在根目录运行下列命令，输出写入缓存。dev 可将 holdout 同步替换为 dev。alpha.33 历史回放省略 --read，alpha.34、.35 历史回放分别指定上个实验目录。
 
 ```powershell
