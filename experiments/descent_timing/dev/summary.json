@@ -1,0 +1,4593 @@
+{
+  "cases": [
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        40,
+        9071000,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6775535530003856,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6775535530003856,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2980299464739815,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.1344984430723826,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4109433746200066,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        40,
+        9071000,
+        145
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 20.713674709207492,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 20.713674709207492,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4388413266433697,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.3158218126965395,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": true,
+        "high": true,
+        "peak": 19.15465876994515,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        40,
+        9071001,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8303887937310424,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8303887937310424,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.35928556683199,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.37128548626479,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5388989958013015,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        40,
+        9071001,
+        145
+      ],
+      "dwell": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4095002979766484,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false
+      },
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4095002979766484,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4095002979766484,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4611173838188758,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4095002979766484,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        52,
+        9071000,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5397968093794803,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5397968093794803,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.286492744843308,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 27.170395265012786,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.448406959851294,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        52,
+        9071000,
+        145
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.237048002006984,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.237048002006984,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.498235665808965,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3145734929526107,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.42540150720844,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        52,
+        9071001,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.949543053933261,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.949543053933261,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3468723676025771,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6926562254390287,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4632736853149786,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        52,
+        9071001,
+        145
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7668068500813097,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7668068500813097,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3783146475672008,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4595046151918765,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.59286227604328,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        40,
+        9071000,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7184092846781338,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7184092846781338,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2840768854056195,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8511819510543202,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4324148559582375,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        40,
+        9071000,
+        145
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 30.896465640321544,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 30.896465640321544,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.416083392222622,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.2959237233144358,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4481171753085598,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        40,
+        9071001,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.581619714207826,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.581619714207826,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.377701401579357,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8503007339875515,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3960654927094618,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        38,
+        40,
+        9071001,
+        145
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 24.40425498686492,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 24.40425498686492,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5643940510407464,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4079132892534334,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.495020084665097,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9071000,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.69503678153045,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.69503678153045,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3120298341179455,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7937577345587028,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4263567976717622,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9071000,
+        145
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7322314581701816,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7322314581701816,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3660654360659983,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3758890117972424,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4463445696808455,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9071001,
+        135
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7836770085442857,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7836770085442857,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3341741471950903,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.773588669962857,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5432415621374918,
+        "released": true,
+        "stage": "success",
+        "steps": 4693,
+        "stop": false,
+        "strict": true,
+        "success": true
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9071001,
+        145
+      ],
+      "dwell": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8018496097428647,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true
+      },
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8018496097428647,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4939739954356663,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 46.33574855693519,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      },
+      "tail": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 43.47376908217788,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4693,
+        "stop": false,
+        "strict": false,
+        "success": false
+      }
+    }
+  ],
+  "groups": {
+    "box_135": {
+      "actual": 20,
+      "changes": {
+        "early_slow_vs_dwell": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_early": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                135
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                135
+              ]
+            ]
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                135
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                135
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                135
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                135
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                135
+              ]
+            ]
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                135
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                135
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                135
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 4,
+      "paired": 4,
+      "totals": {
+        "dwell": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.949543053933261,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "early": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.949543053933261,
+          "released": 4,
+          "seconds": 35.24,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.35928556683199,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "stock": {
+          "alarm": 1,
+          "collision": 0,
+          "high": 1,
+          "peak": 27.170395265012786,
+          "released": 4,
+          "seconds": 35.24,
+          "stages": {
+            "alarm_place": 1,
+            "success": 3
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 3
+        },
+        "tail": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.5388989958013015,
+          "released": 4,
+          "seconds": 37.544000000000004,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        }
+      }
+    },
+    "box_145": {
+      "actual": 20,
+      "changes": {
+        "early_slow_vs_dwell": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "released": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_early": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "released": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -4.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              4.0,
+              4.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              4.0,
+              4.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_early_slow": {
+          "alarm": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071000,
+                145
+              ]
+            ]
+          }
+        },
+        "tail_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                38,
+                40,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "box",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 4,
+      "paired": 4,
+      "totals": {
+        "dwell": {
+          "alarm": 1,
+          "collision": 0,
+          "high": 1,
+          "peak": 20.713674709207492,
+          "released": 3,
+          "seconds": 39.84,
+          "stages": {
+            "alarm_place": 1,
+            "not_released": 1,
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2
+        },
+        "early": {
+          "alarm": 1,
+          "collision": 0,
+          "high": 1,
+          "peak": 20.713674709207492,
+          "released": 3,
+          "seconds": 35.24,
+          "stages": {
+            "alarm_place": 1,
+            "not_released": 1,
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.498235665808965,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "stock": {
+          "alarm": 4,
+          "collision": 1,
+          "high": 0,
+          "peak": 1.4611173838188758,
+          "released": 4,
+          "seconds": 35.24,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 3
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0
+        },
+        "tail": {
+          "alarm": 2,
+          "collision": 1,
+          "high": 1,
+          "peak": 19.15465876994515,
+          "released": 3,
+          "seconds": 37.544000000000004,
+          "stages": {
+            "alarm_place": 2,
+            "not_released": 1,
+            "success": 1
+          },
+          "stop": 0,
+          "strict": 1,
+          "success": 1
+        }
+      }
+    },
+    "cylinder_135": {
+      "actual": 20,
+      "changes": {
+        "early_slow_vs_dwell": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_early": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_early_slow": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 4,
+      "paired": 4,
+      "totals": {
+        "dwell": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.7836770085442857,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "early": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.7836770085442857,
+          "released": 4,
+          "seconds": 35.24,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.377701401579357,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "stock": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.8511819510543202,
+          "released": 4,
+          "seconds": 35.24,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "tail": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.5432415621374918,
+          "released": 4,
+          "seconds": 37.544000000000004,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        }
+      }
+    },
+    "cylinder_145": {
+      "actual": 20,
+      "changes": {
+        "early_slow_vs_dwell": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_early": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "early_slow_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "released": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              4.0,
+              4.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              4.0,
+              4.0
+            ],
+            "removed": []
+          }
+        },
+        "tail_vs_early_slow": {
+          "alarm": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ]
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071000,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071001,
+                145
+              ]
+            ]
+          }
+        },
+        "tail_vs_stock": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071000,
+                145
+              ]
+            ]
+          },
+          "collision": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                38,
+                40,
+                9071001,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9071000,
+                145
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 4,
+      "paired": 4,
+      "totals": {
+        "dwell": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 2,
+          "peak": 30.896465640321544,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 4
+        },
+        "early": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 2,
+          "peak": 30.896465640321544,
+          "released": 4,
+          "seconds": 35.24,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 4
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak": 1.5643940510407464,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "stock": {
+          "alarm": 3,
+          "collision": 0,
+          "high": 1,
+          "peak": 46.33574855693519,
+          "released": 3,
+          "seconds": 35.24,
+          "stages": {
+            "alarm_carry": 2,
+            "alarm_place": 1,
+            "not_released": 1
+          },
+          "stop": 0,
+          "strict": 0,
+          "success": 0
+        },
+        "tail": {
+          "alarm": 2,
+          "collision": 1,
+          "high": 1,
+          "peak": 43.47376908217788,
+          "released": 3,
+          "seconds": 37.544000000000004,
+          "stages": {
+            "alarm_place": 2,
+            "not_released": 1,
+            "success": 1
+          },
+          "stop": 0,
+          "strict": 1,
+          "success": 1
+        }
+      }
+    }
+  },
+  "total": {
+    "actual": 80,
+    "changes": {
+      "early_slow_vs_dwell": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            -4.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ]
+        },
+        "released": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ]
+          ],
+          "interval": [
+            0.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            4.0,
+            4.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        }
+      },
+      "early_slow_vs_early": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            -4.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ]
+        },
+        "released": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ]
+          ],
+          "interval": [
+            0.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            4.0,
+            4.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        }
+      },
+      "early_slow_vs_stock": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -8.0,
+            -8.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071000,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ]
+          ]
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              135
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ]
+        },
+        "released": {
+          "added": [
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            0.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            10.0,
+            10.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            8.0,
+            10.0
+          ],
+          "removed": []
+        }
+      },
+      "tail_vs_early_slow": {
+        "alarm": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            4.0,
+            4.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ]
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            -6.0,
+            -6.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ]
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            -6.0,
+            -6.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071001,
+              145
+            ]
+          ]
+        }
+      },
+      "tail_vs_stock": {
+        "alarm": {
+          "added": [],
+          "interval": [
+            -4.0,
+            -4.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ],
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071000,
+              145
+            ]
+          ]
+        },
+        "collision": {
+          "added": [
+            [
+              "dev",
+              "cylinder",
+              38,
+              40,
+              9071001,
+              145
+            ]
+          ],
+          "interval": [
+            0.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ]
+          ],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              135
+            ]
+          ]
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071000,
+              145
+            ]
+          ]
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071000,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071000,
+              145
+            ]
+          ],
+          "interval": [
+            4.0,
+            4.0
+          ],
+          "removed": []
+        },
+        "success": {
+          "added": [
+            [
+              "dev",
+              "box",
+              38,
+              40,
+              9071001,
+              135
+            ],
+            [
+              "dev",
+              "box",
+              50,
+              52,
+              9071001,
+              145
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9071000,
+              145
+            ]
+          ],
+          "interval": [
+            2.0,
+            4.0
+          ],
+          "removed": []
+        }
+      }
+    },
+    "n": 16,
+    "paired": 16,
+    "totals": {
+      "dwell": {
+        "alarm": 1,
+        "collision": 0,
+        "high": 3,
+        "peak": 30.896465640321544,
+        "released": 15,
+        "seconds": 159.36,
+        "stages": {
+          "alarm_place": 1,
+          "not_released": 1,
+          "success": 14
+        },
+        "stop": 0,
+        "strict": 12,
+        "success": 14
+      },
+      "early": {
+        "alarm": 1,
+        "collision": 0,
+        "high": 3,
+        "peak": 30.896465640321544,
+        "released": 15,
+        "seconds": 140.96,
+        "stages": {
+          "alarm_place": 1,
+          "not_released": 1,
+          "success": 14
+        },
+        "stop": 0,
+        "strict": 12,
+        "success": 14
+      },
+      "early_slow": {
+        "alarm": 0,
+        "collision": 0,
+        "high": 0,
+        "peak": 1.5643940510407464,
+        "released": 16,
+        "seconds": 159.36,
+        "stages": {
+          "success": 16
+        },
+        "stop": 0,
+        "strict": 16,
+        "success": 16
+      },
+      "stock": {
+        "alarm": 8,
+        "collision": 1,
+        "high": 2,
+        "peak": 46.33574855693519,
+        "released": 15,
+        "seconds": 140.96,
+        "stages": {
+          "alarm_carry": 3,
+          "alarm_place": 5,
+          "not_released": 1,
+          "success": 7
+        },
+        "stop": 0,
+        "strict": 6,
+        "success": 7
+      },
+      "tail": {
+        "alarm": 4,
+        "collision": 2,
+        "high": 2,
+        "peak": 43.47376908217788,
+        "released": 14,
+        "seconds": 150.17600000000002,
+        "stages": {
+          "alarm_place": 4,
+          "not_released": 2,
+          "success": 10
+        },
+        "stop": 0,
+        "strict": 10,
+        "success": 10
+      }
+    }
+  }
+}
