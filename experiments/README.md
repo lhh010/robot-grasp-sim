@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.47 | 配对动作可达结果 | [协议、数据与复现](paired_bounds/) |
 | v1.0-alpha.46 | 训练种子敏感性 | [协议、数据与复现](seed_consensus/) |
 | v1.0-alpha.45 | 到达时钟与选择器覆盖 | [协议、数据与复现](arrival_window/) |
 | v1.0-alpha.44 | 选择器延迟与缺包 | [协议、数据与复现](selector_delay/) |
