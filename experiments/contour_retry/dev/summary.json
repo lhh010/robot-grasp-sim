@@ -1,0 +1,346 @@
+{
+  "cases": [
+    {
+      "args": [
+        "near",
+        "box",
+        58,
+        59,
+        8891002,
+        135
+      ],
+      "execution": {
+        "alarm": false,
+        "collision": false,
+        "peak": 1.8709852187603746,
+        "released": true,
+        "stop": false,
+        "success": true
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        58,
+        59,
+        8891002,
+        145
+      ],
+      "execution": {
+        "alarm": true,
+        "collision": false,
+        "peak": 1.3999397260425857,
+        "released": true,
+        "stop": false,
+        "success": false
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        59,
+        59,
+        8891002,
+        135
+      ],
+      "execution": {
+        "alarm": false,
+        "collision": false,
+        "peak": 1.5737143411844918,
+        "released": true,
+        "stop": false,
+        "success": true
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        59,
+        59,
+        8891002,
+        145
+      ],
+      "execution": {
+        "alarm": true,
+        "collision": false,
+        "peak": 1.3798549109166354,
+        "released": true,
+        "stop": false,
+        "success": false
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        60,
+        59,
+        8891002,
+        135
+      ],
+      "execution": null,
+      "status": "width"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        60,
+        59,
+        8891002,
+        145
+      ],
+      "execution": null,
+      "status": "width"
+    },
+    {
+      "args": [
+        "near",
+        "cylinder",
+        60,
+        59,
+        8891002,
+        135
+      ],
+      "execution": null,
+      "status": "geometry"
+    },
+    {
+      "args": [
+        "near",
+        "cylinder",
+        60,
+        59,
+        8891002,
+        145
+      ],
+      "execution": null,
+      "status": "geometry"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        58,
+        59,
+        8891027,
+        135
+      ],
+      "execution": {
+        "alarm": false,
+        "collision": false,
+        "peak": 1.708062568541993,
+        "released": true,
+        "stop": false,
+        "success": true
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        58,
+        59,
+        8891027,
+        145
+      ],
+      "execution": {
+        "alarm": true,
+        "collision": false,
+        "peak": 1.3278648961917672,
+        "released": true,
+        "stop": false,
+        "success": false
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        59,
+        59,
+        8891027,
+        135
+      ],
+      "execution": {
+        "alarm": false,
+        "collision": false,
+        "peak": 2.139727605519531,
+        "released": true,
+        "stop": false,
+        "success": true
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        59,
+        59,
+        8891027,
+        145
+      ],
+      "execution": {
+        "alarm": true,
+        "collision": false,
+        "peak": 1.320891742157413,
+        "released": true,
+        "stop": false,
+        "success": false
+      },
+      "gate": "admitted",
+      "status": "candidate"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        60,
+        59,
+        8891027,
+        135
+      ],
+      "execution": null,
+      "status": "width"
+    },
+    {
+      "args": [
+        "near",
+        "box",
+        60,
+        59,
+        8891027,
+        145
+      ],
+      "execution": null,
+      "status": "width"
+    },
+    {
+      "args": [
+        "near",
+        "cylinder",
+        60,
+        59,
+        8891027,
+        135
+      ],
+      "execution": null,
+      "status": "geometry"
+    },
+    {
+      "args": [
+        "near",
+        "cylinder",
+        60,
+        59,
+        8891027,
+        145
+      ],
+      "execution": null,
+      "status": "geometry"
+    }
+  ],
+  "groups": {
+    "near": {
+      "alarm": 4,
+      "collision": 0,
+      "delta95": [
+        4.0,
+        4.0
+      ],
+      "dimensions": {
+        "box_58": {
+          "alarm": 2,
+          "collision": 0,
+          "executed": 4,
+          "gates": {
+            "admitted": 4
+          },
+          "n": 4,
+          "peak_max": 1.8709852187603746,
+          "released": 4,
+          "status": {
+            "candidate": 4
+          },
+          "stop": 0,
+          "success": 2
+        },
+        "box_59": {
+          "alarm": 2,
+          "collision": 0,
+          "executed": 4,
+          "gates": {
+            "admitted": 4
+          },
+          "n": 4,
+          "peak_max": 2.139727605519531,
+          "released": 4,
+          "status": {
+            "candidate": 4
+          },
+          "stop": 0,
+          "success": 2
+        },
+        "box_60": {
+          "alarm": 0,
+          "collision": 0,
+          "executed": 0,
+          "gates": {},
+          "n": 4,
+          "peak_max": null,
+          "released": 0,
+          "status": {
+            "width": 4
+          },
+          "stop": 0,
+          "success": 0
+        },
+        "cylinder_60": {
+          "alarm": 0,
+          "collision": 0,
+          "executed": 0,
+          "gates": {},
+          "n": 4,
+          "peak_max": null,
+          "released": 0,
+          "status": {
+            "geometry": 4
+          },
+          "stop": 0,
+          "success": 0
+        }
+      },
+      "executed": 8,
+      "gates": {
+        "admitted": 8
+      },
+      "n": 16,
+      "peak_max": 2.139727605519531,
+      "released": 8,
+      "status": {
+        "candidate": 8,
+        "geometry": 4,
+        "width": 4
+      },
+      "stop": 0,
+      "success": 4
+    }
+  }
+}
