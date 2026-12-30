@@ -1,0 +1,5416 @@
+{
+  "actual": 288,
+  "cases": [
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 13.230481498387709,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4655327749014617,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 26.64428618138296,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3451388620084543,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5901973914686944,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3220220267612295,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6807729295751734,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3050553309484831,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 3.969877395430144,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": true,
+        "high": true,
+        "peak": 23.30632571188126,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.500742551456188,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3560005401877016,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0693727678618545,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.341204011387025,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3352193691285588,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": true,
+        "high": true,
+        "peak": 19.425932209803374,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.577608479784887,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.42036970853688,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6770204618560944,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2979628747420588,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 20.450570930757976,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": true,
+        "high": true,
+        "peak": 20.13079955450872,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4111005399399916,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3126876981102207,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.1214086790620836,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3639406497837827,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 33.4991441414346,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.3516548055069508,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "early_slow": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.3516548055069508,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3443499260090996,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6273962416238374,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3171137755205822,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7323674633958224,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        37,
+        39,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.376662384000602,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.563134248546521,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.2825016742212854,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0858701677775278,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.300487790995054,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8289790743170173,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4071355922658826,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.623372166751162,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.359630002478834,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.625284778322237,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2972329640521156,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.040459967802347,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 28.712001537271785,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5417243168455632,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3667433341795188,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9653762219566941,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3766949730514015,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 23.400537718504083,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 23.770460519271552,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5160034393906205,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4124319934532485,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7180274657294818,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2882137222099397,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8507723862049237,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 34.096032855276434,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3595225703706217,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3255515449905309,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7660584441417861,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3042303380158573,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9539639432731404,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3661416349034552,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5884390255728498,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4311013421731706,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6927469200522742,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3015276665999087,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9036881450193293,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        45,
+        47,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8631460593870872,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4675101672696274,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3195299788944945,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7333074056475257,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5043649435182906,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6625872838592375,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9256040086726212,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6049517747207145,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": true,
+        "high": true,
+        "peak": 19.638727922711542,
+        "released": false,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_eligible_window"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7107365461418294,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3260314400882574,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7210820202409571,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0474157709700562,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4941639991072808,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.362163798922142,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8750062320613115,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3959554739698166,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9282077474165527,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0442946846803403,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3642422389089344,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.442022428715987,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.664820237660312,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2829669914688813,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.050728478094094,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9779272942058497,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3447627313169768,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.2980007001061156,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6284890487894712,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3029590350610825,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8954933564570968,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8823005224696734,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4712443236852524,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3989157232459588,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5612079311559246,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3507109708768152,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7785116631949454,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        51,
+        53,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8353583105888298,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.520838179533881,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3165229250589818,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.656194968177346,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3116408943293425,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8614942849505833,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.3059253063211957,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.510018538147734,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3702192529072819,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7267404540787035,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3005643076574236,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5572880361861645,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.057630317266832,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3503389674118522,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 36.38098378345038,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.916743871398019,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3299954690089013,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8640239137613306,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8991897560331839,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4202417326519536,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 24.440647509135616,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8595755540892434,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2769363108986513,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7450169371730742,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7294797368458585,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.358785553269238,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.130881308592086,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.730456463782493,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3018879616827952,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8248513983055843,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0405351718754448,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.481748512444219,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 29.69080936122392,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8714247910656692,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3001758334920412,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7845375683754812,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "box",
+        57,
+        59,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7913498661178795,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.375812680522652,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3536547632737,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8405801973417604,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3745751469723677,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7956337748973055,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3939282963887312,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4152756608545776,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.3749581035171166,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6099719510711323,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3401340137845343,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5443032365010043,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.373675788072535,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4219555194567652,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3621333630140056,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6840017927140156,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3398663706544338,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.98931726167976,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.3858050638503223,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4768579275291813,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3725267369424092,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.436085496115676,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2699490668095414,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6050364738562322,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0585857547410553,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.389229054926362,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3013563366535057,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7331591428239808,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4393299878721506,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6938558367880443,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3703108023060426,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4492297601249045,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": true,
+        "high": false,
+        "peak": 1.3660337165625136,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4525090003215373,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.406458694506904,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.2088014087333576,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        37,
+        39,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 23.615291662742333,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4123800036554286,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3881157313676031,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6547970273634176,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3455576865073724,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.685542426085439,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.082475218249815,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4967756372388117,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3777791235405064,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7148676703741377,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3376076764384484,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.62080154163316,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0162712658126254,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4164623529930598,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.368854084715926,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6566088802264014,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3774107641823181,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7905663626912247,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7679591451710994,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4750782053979483,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4202663914269729,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6551124110277824,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.267893587389379,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5708464857625137,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7589734021293864,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3615104939914253,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3001079938788083,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6460137348900452,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.332255158604225,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.656986720550354,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 25.48685279649458,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4438908604546525,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4357491858011946,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "ik"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6873800154184466,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3086850388663724,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5941691732283592,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        45,
+        47,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.959772141384812,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4304590726332278,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3415530072705237,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6965643424819463,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.46016212832841,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7026679189856964,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.019029372450079,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4149703115391898,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 71.26828272453363,
+        "released": false,
+        "stage": "not_released",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5453375826709914,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3347354528276703,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8318107454806576,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9788059090060899,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3856688370856949,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.374486460187952,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.773993852316475,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3451970438353686,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9429165318829795,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.050121391190348,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4219871341366033,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4498646732164453,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4883962406642104,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2652107823927792,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5418800871154943,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.1292406043623595,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4058679948483197,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 28.4285955632226,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7519706658223604,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4441200457726941,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.708217525395254,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8988683441723277,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4336532669626072,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4391345408330445,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "interrupted"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4285717570100929,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3056131267553763,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7652605448118195,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        51,
+        53,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 2.0907237611884284,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.427574819214031,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.3545453470924933,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060100,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4668742397922818,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3300321226916503,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6916815473166253,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060100,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7671455125456028,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4507261771634452,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8321784231206122,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060101,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.6016559357735578,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3323989685737945,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.779523753640246,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060101,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8274716167673155,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3822164136521482,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8769155403589748,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060102,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7382930462147719,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3321202510663233,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.8490465377680052,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060102,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7815563459986665,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.583151683033499,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": true,
+        "collision": false,
+        "high": false,
+        "peak": 1.4228006921626921,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "withdrawal": "completed"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060103,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5511831030020133,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.2646489647635057,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7653787530819804,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060103,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.834984419139944,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4274227503266728,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.9609841737369322,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060104,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5096012156631042,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3288904026820516,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7029554242834894,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060104,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.93171923267988,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.462918656006699,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 27.738740221655547,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060105,
+        135
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.5996520774310103,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.3030362574741032,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.7917082099262642,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    },
+    {
+      "args": [
+        "holdout",
+        "cylinder",
+        57,
+        59,
+        9060105,
+        145
+      ],
+      "early": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.834003238457436,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "early_slow": {
+        "alarm": false,
+        "collision": false,
+        "high": false,
+        "peak": 1.4052972205408598,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "withdrawal": "no_alarm"
+      },
+      "gate": "admitted",
+      "status": "candidate",
+      "stock": {
+        "alarm": false,
+        "collision": false,
+        "high": true,
+        "peak": 32.931271390371656,
+        "released": true,
+        "stage": "success",
+        "steps": 4405,
+        "stop": false,
+        "strict": false,
+        "success": true,
+        "withdrawal": "no_alarm"
+      }
+    }
+  ],
+  "groups": {
+    "box_135": {
+      "contrasts": {
+        "early": {
+          "alarm": {
+            "added": 0,
+            "removed": 0
+          },
+          "collision": {
+            "added": 0,
+            "removed": 0
+          },
+          "high": {
+            "added": 0,
+            "removed": 1
+          },
+          "released": {
+            "added": 0,
+            "removed": 0
+          },
+          "strict": {
+            "added": 1,
+            "removed": 0
+          },
+          "success": {
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "stock": {
+          "alarm": {
+            "added": 0,
+            "removed": 2
+          },
+          "collision": {
+            "added": 0,
+            "removed": 0
+          },
+          "high": {
+            "added": 0,
+            "removed": 4
+          },
+          "released": {
+            "added": 4,
+            "removed": 0
+          },
+          "strict": {
+            "added": 6,
+            "removed": 0
+          },
+          "success": {
+            "added": 6,
+            "removed": 0
+          }
+        }
+      },
+      "n": 24,
+      "totals": {
+        "early": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 1,
+          "peak_max": 13.230481498387709,
+          "released": 24,
+          "seconds": 211.44,
+          "stages": {
+            "success": 24
+          },
+          "strict": 23,
+          "success": 24
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak_max": 1.5043649435182906,
+          "released": 24,
+          "seconds": 239.04,
+          "stages": {
+            "success": 24
+          },
+          "strict": 24,
+          "success": 24
+        },
+        "stock": {
+          "alarm": 2,
+          "collision": 0,
+          "high": 4,
+          "peak_max": 33.4991441414346,
+          "released": 20,
+          "seconds": 211.44,
+          "stages": {
+            "alarm_place": 2,
+            "not_released": 4,
+            "success": 18
+          },
+          "strict": 18,
+          "success": 18
+        }
+      }
+    },
+    "box_145": {
+      "contrasts": {
+        "early": {
+          "alarm": {
+            "added": 1,
+            "removed": 4
+          },
+          "collision": {
+            "added": 0,
+            "removed": 2
+          },
+          "high": {
+            "added": 0,
+            "removed": 6
+          },
+          "released": {
+            "added": 5,
+            "removed": 0
+          },
+          "strict": {
+            "added": 9,
+            "removed": 0
+          },
+          "success": {
+            "added": 8,
+            "removed": 0
+          }
+        },
+        "stock": {
+          "alarm": {
+            "added": 0,
+            "removed": 18
+          },
+          "collision": {
+            "added": 2,
+            "removed": 1
+          },
+          "high": {
+            "added": 0,
+            "removed": 4
+          },
+          "released": {
+            "added": 3,
+            "removed": 0
+          },
+          "strict": {
+            "added": 21,
+            "removed": 0
+          },
+          "success": {
+            "added": 20,
+            "removed": 0
+          }
+        }
+      },
+      "n": 24,
+      "totals": {
+        "early": {
+          "alarm": 5,
+          "collision": 4,
+          "high": 6,
+          "peak_max": 34.096032855276434,
+          "released": 19,
+          "seconds": 211.44,
+          "stages": {
+            "alarm_place": 5,
+            "not_released": 5,
+            "success": 14
+          },
+          "strict": 13,
+          "success": 14
+        },
+        "early_slow": {
+          "alarm": 2,
+          "collision": 2,
+          "high": 0,
+          "peak_max": 1.623372166751162,
+          "released": 24,
+          "seconds": 239.04,
+          "stages": {
+            "alarm_place": 2,
+            "success": 22
+          },
+          "strict": 22,
+          "success": 22
+        },
+        "stock": {
+          "alarm": 20,
+          "collision": 1,
+          "high": 4,
+          "peak_max": 36.38098378345038,
+          "released": 21,
+          "seconds": 211.44,
+          "stages": {
+            "alarm_carry": 10,
+            "alarm_place": 10,
+            "not_released": 2,
+            "success": 2
+          },
+          "strict": 1,
+          "success": 2
+        }
+      }
+    },
+    "cylinder_135": {
+      "contrasts": {
+        "early": {
+          "alarm": {
+            "added": 0,
+            "removed": 0
+          },
+          "collision": {
+            "added": 0,
+            "removed": 0
+          },
+          "high": {
+            "added": 0,
+            "removed": 0
+          },
+          "released": {
+            "added": 0,
+            "removed": 0
+          },
+          "strict": {
+            "added": 0,
+            "removed": 0
+          },
+          "success": {
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "stock": {
+          "alarm": {
+            "added": 0,
+            "removed": 0
+          },
+          "collision": {
+            "added": 0,
+            "removed": 0
+          },
+          "high": {
+            "added": 0,
+            "removed": 0
+          },
+          "released": {
+            "added": 0,
+            "removed": 0
+          },
+          "strict": {
+            "added": 0,
+            "removed": 0
+          },
+          "success": {
+            "added": 0,
+            "removed": 0
+          }
+        }
+      },
+      "n": 24,
+      "totals": {
+        "early": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak_max": 1.8405801973417604,
+          "released": 24,
+          "seconds": 211.44,
+          "stages": {
+            "success": 24
+          },
+          "strict": 24,
+          "success": 24
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak_max": 1.46016212832841,
+          "released": 24,
+          "seconds": 239.04,
+          "stages": {
+            "success": 24
+          },
+          "strict": 24,
+          "success": 24
+        },
+        "stock": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak_max": 2.2088014087333576,
+          "released": 24,
+          "seconds": 211.44,
+          "stages": {
+            "success": 24
+          },
+          "strict": 24,
+          "success": 24
+        }
+      }
+    },
+    "cylinder_145": {
+      "contrasts": {
+        "early": {
+          "alarm": {
+            "added": 0,
+            "removed": 4
+          },
+          "collision": {
+            "added": 0,
+            "removed": 1
+          },
+          "high": {
+            "added": 0,
+            "removed": 2
+          },
+          "released": {
+            "added": 0,
+            "removed": 0
+          },
+          "strict": {
+            "added": 6,
+            "removed": 0
+          },
+          "success": {
+            "added": 4,
+            "removed": 0
+          }
+        },
+        "stock": {
+          "alarm": {
+            "added": 0,
+            "removed": 17
+          },
+          "collision": {
+            "added": 0,
+            "removed": 2
+          },
+          "high": {
+            "added": 0,
+            "removed": 4
+          },
+          "released": {
+            "added": 1,
+            "removed": 0
+          },
+          "strict": {
+            "added": 21,
+            "removed": 0
+          },
+          "success": {
+            "added": 18,
+            "removed": 0
+          }
+        }
+      },
+      "n": 24,
+      "totals": {
+        "early": {
+          "alarm": 4,
+          "collision": 1,
+          "high": 2,
+          "peak_max": 25.48685279649458,
+          "released": 24,
+          "seconds": 211.44,
+          "stages": {
+            "alarm_place": 4,
+            "success": 20
+          },
+          "strict": 18,
+          "success": 20
+        },
+        "early_slow": {
+          "alarm": 0,
+          "collision": 0,
+          "high": 0,
+          "peak_max": 1.583151683033499,
+          "released": 24,
+          "seconds": 239.04,
+          "stages": {
+            "success": 24
+          },
+          "strict": 24,
+          "success": 24
+        },
+        "stock": {
+          "alarm": 17,
+          "collision": 2,
+          "high": 4,
+          "peak_max": 71.26828272453363,
+          "released": 23,
+          "seconds": 211.44,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 16,
+            "not_released": 1,
+            "success": 6
+          },
+          "strict": 3,
+          "success": 6
+        }
+      }
+    }
+  },
+  "n": 96,
+  "paired": 96,
+  "status": {
+    "candidate": 96
+  },
+  "total": {
+    "contrasts": {
+      "early": {
+        "alarm": {
+          "added": 1,
+          "removed": 8
+        },
+        "collision": {
+          "added": 0,
+          "removed": 3
+        },
+        "high": {
+          "added": 0,
+          "removed": 9
+        },
+        "released": {
+          "added": 5,
+          "removed": 0
+        },
+        "strict": {
+          "added": 16,
+          "removed": 0
+        },
+        "success": {
+          "added": 12,
+          "removed": 0
+        }
+      },
+      "stock": {
+        "alarm": {
+          "added": 0,
+          "removed": 37
+        },
+        "collision": {
+          "added": 2,
+          "removed": 3
+        },
+        "high": {
+          "added": 0,
+          "removed": 12
+        },
+        "released": {
+          "added": 8,
+          "removed": 0
+        },
+        "strict": {
+          "added": 48,
+          "removed": 0
+        },
+        "success": {
+          "added": 44,
+          "removed": 0
+        }
+      }
+    },
+    "n": 96,
+    "totals": {
+      "early": {
+        "alarm": 9,
+        "collision": 5,
+        "high": 9,
+        "peak_max": 34.096032855276434,
+        "released": 91,
+        "seconds": 845.76,
+        "stages": {
+          "alarm_place": 9,
+          "not_released": 5,
+          "success": 82
+        },
+        "strict": 78,
+        "success": 82
+      },
+      "early_slow": {
+        "alarm": 2,
+        "collision": 2,
+        "high": 0,
+        "peak_max": 1.623372166751162,
+        "released": 96,
+        "seconds": 956.16,
+        "stages": {
+          "alarm_place": 2,
+          "success": 94
+        },
+        "strict": 94,
+        "success": 94
+      },
+      "stock": {
+        "alarm": 39,
+        "collision": 3,
+        "high": 12,
+        "peak_max": 71.26828272453363,
+        "released": 88,
+        "seconds": 845.76,
+        "stages": {
+          "alarm_carry": 11,
+          "alarm_place": 28,
+          "not_released": 7,
+          "success": 50
+        },
+        "strict": 46,
+        "success": 50
+      }
+    }
+  }
+}
