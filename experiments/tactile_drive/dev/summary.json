@@ -1,0 +1,2241 @@
+{
+  "cases": [
+    {
+      "args": [
+        "dev",
+        "box",
+        36,
+        38,
+        9141000,
+        135
+      ],
+      "choices": {
+        "force": "drive90",
+        "tactile": "drive95"
+      },
+      "drive90": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.196970571127412,
+        "peak": 1.403579161041593,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.656527928081253,
+        "peak": 1.4366677162527768,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        35.70706422424182,
+        0.47707300783112316,
+        0.635937215948776,
+        0.183303367800688,
+        0.7163457684692502,
+        0.05660924181282223
+      ],
+      "force": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.196970571127412,
+        "peak": 1.403579161041593,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.73767986216997,
+        "peak": 1.3842282454591777,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.656527928081253,
+        "peak": 1.4366677162527768,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        36,
+        38,
+        9141000,
+        155
+      ],
+      "choices": {
+        "force": "drive95",
+        "tactile": "drive95"
+      },
+      "drive90": {
+        "alarm": true,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 6.639243713767851,
+        "peak": 1.4586580380054057,
+        "prior_abort": false,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "triggered": true
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.747424928137523,
+        "peak": 1.5124335472626331,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        36.16795488195388,
+        2.575604410705438,
+        0.032209958666349306,
+        0.5964429469560113,
+        0.7014197960489547,
+        0.10886740287568575
+      ],
+      "force": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.747424928137523,
+        "peak": 1.5124335472626331,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "carry_loss": true,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 3.827561188551752,
+        "peak": 1.4733362885610284,
+        "prior_abort": true,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "triggered": false
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.747424928137523,
+        "peak": 1.5124335472626331,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9141000,
+        135
+      ],
+      "choices": {
+        "force": "guard",
+        "tactile": "guard"
+      },
+      "drive90": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.396213175736586,
+        "peak": 1.367695081110356,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.883966963016771,
+        "peak": 1.4031554641300394,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        49.49894596735136,
+        0.3529902508864211,
+        0.6199659613608324,
+        0.012660448536234825,
+        0.6322366880298661,
+        0.013787108913999147
+      ],
+      "force": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.896941830162625,
+        "peak": 1.337852091489574,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.896941830162625,
+        "peak": 1.337852091489574,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.896941830162625,
+        "peak": 1.337852091489574,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9141000,
+        155
+      ],
+      "choices": {
+        "force": "guard",
+        "tactile": "guard"
+      },
+      "drive90": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.448207675377356,
+        "peak": 1.450760965109977,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.909230834965433,
+        "peak": 1.5209914579737096,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        49.39810419398437,
+        0.3520642367697704,
+        0.6209254200789107,
+        0.014019524242772974,
+        0.6289011190844058,
+        0.020083081535947067
+      ],
+      "force": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.992286635081829,
+        "peak": 1.5274420688190822,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.992286635081829,
+        "peak": 1.5274420688190822,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.992286635081829,
+        "peak": 1.5274420688190822,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        36,
+        38,
+        9141001,
+        135
+      ],
+      "choices": {
+        "force": "drive95",
+        "tactile": "drive95"
+      },
+      "drive90": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.193017365625481,
+        "peak": 1.402472349478751,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.660708726448332,
+        "peak": 1.4294079569931908,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        36.247893078899665,
+        2.1201167720985126,
+        0.3368355273145855,
+        0.6345886953369867,
+        0.7043181475861965,
+        0.24368019973427807
+      ],
+      "force": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.660708726448332,
+        "peak": 1.4294079569931908,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.746115591825996,
+        "peak": 1.3748448895597432,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.660708726448332,
+        "peak": 1.4294079569931908,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        36,
+        38,
+        9141001,
+        155
+      ],
+      "choices": {
+        "force": "drive95",
+        "tactile": "drive95"
+      },
+      "drive90": {
+        "alarm": true,
+        "carry_loss": true,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 4.806319382620837,
+        "peak": 1.4894282227924713,
+        "prior_abort": true,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "triggered": false
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.749334879746275,
+        "peak": 1.5073922544617364,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        35.95389522760341,
+        0.9001889830611987,
+        0.3261279314834422,
+        0.6312750751423295,
+        0.707116324543032,
+        0.10255505599374837
+      ],
+      "force": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.749334879746275,
+        "peak": 1.5073922544617364,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "carry_loss": true,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 3.596555240706961,
+        "peak": 1.442248758061474,
+        "prior_abort": true,
+        "released": true,
+        "stage": "alarm_carry",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "triggered": false
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.749334879746275,
+        "peak": 1.5073922544617364,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9141001,
+        135
+      ],
+      "choices": {
+        "force": "guard",
+        "tactile": "guard"
+      },
+      "drive90": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.402687384549845,
+        "peak": 1.3619420032761744,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.87374295831625,
+        "peak": 1.3920723888502948,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        49.79435058810166,
+        0.2925392771990971,
+        0.6142637392616763,
+        0.010488926420882616,
+        0.630492549665249,
+        0.014971393634869656
+      ],
+      "force": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.91283570411596,
+        "peak": 1.3321039597846502,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.91283570411596,
+        "peak": 1.3321039597846502,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 8.91283570411596,
+        "peak": 1.3321039597846502,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      }
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        50,
+        52,
+        9141001,
+        155
+      ],
+      "choices": {
+        "force": "guard",
+        "tactile": "guard"
+      },
+      "drive90": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.439557116356665,
+        "peak": 1.4696800600226978,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "drive95": {
+        "alarm": false,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 9.90450430425387,
+        "peak": 1.4578254054484359,
+        "prior_abort": false,
+        "released": true,
+        "stage": "success",
+        "steps": 4980,
+        "stop": false,
+        "strict": true,
+        "success": true,
+        "triggered": false
+      },
+      "features": [
+        49.47834201295558,
+        0.2896014375084235,
+        0.62447778526285,
+        0.021291281299735676,
+        0.6388962721755367,
+        0.02645547606118348
+      ],
+      "force": {
+        "alarm": true,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 5.799070757040966,
+        "peak": 1.3943829509884114,
+        "prior_abort": false,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "triggered": true
+      },
+      "gate": "admitted",
+      "guard": {
+        "alarm": true,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 5.799070757040966,
+        "peak": 1.3943829509884114,
+        "prior_abort": false,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "triggered": true
+      },
+      "status": "candidate",
+      "tactile": {
+        "alarm": true,
+        "carry_loss": false,
+        "collision": false,
+        "high": false,
+        "normal_Ns": 5.799070757040966,
+        "peak": 1.3943829509884114,
+        "prior_abort": false,
+        "released": true,
+        "stage": "alarm_place",
+        "steps": 4980,
+        "stop": false,
+        "strict": false,
+        "success": false,
+        "triggered": true
+      }
+    }
+  ],
+  "groups": {
+    "135": {
+      "actual": 12,
+      "changes": {
+        "drive90_vs_drive95": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "force_vs_drive95": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "guard_vs_drive95": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        },
+        "tactile_vs_drive95": {
+          "alarm": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          }
+        }
+      },
+      "n": 4,
+      "paired": 4,
+      "totals": {
+        "drive90": {
+          "alarm": 0,
+          "chosen": {
+            "drive90": 4
+          },
+          "collision": 0,
+          "common": 4,
+          "high": 0,
+          "mean_Ns": 9.29722212425983,
+          "peak": 1.403579161041593,
+          "reference_Ns": 9.768736643965651,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "drive95": {
+          "alarm": 0,
+          "chosen": {
+            "drive95": 4
+          },
+          "collision": 0,
+          "common": 4,
+          "high": 0,
+          "mean_Ns": 9.768736643965651,
+          "peak": 1.4366677162527768,
+          "reference_Ns": 9.768736643965651,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "force": {
+          "alarm": 0,
+          "chosen": {
+            "drive90": 1,
+            "drive95": 1,
+            "guard": 2
+          },
+          "collision": 0,
+          "common": 4,
+          "high": 0,
+          "mean_Ns": 9.166864207963581,
+          "peak": 1.4294079569931908,
+          "reference_Ns": 9.768736643965651,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "guard": {
+          "alarm": 0,
+          "chosen": {
+            "guard": 4
+          },
+          "collision": 0,
+          "common": 4,
+          "high": 0,
+          "mean_Ns": 8.823393247068637,
+          "peak": 1.3842282454591777,
+          "reference_Ns": 9.768736643965651,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "tactile": {
+          "alarm": 0,
+          "chosen": {
+            "drive95": 2,
+            "guard": 2
+          },
+          "collision": 0,
+          "common": 4,
+          "high": 0,
+          "mean_Ns": 9.281753547202044,
+          "peak": 1.4366677162527768,
+          "reference_Ns": 9.768736643965651,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        }
+      }
+    },
+    "155": {
+      "actual": 12,
+      "changes": {
+        "drive90_vs_drive95": {
+          "alarm": {
+            "added": [
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141000,
+                155
+              ],
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141001,
+                155
+              ]
+            ],
+            "interval": [
+              2.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141000,
+                155
+              ],
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141001,
+                155
+              ]
+            ]
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              -2.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141000,
+                155
+              ],
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141001,
+                155
+              ]
+            ]
+          }
+        },
+        "force_vs_drive95": {
+          "alarm": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ]
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ]
+          }
+        },
+        "guard_vs_drive95": {
+          "alarm": {
+            "added": [
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141000,
+                155
+              ],
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141001,
+                155
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ],
+            "interval": [
+              2.0,
+              4.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141000,
+                155
+              ],
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141001,
+                155
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ]
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              -4.0,
+              -2.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141000,
+                155
+              ],
+              [
+                "dev",
+                "box",
+                36,
+                38,
+                9141001,
+                155
+              ],
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ]
+          }
+        },
+        "tactile_vs_drive95": {
+          "alarm": {
+            "added": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ],
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "removed": []
+          },
+          "collision": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "high": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "released": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "stop": {
+            "added": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "removed": []
+          },
+          "strict": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ]
+          },
+          "success": {
+            "added": [],
+            "interval": [
+              -2.0,
+              0.0
+            ],
+            "removed": [
+              [
+                "dev",
+                "cylinder",
+                50,
+                52,
+                9141001,
+                155
+              ]
+            ]
+          }
+        }
+      },
+      "n": 4,
+      "paired": 4,
+      "totals": {
+        "drive90": {
+          "alarm": 2,
+          "chosen": {
+            "drive90": 4
+          },
+          "collision": 0,
+          "common": 2,
+          "high": 0,
+          "mean_Ns": 9.44388239586701,
+          "peak": 1.4894282227924713,
+          "reference_Ns": 9.906867569609652,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "alarm_carry": 1,
+            "alarm_place": 1,
+            "success": 2
+          },
+          "stop": 0,
+          "strict": 2,
+          "success": 2
+        },
+        "drive95": {
+          "alarm": 0,
+          "chosen": {
+            "drive95": 4
+          },
+          "collision": 0,
+          "common": 4,
+          "high": 0,
+          "mean_Ns": 9.827623736775774,
+          "peak": 1.5209914579737096,
+          "reference_Ns": 9.827623736775774,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "success": 4
+          },
+          "stop": 0,
+          "strict": 4,
+          "success": 4
+        },
+        "force": {
+          "alarm": 1,
+          "chosen": {
+            "drive95": 2,
+            "guard": 2
+          },
+          "collision": 0,
+          "common": 3,
+          "high": 0,
+          "mean_Ns": 9.496348814321875,
+          "peak": 1.5274420688190822,
+          "reference_Ns": 9.801996880949742,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "alarm_place": 1,
+            "success": 3
+          },
+          "stop": 0,
+          "strict": 3,
+          "success": 3
+        },
+        "guard": {
+          "alarm": 3,
+          "chosen": {
+            "guard": 4
+          },
+          "collision": 0,
+          "common": 1,
+          "high": 0,
+          "mean_Ns": 8.992286635081829,
+          "peak": 1.5274420688190822,
+          "reference_Ns": 9.909230834965433,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "alarm_carry": 2,
+            "alarm_place": 1,
+            "success": 1
+          },
+          "stop": 0,
+          "strict": 1,
+          "success": 1
+        },
+        "tactile": {
+          "alarm": 1,
+          "chosen": {
+            "drive95": 2,
+            "guard": 2
+          },
+          "collision": 0,
+          "common": 3,
+          "high": 0,
+          "mean_Ns": 9.496348814321875,
+          "peak": 1.5274420688190822,
+          "reference_Ns": 9.801996880949742,
+          "released": 4,
+          "seconds": 39.84,
+          "stages": {
+            "alarm_place": 1,
+            "success": 3
+          },
+          "stop": 0,
+          "strict": 3,
+          "success": 3
+        }
+      }
+    }
+  },
+  "total": {
+    "actual": 24,
+    "changes": {
+      "drive90_vs_drive95": {
+        "alarm": {
+          "added": [
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141000,
+              155
+            ],
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141001,
+              155
+            ]
+          ],
+          "interval": [
+            2.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141000,
+              155
+            ],
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141001,
+              155
+            ]
+          ]
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            -2.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141000,
+              155
+            ],
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141001,
+              155
+            ]
+          ]
+        }
+      },
+      "force_vs_drive95": {
+        "alarm": {
+          "added": [
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ],
+          "interval": [
+            0.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ]
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ]
+        }
+      },
+      "guard_vs_drive95": {
+        "alarm": {
+          "added": [
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141000,
+              155
+            ],
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141001,
+              155
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ],
+          "interval": [
+            2.0,
+            4.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            -4.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141000,
+              155
+            ],
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141001,
+              155
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ]
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            -4.0,
+            -2.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141000,
+              155
+            ],
+            [
+              "dev",
+              "box",
+              36,
+              38,
+              9141001,
+              155
+            ],
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ]
+        }
+      },
+      "tactile_vs_drive95": {
+        "alarm": {
+          "added": [
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ],
+          "interval": [
+            0.0,
+            2.0
+          ],
+          "removed": []
+        },
+        "collision": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "high": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "released": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "stop": {
+          "added": [],
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "removed": []
+        },
+        "strict": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ]
+        },
+        "success": {
+          "added": [],
+          "interval": [
+            -2.0,
+            0.0
+          ],
+          "removed": [
+            [
+              "dev",
+              "cylinder",
+              50,
+              52,
+              9141001,
+              155
+            ]
+          ]
+        }
+      }
+    },
+    "n": 8,
+    "paired": 8,
+    "totals": {
+      "drive90": {
+        "alarm": 2,
+        "chosen": {
+          "drive90": 8
+        },
+        "collision": 0,
+        "common": 6,
+        "high": 0,
+        "mean_Ns": 9.346108881462223,
+        "peak": 1.4894282227924713,
+        "reference_Ns": 9.814780285846984,
+        "released": 8,
+        "seconds": 79.68,
+        "stages": {
+          "alarm_carry": 1,
+          "alarm_place": 1,
+          "success": 6
+        },
+        "stop": 0,
+        "strict": 6,
+        "success": 6
+      },
+      "drive95": {
+        "alarm": 0,
+        "chosen": {
+          "drive95": 8
+        },
+        "collision": 0,
+        "common": 8,
+        "high": 0,
+        "mean_Ns": 9.798180190370713,
+        "peak": 1.5209914579737096,
+        "reference_Ns": 9.798180190370713,
+        "released": 8,
+        "seconds": 79.68,
+        "stages": {
+          "success": 8
+        },
+        "stop": 0,
+        "strict": 8,
+        "success": 8
+      },
+      "force": {
+        "alarm": 1,
+        "chosen": {
+          "drive90": 1,
+          "drive95": 3,
+          "guard": 4
+        },
+        "collision": 0,
+        "common": 7,
+        "high": 0,
+        "mean_Ns": 9.30807189640285,
+        "peak": 1.5274420688190822,
+        "reference_Ns": 9.782991031244547,
+        "released": 8,
+        "seconds": 79.68,
+        "stages": {
+          "alarm_place": 1,
+          "success": 7
+        },
+        "stop": 0,
+        "strict": 7,
+        "success": 7
+      },
+      "guard": {
+        "alarm": 3,
+        "chosen": {
+          "guard": 8
+        },
+        "collision": 0,
+        "common": 5,
+        "high": 0,
+        "mean_Ns": 8.857171924671274,
+        "peak": 1.5274420688190822,
+        "reference_Ns": 9.796835482165609,
+        "released": 8,
+        "seconds": 79.68,
+        "stages": {
+          "alarm_carry": 2,
+          "alarm_place": 1,
+          "success": 5
+        },
+        "stop": 0,
+        "strict": 5,
+        "success": 5
+      },
+      "tactile": {
+        "alarm": 1,
+        "chosen": {
+          "drive95": 4,
+          "guard": 4
+        },
+        "collision": 0,
+        "common": 7,
+        "high": 0,
+        "mean_Ns": 9.373722947396258,
+        "peak": 1.5274420688190822,
+        "reference_Ns": 9.782991031244547,
+        "released": 8,
+        "seconds": 79.68,
+        "stages": {
+          "alarm_place": 1,
+          "success": 7
+        },
+        "stop": 0,
+        "strict": 7,
+        "success": 7
+      }
+    }
+  }
+}

@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.56 | 闭合触觉选档 | [协议、数据与复现](tactile_drive/) |
 | v1.0-alpha.55 | 重物夹力跨表面复验 | [协议、数据与复现](surface_drive/) |
 | v1.0-alpha.54 | 刚性重盒夹持力 | [协议、数据与复现](rigid_drive/) |
 | v1.0-alpha.53 | 八路统一留出 | [协议、数据与复现](common_placement/) |
