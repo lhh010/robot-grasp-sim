@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.38 | 单包联合独立复核 | [协议、数据与复现](joint_replication/) |
 | v1.0-alpha.37 | 深度候选宽度边界 | [协议、数据与复现](width_boundary/) |
 | v1.0-alpha.36 | 闭合与接触时序 | [协议、数据与复现](contact_closure/) |
 | v1.0-alpha.35 | 放置闭合时序与搬运缺包（诊断） | [冻结协议、独立留出、原始包与复现](placement_closure_chronology/) |
