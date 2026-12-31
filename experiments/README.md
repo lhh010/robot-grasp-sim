@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.79 | 四边标定与角点复核 | [协议、数据与复现](square_calibration/) |
 | v1.0-alpha.78 | 阈值两侧独立复验 | [协议、数据与复现](threshold_relief/) |
 | v1.0-alpha.77 | 闭环抬升降力 | [协议、数据与复现](online_relief/) |
 | v1.0-alpha.76 | 自适应边界探测 | [协议、数据与复现](adaptive_probe/) |
