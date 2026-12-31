@@ -1,6 +1,18 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.74。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.77。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.77 闭环抬升降力
+
+[实验协议、归档和复现命令](online_relief/)。使用 `python -m unittest tests.test_online_relief` 运行定向测试。
+
+## v1.0-alpha.76 自适应边界探测
+
+[实验协议、归档和复现命令](adaptive_probe/)。使用 `python -m unittest tests.test_adaptive_probe` 运行定向测试。
+
+## v1.0-alpha.75 独立标准物标定
+
+[实验协议、归档和复现命令](edge_calibration/)。使用 `python -m unittest tests.test_edge_calibration` 运行定向测试。
 
 ## v1.0-alpha.74 区域称重与深度边界
 
