@@ -1,3 +1,7 @@
+import json
+import lzma
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
 import numpy as np
@@ -90,3 +94,29 @@ class ScaleRegionTests(unittest.TestCase):
         totals["stress"]["guard_8"]["heavy_as_light"] = 0
         totals["stress"]["local"]["heavy_as_light"] = 0
         self.assertFalse(r.gate(24, physics, totals))
+
+    def test_registered_corner_and_contact_integrity(self):
+        row = json.loads(lzma.decompress((r.ROOT / "dev/014.xz").read_bytes()))[1]
+        z = r.evaluate(row)
+        self.assertAlmostEqual(z["excluded_g"], 38.75, places=5)
+        self.assertIs(z["stress"]["full"]["light"], False)
+        self.assertIs(z["stress"]["local"]["light"], True)
+        self.assertEqual(z["stress"]["edge_2"], [None, True, None, None])
+        self.assertEqual(z["stress"]["guard_2"], [None] * 4)
+        # The same heavy object can be missed in one direction and rejected in another.
+        counts = r.stats([z], "stress")
+        self.assertEqual(counts["edge_2"]["heavy_as_light"], 1)
+        self.assertEqual(counts["edge_2"]["missing"], 1)
+        self.assertEqual(counts["guard_2"]["blocked"], 1)
+        row["contacts"][399][0][2] += 1.
+        with self.assertRaisesRegex(ValueError, "contact record"):
+            r.evaluate(row)
+
+    def test_holdout_denied_before_simulation(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "dev").mkdir()
+            r.write_json(root / "dev/summary.json", dict(passed=False))
+            with self.assertRaisesRegex(ValueError, "development gate"):
+                r.collect(root, "holdout", 1)
+            self.assertFalse((root / "holdout").exists())
