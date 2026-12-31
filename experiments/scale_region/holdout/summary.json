@@ -1,0 +1,702 @@
+{
+  "n": 120,
+  "passed": true,
+  "physics": {
+    "alarm": 0,
+    "collision": 0,
+    "high": 0,
+    "rejected": 0,
+    "released": 120,
+    "stop": 0,
+    "strict": 120,
+    "success": 120
+  },
+  "stress_by_shape": {
+    "box_34x40": {
+      "edge_0": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "edge_2": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "edge_8": {
+        "heavy_as_light": 0,
+        "light": 7,
+        "missing": 10
+      },
+      "full": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "guard_0": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "guard_2": {
+        "heavy_as_light": 0,
+        "light": 11,
+        "missing": 2
+      },
+      "guard_8": {
+        "heavy_as_light": 0,
+        "light": 0,
+        "missing": 24
+      },
+      "local": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      }
+    },
+    "box_43x50": {
+      "edge_0": {
+        "heavy_as_light": 0,
+        "light": 9,
+        "missing": 6
+      },
+      "edge_2": {
+        "heavy_as_light": 1,
+        "light": 7,
+        "missing": 10
+      },
+      "edge_8": {
+        "heavy_as_light": 2,
+        "light": 0,
+        "missing": 24
+      },
+      "full": {
+        "heavy_as_light": 0,
+        "light": 11,
+        "missing": 2
+      },
+      "guard_0": {
+        "heavy_as_light": 0,
+        "light": 5,
+        "missing": 14
+      },
+      "guard_2": {
+        "heavy_as_light": 0,
+        "light": 2,
+        "missing": 20
+      },
+      "guard_8": {
+        "heavy_as_light": 1,
+        "light": 0,
+        "missing": 24
+      },
+      "local": {
+        "heavy_as_light": 2,
+        "light": 11,
+        "missing": 2
+      }
+    },
+    "box_52x58": {
+      "edge_0": {
+        "heavy_as_light": 0,
+        "light": 1,
+        "missing": 22
+      },
+      "edge_2": {
+        "heavy_as_light": 3,
+        "light": 0,
+        "missing": 24
+      },
+      "edge_8": {
+        "heavy_as_light": 2,
+        "light": 0,
+        "missing": 24
+      },
+      "full": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "guard_0": {
+        "heavy_as_light": 0,
+        "light": 0,
+        "missing": 24
+      },
+      "guard_2": {
+        "heavy_as_light": 0,
+        "light": 0,
+        "missing": 24
+      },
+      "guard_8": {
+        "heavy_as_light": 1,
+        "light": 0,
+        "missing": 24
+      },
+      "local": {
+        "heavy_as_light": 11,
+        "light": 12,
+        "missing": 0
+      }
+    },
+    "cylinder_40x47": {
+      "edge_0": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "edge_2": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "edge_8": {
+        "heavy_as_light": 0,
+        "light": 8,
+        "missing": 8
+      },
+      "full": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "guard_0": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "guard_2": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "guard_8": {
+        "heavy_as_light": 0,
+        "light": 4,
+        "missing": 16
+      },
+      "local": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      }
+    },
+    "cylinder_49x56": {
+      "edge_0": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "edge_2": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "edge_8": {
+        "heavy_as_light": 0,
+        "light": 1,
+        "missing": 22
+      },
+      "full": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      },
+      "guard_0": {
+        "heavy_as_light": 0,
+        "light": 10,
+        "missing": 4
+      },
+      "guard_2": {
+        "heavy_as_light": 0,
+        "light": 6,
+        "missing": 12
+      },
+      "guard_8": {
+        "heavy_as_light": 0,
+        "light": 0,
+        "missing": 24
+      },
+      "local": {
+        "heavy_as_light": 0,
+        "light": 12,
+        "missing": 0
+      }
+    }
+  },
+  "stress_intervals": {
+    "edge_0": {
+      "blocked": [
+        10.0,
+        16.0
+      ],
+      "lost": [
+        10.0,
+        16.0
+      ]
+    },
+    "edge_2": {
+      "blocked": [
+        5.0,
+        13.0
+      ],
+      "lost": [
+        13.0,
+        19.0
+      ]
+    },
+    "edge_8": {
+      "blocked": [
+        6.0,
+        12.0
+      ],
+      "lost": [
+        36.0,
+        50.0
+      ]
+    },
+    "guard_0": {
+      "blocked": [
+        10.0,
+        16.0
+      ],
+      "lost": [
+        15.0,
+        25.0
+      ]
+    },
+    "guard_2": {
+      "blocked": [
+        10.0,
+        16.0
+      ],
+      "lost": [
+        22.0,
+        34.0
+      ]
+    },
+    "guard_8": {
+      "blocked": [
+        8.0,
+        14.0
+      ],
+      "lost": [
+        50.0,
+        59.0
+      ]
+    }
+  },
+  "totals": {
+    "nominal": {
+      "edge_0": {
+        "blocked": 13,
+        "heavy_as_light": 0,
+        "light": 47,
+        "lost": 13,
+        "missing": 26
+      },
+      "edge_2": {
+        "blocked": 9,
+        "directions": [
+          {
+            "heavy_as_light": 1,
+            "light": 47,
+            "missing": 26,
+            "offset_mm": [
+              -2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 46,
+            "missing": 28,
+            "offset_mm": [
+              -2,
+              2
+            ]
+          },
+          {
+            "heavy_as_light": 3,
+            "light": 49,
+            "missing": 22,
+            "offset_mm": [
+              2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 2,
+            "light": 47,
+            "missing": 26,
+            "offset_mm": [
+              2,
+              2
+            ]
+          }
+        ],
+        "heavy_as_light": 4,
+        "light": 44,
+        "lost": 16,
+        "missing": 32
+      },
+      "edge_8": {
+        "blocked": 9,
+        "directions": [
+          {
+            "heavy_as_light": 1,
+            "light": 31,
+            "missing": 58,
+            "offset_mm": [
+              -8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 26,
+            "missing": 68,
+            "offset_mm": [
+              -8,
+              8
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 32,
+            "missing": 56,
+            "offset_mm": [
+              8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 2,
+            "light": 30,
+            "missing": 60,
+            "offset_mm": [
+              8,
+              8
+            ]
+          }
+        ],
+        "heavy_as_light": 4,
+        "light": 16,
+        "lost": 44,
+        "missing": 88
+      },
+      "full": {
+        "heavy_as_light": 0,
+        "light": 60,
+        "missing": 0
+      },
+      "guard_0": {
+        "blocked": 13,
+        "heavy_as_light": 0,
+        "light": 39,
+        "lost": 21,
+        "missing": 42
+      },
+      "guard_2": {
+        "blocked": 13,
+        "directions": [
+          {
+            "heavy_as_light": 0,
+            "light": 37,
+            "missing": 46,
+            "offset_mm": [
+              -2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 37,
+            "missing": 46,
+            "offset_mm": [
+              -2,
+              2
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 39,
+            "missing": 42,
+            "offset_mm": [
+              2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 37,
+            "missing": 46,
+            "offset_mm": [
+              2,
+              2
+            ]
+          }
+        ],
+        "heavy_as_light": 0,
+        "light": 31,
+        "lost": 29,
+        "missing": 58
+      },
+      "guard_8": {
+        "blocked": 11,
+        "directions": [
+          {
+            "heavy_as_light": 0,
+            "light": 22,
+            "missing": 76,
+            "offset_mm": [
+              -8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 13,
+            "missing": 94,
+            "offset_mm": [
+              -8,
+              8
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 21,
+            "missing": 78,
+            "offset_mm": [
+              8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 19,
+            "missing": 82,
+            "offset_mm": [
+              8,
+              8
+            ]
+          }
+        ],
+        "heavy_as_light": 2,
+        "light": 4,
+        "lost": 56,
+        "missing": 112
+      },
+      "local": {
+        "heavy_as_light": 13,
+        "light": 60,
+        "missing": 0
+      }
+    },
+    "stress": {
+      "edge_0": {
+        "blocked": 13,
+        "heavy_as_light": 0,
+        "light": 46,
+        "lost": 13,
+        "missing": 28
+      },
+      "edge_2": {
+        "blocked": 9,
+        "directions": [
+          {
+            "heavy_as_light": 1,
+            "light": 46,
+            "missing": 28,
+            "offset_mm": [
+              -2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 45,
+            "missing": 30,
+            "offset_mm": [
+              -2,
+              2
+            ]
+          },
+          {
+            "heavy_as_light": 3,
+            "light": 48,
+            "missing": 24,
+            "offset_mm": [
+              2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 2,
+            "light": 46,
+            "missing": 28,
+            "offset_mm": [
+              2,
+              2
+            ]
+          }
+        ],
+        "heavy_as_light": 4,
+        "light": 43,
+        "lost": 16,
+        "missing": 34
+      },
+      "edge_8": {
+        "blocked": 9,
+        "directions": [
+          {
+            "heavy_as_light": 1,
+            "light": 31,
+            "missing": 58,
+            "offset_mm": [
+              -8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 25,
+            "missing": 70,
+            "offset_mm": [
+              -8,
+              8
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 32,
+            "missing": 56,
+            "offset_mm": [
+              8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 2,
+            "light": 30,
+            "missing": 60,
+            "offset_mm": [
+              8,
+              8
+            ]
+          }
+        ],
+        "heavy_as_light": 4,
+        "light": 16,
+        "lost": 43,
+        "missing": 88
+      },
+      "full": {
+        "heavy_as_light": 0,
+        "light": 59,
+        "missing": 2
+      },
+      "guard_0": {
+        "blocked": 13,
+        "heavy_as_light": 0,
+        "light": 39,
+        "lost": 20,
+        "missing": 42
+      },
+      "guard_2": {
+        "blocked": 13,
+        "directions": [
+          {
+            "heavy_as_light": 0,
+            "light": 37,
+            "missing": 46,
+            "offset_mm": [
+              -2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 36,
+            "missing": 48,
+            "offset_mm": [
+              -2,
+              2
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 39,
+            "missing": 42,
+            "offset_mm": [
+              2,
+              -2
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 37,
+            "missing": 46,
+            "offset_mm": [
+              2,
+              2
+            ]
+          }
+        ],
+        "heavy_as_light": 0,
+        "light": 31,
+        "lost": 28,
+        "missing": 58
+      },
+      "guard_8": {
+        "blocked": 11,
+        "directions": [
+          {
+            "heavy_as_light": 0,
+            "light": 22,
+            "missing": 76,
+            "offset_mm": [
+              -8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 0,
+            "light": 13,
+            "missing": 94,
+            "offset_mm": [
+              -8,
+              8
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 21,
+            "missing": 78,
+            "offset_mm": [
+              8,
+              -8
+            ]
+          },
+          {
+            "heavy_as_light": 1,
+            "light": 19,
+            "missing": 82,
+            "offset_mm": [
+              8,
+              8
+            ]
+          }
+        ],
+        "heavy_as_light": 2,
+        "light": 4,
+        "lost": 55,
+        "missing": 112
+      },
+      "local": {
+        "heavy_as_light": 13,
+        "light": 59,
+        "missing": 2
+      }
+    }
+  }
+}
