@@ -1,6 +1,22 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.57。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.62。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.58 至 alpha.62
+
+五个独立分支均基于 alpha.57。alpha.58 进行了新留出，后四轮在开发阶段未过门槛，不能把压力测试结果当作新留出。各版协议及原始记录见[索引](README.md)。从项目根目录使用虚拟环境依次运行以下归档核验。
+
+```powershell
+python -m experiments.ordered_tactile.verify
+python -m experiments.axial_tactile.verify
+python -m robot_grasp.so101.tactile_zero verify
+python -m experiments.tactile_zero.audit
+python -m experiments.tactile_late_zero.portable
+python -m experiments.tactile_late_zero.audit
+python -m experiments.tactile_stable_load.verify_archive
+```
+
+alpha.61 原始 `python -m robot_grasp.so101.tactile_late_zero verify` 在本机 Windows 因 24 个 scores.drift.allowance 值相差一个浮点间隔而失败，最大绝对差 1.735×10⁻¹⁸。另附 portable 核验，仅该字段可接受相邻有限浮点值，其余字段、类型与准入决策严格核对。保留原冻结文件和逐值验证。
 
 ## v1.0-alpha.57 触觉辨识时机
 

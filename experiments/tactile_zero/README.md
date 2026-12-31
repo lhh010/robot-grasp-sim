@@ -1,5 +1,8 @@
 # v1.0-alpha.60 · 开爪零偏校准与物理承重保守筛选
 
+> 合并复核勘误：alpha.58–62 共用的固定档控制在闭合前 180 步爬升至 0.60 N，抬升首步切到 0.95 N。部分冻结协议把内部过渡赋值 0.85 N 写成实际闭合力，原文保留。可从项目根目录执行 `python -m experiments.ordered_tactile.check_drive` 逐步验证双指驱动。
+
+
 **未准入（开发负结果）。** 沿着独立 [alpha.59 有符号切向承重](https://github.com/lhh010/robot-grasp-sim/tree/v10-alpha59-axial-tactile/experiments/axial_tactile)，本轮验证能否通过已到达的开爪接近触觉包估计零偏，在高噪声下保留轻物覆盖、避免重判轻。固定 0.95 N，不改变原控制器，无真机或实际降档。
 
 ## 实验设置
