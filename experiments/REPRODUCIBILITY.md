@@ -18,6 +18,8 @@
 
 [实验协议、归档和复现命令](scale_boundary/)。使用 `python -m unittest tests.test_scale_boundary` 运行定向测试。
 
+[方形称重区独立复验](scale_region/)另存首帧深度与逐步接触点。执行 `python -m robot_grasp.so101.scale_region verify`，再加 `--split holdout` 复算独立留出。
+
 ## v1.0-alpha.73 称重与抬升双重确认
 
 [实验协议、归档和复现命令](load_confirmation/)。使用 `python -m unittest tests.test_load_confirmation` 运行定向测试。

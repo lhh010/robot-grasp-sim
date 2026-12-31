@@ -117,6 +117,7 @@ py -3.12 -m venv .venv
 | [alpha.76 自适应边界探测](experiments/adaptive_probe/) | 固定档 240/240。复核用 16–19 读，中区轻覆盖 32→46/120，一次读错后保持一致。 |
 | [alpha.75 独立标准物标定](experiments/edge_calibration/) | 固定档 240/240。中区错位时重判轻 6→0，重标定轻覆盖 36/120，正确坐标 62/120。 |
 | [alpha.74 区域称重与深度边界](experiments/scale_boundary/) | 固定档 240/240。配准正确时主方案零重判轻，12 mm 全弃权。边界错 15 mm 后窄区、中区分别误判 3、2 次。 |
+| [R5 方形称重区独立复验](experiments/scale_region/) | 两轴各偏 2 mm 时，3 mm 余量让压力流重判轻从 13/60 降为 0/60，轻覆盖从 59/60 降至 31/60。 |
 | [alpha.73 称重与抬升双重确认](experiments/load_confirmation/) | 单处偏差留出无重判轻，双处偏低同时发生时仍有 2 或 42 次误判。禁止实际降档。 |
 | [alpha.72 独立桌面称重](experiments/table_scale/) | 固定档 240/240。正常承托压力流轻覆盖 114/120，零重判轻。少读 20 g 时误判 114 件重物。 |
 | [alpha.71 早期观测预算](experiments/observation_budget/) | 36 条历史轨迹，零延迟乐观精度下界仍为 14.81–15.42 g，转向独立观测。 |
