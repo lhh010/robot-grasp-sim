@@ -1,6 +1,10 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.67。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.69。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.68–69 共同偏置与加速度辨识
+
+分别执行 `python -m robot_grasp.so101.common_bias verify` 和 `python -m robot_grasp.so101.acceleration_contrast verify`。见[偏置实验](common_bias/)与[加速度实验](acceleration_contrast/)。后者 Windows 重算只在拟合诊断上出现浮点末位差异，最大斜率差约 4.26×10⁻⁸ g。原始记录、时钟、物理结果、准入与计数均严格比较。
 
 ## v1.0-alpha.67 学习式双通道判轻
 

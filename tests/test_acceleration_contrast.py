@@ -66,6 +66,13 @@ class AccelerationContrastTests(unittest.TestCase):
         self.assertEqual(len(set(a.jobs())),12)
         self.assertEqual({r[-2] for r in a.jobs()},{135,155})
 
+    def test_replay_limits(self):
+        a.check_replay({"fit":{"slope_g":1.+1e-10}}, {"fit":{"slope_g":1.}})
+        for key, value, old in (("slope_g",1.001,1.), ("a",1.+1e-13,1.),
+                                ("info",float("nan"),0.), ("passed",1,True)):
+            with self.assertRaises(ValueError):
+                a.check_replay({"fit":{key:value}}, {"fit":{key:old}})
+
     def test_archived_preflight(self):
         out=a.ROOT/"preflight"
         if not (out/"cases.json.xz").exists():
@@ -73,8 +80,8 @@ class AccelerationContrastTests(unittest.TestCase):
         rows=[x for p in sorted(out.glob("[0-9][0-9].xz"))
               for x in json.loads(lzma.decompress(p.read_bytes()))]
         result=a.analyze(rows)
-        self.assertEqual(result,json.loads(lzma.decompress((out/"cases.json.xz").read_bytes())))
-        self.assertEqual({k:v for k,v in result.items() if k!="cases"},
+        a.check_replay(result,json.loads(lzma.decompress((out/"cases.json.xz").read_bytes())))
+        a.check_replay({k:v for k,v in result.items() if k!="cases"},
                          json.loads((out/"summary.json").read_bytes()))
         self.assertEqual(result["physics"]["strict"],12)
         self.assertFalse(result["passed"])

@@ -26,7 +26,7 @@ python -m robot_grasp.so101.acceleration_contrast collect --root /tmp/accelerati
 python -m unittest -v tests.test_acceleration_contrast tests.test_common_bias
 ```
 
-[冻结协议](PROTOCOL.md) / [汇总](preflight/summary.json) / 按种子压缩的原轨迹 `preflight/00.xz`、`06.xz` / 可逐包复查的 `preflight/cases.json.xz`。校验精确重放整个归档。首次保存派生结果因 NumPy 整型不能 JSON 序列化而失败，保留原始运行数据，规范化标量类型并直接重算，没有重跑、换数据或改协议。未将本组 12 场景用作开发或留出。固定原模型 SHA256 与 main 验证不变。
+[冻结协议](PROTOCOL.md) / [汇总](preflight/summary.json) / 按种子压缩的原轨迹 `preflight/00.xz`、`06.xz` / 可逐包复查的 `preflight/cases.json.xz`。Windows 复核的 12 个新执行全部严格成功，三个压力窗口均 0/12 达标。跨平台归档重放对拟合斜率及其差值允许 1e-8 g 加 1e-10 相对误差，对信息量、去趋势能量和标准差允许 1e-13 × max(1, 绝对值)，其余逐值核对。首次保存派生结果因 NumPy 整型不能 JSON 序列化而失败，保留原始运行数据，规范化标量类型并直接重算，没有重跑、换数据或改协议。未将本组 12 场景用作开发或留出。固定原模型 SHA256 与 main 验证不变。
 
 ## 回归
 

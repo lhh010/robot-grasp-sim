@@ -182,6 +182,34 @@ def analyze(rows):
     return dict(n=len(rows),physics=physics,totals=totals,passed=passed,cases=cases)
 
 
+def check_replay(actual, expected, path=()):
+    """Allow only roundoff in fitted diagnostics across LAPACK implementations."""
+    if type(actual) is not type(expected):
+        raise ValueError(path)
+    if isinstance(actual, dict):
+        if actual.keys() != expected.keys():
+            raise ValueError(path)
+        for key in actual:
+            check_replay(actual[key], expected[key], (*path, key))
+        return
+    if isinstance(actual, list):
+        for i, (left, right) in enumerate(zip(actual, expected, strict=True)):
+            check_replay(left, right, (*path, i))
+        return
+    if isinstance(actual, float):
+        if not np.isfinite(actual) or not np.isfinite(expected):
+            raise ValueError(path)
+        key = path[-2] if path and isinstance(path[-1], int) and len(path)>1 else (path or ("",))[-1]
+        if "fit" in path and key in ("slope_g", "additive_delta_g", "mass_equivalent_delta_g"):
+            if abs(actual-expected) <= 1e-8 + 1e-10*abs(expected):
+                return
+        if key in ("info","detrend_energy","sd_g","pad_sd_g","joint_pads_sd_g","intercept_sd_g"):
+            if abs(actual-expected) <= 1e-13*max(1.,abs(expected)):
+                return
+    if actual != expected:
+        raise ValueError(f"replay differs at {path}: {actual} != {expected}")
+
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("action",choices=("collect","verify"))
@@ -205,9 +233,9 @@ def main():
         (out/"cases.json.xz").write_bytes(lzma.compress(json.dumps(summary,allow_nan=False,
           separators=(",",":")).encode(),preset=3))
         (out/"summary.json").write_text(json.dumps(compact,indent=2,allow_nan=False)+"\n")
-    elif (summary!=json.loads(lzma.decompress((out/"cases.json.xz").read_bytes()))
-          or compact!=json.loads((out/"summary.json").read_bytes())):
-        raise ValueError("replay differs")
+    else:
+        check_replay(summary,json.loads(lzma.decompress((out/"cases.json.xz").read_bytes())))
+        check_replay(compact,json.loads((out/"summary.json").read_bytes()))
     print(json.dumps(compact,indent=2,allow_nan=False))
 
 
