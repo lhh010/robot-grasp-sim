@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.67 | 学习式双通道判轻 | [协议、数据与复现](load_discriminant/) |
 | v1.0-alpha.66 | 关节与指尖融合 | [协议、数据与复现](load_fusion/) |
 | v1.0-alpha.65 | 有限历史重发 | [协议、数据与复现](joint_redundancy/) |
 | v1.0-alpha.64 | 早期关节负载 | [协议、数据与复现](early_joint_load/) |
