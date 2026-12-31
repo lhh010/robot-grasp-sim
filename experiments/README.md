@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.77 | 闭环抬升降力 | [协议、数据与复现](online_relief/) |
 | v1.0-alpha.76 | 自适应边界探测 | [协议、数据与复现](adaptive_probe/) |
 | v1.0-alpha.75 | 独立标准物标定 | [协议、数据与复现](edge_calibration/) |
 | v1.0-alpha.74 | 区域称重与深度边界 | [协议、数据与复现](scale_boundary/) |
