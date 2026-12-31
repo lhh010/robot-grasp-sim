@@ -72,3 +72,14 @@ python -m robot_grasp.so101.scale_region collect --root __pycache__/region --spl
 ### 复核记录
 
 两组 `verify` 均与归档逐项一致。另在同一环境以 `scale_region_sensor.simulate(tuple(row["args"]))` 单独重跑了 `dev/014.xz`、`holdout/004.xz`、`holdout/072.xz`、`holdout/118.xz` 各自的第二行。4 条记录经 JSON 标准化后完全一致，包括深度、逐步接触点、路径、轨迹和物理结果。这是同机复核，跨平台不保证逐位相同。
+
+在同一虚拟环境中，对照 `a031654` 执行 `python -m unittest -v`。单次运行触及进程时限，按模块续跑，补齐 contour_retry 两份历史汇总后重跑 early_grip，按测试名去重。主线 814 项中 798 通过，分支 826 项中 810 通过。两边各有 14 项因稀疏检出未包含可选历史归档而跳过，另各有 2 项未通过。全部 814 项原测试状态相同，新增 12 项均通过。
+
+- 加速度重放的 `totals.ideal.240.energy[0]` 在两边都得到 0.014379706162178232，归档为 0.014379706162178235。
+- 杯把策略重拟合与既有权重比较时，两边最大绝对差均为 0.00239666。保留原始模型和测试容差。
+
+可从两个检出目录分别执行以下命令对照。
+
+```sh
+python -m unittest -v tests.test_acceleration_contrast.AccelerationContrastTests.test_archived_preflight tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs
+```
