@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.62
+# 五机械臂桌面抓取仿真 · v1.0-alpha.63
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.62 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.63 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -103,6 +103,7 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.63 关节负载与空载参考](experiments/joint_load/) | 固定高档 48/48。主流、压力、漂移轻覆盖 4、2、2/24，未进入留出。 |
 | [alpha.62 稳定承重窗口](experiments/tactile_stable_load/) | 主流、压力、漂移轻物覆盖 9、6、0/24，未通过。 |
 | [alpha.61 较晚参考](experiments/tactile_late_zero/) | 漂移重判轻降至零，高噪声只覆盖 2/24 轻物。 |
 | [alpha.60 零偏校准](experiments/tactile_zero/) | 保守上界无重判轻，压力覆盖 5/24。 |
