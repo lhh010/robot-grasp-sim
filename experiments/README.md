@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.62 | 抬升稳定承重与时效限（独立实验） | [协议、数据与复现](tactile_stable_load/) |
 | v1.0-alpha.57 | 触觉辨识时机 | [协议、数据与复现](tactile_timing/) |
 | v1.0-alpha.56 | 闭合触觉选档 | [协议、数据与复现](tactile_drive/) |
 | v1.0-alpha.55 | 重物夹力跨表面复验 | [协议、数据与复现](surface_drive/) |
