@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "robot_grasp/so101/dual_confirmation.py", line 241, in <module>
+    main()
+  File "robot_grasp/so101/dual_confirmation.py", line 219, in main
+    raise ValueError("development gate failed")
+ValueError: development gate failed
