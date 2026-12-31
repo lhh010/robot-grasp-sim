@@ -1,6 +1,10 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.77。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.78。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.78 阈值两侧独立复验
+
+[实验协议、归档和复现命令](threshold_relief/)。使用 `python -m unittest tests.test_threshold_relief` 运行定向测试。
 
 ## v1.0-alpha.77 闭环抬升降力
 
@@ -19,6 +23,9 @@
 [实验协议、归档和复现命令](scale_boundary/)。使用 `python -m unittest tests.test_scale_boundary` 运行定向测试。
 
 [方形称重区独立复验](scale_region/)另存首帧深度与逐步接触点。执行 `python -m robot_grasp.so101.scale_region verify`，再加 `--split holdout` 复算独立留出。
+
+[PR #1](https://github.com/lhh010/robot-grasp-sim/pull/1) 的 Windows 对照使用 Python 3.12.10、MuJoCo 4.1.0、NumPy 2.5.5。合并树中的 85 项文件摘要按 Git 原始字节核对，开发和留出都能从原档重算。按 `jobs("holdout")` 从 0 编号的 5、73 两条，重新调用 `scale_region_sensor.simulate` 均在 8 mm 下复现压力流带 3 mm 余量仍重判轻的方向。两次实际固定档均严格成功并释放。与 Linux 归档比较，`path_hash`、`trajectory` 不同，`outcome.peak` 绝对差分别约 1.13 × 10⁻¹³ 和 4.10 × 10⁻¹³ N，其他结果字段相同。此处只报告这两条实测差异，未放宽回归断言。
+
 
 ## v1.0-alpha.73 称重与抬升双重确认
 
