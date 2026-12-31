@@ -16,6 +16,10 @@ python -m experiments.tactile_late_zero.audit
 python -m experiments.tactile_stable_load.verify_archive
 ```
 
+alpha.58 读取原始包重训、重算留出汇总均严格一致。Windows 重新渲染并运行 train[0]、dev[1]、holdout[0] 和 holdout[-1] 时，深度帧、路径和轨迹哈希不同，四对严格成功判定一致，峰值力最大绝对差约 1.27×10⁻⁶ N。因此 `experiments.ordered_tactile.verify --repeat` 中跨系统的逐值断言不能作为通用通过条件。四例抽查不代表全部初态。
+
+在 Windows 沙箱内若 `tempfile` 创建的目录拒绝写入，可在当前 PowerShell 会话先执行 `New-Item -ItemType Directory -Force __pycache__` 和 `$env:TMPDIR=(Resolve-Path __pycache__).Path`，然后运行测试，无需修改系统权限。
+
 alpha.61 原始 `python -m robot_grasp.so101.tactile_late_zero verify` 在本机 Windows 因 24 个 scores.drift.allowance 值相差一个浮点间隔而失败，最大绝对差 1.735×10⁻¹⁸。另附 portable 核验，仅该字段可接受相邻有限浮点值，其余字段、类型与准入决策严格核对。保留原冻结文件和逐值验证。
 
 ## v1.0-alpha.57 触觉辨识时机
