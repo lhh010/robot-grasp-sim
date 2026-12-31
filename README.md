@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.65
+# 五机械臂桌面抓取仿真 · v1.0-alpha.66
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.65 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.66 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -11,6 +11,12 @@
 | WidowX 250S | SO-101 + Parallel80 |
 |---|---|
 | ![WidowX 250S 搬运马克杯](experiments/transfer/wx250s.png) | ![SO-101 搬运马克杯](experiments/transfer/so101.png) |
+
+## SO-101 负载判断
+
+[关节与指尖融合实验](experiments/load_fusion/)在 240 个独立留出初态上用固定 0.95 N 全部严格成功。离线融合在常规噪声下认出 76/120 件轻物，双倍噪声下只有 40/120，未达到 60 件门槛。未执行降档。
+
+![关节驱动和指尖支撑力融合的独立留出结果](experiments/load_fusion/screening.svg)
 
 ## SO-101 触觉与夹持力
 
@@ -103,6 +109,7 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.66 关节与指尖融合](experiments/load_fusion/) | 独立留出固定档 240/240。主流、压力、漂移各识别 76、40、36/120 件轻物，无重判轻，压力覆盖未达标。 |
 | [alpha.65 有限历史重发](experiments/joint_redundancy/) | 三份重发使主流弃权 16→0，轻覆盖 4→16/24。六份压力流只有 10/24，不准入。 |
 | [alpha.64 早期关节负载](experiments/early_joint_load/) | 开发 48/48。主筛选覆盖 6、4、4/24，各弃权 24 次，未进留出。 |
 | [alpha.63 关节负载与空载参考](experiments/joint_load/) | 固定高档 48/48。主流、压力、漂移轻覆盖 4、2、2/24，未进入留出。 |

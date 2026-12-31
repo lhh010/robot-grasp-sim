@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="684" viewBox="0 0 1060 684" role="img">
+<title>SO-101 负载筛选，轻物覆盖与重物误判</title>
+<rect width="1060" height="684" rx="16" fill="#f3f7fa"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="32" y="48" font-size="28" fill="#14334a" font-weight="700">SO-101    抬升 240 ms 后，哪些物品可以判轻？</text>
+<text x="32" y="87" font-size="18" fill="#14334a" font-weight="400">独立留出各 120 件轻物和重物。固定 0.95 N 实际执行，三种筛选只做离线判断。</text>
+<text x="240" y="135" font-size="18" fill="#14334a" font-weight="600">正确识别的轻物</text>
+<text x="738" y="135" font-size="18" fill="#14334a" font-weight="600">重判轻</text>
+<text x="873" y="135" font-size="18" fill="#14334a" font-weight="600">总弃权</text>
+<text x="32" y="205" font-size="18" fill="#14334a" font-weight="600">主流</text>
+<text x="162" y="172" font-size="17" fill="#587595" font-weight="600">关节</text>
+<rect x="240" y="156" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="156" width="199.50" height="18" fill="#587595"/>
+<text x="636" y="172" font-size="19" fill="#587595" font-weight="600">63</text>
+<text x="751" y="172" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="172" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="162" y="204" font-size="17" fill="#88a3b6" font-weight="600">指尖</text>
+<rect x="240" y="188" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="188" width="329.33" height="18" fill="#88a3b6"/>
+<text x="636" y="204" font-size="19" fill="#88a3b6" font-weight="600">104</text>
+<text x="751" y="204" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="204" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="162" y="236" font-size="17" fill="#04786e" font-weight="600">融合</text>
+<rect x="240" y="220" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="220" width="240.67" height="18" fill="#04786e"/>
+<text x="636" y="236" font-size="19" fill="#04786e" font-weight="600">76</text>
+<text x="751" y="236" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="236" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="32" y="321" font-size="18" fill="#14334a" font-weight="600">双倍噪声</text>
+<text x="162" y="288" font-size="17" fill="#587595" font-weight="600">关节</text>
+<rect x="240" y="272" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="272" width="107.67" height="18" fill="#587595"/>
+<text x="636" y="288" font-size="19" fill="#587595" font-weight="600">34</text>
+<text x="751" y="288" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="288" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="162" y="320" font-size="17" fill="#88a3b6" font-weight="600">指尖</text>
+<rect x="240" y="304" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="304" width="202.67" height="18" fill="#88a3b6"/>
+<text x="636" y="320" font-size="19" fill="#88a3b6" font-weight="600">64</text>
+<text x="751" y="320" font-size="19" fill="#b04427" font-weight="600">2</text>
+<text x="894" y="320" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="162" y="352" font-size="17" fill="#04786e" font-weight="600">融合</text>
+<rect x="240" y="336" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="336" width="126.67" height="18" fill="#04786e"/>
+<text x="636" y="352" font-size="19" fill="#04786e" font-weight="600">40</text>
+<text x="751" y="352" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="352" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="32" y="437" font-size="18" fill="#14334a" font-weight="600">独立漂移</text>
+<text x="162" y="404" font-size="17" fill="#587595" font-weight="600">关节</text>
+<rect x="240" y="388" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="388" width="107.67" height="18" fill="#587595"/>
+<text x="636" y="404" font-size="19" fill="#587595" font-weight="600">34</text>
+<text x="751" y="404" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="404" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="162" y="436" font-size="17" fill="#88a3b6" font-weight="600">指尖</text>
+<rect x="240" y="420" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="420" width="209.00" height="18" fill="#88a3b6"/>
+<text x="636" y="436" font-size="19" fill="#88a3b6" font-weight="600">66</text>
+<text x="751" y="436" font-size="19" fill="#b04427" font-weight="600">2</text>
+<text x="894" y="436" font-size="18" fill="#14334a" font-weight="400">16</text>
+<text x="162" y="468" font-size="17" fill="#04786e" font-weight="600">融合</text>
+<rect x="240" y="452" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="452" width="114.00" height="18" fill="#04786e"/>
+<text x="636" y="468" font-size="19" fill="#04786e" font-weight="600">36</text>
+<text x="751" y="468" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="468" font-size="18" fill="#14334a" font-weight="400">16</text>
+<text x="32" y="553" font-size="18" fill="#14334a" font-weight="600">同向漂移</text>
+<text x="162" y="520" font-size="17" fill="#587595" font-weight="600">关节</text>
+<rect x="240" y="504" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="504" width="171.00" height="18" fill="#587595"/>
+<text x="636" y="520" font-size="19" fill="#587595" font-weight="600">54</text>
+<text x="751" y="520" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="520" font-size="18" fill="#14334a" font-weight="400">12</text>
+<text x="162" y="552" font-size="17" fill="#88a3b6" font-weight="600">指尖</text>
+<rect x="240" y="536" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="536" width="288.17" height="18" fill="#88a3b6"/>
+<text x="636" y="552" font-size="19" fill="#88a3b6" font-weight="600">91</text>
+<text x="751" y="552" font-size="19" fill="#b04427" font-weight="600">4</text>
+<text x="894" y="552" font-size="18" fill="#14334a" font-weight="400">20</text>
+<text x="162" y="584" font-size="17" fill="#04786e" font-weight="600">融合</text>
+<rect x="240" y="568" width="380" height="18" fill="#dde7ee"/>
+<rect x="240" y="568" width="205.83" height="18" fill="#04786e"/>
+<text x="636" y="584" font-size="19" fill="#04786e" font-weight="600">65</text>
+<text x="751" y="584" font-size="19" fill="#14334a" font-weight="600">0</text>
+<text x="894" y="584" font-size="18" fill="#14334a" font-weight="400">20</text>
+<text x="32" y="648" font-size="17" fill="#14334a" font-weight="400">两路漂移同时低估重量时，应重点检查重判轻。弃权包含两种质量下无法判断的初态。</text>
+</g></svg>
