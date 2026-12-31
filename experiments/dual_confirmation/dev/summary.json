@@ -1,0 +1,517 @@
+{
+  "n": 48,
+  "physics": {
+    "success": 48,
+    "strict": 48,
+    "alarm": 0,
+    "collision": 0,
+    "high": 0,
+    "released": 48
+  },
+  "totals": {
+    "nominal": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "learned": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 18,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "both": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 24,
+        "both_not_light": 24
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 24
+        },
+        "155": {
+          "both_not_light": 24
+        }
+      }
+    },
+    "stress": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "learned": {
+        "light": 22,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 12,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "both": {
+        "light": 22,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 22,
+        "both_not_light": 24,
+        "scale_only_light": 2
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 22,
+          "scale_only_light": 2
+        },
+        "155": {
+          "both_not_light": 24
+        }
+      }
+    },
+    "drift": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "learned": {
+        "light": 20,
+        "heavy_as_light": 0,
+        "missing": 4
+      },
+      "fixed": {
+        "light": 11,
+        "heavy_as_light": 0,
+        "missing": 4
+      },
+      "both": {
+        "light": 20,
+        "heavy_as_light": 0,
+        "missing": 4
+      },
+      "reasons": {
+        "both_light": 20,
+        "both_not_light": 22,
+        "scale_only_light": 2,
+        "lift_missing": 4
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 20,
+          "scale_only_light": 2,
+          "lift_missing": 2
+        },
+        "155": {
+          "both_not_light": 22,
+          "lift_missing": 2
+        }
+      }
+    },
+    "scale_partial": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 24,
+        "missing": 0
+      },
+      "learned": {
+        "light": 22,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 12,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "both": {
+        "light": 22,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 22,
+        "scale_only_light": 26
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 22,
+          "scale_only_light": 2
+        },
+        "155": {
+          "scale_only_light": 24
+        }
+      }
+    },
+    "lift_post12": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "learned": {
+        "light": 24,
+        "heavy_as_light": 13,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 20,
+        "heavy_as_light": 5,
+        "missing": 0
+      },
+      "both": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 24,
+        "both_not_light": 11,
+        "lift_only_light": 13
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 24
+        },
+        "155": {
+          "both_not_light": 11,
+          "lift_only_light": 13
+        }
+      }
+    },
+    "lift_post20": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "learned": {
+        "light": 24,
+        "heavy_as_light": 22,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 24,
+        "heavy_as_light": 9,
+        "missing": 0
+      },
+      "both": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 24,
+        "lift_only_light": 22,
+        "both_not_light": 2
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 24
+        },
+        "155": {
+          "lift_only_light": 22,
+          "both_not_light": 2
+        }
+      }
+    },
+    "both6": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 24,
+        "missing": 0
+      },
+      "learned": {
+        "light": 24,
+        "heavy_as_light": 8,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 18,
+        "heavy_as_light": 1,
+        "missing": 0
+      },
+      "both": {
+        "light": 24,
+        "heavy_as_light": 8,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 32,
+        "scale_only_light": 16
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 24
+        },
+        "155": {
+          "scale_only_light": 16,
+          "both_light": 8
+        }
+      }
+    },
+    "both12": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 24,
+        "missing": 0
+      },
+      "learned": {
+        "light": 24,
+        "heavy_as_light": 13,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 20,
+        "heavy_as_light": 5,
+        "missing": 0
+      },
+      "both": {
+        "light": 24,
+        "heavy_as_light": 13,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 37,
+        "scale_only_light": 11
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 24
+        },
+        "155": {
+          "scale_only_light": 11,
+          "both_light": 13
+        }
+      }
+    },
+    "both20": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 24,
+        "missing": 0
+      },
+      "learned": {
+        "light": 24,
+        "heavy_as_light": 22,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 24,
+        "heavy_as_light": 9,
+        "missing": 0
+      },
+      "both": {
+        "light": 24,
+        "heavy_as_light": 22,
+        "missing": 0
+      },
+      "reasons": {
+        "both_light": 46,
+        "scale_only_light": 2
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_light": 24
+        },
+        "155": {
+          "both_light": 22,
+          "scale_only_light": 2
+        }
+      }
+    },
+    "scale_missing": {
+      "scale": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "learned": {
+        "light": 22,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 12,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "both": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "reasons": {
+        "scale_missing": 48
+      },
+      "reasons_by_mass": {
+        "135": {
+          "scale_missing": 24
+        },
+        "155": {
+          "scale_missing": 24
+        }
+      }
+    },
+    "scale_bad_cal": {
+      "scale": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "learned": {
+        "light": 22,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "fixed": {
+        "light": 12,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "both": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "reasons": {
+        "scale_missing": 48
+      },
+      "reasons_by_mass": {
+        "135": {
+          "scale_missing": 24
+        },
+        "155": {
+          "scale_missing": 24
+        }
+      }
+    },
+    "lift_missing": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "learned": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "fixed": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "both": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "reasons": {
+        "lift_missing": 48
+      },
+      "reasons_by_mass": {
+        "135": {
+          "lift_missing": 24
+        },
+        "155": {
+          "lift_missing": 24
+        }
+      }
+    },
+    "lift_contaminated": {
+      "scale": {
+        "light": 24,
+        "heavy_as_light": 0,
+        "missing": 0
+      },
+      "learned": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "fixed": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "both": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "reasons": {
+        "lift_missing": 48
+      },
+      "reasons_by_mass": {
+        "135": {
+          "lift_missing": 24
+        },
+        "155": {
+          "lift_missing": 24
+        }
+      }
+    },
+    "both_missing": {
+      "scale": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "learned": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "fixed": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "both": {
+        "light": 0,
+        "heavy_as_light": 0,
+        "missing": 48
+      },
+      "reasons": {
+        "both_missing": 48
+      },
+      "reasons_by_mass": {
+        "135": {
+          "both_missing": 24
+        },
+        "155": {
+          "both_missing": 24
+        }
+      }
+    }
+  },
+  "passed": false,
+  "checks": {
+    "physical": true,
+    "nominal": true,
+    "stress": true,
+    "drift": true,
+    "scale_partial": true,
+    "lift_post12": true,
+    "lift_post20": true,
+    "both6": false,
+    "both12": false,
+    "both20": false,
+    "scale_missing": true,
+    "scale_bad_cal": true,
+    "lift_missing": true,
+    "lift_contaminated": true,
+    "both_missing": true
+  }
+}
