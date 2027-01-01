@@ -23,13 +23,17 @@ def _query(point, read):
     return None
 
 
-def calibrate(center_mm, read, *, pool=True):
+def calibrate(center_mm, read, *, pool=True, half_mm=old.HALF_MM):
     """Return a conservative rectangle or None. Only use on a stationary bare plate.
 
     For each face, work in outward coordinates. A loaded point witnesses that
     the edge is at least its observed position minus the error bound. An unloaded
     point constrains just the axis we stepped along from a loaded point.
     """
+    # The nominal half-width only sets the search brackets, never the output.
+    half = old._vector(half_mm, ())
+    if half is None or half <= old.RANGE_MM:
+        return None
     center = old._vector(center_mm, (2,))
     if center is None:
         return None
@@ -58,8 +62,8 @@ def calibrate(center_mm, read, *, pool=True):
     for axis, side in product(range(2), repeat=2):
         sign = signs[side, 0]
         a, b = center.copy(), center.copy()
-        a[axis] += sign * (old.HALF_MM - old.RANGE_MM)
-        b[axis] += sign * (old.HALF_MM + old.RANGE_MM)
+        a[axis] += sign * (half - old.RANGE_MM)
+        b[axis] += sign * (half + old.RANGE_MM)
         if measure(a, side, axis) is not True or measure(b, side, axis) is not False:
             return None
         for _ in range(6):
