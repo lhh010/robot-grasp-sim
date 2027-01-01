@@ -9,17 +9,24 @@ LAST_BRACKET_MM = 2 * region_calibration.RANGE_MM / 64
 MIN_SPAN_MM = WIDTH_MM - 2 * (LAST_BRACKET_MM + 2 * probe_intervals.ERROR_MM)
 
 
+def valid_region(region):
+    """Reject a stale smaller plate or an oversized rectangle supplied by the caller."""
+    bounds = region_calibration._vector(region, (2, 2))
+    if bounds is None:
+        return False
+    span = bounds[1] - bounds[0]
+    return bool(np.all((span >= MIN_SPAN_MM) & (span <= WIDTH_MM + 1e-12)))
+
+
 def calibrate(center_mm, read):
     """Measure the active plate before placement. Reject a disconnected perimeter."""
     region = probe_intervals.calibrate(center_mm, read, half_mm=WIDTH_MM / 2)
-    if region is None or np.any(np.subtract(region[1], region[0]) < MIN_SPAN_MM):
-        return None
-    return region
+    return region if valid_region(region) else None
 
 
 def decide(depth, packets, calib, deadline, region_mm):
     """Return True, False or None using only the measured region, depth and ADC data."""
-    if region_mm is None:
+    if not valid_region(region_mm):
         return None
     vote = plate_readout.decide(packets, calib, deadline)
     return region_guard.decide(depth, vote["light"], region_mm)

@@ -72,4 +72,5 @@ class SupportTests(unittest.TestCase):
                      for s in scans[str(args[4])]["96"][-4:]]
             self.assertEqual(votes, case["stress"]["votes"]["burst_8"])
             self.assertEqual(votes, [args[-2] < 145] * 4)
-            self.assertIsNone(box_support.decide(depth, burst, calib, 800, None))
+            for bad in (None, ((-36, -36), (36, 36)), ((-49, -49), (49, 49))):
+                self.assertIsNone(box_support.decide(depth, burst, calib, 800, bad))

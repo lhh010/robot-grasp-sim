@@ -53,10 +53,20 @@ def readouts(args, scales, stream, deadline):
 def evaluate(row, device):
     # Also checks raw depth hash, original contact integration and fixed drive.
     reference = base.evaluate(row)
+    deadline = row["plan"]["approach"] if row.get("gate") == "admitted" else None
+    case = score(row, device, deadline)
+    for stream in base.STREAMS:
+        if case[stream]["readouts"]["72"] != reference[stream]["local"]:
+            raise ValueError("narrow sensor mismatch")
+    return case
+
+
+def score(row, device, deadline):
+    """Compare sensor budgets on a checked contact record, independent of robot outcomes."""
     depth = trials.edge_independent.decode(row["depth"])
     box = base.bounds(depth)
     bounds = None if box is None else ((box - base.vision.CAM[:2]) * 1000).tolist()
-    admitted = row.get("gate") == "admitted"
+    admitted = deadline is not None
     excluded = {str(w): None for w in bench.WIDTHS}
     if admitted:
         packed = bench.area.pack(row["contacts"])
@@ -67,9 +77,7 @@ def evaluate(row, device):
     case = dict(args=row["args"], bounds_mm=bounds, excluded_g=excluded)
     for stream in base.STREAMS:
         if admitted:
-            decisions = readouts(row["args"], scales, stream, row["plan"]["approach"])
-            if decisions["72"] != reference[stream]["local"]:
-                raise ValueError("narrow sensor mismatch")
+            decisions = readouts(row["args"], scales, stream, deadline)
         else:
             decisions = {m: dict(light=None, reason="reject") for m in SENSORS}
         votes = {}
@@ -120,15 +128,27 @@ def geometry(cases):
     return result
 
 
+def valid_scans(devices):
+    if not devices:
+        return False
+    for device in devices.values():
+        if [tuple(s["offset_mm"]) for s in device["96"]] != list(trials.OFFSETS):
+            return False
+        for s in device["96"]:
+            if (not box_support.valid_region(s["region"])
+                    or (s["positions"], s["reads"], s["flip_reads"]) != (44, 88, 89)
+                    or not s["recovered"] or set(s["rejected"]) != {"corner", "perimeter", "missing", "position"}
+                    or not all(s["rejected"].values())):
+                return False
+    return True
+
+
 def gate(result):
     p = result["physics"]
     if p["strict"] != result["n"] or p["released"] != result["n"] or p["collision"]:
         return False
-    for device in result["scans"].values():
-        for s in device["96"]:
-            if (s["region"] is None or (s["positions"], s["reads"], s["flip_reads"]) != (44, 88, 89)
-                    or not s["recovered"] or not all(s["rejected"].values())):
-                return False
+    if not valid_scans(result["scans"]):
+        return False
     for totals in result["totals"].values():
         for k in base.OFFSETS:
             for m in ("96", "burst", "correlated"):

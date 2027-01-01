@@ -28,8 +28,8 @@ def decide(packets, calib, deadline):
             if not (200 < step <= 700 and arrival <= deadline):
                 continue
             row = np.asarray(readings)
-            if (step in window or row.shape != (10,) or row.dtype.kind not in "iuf"
-                    or not np.isfinite(row).all()):
+            if (step % 10 or step in window or row.shape != (10,)
+                    or row.dtype.kind not in "iuf" or not np.isfinite(row).all()):
                 return invalid
             window[step] = (arrival, row)
     except (TypeError, ValueError, OverflowError):

@@ -40,6 +40,8 @@ class PlateReadoutTests(unittest.TestCase):
         self.assertIsNone(plate_readout.decide(samples, CALIB, 420)["light"])
         self.assertIs(plate_readout.decide(samples, CALIB, 421)["light"], True)
         self.assertEqual(plate_readout.decide([], CALIB, 421)["reason"], "missing")
+        off_grid = [(s, s+21, [135.] * 10) for s in range(201, 221)]
+        self.assertIsNone(plate_readout.decide(off_grid, CALIB, 421)["light"])
         repeated = packets()[:-1] + packets()[:1]
         self.assertIsNone(plate_readout.decide(repeated, CALIB, 421)["light"])
 
