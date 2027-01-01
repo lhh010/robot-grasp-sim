@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.93 | 实际台架推移与边界拒绝（开发否决） | [协议、归档与复现](physical_displacement/) |
 | v1.0-alpha.92 | 压力中心误差预算 | [协议、数据与复现](motion_budget/) |
 | v1.0-alpha.91 | 受控位移与两次压力中心观测 | [协议、数据与复现](relative_motion/) |
 | v1.0-alpha.90 | 偏心物品与等重歧义 | [协议、数据与复现](eccentric_load/) |

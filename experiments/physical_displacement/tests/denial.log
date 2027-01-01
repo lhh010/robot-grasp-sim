@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "robot_grasp/so101/physical_displacement.py", line 318, in <module>
+    main()
+  File "robot_grasp/so101/physical_displacement.py", line 287, in main
+    check_dev(root)
+  File "robot_grasp/so101/physical_displacement.py", line 274, in check_dev
+    raise ValueError("development gate failed")
+ValueError: development gate failed
+exit=1
