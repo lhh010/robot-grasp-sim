@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.83 | 双物体分区称重 | [协议、数据与复现](segmented_scale/) |
 | v1.0-alpha.82 | 称重区域尺寸与误差 | [实验报告与归档](weighing_area/) |
 | v1.0-alpha.81 | 稀疏旋转区标定 | [实验报告与归档](sparse_rotated_scale/) |
 | v1.0-alpha.80 | 旋转称重区与角点复核 | [协议、留出与复现](rotated_scale/) |
