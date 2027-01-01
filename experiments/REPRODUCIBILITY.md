@@ -2,6 +2,23 @@
 
 适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.90。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
 
+## R5 补充复验 · 探针误差与大方盒支撑范围
+
+[±0.5 mm 多点二分](probe_intervals/)、[大方盒局部称重](box_support/)和[极限摆位静置台架](support_limits/)的报告分别列出原始数据、环境和复现命令。按下列顺序可在仓库根目录只读复核归档。
+
+```sh
+python -m unittest -v tests.test_probe_intervals tests.test_probe_interval_replay tests.test_plate_readout tests.test_box_support tests.test_support_limits
+python -m experiments.probe_intervals.run verify --split history
+python -m experiments.probe_intervals.run verify
+python -m experiments.probe_intervals.run verify --split holdout
+python -m experiments.box_support.run verify
+python -m experiments.box_support.run verify --split history
+python -m experiments.support_limits.run verify
+python -m experiments.support_limits.run verify --split holdout
+```
+
+第二项整机开发结果为 `passed False`，验证命令会核对是否复现这一结果。该组未启动整机留出。静置台架另有开发与留出，不进行抓取。用 `python -m experiments.box_support.diagnose` 可移除称重观测器并单独复跑放置报警，Linux 无窗口环境请设置 `MUJOCO_GL=egl`。
+
 ## v1.0-alpha.90 偏心物品与等重歧义
 
 [实验协议、归档和复现命令](eccentric_load/)。使用 `python -m unittest tests.test_eccentric_load` 运行定向测试。
