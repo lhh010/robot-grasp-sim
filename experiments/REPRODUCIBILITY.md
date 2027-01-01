@@ -1,6 +1,6 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.91。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.92。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
 
 ## PR #3 的 Windows 补充复核
 
@@ -30,6 +30,10 @@ python -m experiments.support_limits.run verify --split holdout
 ```sh
 python -m unittest -v tests.test_acceleration_contrast.AccelerationContrastTests.test_archived_preflight tests.test_dual_confirmation.DualConfirmationTests.test_archive tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs
 ```
+
+## v1.0-alpha.92 压力中心误差预算
+
+[实验协议、归档和复现命令](motion_budget/)。使用 `python -m unittest tests.test_motion_budget` 运行定向测试。
 
 ## v1.0-alpha.91 受控位移与两次压力中心观测
 
