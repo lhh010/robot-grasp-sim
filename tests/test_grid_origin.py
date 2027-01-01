@@ -1,9 +1,18 @@
 import unittest
+import json
+import lzma
 import numpy as np
 from robot_grasp.so101 import grid_origin as g
 
 
 class TestOrigin(unittest.TestCase):
+    def test_device_archive(self):
+        probe = json.loads(lzma.decompress((g.ROOT/"probe.xz").read_bytes()))
+        k = g.SEEDS["dev"][0]
+        device = g.hardware(probe,k)
+        self.assertEqual(device,json.loads(json.dumps(device,allow_nan=False)))
+        self.assertEqual(device,json.loads((g.ROOT/"dev/summary.json").read_bytes())["devices"][str(k)])
+
     def observations(self):
         return [(x,np.floor((x+52)/6.5),100.) for x in g.positions()]
 

@@ -83,7 +83,7 @@ def hardware(probe,k):
         load = np.zeros((16,16))
         np.add.at(load,tuple(ids.T),points[:,2]/len(row["contacts"]))
         cell = np.unravel_index(load.argmax(),load.shape)
-        samples.append((xy.tolist(),[int(i) for i in cell],float(load[cell]+rng.normal(0,2))))
+        samples.append([xy.tolist(),[int(i) for i in cell],float(load[cell]+rng.normal(0,2))])
     x,c,f = samples[0]
     results = {"calibrated":locate(samples),
                "jump":locate([(x,[c[0]+2,c[1]],f)]+samples[1:]),
