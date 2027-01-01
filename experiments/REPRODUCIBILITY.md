@@ -1,6 +1,21 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.79。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.82。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.80 至 alpha.82 与 PR #2
+
+[alpha.80](rotated_scale/) 和 [alpha.81](sparse_rotated_scale/) 原始 verify 按完整 JSON 精确对比，保留冻结输入不改写。Windows 上 alpha.80 开发及 alpha.81 两组会出现 replay drift。逐字段重算后，只有最小二乘拟合的单位法向和截距有末位差异，实测最大绝对差 2.85 × 10⁻¹⁴ 以内。跨平台复核先校验冻结清单，仅对这四条直线上的系数接受绝对差 ≤5 × 10⁻¹⁴。传感值、稀疏可行域、故障、每项决策、统计和门槛保持精确匹配。
+
+```sh
+python -m robot_grasp.so101.portable_region_replay 80
+python -m robot_grasp.so101.portable_region_replay 80 --split holdout
+python -m robot_grasp.so101.portable_region_replay 81
+python -m robot_grasp.so101.portable_region_replay 81 --split holdout
+python -m robot_grasp.so101.weighing_area verify
+python -m robot_grasp.so101.weighing_area verify --split holdout
+```
+
+[alpha.82](weighing_area/) 的区域姿态误差界为仿真假设。另见 [PR #2 五档质量](region_calibration/) 及其[同样本比较](region_calibration/COMPARISON.md)，重算命令为 `python -m experiments.region_calibration.compare --verify`。角点不一致或测量误差过大时保留弃权。
 
 ## v1.0-alpha.79 四边标定与角点复核
 
