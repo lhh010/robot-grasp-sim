@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.88 | 已有邻物的差分称重 | [协议、数据与复现](differential_scale/) |
 | v1.0-alpha.87 | 接触邻物与载荷转移 | [协议、数据与复现](contact_transfer/) |
 | v1.0-alpha.86 | 按轮廓选择旋转网格 | [协议、数据与复现](contour_cells/) |
 | v1.0-alpha.85 | 旋转阵列标定 | [协议、数据与复现](grid_rotation/) |
