@@ -12,6 +12,7 @@
 | v1.0-alpha.74 | 区域称重与深度边界 | [协议、数据与复现](scale_boundary/) |
 | R5 独立复验 | 方形称重区与双轴配准误差 | [协议、接触点、首帧深度与复现](scale_region/) |
 | R5 补充复验 | 8 mm 双轴错位与四边二分探测 | [已知反例、五档质量与同样本对照](region_calibration/) |
+| R5 补充复验 | ±0.5 mm 探针扰动下的多点二分标定 | [协议、原样本回放与 240 次独立执行](probe_intervals/) |
 | v1.0-alpha.73 | 称重与抬升双重确认 | [协议、数据与复现](load_confirmation/) |
 | v1.0-alpha.72 | 独立桌面称重 | [协议、数据与复现](table_scale/) |
 | v1.0-alpha.71 | 早期观测预算与数学放松上界（独立归档审计） | [协议、数据与复现](observation_budget/) |

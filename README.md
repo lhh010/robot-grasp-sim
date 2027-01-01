@@ -121,6 +121,7 @@ py -3.12 -m venv .venv
 | [alpha.74 区域称重与深度边界](experiments/scale_boundary/) | 固定档 240/240。配准正确时主方案零重判轻，12 mm 全弃权。边界错 15 mm 后窄区、中区分别误判 3、2 次。 |
 | [R5 方形称重区独立复验](experiments/scale_region/) | 两轴各偏 2 mm 时，3 mm 余量让压力流重判轻从 13/60 降为 0/60，轻覆盖从 59/60 降至 31/60。 |
 | [R5 四边二分探测](experiments/region_calibration/) | 重放 PR #1 的 8 mm 双轴错位，压力流重判轻 2→0/60，轻覆盖 4→44/60。需独立探针和 ±0.2 mm 定位扰动条件。 |
+| [R5 探针定位误差复验](experiments/probe_intervals/) | 每轴错位 8 mm、定位扰动 ±0.5 mm 时，二分标定失败 48→0/48，新压力流轻覆盖 73/120，重判轻 0/120。 |
 | [alpha.73 称重与抬升双重确认](experiments/load_confirmation/) | 单处偏差留出无重判轻，双处偏低同时发生时仍有 2 或 42 次误判。禁止实际降档。 |
 | [alpha.72 独立桌面称重](experiments/table_scale/) | 固定档 240/240。正常承托压力流轻覆盖 114/120，零重判轻。少读 20 g 时误判 114 件重物。 |
 | [alpha.71 早期观测预算](experiments/observation_budget/) | 36 条历史轨迹，零延迟乐观精度下界仍为 14.81–15.42 g，转向独立观测。 |
