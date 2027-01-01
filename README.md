@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.89
+# 五机械臂桌面抓取仿真 · v1.0-alpha.90
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.89 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.90 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -105,6 +105,10 @@ py -3.12 -m venv .venv
 
 ## 从触觉失载到撤离控制
 
+[![alpha.90 偏心目标台架复核](experiments/eccentric_load/offset.svg)](experiments/eccentric_load/)
+
+[alpha.90 偏心复验](experiments/eccentric_load/)发现，当邻物变轻时，目标重心向邻物偏移会掩盖质量变化。把重心从几何中心向邻物移动 4 mm，力矩复核的重判轻从 0/64 上升到 54/64。因此保留原控制器，不把这一判断用于自动降力。
+
 [![alpha.86 近邻台架测试](experiments/contour_cells/near.svg)](experiments/contour_cells/)
 
 [alpha.86](experiments/contour_cells/) 在旋转阵列上按深度轮廓选格。近邻轻物覆盖从 27/60 提高到 46/60，仍有 26/120 次混入邻物载荷。两物体没有直接接触，后续将验证贴靠与挤压。
@@ -117,6 +121,7 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.90 偏心物品与等重歧义](experiments/eccentric_load/) | 留出 384 次，独立力矩复核居中重判轻 0/64，向邻物偏移 4 mm 后 54/64。未准入。 |
 | [alpha.89 同形换重与压力中心复核](experiments/moment_check/) | 留出 384 次，视觉差分重判轻 88 次，网格复核 1 次，独立力矩复核 0 次。换件轻物全部弃权。 |
 | [alpha.88 已有邻物的差分称重](experiments/differential_scale/) | 留出 480 次，实际接触的轻物识别 0→90/95。移出邻物时直接差分重判轻 37 次，视觉版全部弃权。 |
 | [alpha.87 接触邻物与载荷转移](experiments/contact_transfer/) | 留出 480 次，窗内接触的 152 件轻物均未判轻。搭接承重约 20 g，单帧轮廓不准入。 |
