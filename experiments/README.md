@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.91 | 受控位移与两次压力中心观测 | [协议、数据与复现](relative_motion/) |
 | v1.0-alpha.90 | 偏心物品与等重歧义 | [协议、数据与复现](eccentric_load/) |
 | v1.0-alpha.89 | 同形换重与压力中心复核 | [协议、数据与复现](moment_check/) |
 | v1.0-alpha.88 | 已有邻物的差分称重 | [协议、数据与复现](differential_scale/) |

@@ -1,6 +1,12 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.90。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.91。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## PR #3 的 Windows 补充复核
+
+[PR #3](https://github.com/lhh010/robot-grasp-sim/pull/3) 的 189 项文件摘要和 965 项 Windows 回归通过。探针区间历史、开发、留出以及方盒整机开发和历史回放均与原始档案相符。37 mm、155 g 方盒在第 4101 步触发放置保护，同机移除感应观测器后重现相同轨迹。与 Linux 归档的峰值力相差约 2.6×10⁻⁹ N。整机开发仍为 47/48，未运行该轮整机留出。
+
+[静置台架](support_limits/) 原版严格 verify 在本机报告 stationary replay drift。用 `python -m experiments.support_limits.portable` 重算两组。除逐例 cop_mm、shift_mm 两个距离诊断值外，汇总、判别和其余字段完整等值检查。只允许这两项距离在相邻浮点数之间变化。开发 1 处、留出 23 处，最大绝对差约 4.34×10⁻¹⁹ mm，均不影响门槛。冻结清单及原校验器保留。
 
 ## R5 补充复验 · 探针误差与大方盒支撑范围
 
@@ -24,6 +30,10 @@ python -m experiments.support_limits.run verify --split holdout
 ```sh
 python -m unittest -v tests.test_acceleration_contrast.AccelerationContrastTests.test_archived_preflight tests.test_dual_confirmation.DualConfirmationTests.test_archive tests.test_mug_thread.ThreadingTests.test_saved_policy_and_pairs
 ```
+
+## v1.0-alpha.91 受控位移与两次压力中心观测
+
+[实验协议、归档和复现命令](relative_motion/)。使用 `python -m unittest tests.test_relative_motion` 运行定向测试。
 
 ## v1.0-alpha.90 偏心物品与等重歧义
 

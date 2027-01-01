@@ -1,0 +1,47 @@
+{
+  "parity": true,
+  "result": {
+    "actual_mm": 53.8688205870094,
+    "args": [
+      "dev",
+      "box",
+      35,
+      45,
+      9929000,
+      155,
+      "press"
+    ],
+    "estimate": null,
+    "ever": true,
+    "faults": {
+      "drag": {
+        "actual_mm": 53.8688205870094,
+        "estimate": null,
+        "lost": 0,
+        "protected": null,
+        "reason": "drag",
+        "relative_mm": 59.033855620186074,
+        "target_mm": 3.3910510167925674,
+        "unguarded": null
+      },
+      "short": {
+        "actual_mm": 2.9999944908121363,
+        "estimate": null,
+        "lost": 0,
+        "protected": null,
+        "reason": "short",
+        "relative_mm": 1.4788081443119803,
+        "target_mm": 0.4365857389440267,
+        "unguarded": null
+      }
+    },
+    "lost": 0,
+    "moment": null,
+    "offset": 4,
+    "protected": null,
+    "reason": "mass",
+    "relative_mm": 55.21968601942439,
+    "target_mm": 0.4365857389440267,
+    "unguarded": null
+  }
+}
