@@ -1,6 +1,6 @@
-# 五机械臂桌面抓取仿真 · v1.0-alpha.85
+# 五机械臂桌面抓取仿真 · v1.0-alpha.86
 
-用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.85 的 SO-101 实验单独运行。
+用 MuJoCo 对比 Panda、PiPER、UR5e、WidowX 250S 和 SO-101 在同一张桌面上的抓取表现。可以切换机械臂、物品和策略，观察双指接触力、搬运和释放过程。模型与训练权重随仓库提供，演示无需重新训练，也不连接真实硬件。默认窗口沿用 v0.20 的五臂控制，v0.24 至 v1.0-alpha.86 的 SO-101 实验单独运行。
 
 **[研发路线图与自动化任务入口](docs/ROADMAP.md)** · [长期计划](docs/ROADMAP.md#长期计划) · [分支保留规则](docs/ROADMAP.md#分支保留规则)
 
@@ -105,6 +105,10 @@ py -3.12 -m venv .venv
 
 ## 从触觉失载到撤离控制
 
+[![alpha.86 近邻台架测试](experiments/contour_cells/near.svg)](experiments/contour_cells/)
+
+[alpha.86](experiments/contour_cells/) 在旋转阵列上按深度轮廓选格。近邻轻物覆盖从 27/60 提高到 46/60，仍有 26/120 次混入邻物载荷。两物体没有直接接触，后续将验证贴靠与挤压。
+
 [![SO-101 闭环降力实验的分组冲量变化](experiments/online_relief/paired.svg)](experiments/online_relief/)
 
 [alpha.77 配对实验](experiments/online_relief/)中，固定档和闭环都严格完成 240/240。闭环平均法向冲量降低 2.12%。这项测试使用已标定宽区和刚性单物体，未测量易碎品损伤率。
@@ -113,6 +117,7 @@ py -3.12 -m venv .venv
 
 | SO-101 实验 | 主要结果 |
 |---|---|
+| [alpha.86 按轮廓选择旋转网格](experiments/contour_cells/) | 360 次静置，近邻轻覆盖 27→46/60，邻物混入 58→26/120。无直接物间接触，不能外推到挤压。 |
 | [alpha.85 旋转阵列标定](experiments/grid_rotation/) | 留出 360 次，只补平移重判轻 58/180，可行域并集为 0/180。近远邻覆盖 74/120，真值 84/120。 |
 | [alpha.84 细网格独立平移标定](experiments/grid_origin/) | 新台架 360 次，双轴错位重判轻 150→0/180，邻物轻覆盖 112/120。固定轴向，单次缺测全弃权。 |
 | [alpha.83 双物体分区称重](experiments/segmented_scale/) | 台架留出 360 次。8×8 近远邻轻覆盖 0→88/120，16×16 为 111/120。8×8 错位 10 mm 时重判轻 77/180。 |
