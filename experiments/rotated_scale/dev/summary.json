@@ -1,0 +1,6974 @@
+{
+  "by_shape": {
+    "box_38x45": {
+      "axis": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 16,
+        "missing": 32
+      },
+      "corners": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 13,
+        "missing": 38
+      },
+      "fault": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 0,
+        "missing": 64
+      },
+      "lines": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 13,
+        "missing": 38
+      },
+      "stale": {
+        "heavy_as_light": 8,
+        "leaked_partial": 16,
+        "light": 32,
+        "missing": 0
+      }
+    },
+    "box_50x57": {
+      "axis": {
+        "heavy_as_light": 1,
+        "leaked_partial": 2,
+        "light": 1,
+        "missing": 62
+      },
+      "corners": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 2,
+        "missing": 60
+      },
+      "fault": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 0,
+        "missing": 64
+      },
+      "lines": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 2,
+        "missing": 60
+      },
+      "stale": {
+        "heavy_as_light": 6,
+        "leaked_partial": 12,
+        "light": 8,
+        "missing": 48
+      }
+    },
+    "cylinder_46x52": {
+      "axis": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 20,
+        "missing": 24
+      },
+      "corners": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 18,
+        "missing": 28
+      },
+      "fault": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 0,
+        "missing": 64
+      },
+      "lines": {
+        "heavy_as_light": 0,
+        "leaked_partial": 0,
+        "light": 18,
+        "missing": 28
+      },
+      "stale": {
+        "heavy_as_light": 2,
+        "leaked_partial": 4,
+        "light": 30,
+        "missing": 4
+      }
+    }
+  },
+  "calibration_failures": {
+    "axis": 0,
+    "corners": 0,
+    "fault": 32,
+    "lines": 0
+  },
+  "cases": [
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811000,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.81285105014382,
+            "light": true,
+            "n": 28,
+            "raw": 136.08040749671193,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.81285105014382,
+            "light": true,
+            "n": 28,
+            "raw": 136.08040749671193,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.49999999511374,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 68.34879621196303,
+            "light": true,
+            "n": 28,
+            "raw": 68.10316557594152,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.81285105014382,
+            "light": true,
+            "n": 28,
+            "raw": 136.08040749671193,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.81285105014382,
+            "light": true,
+            "n": 28,
+            "raw": 136.08040749671193,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.81285105014382,
+            "light": true,
+            "n": 28,
+            "raw": 136.08040749671193,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.74999999709144,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 102.0808236317251,
+            "light": true,
+            "n": 28,
+            "raw": 102.0917865370035,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.81285105014382,
+            "light": true,
+            "n": 28,
+            "raw": 136.08040749671193,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811000,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.80220063391627,
+            "light": false,
+            "n": 28,
+            "raw": 156.22181251237868,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.80220063391627,
+            "light": false,
+            "n": 28,
+            "raw": 156.22181251237868,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999419721,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 78.34347099967742,
+            "light": true,
+            "n": 28,
+            "raw": 78.17386807957132,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.80220063391627,
+            "light": false,
+            "n": 28,
+            "raw": 156.22181251237868,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.80220063391627,
+            "light": false,
+            "n": 28,
+            "raw": 156.22181251237868,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.80220063391627,
+            "light": false,
+            "n": 28,
+            "raw": 156.22181251237868,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.7499999970676,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 117.07283581681226,
+            "light": true,
+            "n": 28,
+            "raw": 117.19784029599053,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.80220063391627,
+            "light": false,
+            "n": 28,
+            "raw": 156.22181251237868,
+            "reason": "valid"
+          },
+          "stale": false
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811000,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 67.49999999985596,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 65.85546849363779,
+            "light": true,
+            "n": 41,
+            "raw": 65.59087155651302,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.31952333852962,
+            "light": true,
+            "n": 41,
+            "raw": 133.56811348404554,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000352841,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 65.85546848496571,
+            "light": true,
+            "n": 41,
+            "raw": 65.59087154777498,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000352841,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 65.85546848496571,
+            "light": true,
+            "n": 41,
+            "raw": 65.59087154777498,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000014404,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 65.85546849295737,
+            "light": true,
+            "n": 41,
+            "raw": 65.59087155582743,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.31952333852962,
+            "light": true,
+            "n": 41,
+            "raw": 133.56811348404554,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000014404,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 65.85546849295737,
+            "light": true,
+            "n": 41,
+            "raw": 65.59087155582743,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000014404,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 65.85546849295737,
+            "light": true,
+            "n": 41,
+            "raw": 65.59087155582743,
+            "reason": "valid"
+          },
+          "stale": null
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811000,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 77.5000000004122,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 75.85014328419001,
+            "light": true,
+            "n": 41,
+            "raw": 75.66157406300225,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.30887292230207,
+            "light": false,
+            "n": 41,
+            "raw": 153.7095184997123,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000442753,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 75.85014327450929,
+            "light": true,
+            "n": 41,
+            "raw": 75.66157405324789,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000442753,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 75.85014327450929,
+            "light": true,
+            "n": 41,
+            "raw": 75.66157405324789,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.4999999995878,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 75.85014328617761,
+            "light": true,
+            "n": 41,
+            "raw": 75.66157406500497,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.30887292230207,
+            "light": false,
+            "n": 41,
+            "raw": 153.7095184997123,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.4999999995878,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 75.85014328617761,
+            "light": true,
+            "n": 41,
+            "raw": 75.66157406500497,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.4999999995878,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 75.85014328617761,
+            "light": true,
+            "n": 41,
+            "raw": 75.66157406500497,
+            "reason": "valid"
+          },
+          "stale": null
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811000,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.94951303797814,
+            "light": true,
+            "n": 34,
+            "raw": 134.20289540324274,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.94951303797814,
+            "light": true,
+            "n": 34,
+            "raw": 134.20289540324274,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.94951303797814,
+            "light": true,
+            "n": 34,
+            "raw": 134.20289540324274,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 37.37477242691259,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 96.94010424397473,
+            "light": true,
+            "n": 34,
+            "raw": 96.91196260993453,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.94951303797814,
+            "light": true,
+            "n": 34,
+            "raw": 134.20289540324274,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.94951303797814,
+            "light": true,
+            "n": 34,
+            "raw": 134.20289540324274,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 20.421025611678736,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": null,
+            "light": null,
+            "n": 34,
+            "raw": 118.06259901141182,
+            "reason": "unstable"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.94951303797814,
+            "light": true,
+            "n": 34,
+            "raw": 134.20289540324274,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811000,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.93901159458767,
+            "light": false,
+            "n": 34,
+            "raw": 154.34445052495647,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.93901159458767,
+            "light": false,
+            "n": 34,
+            "raw": 154.34445052495647,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.93901159458767,
+            "light": false,
+            "n": 34,
+            "raw": 154.34445052495647,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 43.001579430073804,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 110.97622647873,
+            "light": true,
+            "n": 34,
+            "raw": 111.054855133517,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.93901159458767,
+            "light": false,
+            "n": 34,
+            "raw": 154.34445052495647,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.93901159458767,
+            "light": false,
+            "n": 34,
+            "raw": 154.34445052495647,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 19.969083160298624,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": null,
+            "light": null,
+            "n": 34,
+            "raw": 135.20222390695523,
+            "reason": "unstable"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.93901159458767,
+            "light": false,
+            "n": 34,
+            "raw": 154.34445052495647,
+            "reason": "valid"
+          },
+          "stale": false
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811001,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.0537553102719,
+            "light": true,
+            "n": 31,
+            "raw": 143.0706419242561,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.0537553102719,
+            "light": true,
+            "n": 31,
+            "raw": 143.0706419242561,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.0537553102719,
+            "light": true,
+            "n": 31,
+            "raw": 143.0706419242561,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.0537553102719,
+            "light": true,
+            "n": 31,
+            "raw": 143.0706419242561,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.75000000246507,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 101.32417284920422,
+            "light": true,
+            "n": 31,
+            "raw": 107.63740643961623,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.0537553102719,
+            "light": true,
+            "n": 31,
+            "raw": 143.0706419242561,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.74999999760487,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 101.32417285420468,
+            "light": true,
+            "n": 31,
+            "raw": 107.63740644486926,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.0537553102719,
+            "light": true,
+            "n": 31,
+            "raw": 143.0706419242561,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811001,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.04165602643872,
+            "light": false,
+            "n": 31,
+            "raw": 164.06811480246387,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.04165602643872,
+            "light": false,
+            "n": 31,
+            "raw": 164.06811480246387,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.04165602643872,
+            "light": false,
+            "n": 31,
+            "raw": 164.06811480246387,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.04165602643872,
+            "light": false,
+            "n": 31,
+            "raw": 164.06811480246387,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.750000003145054,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 116.31509838569418,
+            "light": true,
+            "n": 31,
+            "raw": 123.38551109760482,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.04165602643872,
+            "light": false,
+            "n": 31,
+            "raw": 164.06811480246387,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.749999997870276,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 116.31509839101305,
+            "light": true,
+            "n": 31,
+            "raw": 123.38551110319234,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.04165602643872,
+            "light": false,
+            "n": 31,
+            "raw": 164.06811480246387,
+            "reason": "valid"
+          },
+          "stale": false
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811001,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000001212,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 67.78065543482778,
+            "light": true,
+            "n": 31,
+            "raw": 72.39963399168845,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.23982035190187,
+            "light": true,
+            "n": 31,
+            "raw": 143.2661049556513,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.49999999638752,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 67.78065543814749,
+            "light": true,
+            "n": 31,
+            "raw": 72.39963399517583,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.74999999818769,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 101.51023789503026,
+            "light": true,
+            "n": 31,
+            "raw": 107.83286947541941,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.75000000180019,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 101.51023789172163,
+            "light": true,
+            "n": 31,
+            "raw": 107.83286947194368,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.23982035190187,
+            "light": true,
+            "n": 31,
+            "raw": 143.2661049556513,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.49999999998786,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 67.78065543485,
+            "light": true,
+            "n": 31,
+            "raw": 72.3996339917118,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.75000000180019,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 101.51023789172163,
+            "light": true,
+            "n": 31,
+            "raw": 107.83286947194368,
+            "reason": "valid"
+          },
+          "stale": null
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811001,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999957286,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 77.7746057933586,
+            "light": true,
+            "n": 31,
+            "raw": 82.89837043126235,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.2277210680687,
+            "light": false,
+            "n": 31,
+            "raw": 164.26357783385905,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999570457,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 77.77460579731006,
+            "light": true,
+            "n": 31,
+            "raw": 82.89837043541338,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.74999999806587,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 116.50116343247122,
+            "light": true,
+            "n": 31,
+            "raw": 123.58097413440704,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.7500000023613,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 116.50116342808344,
+            "light": true,
+            "n": 31,
+            "raw": 123.58097412979764,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.2277210680687,
+            "light": false,
+            "n": 31,
+            "raw": 164.26357783385905,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000042715,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 77.77460579248596,
+            "light": true,
+            "n": 31,
+            "raw": 82.89837043034562,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.7500000023613,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 116.50116342808344,
+            "light": true,
+            "n": 31,
+            "raw": 123.58097412979764,
+            "reason": "valid"
+          },
+          "stale": null
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811001,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.13938412439805,
+            "light": true,
+            "n": 27,
+            "raw": 143.160595778227,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811001,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.1199920879768,
+            "light": false,
+            "n": 27,
+            "raw": 164.15040755300777,
+            "reason": "valid"
+          },
+          "stale": false
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811002,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.49514304016608,
+            "light": true,
+            "n": 30,
+            "raw": 124.66262742710649,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.49514304016608,
+            "light": true,
+            "n": 30,
+            "raw": 124.66262742710649,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.49514304016608,
+            "light": true,
+            "n": 30,
+            "raw": 124.66262742710649,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.49514304016608,
+            "light": true,
+            "n": 30,
+            "raw": 124.66262742710649,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.74999999759461,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 99.66353486025308,
+            "light": true,
+            "n": 30,
+            "raw": 91.98073827325436,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.49514304016608,
+            "light": true,
+            "n": 30,
+            "raw": 124.66262742710649,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000006183,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 65.83192667593187,
+            "light": true,
+            "n": 30,
+            "raw": 59.298849115143845,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.74999999759461,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 99.66353486025308,
+            "light": true,
+            "n": 30,
+            "raw": 91.98073827325436,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811002,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.54350344436705,
+            "light": false,
+            "n": 30,
+            "raw": 144.02967285285717,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.54350344436705,
+            "light": false,
+            "n": 30,
+            "raw": 144.02967285285717,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.54350344436705,
+            "light": false,
+            "n": 30,
+            "raw": 144.02967285285717,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.54350344436705,
+            "light": false,
+            "n": 30,
+            "raw": 144.02967285285717,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.74999999697068,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 114.69980516509007,
+            "light": true,
+            "n": 30,
+            "raw": 106.50602234419634,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.54350344436705,
+            "light": false,
+            "n": 30,
+            "raw": 144.02967285285717,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999934192,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 75.85610687892735,
+            "light": true,
+            "n": 30,
+            "raw": 68.98237182888377,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.74999999697068,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 114.69980516509007,
+            "light": true,
+            "n": 30,
+            "raw": 106.50602234419634,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811002,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.49999999644449,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 68.05311882445714,
+            "light": true,
+            "n": 29,
+            "raw": 61.444557211592254,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.7163351855682,
+            "light": true,
+            "n": 29,
+            "raw": 126.80833552053788,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000355551,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 68.05311881832273,
+            "light": true,
+            "n": 29,
+            "raw": 61.444557205666314,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.750000001848434,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 101.8847270018845,
+            "light": true,
+            "n": 29,
+            "raw": 94.1264463630432,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000014133,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 68.053118821268,
+            "light": true,
+            "n": 29,
+            "raw": 61.4445572085115,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.49999999644449,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 68.05311882445714,
+            "light": true,
+            "n": 29,
+            "raw": 61.444557211592254,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000014133,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 68.053118821268,
+            "light": true,
+            "n": 29,
+            "raw": 61.4445572085115,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000014133,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 68.053118821268,
+            "light": true,
+            "n": 29,
+            "raw": 61.4445572085115,
+            "reason": "valid"
+          },
+          "stale": null
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811002,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999577977,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 78.07729902736946,
+            "light": true,
+            "n": 29,
+            "raw": 71.12807992525185,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.76469558976913,
+            "light": false,
+            "n": 29,
+            "raw": 146.17538094628856,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000422025,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 78.0772990196114,
+            "light": true,
+            "n": 29,
+            "raw": 71.12807991775743,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.750000002332676,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 116.92099730448572,
+            "light": true,
+            "n": 29,
+            "raw": 108.65173043182538,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000044514,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 78.07729902308132,
+            "light": true,
+            "n": 29,
+            "raw": 71.12807992110943,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999577977,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 78.07729902736946,
+            "light": true,
+            "n": 29,
+            "raw": 71.12807992525185,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000044514,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 78.07729902308132,
+            "light": true,
+            "n": 29,
+            "raw": 71.12807992110943,
+            "reason": "valid"
+          },
+          "stale": null
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000044514,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 78.07729902308132,
+            "light": true,
+            "n": 29,
+            "raw": 71.12807992110943,
+            "reason": "valid"
+          },
+          "stale": null
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811002,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.03709208673234,
+            "light": true,
+            "n": 29,
+            "raw": 124.22014268303727,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.03709208673234,
+            "light": true,
+            "n": 29,
+            "raw": 124.22014268303727,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.03709208673234,
+            "light": true,
+            "n": 29,
+            "raw": 124.22014268303727,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.03709208673234,
+            "light": true,
+            "n": 29,
+            "raw": 124.22014268303727,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 17.70582722708837,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": null,
+            "light": null,
+            "n": 29,
+            "raw": 105.79489342472793,
+            "reason": "unstable"
+          },
+          "stale": null
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 133.03709208673234,
+            "light": true,
+            "n": 29,
+            "raw": 124.22014268303727,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 133.03709208673234,
+            "light": true,
+            "n": 29,
+            "raw": 124.22014268303727,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 37.9589803046249,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 94.83239744631322,
+            "light": true,
+            "n": 29,
+            "raw": 87.31378018454147,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811002,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.07571678508234,
+            "light": false,
+            "n": 29,
+            "raw": 143.5777832570362,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.07571678508234,
+            "light": false,
+            "n": 29,
+            "raw": 143.5777832570362,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.07571678508234,
+            "light": false,
+            "n": 29,
+            "raw": 143.5777832570362,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.07571678508234,
+            "light": false,
+            "n": 29,
+            "raw": 143.5777832570362,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 20.331855565897328,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": null,
+            "light": null,
+            "n": 29,
+            "raw": 122.62050084629983,
+            "reason": "unstable"
+          },
+          "stale": null
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 153.07571678508234,
+            "light": false,
+            "n": 29,
+            "raw": 143.5777832570362,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 153.07571678508234,
+            "light": false,
+            "n": 29,
+            "raw": 143.5777832570362,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 43.55587109808614,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 108.61053949339782,
+            "light": true,
+            "n": 29,
+            "raw": 100.62369169493205,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811003,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 134.54719538415083,
+            "light": true,
+            "n": 28,
+            "raw": 137.7565905630891,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 134.54719538415083,
+            "light": true,
+            "n": 28,
+            "raw": 137.7565905630891,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 134.54719538415083,
+            "light": true,
+            "n": 28,
+            "raw": 137.7565905630891,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 134.54719538415083,
+            "light": true,
+            "n": 28,
+            "raw": 137.7565905630891,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 134.54719538415083,
+            "light": true,
+            "n": 28,
+            "raw": 137.7565905630891,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 134.54719538415083,
+            "light": true,
+            "n": 28,
+            "raw": 137.7565905630891,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.75000000237308,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 100.76770103443691,
+            "light": true,
+            "n": 28,
+            "raw": 102.13499326093952,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 134.54719538415083,
+            "light": true,
+            "n": 28,
+            "raw": 137.7565905630891,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        38,
+        45,
+        9811003,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 154.5646735161101,
+            "light": false,
+            "n": 28,
+            "raw": 158.865685259389,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 154.5646735161101,
+            "light": false,
+            "n": 28,
+            "raw": 158.865685259389,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 154.5646735161101,
+            "light": false,
+            "n": 28,
+            "raw": 158.865685259389,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 154.5646735161101,
+            "light": false,
+            "n": 28,
+            "raw": 158.865685259389,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 154.5646735161101,
+            "light": false,
+            "n": 28,
+            "raw": 158.865685259389,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 154.5646735161101,
+            "light": false,
+            "n": 28,
+            "raw": 158.865685259389,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.7500000027226,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 115.78080963289389,
+            "light": true,
+            "n": 28,
+            "raw": 117.96681428262403,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 154.5646735161101,
+            "light": false,
+            "n": 28,
+            "raw": 158.865685259389,
+            "reason": "valid"
+          },
+          "stale": false
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811003,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000055678,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 69.47648531901916,
+            "light": true,
+            "n": 33,
+            "raw": 69.13736831813912,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 137.03547401521234,
+            "light": true,
+            "n": 33,
+            "raw": 140.38056291902723,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.49999999636265,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 69.47648532527586,
+            "light": true,
+            "n": 33,
+            "raw": 69.13736832473703,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.749999998459714,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 103.25597966982879,
+            "light": true,
+            "n": 33,
+            "raw": 104.75896562144416,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.50000000363735,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 69.47648531442373,
+            "light": true,
+            "n": 33,
+            "raw": 69.13736831329308,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 137.03547401521234,
+            "light": true,
+            "n": 33,
+            "raw": 140.38056291902723,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 67.4999999994432,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 69.47648532068041,
+            "light": true,
+            "n": 33,
+            "raw": 69.13736831989097,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 33.749999997902925,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 103.25597967065941,
+            "light": true,
+            "n": 33,
+            "raw": 104.75896562232008,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "box",
+        50,
+        57,
+        9811003,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999976907,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 79.48522438594443,
+            "light": true,
+            "n": 33,
+            "raw": 79.69191566728628,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 157.05295214717162,
+            "light": false,
+            "n": 33,
+            "raw": 161.48965761532713,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000410856,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 79.48522438378335,
+            "light": true,
+            "n": 33,
+            "raw": 79.69191566500734,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.75000000193883,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 118.26908826553496,
+            "light": true,
+            "n": 33,
+            "raw": 120.59078664022785,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.49999999589144,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 79.48522438787549,
+            "light": true,
+            "n": 33,
+            "raw": 79.69191566932264,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 157.05295214717162,
+            "light": false,
+            "n": 33,
+            "raw": 161.48965761532713,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 77.50000000023093,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 79.4852243857144,
+            "light": true,
+            "n": 33,
+            "raw": 79.6919156670437,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": null,
+          "corners": null,
+          "excluded_g": 38.750000002169735,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 118.26908826541995,
+            "light": true,
+            "n": 33,
+            "raw": 120.59078664010657,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811003,
+        135,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": true,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": true,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        },
+        {
+          "axis": true,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 135.9907663808934,
+            "light": true,
+            "n": 28,
+            "raw": 139.27888406430793,
+            "reason": "valid"
+          },
+          "stale": true
+        }
+      ]
+    },
+    {
+      "args": [
+        "dev",
+        "cylinder",
+        46,
+        52,
+        9811003,
+        155,
+        1.0
+      ],
+      "poses": [
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            -7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            -7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": false,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": false,
+          "pose": [
+            7,
+            -7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            -20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        },
+        {
+          "axis": false,
+          "corners": null,
+          "excluded_g": 0.0,
+          "fault": null,
+          "lines": null,
+          "pose": [
+            7,
+            7,
+            20
+          ],
+          "raw": {
+            "estimate": 155.99928773434402,
+            "light": false,
+            "n": 28,
+            "raw": 160.37853354056227,
+            "reason": "valid"
+          },
+          "stale": false
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "axis": {
+      "by_pose": [
+        {
+          "heavy_as_light": 1,
+          "leaked_partial": 2,
+          "light": 9,
+          "missing": 6,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 8,
+          "missing": 8,
+          "pose": [
+            -7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 7,
+          "missing": 10,
+          "pose": [
+            -7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 1,
+          "missing": 22,
+          "pose": [
+            -7,
+            7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 2,
+          "missing": 20,
+          "pose": [
+            7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 7,
+          "missing": 10,
+          "pose": [
+            7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 1,
+          "missing": 22,
+          "pose": [
+            7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 2,
+          "missing": 20,
+          "pose": [
+            7,
+            7,
+            20
+          ]
+        }
+      ],
+      "heavy_as_light": 1,
+      "leaked_partial": 2,
+      "light": 37,
+      "missing": 118
+    },
+    "corners": {
+      "by_pose": [
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 7,
+          "missing": 10,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 10,
+          "missing": 4,
+          "pose": [
+            -7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 3,
+          "missing": 18,
+          "pose": [
+            -7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 3,
+          "missing": 18,
+          "pose": [
+            -7,
+            7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 3,
+          "missing": 18,
+          "pose": [
+            7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 6,
+          "missing": 12,
+          "pose": [
+            7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 1,
+          "missing": 22,
+          "pose": [
+            7,
+            7,
+            20
+          ]
+        }
+      ],
+      "heavy_as_light": 0,
+      "leaked_partial": 0,
+      "light": 33,
+      "missing": 126
+    },
+    "fault": {
+      "by_pose": [
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            -7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            -7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            -7,
+            7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            7,
+            7,
+            20
+          ]
+        }
+      ],
+      "heavy_as_light": 0,
+      "leaked_partial": 0,
+      "light": 0,
+      "missing": 192
+    },
+    "lines": {
+      "by_pose": [
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 7,
+          "missing": 10,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 10,
+          "missing": 4,
+          "pose": [
+            -7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 3,
+          "missing": 18,
+          "pose": [
+            -7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 3,
+          "missing": 18,
+          "pose": [
+            -7,
+            7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 3,
+          "missing": 18,
+          "pose": [
+            7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 6,
+          "missing": 12,
+          "pose": [
+            7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 0,
+          "missing": 24,
+          "pose": [
+            7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 1,
+          "missing": 22,
+          "pose": [
+            7,
+            7,
+            20
+          ]
+        }
+      ],
+      "heavy_as_light": 0,
+      "leaked_partial": 0,
+      "light": 33,
+      "missing": 126
+    },
+    "stale": {
+      "by_pose": [
+        {
+          "heavy_as_light": 1,
+          "leaked_partial": 2,
+          "light": 9,
+          "missing": 6,
+          "pose": [
+            -7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 9,
+          "missing": 6,
+          "pose": [
+            -7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 2,
+          "leaked_partial": 4,
+          "light": 9,
+          "missing": 6,
+          "pose": [
+            -7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 2,
+          "leaked_partial": 4,
+          "light": 9,
+          "missing": 6,
+          "pose": [
+            -7,
+            7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 3,
+          "leaked_partial": 6,
+          "light": 8,
+          "missing": 8,
+          "pose": [
+            7,
+            -7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 0,
+          "leaked_partial": 0,
+          "light": 9,
+          "missing": 6,
+          "pose": [
+            7,
+            -7,
+            20
+          ]
+        },
+        {
+          "heavy_as_light": 5,
+          "leaked_partial": 10,
+          "light": 8,
+          "missing": 8,
+          "pose": [
+            7,
+            7,
+            -20
+          ]
+        },
+        {
+          "heavy_as_light": 3,
+          "leaked_partial": 6,
+          "light": 9,
+          "missing": 6,
+          "pose": [
+            7,
+            7,
+            20
+          ]
+        }
+      ],
+      "heavy_as_light": 16,
+      "leaked_partial": 32,
+      "light": 70,
+      "missing": 52
+    }
+  },
+  "devices": {
+    "9811000": [
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            34.23184462084974
+          ],
+          [
+            -1.0,
+            -0.0,
+            42.117514623525835
+          ],
+          [
+            -0.0,
+            1.0,
+            27.85530106760168
+          ],
+          [
+            -0.0,
+            -1.0,
+            48.25052241541644
+          ]
+        ],
+        "corners": [
+          [
+            0.9454396757099773,
+            -0.32579720623942293,
+            32.11242257990689
+          ],
+          [
+            -0.9214379723365616,
+            0.3885254986951129,
+            39.37272370871414
+          ],
+          [
+            0.3921675084293396,
+            0.91989382285801,
+            26.24712761182824
+          ],
+          [
+            -0.31920730061118263,
+            -0.94768491558984,
+            45.376893195039266
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9454396757099773,
+            -0.32579720623942293,
+            32.11242257990689
+          ],
+          [
+            -0.9214379723365616,
+            0.3885254986951129,
+            39.37272370871414
+          ],
+          [
+            0.3921675084293396,
+            0.91989382285801,
+            26.24712761182824
+          ],
+          [
+            -0.31920730061118263,
+            -0.94768491558984,
+            45.376893195039266
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.682653898096632
+          ],
+          [
+            -1.0,
+            -0.0,
+            47.72408158026082
+          ],
+          [
+            -0.0,
+            1.0,
+            34.25205680439247
+          ],
+          [
+            -0.0,
+            -1.0,
+            42.14500442564519
+          ]
+        ],
+        "corners": [
+          [
+            0.9227320648976792,
+            0.3854420013564495,
+            26.167356799035893
+          ],
+          [
+            -0.9517536423756633,
+            -0.3068631685697353,
+            45.57908736824613
+          ],
+          [
+            -0.3308451239684301,
+            0.9436850660820665,
+            32.00224089320175
+          ],
+          [
+            0.3895770338215685,
+            -0.9209938841918487,
+            39.15916772340228
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9227320648976792,
+            0.3854420013564495,
+            26.167356799035893
+          ],
+          [
+            -0.9517536423756633,
+            -0.3068631685697353,
+            45.57908736824613
+          ],
+          [
+            -0.3308451239684301,
+            0.9436850660820665,
+            32.00224089320175
+          ],
+          [
+            0.3895770338215685,
+            -0.9209938841918487,
+            39.15916772340228
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.682653898096632
+          ],
+          [
+            -1.0,
+            -0.0,
+            47.72408158026082
+          ],
+          [
+            -0.0,
+            1.0,
+            41.907052663975065
+          ],
+          [
+            -0.0,
+            -1.0,
+            34.092732961875704
+          ]
+        ],
+        "corners": [
+          [
+            0.923217157787969,
+            -0.3842786483346484,
+            26.400019478484342
+          ],
+          [
+            -0.9506438936744933,
+            0.31028404312725844,
+            45.34313749522084
+          ],
+          [
+            0.3942775362196901,
+            0.9189914169525909,
+            39.17717791941669
+          ],
+          [
+            -0.3122244070801018,
+            -0.9500083787122504,
+            32.18307621586787
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.923217157787969,
+            -0.3842786483346484,
+            26.400019478484342
+          ],
+          [
+            -0.9506438936744933,
+            0.31028404312725844,
+            45.34313749522084
+          ],
+          [
+            0.3942775362196901,
+            0.9189914169525909,
+            39.17717791941669
+          ],
+          [
+            -0.3122244070801018,
+            -0.9500083787122504,
+            32.18307621586787
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            34.23184462084974
+          ],
+          [
+            -1.0,
+            -0.0,
+            42.117514623525835
+          ],
+          [
+            -0.0,
+            1.0,
+            47.86006670479002
+          ],
+          [
+            -0.0,
+            -1.0,
+            28.063046085633978
+          ]
+        ],
+        "corners": [
+          [
+            0.9464745997493418,
+            0.3227783016705476,
+            32.0493989427731
+          ],
+          [
+            -0.9192208421064088,
+            -0.3937423566714468,
+            39.25186968750385
+          ],
+          [
+            -0.327534439050665,
+            0.9448392409483035,
+            45.09420385804276
+          ],
+          [
+            0.396321060776793,
+            -0.9181119848824312,
+            26.272624908994135
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9464745997493418,
+            0.3227783016705476,
+            32.0493989427731
+          ],
+          [
+            -0.9192208421064088,
+            -0.3937423566714468,
+            39.25186968750385
+          ],
+          [
+            -0.327534439050665,
+            0.9448392409483035,
+            45.09420385804276
+          ],
+          [
+            0.396321060776793,
+            -0.9181119848824312,
+            26.272624908994135
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            47.64758664151574
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.65625538128467
+          ],
+          [
+            -0.0,
+            1.0,
+            34.25205680439247
+          ],
+          [
+            -0.0,
+            -1.0,
+            42.14500442564519
+          ]
+        ],
+        "corners": [
+          [
+            0.952557211707138,
+            -0.30435958737112706,
+            45.49867901791506
+          ],
+          [
+            -0.9270703135260059,
+            0.3748874948285062,
+            26.326386752427098
+          ],
+          [
+            0.3333630296790592,
+            0.9427985418121937,
+            31.91225766189114
+          ],
+          [
+            -0.3725079637475746,
+            -0.9280289957456263,
+            39.60291412772024
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.952557211707138,
+            -0.30435958737112706,
+            45.49867901791506
+          ],
+          [
+            -0.9270703135260059,
+            0.3748874948285062,
+            26.326386752427098
+          ],
+          [
+            0.3333630296790592,
+            0.9427985418121937,
+            31.91225766189114
+          ],
+          [
+            -0.3725079637475746,
+            -0.9280289957456263,
+            39.60291412772024
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            41.74693062337605
+          ],
+          [
+            -1.0,
+            -0.0,
+            33.90627378532959
+          ],
+          [
+            -0.0,
+            1.0,
+            27.85530106760168
+          ],
+          [
+            -0.0,
+            -1.0,
+            48.25052241541644
+          ]
+        ],
+        "corners": [
+          [
+            0.9232077356702983,
+            0.3843012838887224,
+            39.26545070327309
+          ],
+          [
+            -0.9434634819914034,
+            -0.33147648204458907,
+            31.909882484952053
+          ],
+          [
+            -0.36141095487349506,
+            0.9324066289433107,
+            26.615430977289492
+          ],
+          [
+            0.3062444021778536,
+            -0.9519529222260568,
+            45.841184080322186
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9232077356702983,
+            0.3843012838887224,
+            39.26545070327309
+          ],
+          [
+            -0.9434634819914034,
+            -0.33147648204458907,
+            31.909882484952053
+          ],
+          [
+            -0.36141095487349506,
+            0.9324066289433107,
+            26.615430977289492
+          ],
+          [
+            0.3062444021778536,
+            -0.9519529222260568,
+            45.841184080322186
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            41.74693062337605
+          ],
+          [
+            -1.0,
+            -0.0,
+            33.90627378532959
+          ],
+          [
+            -0.0,
+            1.0,
+            47.86006670479002
+          ],
+          [
+            -0.0,
+            -1.0,
+            28.063046085633978
+          ]
+        ],
+        "corners": [
+          [
+            0.9189095027474965,
+            -0.3944684090777722,
+            39.014768519863686
+          ],
+          [
+            -0.9487873962597534,
+            0.31591529988058126,
+            32.19504895737817
+          ],
+          [
+            0.30993817688723524,
+            0.9507567125757341,
+            45.37736562784869
+          ],
+          [
+            -0.40117539199777286,
+            -0.9160012581079969,
+            26.142936573794525
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9189095027474965,
+            -0.3944684090777722,
+            39.014768519863686
+          ],
+          [
+            -0.9487873962597534,
+            0.31591529988058126,
+            32.19504895737817
+          ],
+          [
+            0.30993817688723524,
+            0.9507567125757341,
+            45.37736562784869
+          ],
+          [
+            -0.40117539199777286,
+            -0.9160012581079969,
+            26.142936573794525
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            47.64758664151574
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.65625538128467
+          ],
+          [
+            -0.0,
+            1.0,
+            41.907052663975065
+          ],
+          [
+            -0.0,
+            -1.0,
+            34.092732961875704
+          ]
+        ],
+        "corners": [
+          [
+            0.9477596049449954,
+            0.3189854718235711,
+            45.26786642827424
+          ],
+          [
+            -0.9161375077106725,
+            -0.4008641502625017,
+            26.064463567523642
+          ],
+          [
+            -0.38168180229217713,
+            0.9242937854378311,
+            39.27145438387822
+          ],
+          [
+            0.3248204753110183,
+            -0.9457756915985546,
+            32.17657808835651
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9477596049449954,
+            0.3189854718235711,
+            45.26786642827424
+          ],
+          [
+            -0.9161375077106725,
+            -0.4008641502625017,
+            26.064463567523642
+          ],
+          [
+            -0.38168180229217713,
+            0.9242937854378311,
+            39.27145438387822
+          ],
+          [
+            0.3248204753110183,
+            -0.9457756915985546,
+            32.17657808835651
+          ]
+        ]
+      }
+    ],
+    "9811001": [
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            33.72425712066739
+          ],
+          [
+            -1.0,
+            -0.0,
+            42.238351364020104
+          ],
+          [
+            -0.0,
+            1.0,
+            28.16610091881213
+          ],
+          [
+            -0.0,
+            -1.0,
+            47.87369306339748
+          ]
+        ],
+        "corners": [
+          [
+            0.9473981331812771,
+            -0.3200574592860337,
+            31.89665416758426
+          ],
+          [
+            -0.9255848149853969,
+            0.37854028883125324,
+            39.49255661112923
+          ],
+          [
+            0.36500755404053825,
+            0.9310045571818344,
+            26.673215713175143
+          ],
+          [
+            -0.3335093359721078,
+            -0.9427467967696542,
+            45.210458678619936
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9473981331812771,
+            -0.3200574592860337,
+            31.89665416758426
+          ],
+          [
+            -0.9255848149853969,
+            0.37854028883125324,
+            39.49255661112923
+          ],
+          [
+            0.36500755404053825,
+            0.9310045571818344,
+            26.673215713175143
+          ],
+          [
+            -0.3335093359721078,
+            -0.9427467967696542,
+            45.210458678619936
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.794691901562267
+          ],
+          [
+            -1.0,
+            -0.0,
+            47.85049684952148
+          ],
+          [
+            -0.0,
+            1.0,
+            34.04604523905531
+          ],
+          [
+            -0.0,
+            -1.0,
+            41.92560664551
+          ]
+        ],
+        "corners": [
+          [
+            0.9242206220028214,
+            0.3818589292719471,
+            26.34831865714945
+          ],
+          [
+            -0.9478660630089266,
+            -0.31866899220971806,
+            45.3690834141782
+          ],
+          [
+            -0.3225815374480771,
+            0.9465416798523111,
+            32.19270427865845
+          ],
+          [
+            0.40176658103748053,
+            -0.9157421112744862,
+            38.98671453560843
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9242206220028214,
+            0.3818589292719471,
+            26.34831865714945
+          ],
+          [
+            -0.9478660630089266,
+            -0.31866899220971806,
+            45.3690834141782
+          ],
+          [
+            -0.3225815374480771,
+            0.9465416798523111,
+            32.19270427865845
+          ],
+          [
+            0.40176658103748053,
+            -0.9157421112744862,
+            38.98671453560843
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.794691901562267
+          ],
+          [
+            -1.0,
+            -0.0,
+            47.85049684952148
+          ],
+          [
+            -0.0,
+            1.0,
+            42.06285052697186
+          ],
+          [
+            -0.0,
+            -1.0,
+            34.303911342263106
+          ]
+        ],
+        "corners": [
+          [
+            0.9234823032473005,
+            -0.38364102438224856,
+            26.323234021923966
+          ],
+          [
+            -0.9492945251984163,
+            0.31438814295121476,
+            45.304112583536806
+          ],
+          [
+            0.3756534320970488,
+            0.9267602165359214,
+            39.463324128383185
+          ],
+          [
+            -0.3196894069569803,
+            -0.9475223918617935,
+            32.147502698292335
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9234823032473005,
+            -0.38364102438224856,
+            26.323234021923966
+          ],
+          [
+            -0.9492945251984163,
+            0.31438814295121476,
+            45.304112583536806
+          ],
+          [
+            0.3756534320970488,
+            0.9267602165359214,
+            39.463324128383185
+          ],
+          [
+            -0.3196894069569803,
+            -0.9475223918617935,
+            32.147502698292335
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            33.72425712066739
+          ],
+          [
+            -1.0,
+            -0.0,
+            42.238351364020104
+          ],
+          [
+            -0.0,
+            1.0,
+            47.831874508869305
+          ],
+          [
+            -0.0,
+            -1.0,
+            27.526108471391005
+          ]
+        ],
+        "corners": [
+          [
+            0.9466430916161427,
+            0.3222838145104892,
+            32.11171153796285
+          ],
+          [
+            -0.9194977795236332,
+            -0.3930951964233444,
+            39.30400817228655
+          ],
+          [
+            -0.3185833727628035,
+            0.9478948436398822,
+            45.430497369923
+          ],
+          [
+            0.37558017882325145,
+            -0.9267899056825633,
+            26.327499969795962
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9466430916161427,
+            0.3222838145104892,
+            32.11171153796285
+          ],
+          [
+            -0.9194977795236332,
+            -0.3930951964233444,
+            39.30400817228655
+          ],
+          [
+            -0.3185833727628035,
+            0.9478948436398822,
+            45.430497369923
+          ],
+          [
+            0.37558017882325145,
+            -0.9267899056825633,
+            26.327499969795962
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            47.98922977743421
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.690189691316192
+          ],
+          [
+            -0.0,
+            1.0,
+            34.04604523905531
+          ],
+          [
+            -0.0,
+            -1.0,
+            41.92560664551
+          ]
+        ],
+        "corners": [
+          [
+            0.9465301860380674,
+            -0.322615261447349,
+            45.53858868473554
+          ],
+          [
+            -0.9235577705786066,
+            0.38345931257941046,
+            26.455135351505717
+          ],
+          [
+            0.32159553619724734,
+            0.9468771362209591,
+            32.120218521095424
+          ],
+          [
+            -0.38453031986144737,
+            -0.9231123621245968,
+            39.32191129794073
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9465301860380674,
+            -0.322615261447349,
+            45.53858868473554
+          ],
+          [
+            -0.9235577705786066,
+            0.38345931257941046,
+            26.455135351505717
+          ],
+          [
+            0.32159553619724734,
+            0.9468771362209591,
+            32.120218521095424
+          ],
+          [
+            -0.38453031986144737,
+            -0.9231123621245968,
+            39.32191129794073
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            42.01014294615703
+          ],
+          [
+            -1.0,
+            -0.0,
+            33.75752078688612
+          ],
+          [
+            -0.0,
+            1.0,
+            28.16610091881213
+          ],
+          [
+            -0.0,
+            -1.0,
+            47.87369306339748
+          ]
+        ],
+        "corners": [
+          [
+            0.9143321949007482,
+            0.40496498289108923,
+            38.93807569196417
+          ],
+          [
+            -0.9424763614916266,
+            -0.33427280480096605,
+            31.83555832357271
+          ],
+          [
+            -0.393242308556523,
+            0.9194348735832987,
+            26.18194251138066
+          ],
+          [
+            0.30174457899923834,
+            -0.9533888026637257,
+            45.66363050989665
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9143321949007482,
+            0.40496498289108923,
+            38.93807569196417
+          ],
+          [
+            -0.9424763614916266,
+            -0.33427280480096605,
+            31.83555832357271
+          ],
+          [
+            -0.393242308556523,
+            0.9194348735832987,
+            26.18194251138066
+          ],
+          [
+            0.30174457899923834,
+            -0.9533888026637257,
+            45.66363050989665
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            42.01014294615703
+          ],
+          [
+            -1.0,
+            -0.0,
+            33.75752078688612
+          ],
+          [
+            -0.0,
+            1.0,
+            47.831874508869305
+          ],
+          [
+            -0.0,
+            -1.0,
+            27.526108471391005
+          ]
+        ],
+        "corners": [
+          [
+            0.9191699735683889,
+            -0.39386109187159773,
+            39.30633231729573
+          ],
+          [
+            -0.9445792366640647,
+            0.32828351415070034,
+            31.95475988756213
+          ],
+          [
+            0.30439480925420886,
+            0.952545956948584,
+            45.40211284421686
+          ],
+          [
+            -0.3958063084998852,
+            -0.9183340166582601,
+            26.086395538823734
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9191699735683889,
+            -0.39386109187159773,
+            39.30633231729573
+          ],
+          [
+            -0.9445792366640647,
+            0.32828351415070034,
+            31.95475988756213
+          ],
+          [
+            0.30439480925420886,
+            0.952545956948584,
+            45.40211284421686
+          ],
+          [
+            -0.3958063084998852,
+            -0.9183340166582601,
+            26.086395538823734
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            47.98922977743421
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.690189691316192
+          ],
+          [
+            -0.0,
+            1.0,
+            42.06285052697186
+          ],
+          [
+            -0.0,
+            -1.0,
+            34.303911342263106
+          ]
+        ],
+        "corners": [
+          [
+            0.9443304889900958,
+            0.32899837015360184,
+            45.301230193277206
+          ],
+          [
+            -0.9312008027754847,
+            -0.3645066047553772,
+            26.511614295509762
+          ],
+          [
+            -0.39215450002896224,
+            0.9198993684675703,
+            39.22060903108002
+          ],
+          [
+            0.3262877748257234,
+            -0.9452704840410907,
+            32.17391441150787
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9443304889900958,
+            0.32899837015360184,
+            45.301230193277206
+          ],
+          [
+            -0.9312008027754847,
+            -0.3645066047553772,
+            26.511614295509762
+          ],
+          [
+            -0.39215450002896224,
+            0.9198993684675703,
+            39.22060903108002
+          ],
+          [
+            0.3262877748257234,
+            -0.9452704840410907,
+            32.17391441150787
+          ]
+        ]
+      }
+    ],
+    "9811002": [
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            33.870465211595885
+          ],
+          [
+            -1.0,
+            -0.0,
+            41.77799026468912
+          ],
+          [
+            -0.0,
+            1.0,
+            27.633383475258064
+          ],
+          [
+            -0.0,
+            -1.0,
+            48.12760981882239
+          ]
+        ],
+        "corners": [
+          [
+            0.9483972563667658,
+            -0.31708460088120227,
+            32.05291545026368
+          ],
+          [
+            -0.9162908735187111,
+            0.40051346432587925,
+            38.90471236459471
+          ],
+          [
+            0.36672715480040813,
+            0.9303285408563995,
+            26.60048927537745
+          ],
+          [
+            -0.31247702957916956,
+            -0.9499253160040418,
+            45.56076488059769
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9483972563667658,
+            -0.31708460088120227,
+            32.05291545026368
+          ],
+          [
+            -0.9162908735187111,
+            0.40051346432587925,
+            38.90471236459471
+          ],
+          [
+            0.36672715480040813,
+            0.9303285408563995,
+            26.60048927537745
+          ],
+          [
+            -0.31247702957916956,
+            -0.9499253160040418,
+            45.56076488059769
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.504185935449236
+          ],
+          [
+            -1.0,
+            -0.0,
+            47.70391691671987
+          ],
+          [
+            -0.0,
+            1.0,
+            34.10230853574535
+          ],
+          [
+            -0.0,
+            -1.0,
+            41.898900124300226
+          ]
+        ],
+        "corners": [
+          [
+            0.9256357014376845,
+            0.3784158403449387,
+            26.26688593601872
+          ],
+          [
+            -0.9507095492157037,
+            -0.31008281640567154,
+            45.41441118020075
+          ],
+          [
+            -0.3226946155890302,
+            0.9465031352667819,
+            32.12460648987243
+          ],
+          [
+            0.3917174174467244,
+            -0.9200855747531685,
+            39.14981694028354
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9256357014376845,
+            0.3784158403449387,
+            26.26688593601872
+          ],
+          [
+            -0.9507095492157037,
+            -0.31008281640567154,
+            45.41441118020075
+          ],
+          [
+            -0.3226946155890302,
+            0.9465031352667819,
+            32.12460648987243
+          ],
+          [
+            0.3917174174467244,
+            -0.9200855747531685,
+            39.14981694028354
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.504185935449236
+          ],
+          [
+            -1.0,
+            -0.0,
+            47.70391691671987
+          ],
+          [
+            -0.0,
+            1.0,
+            42.04877890848499
+          ],
+          [
+            -0.0,
+            -1.0,
+            33.95513065997352
+          ]
+        ],
+        "corners": [
+          [
+            0.9249429366213769,
+            -0.3801059904740039,
+            26.436696565172333
+          ],
+          [
+            -0.9451502445175431,
+            0.32663590630613226,
+            45.20698253897892
+          ],
+          [
+            0.38341132824541563,
+            0.9235776921153337,
+            39.33648492459151
+          ],
+          [
+            -0.30802684479250647,
+            -0.9513776657496082,
+            32.303217549388584
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9249429366213769,
+            -0.3801059904740039,
+            26.436696565172333
+          ],
+          [
+            -0.9451502445175431,
+            0.32663590630613226,
+            45.20698253897892
+          ],
+          [
+            0.38341132824541563,
+            0.9235776921153337,
+            39.33648492459151
+          ],
+          [
+            -0.30802684479250647,
+            -0.9513776657496082,
+            32.303217549388584
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            33.870465211595885
+          ],
+          [
+            -1.0,
+            -0.0,
+            41.77799026468912
+          ],
+          [
+            -0.0,
+            1.0,
+            48.04948792298225
+          ],
+          [
+            -0.0,
+            -1.0,
+            27.976443983281982
+          ]
+        ],
+        "corners": [
+          [
+            0.9493260410646867,
+            0.31429296485357194,
+            32.165373443903306
+          ],
+          [
+            -0.9207666093372564,
+            -0.39011389507369804,
+            39.07543859405823
+          ],
+          [
+            -0.30504521516633704,
+            0.9523378689856469,
+            45.6684193599951
+          ],
+          [
+            0.3771888605865106,
+            -0.9261363633123633,
+            26.46261162318754
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9493260410646867,
+            0.31429296485357194,
+            32.165373443903306
+          ],
+          [
+            -0.9207666093372564,
+            -0.39011389507369804,
+            39.07543859405823
+          ],
+          [
+            -0.30504521516633704,
+            0.9523378689856469,
+            45.6684193599951
+          ],
+          [
+            0.3771888605865106,
+            -0.9261363633123633,
+            26.46261162318754
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            47.55866130753871
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.639513020653077
+          ],
+          [
+            -0.0,
+            1.0,
+            34.10230853574535
+          ],
+          [
+            -0.0,
+            -1.0,
+            41.898900124300226
+          ]
+        ],
+        "corners": [
+          [
+            0.950485443237091,
+            -0.3107690817864462,
+            45.35104673998603
+          ],
+          [
+            -0.916237955502147,
+            0.40063450787125865,
+            26.172092491515546
+          ],
+          [
+            0.3208121871640234,
+            0.9471428300774046,
+            32.21234240534945
+          ],
+          [
+            -0.3925122180558709,
+            -0.9197467905227289,
+            39.115296910127626
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.950485443237091,
+            -0.3107690817864462,
+            45.35104673998603
+          ],
+          [
+            -0.916237955502147,
+            0.40063450787125865,
+            26.172092491515546
+          ],
+          [
+            0.3208121871640234,
+            0.9471428300774046,
+            32.21234240534945
+          ],
+          [
+            -0.3925122180558709,
+            -0.9197467905227289,
+            39.115296910127626
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            41.654814174028246
+          ],
+          [
+            -1.0,
+            -0.0,
+            33.579318996504696
+          ],
+          [
+            -0.0,
+            1.0,
+            27.633383475258064
+          ],
+          [
+            -0.0,
+            -1.0,
+            48.12760981882239
+          ]
+        ],
+        "corners": [
+          [
+            0.919996338031298,
+            0.3919269549405878,
+            39.016212014870234
+          ],
+          [
+            -0.950313210231508,
+            -0.31129536209119096,
+            32.00630682502293
+          ],
+          [
+            -0.3875595684031095,
+            0.9218446620440969,
+            26.318952538151617
+          ],
+          [
+            0.32235370960860693,
+            -0.9466192930114882,
+            45.269092013568816
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.919996338031298,
+            0.3919269549405878,
+            39.016212014870234
+          ],
+          [
+            -0.950313210231508,
+            -0.31129536209119096,
+            32.00630682502293
+          ],
+          [
+            -0.3875595684031095,
+            0.9218446620440969,
+            26.318952538151617
+          ],
+          [
+            0.32235370960860693,
+            -0.9466192930114882,
+            45.269092013568816
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            41.654814174028246
+          ],
+          [
+            -1.0,
+            -0.0,
+            33.579318996504696
+          ],
+          [
+            -0.0,
+            1.0,
+            48.04948792298225
+          ],
+          [
+            -0.0,
+            -1.0,
+            27.976443983281982
+          ]
+        ],
+        "corners": [
+          [
+            0.9201919328688439,
+            -0.39146750399375563,
+            39.077836431530145
+          ],
+          [
+            -0.9487862983085238,
+            0.3159185973348338,
+            31.96083410500545
+          ],
+          [
+            0.3285411704643702,
+            0.9444896501867566,
+            45.27553619768216
+          ],
+          [
+            -0.40793247918426984,
+            -0.9130120987295707,
+            26.05497992844687
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9201919328688439,
+            -0.39146750399375563,
+            39.077836431530145
+          ],
+          [
+            -0.9487862983085238,
+            0.3159185973348338,
+            31.96083410500545
+          ],
+          [
+            0.3285411704643702,
+            0.9444896501867566,
+            45.27553619768216
+          ],
+          [
+            -0.40793247918426984,
+            -0.9130120987295707,
+            26.05497992844687
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            47.55866130753871
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.639513020653077
+          ],
+          [
+            -0.0,
+            1.0,
+            42.04877890848499
+          ],
+          [
+            -0.0,
+            -1.0,
+            33.95513065997352
+          ]
+        ],
+        "corners": [
+          [
+            0.9496389708258477,
+            0.31334617452399943,
+            45.409269409086995
+          ],
+          [
+            -0.9262687472922037,
+            -0.37686364615034396,
+            26.214716729470023
+          ],
+          [
+            -0.3975180595262456,
+            0.917594350653102,
+            39.25766221912795
+          ],
+          [
+            0.3318852504487675,
+            -0.9433197657923632,
+            31.82443217728682
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9496389708258477,
+            0.31334617452399943,
+            45.409269409086995
+          ],
+          [
+            -0.9262687472922037,
+            -0.37686364615034396,
+            26.214716729470023
+          ],
+          [
+            -0.3975180595262456,
+            0.917594350653102,
+            39.25766221912795
+          ],
+          [
+            0.3318852504487675,
+            -0.9433197657923632,
+            31.82443217728682
+          ]
+        ]
+      }
+    ],
+    "9811003": [
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            33.94620404853421
+          ],
+          [
+            -1.0,
+            -0.0,
+            41.879297429644375
+          ],
+          [
+            -0.0,
+            1.0,
+            27.890466812745267
+          ],
+          [
+            -0.0,
+            -1.0,
+            48.061255182975714
+          ]
+        ],
+        "corners": [
+          [
+            0.9451819710119327,
+            -0.3265440884076727,
+            31.884915473579994
+          ],
+          [
+            -0.9211099958001674,
+            0.3893024218226955,
+            39.05762319325628
+          ],
+          [
+            0.3648235941134026,
+            0.931076659130804,
+            26.568907473808498
+          ],
+          [
+            -0.30916572485944416,
+            -0.9510081779733203,
+            45.658487829579634
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9451819710119327,
+            -0.3265440884076727,
+            31.884915473579994
+          ],
+          [
+            -0.9211099958001674,
+            0.3893024218226955,
+            39.05762319325628
+          ],
+          [
+            0.3648235941134026,
+            0.931076659130804,
+            26.568907473808498
+          ],
+          [
+            -0.30916572485944416,
+            -0.9510081779733203,
+            45.658487829579634
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.691273718416483
+          ],
+          [
+            -1.0,
+            -0.0,
+            48.00524348299709
+          ],
+          [
+            -0.0,
+            1.0,
+            33.75624900354881
+          ],
+          [
+            -0.0,
+            -1.0,
+            41.96741912194547
+          ]
+        ],
+        "corners": [
+          [
+            0.9243152482645536,
+            0.38162982302964327,
+            26.345321550979406
+          ],
+          [
+            -0.9529629719936002,
+            -0.3030867433741119,
+            45.66422072910993
+          ],
+          [
+            -0.2978152363477227,
+            0.9546235305077861,
+            32.283333704471254
+          ],
+          [
+            0.3955494519082851,
+            -0.9184446804762143,
+            38.97987944634771
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9243152482645536,
+            0.38162982302964327,
+            26.345321550979406
+          ],
+          [
+            -0.9529629719936002,
+            -0.3030867433741119,
+            45.66422072910993
+          ],
+          [
+            -0.2978152363477227,
+            0.9546235305077861,
+            32.283333704471254
+          ],
+          [
+            0.3955494519082851,
+            -0.9184446804762143,
+            38.97987944634771
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            27.691273718416483
+          ],
+          [
+            -1.0,
+            -0.0,
+            48.00524348299709
+          ],
+          [
+            -0.0,
+            1.0,
+            41.62946114567801
+          ],
+          [
+            -0.0,
+            -1.0,
+            33.54906144991338
+          ]
+        ],
+        "corners": [
+          [
+            0.9130380933226896,
+            -0.407874294534073,
+            26.019550020602427
+          ],
+          [
+            -0.9494179450279098,
+            0.31401523157162464,
+            45.533016063831525
+          ],
+          [
+            0.4076000041688125,
+            0.9131605754748635,
+            38.71532806852032
+          ],
+          [
+            -0.30517153584032053,
+            -0.9522973977245027,
+            32.094264575130886
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9130380933226896,
+            -0.407874294534073,
+            26.019550020602427
+          ],
+          [
+            -0.9494179450279098,
+            0.31401523157162464,
+            45.533016063831525
+          ],
+          [
+            0.4076000041688125,
+            0.9131605754748635,
+            38.71532806852032
+          ],
+          [
+            -0.30517153584032053,
+            -0.9522973977245027,
+            32.094264575130886
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            33.94620404853421
+          ],
+          [
+            -1.0,
+            -0.0,
+            41.879297429644375
+          ],
+          [
+            -0.0,
+            1.0,
+            47.946474410259604
+          ],
+          [
+            -0.0,
+            -1.0,
+            27.788703027330396
+          ]
+        ],
+        "corners": [
+          [
+            0.9501644837746153,
+            0.31174902369264745,
+            32.295376000739026
+          ],
+          [
+            -0.9241624424424147,
+            -0.38199971201412,
+            39.292291259541926
+          ],
+          [
+            -0.3091954191704969,
+            0.950998524059833,
+            45.74281618278558
+          ],
+          [
+            0.39694682892948996,
+            -0.9178416067071824,
+            26.12689933544647
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9501644837746153,
+            0.31174902369264745,
+            32.295376000739026
+          ],
+          [
+            -0.9241624424424147,
+            -0.38199971201412,
+            39.292291259541926
+          ],
+          [
+            -0.3091954191704969,
+            0.950998524059833,
+            45.74281618278558
+          ],
+          [
+            0.39694682892948996,
+            -0.9178416067071824,
+            26.12689933544647
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            48.042730478323634
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.743070794195553
+          ],
+          [
+            -0.0,
+            1.0,
+            33.75624900354881
+          ],
+          [
+            -0.0,
+            -1.0,
+            41.96741912194547
+          ]
+        ],
+        "corners": [
+          [
+            0.9495726368395145,
+            -0.31354713739029993,
+            45.499511985096674
+          ],
+          [
+            -0.9270833124933613,
+            0.3748553476960631,
+            26.32274298093099
+          ],
+          [
+            0.32897527907902757,
+            0.9443385334480828,
+            31.95987068371941
+          ],
+          [
+            -0.3904003470164444,
+            -0.9206451917266716,
+            39.347631693648644
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9495726368395145,
+            -0.31354713739029993,
+            45.499511985096674
+          ],
+          [
+            -0.9270833124933613,
+            0.3748553476960631,
+            26.32274298093099
+          ],
+          [
+            0.32897527907902757,
+            0.9443385334480828,
+            31.95987068371941
+          ],
+          [
+            -0.3904003470164444,
+            -0.9206451917266716,
+            39.347631693648644
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            41.881817774839426
+          ],
+          [
+            -1.0,
+            -0.0,
+            34.025655704454785
+          ],
+          [
+            -0.0,
+            1.0,
+            27.890466812745267
+          ],
+          [
+            -0.0,
+            -1.0,
+            48.061255182975714
+          ]
+        ],
+        "corners": [
+          [
+            0.9228789572705215,
+            0.38509015856974943,
+            39.15523004115828
+          ],
+          [
+            -0.9512085761975934,
+            -0.3085486097329677,
+            32.19342878778051
+          ],
+          [
+            -0.3891429090587293,
+            0.921177396775078,
+            26.404094337557602
+          ],
+          [
+            0.2951761529074349,
+            -0.9554428495492374,
+            45.80472082798316
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9228789572705215,
+            0.38509015856974943,
+            39.15523004115828
+          ],
+          [
+            -0.9512085761975934,
+            -0.3085486097329677,
+            32.19342878778051
+          ],
+          [
+            -0.3891429090587293,
+            0.921177396775078,
+            26.404094337557602
+          ],
+          [
+            0.2951761529074349,
+            -0.9554428495492374,
+            45.80472082798316
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            41.881817774839426
+          ],
+          [
+            -1.0,
+            -0.0,
+            34.025655704454785
+          ],
+          [
+            -0.0,
+            1.0,
+            47.946474410259604
+          ],
+          [
+            -0.0,
+            -1.0,
+            27.788703027330396
+          ]
+        ],
+        "corners": [
+          [
+            0.9288497452250036,
+            -0.37045667870271387,
+            39.410603486979845
+          ],
+          [
+            -0.9499031943325238,
+            0.3125442710991002,
+            32.32001809503413
+          ],
+          [
+            0.3260950854725181,
+            0.9453369744332816,
+            45.220887907322265
+          ],
+          [
+            -0.3789535818825123,
+            -0.9254156810744099,
+            26.370576034495233
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9288497452250036,
+            -0.37045667870271387,
+            39.410603486979845
+          ],
+          [
+            -0.9499031943325238,
+            0.3125442710991002,
+            32.32001809503413
+          ],
+          [
+            0.3260950854725181,
+            0.9453369744332816,
+            45.220887907322265
+          ],
+          [
+            -0.3789535818825123,
+            -0.9254156810744099,
+            26.370576034495233
+          ]
+        ]
+      },
+      {
+        "axis": [
+          [
+            1.0,
+            -0.0,
+            48.042730478323634
+          ],
+          [
+            -1.0,
+            -0.0,
+            27.743070794195553
+          ],
+          [
+            -0.0,
+            1.0,
+            41.62946114567801
+          ],
+          [
+            -0.0,
+            -1.0,
+            33.54906144991338
+          ]
+        ],
+        "corners": [
+          [
+            0.9410598149490593,
+            0.3382401878666139,
+            45.06923316509015
+          ],
+          [
+            -0.9187411753489549,
+            -0.39486029519112303,
+            26.2101294240467
+          ],
+          [
+            -0.3872323892229089,
+            0.9219821455628724,
+            39.275197245485415
+          ],
+          [
+            0.32785984983552247,
+            -0.9447263724834978,
+            31.974905303439023
+          ]
+        ],
+        "fault": null,
+        "lines": [
+          [
+            0.9410598149490593,
+            0.3382401878666139,
+            45.06923316509015
+          ],
+          [
+            -0.9187411753489549,
+            -0.39486029519112303,
+            26.2101294240467
+          ],
+          [
+            -0.3872323892229089,
+            0.9219821455628724,
+            39.275197245485415
+          ],
+          [
+            0.32785984983552247,
+            -0.9447263724834978,
+            31.974905303439023
+          ]
+        ]
+      }
+    ]
+  },
+  "passed": true,
+  "physics": {
+    "alarm": 0,
+    "collision": 0,
+    "high": 0,
+    "released": 24,
+    "strict": 24
+  },
+  "read_cost": {
+    "axis": 300,
+    "corners": 364,
+    "lines": 300,
+    "stale": 0
+  }
+}
