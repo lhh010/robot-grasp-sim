@@ -1,6 +1,10 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.97。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.98。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.98 双目标排序与顶视
+
+依次运行 `python -m robot_grasp.so101.target_order verify` 和 `python -m robot_grasp.so101.target_order verify --split holdout`。原始帧和开发冻结清单见[双目标实验](target_order/)。
 
 ## v1.0-alpha.97 等预算遮挡重观察
 
