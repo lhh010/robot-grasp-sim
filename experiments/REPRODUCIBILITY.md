@@ -1,6 +1,10 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.108。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.109。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.109 微抬风险树
+
+运行 `python -m robot_grasp.so101.unload_risk verify` 和 `python -m robot_grasp.so101.unload_risk verify --split holdout`。两条命令均会用 alpha.108 重新训练并检查冻结树。
 
 ## v1.0-alpha.108 共同抬升与错误空载
 
