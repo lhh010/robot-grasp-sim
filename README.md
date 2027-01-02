@@ -153,6 +153,7 @@ py -3.12 -m venv .venv
 | [R5 四边二分探测](experiments/region_calibration/) | 重放 PR #1 的 8 mm 双轴错位，压力流重判轻 2→0/60，轻覆盖 4→44/60。需独立探针和 ±0.2 mm 定位扰动条件。 |
 | [R5 探针定位误差复验](experiments/probe_intervals/) | 每轴错位 8 mm、定位扰动 ±0.5 mm 时，二分标定失败 48→0/48，新压力流轻覆盖 73/120，重判轻 0/120。 |
 | [R5 大方盒感应区](experiments/box_support/) | 96 mm 感应区使原 52 mm 轻盒漏载 22→0/24。压力流单读覆盖 102/120，十读 119/120，重判轻均为 0。整机开发 47/48，未准入。 |
+| [R5 双目标隔离与主动侧视](experiments/isolated_selection/) | 480 桌留出中，等帧数下可选桌正确数 240→300/360，误选均为 0。单独的[薄垫开发组](experiments/isolated_selection/THIN.md)仍误选 6 次，未进入抓放。 |
 | [alpha.73 称重与抬升双重确认](experiments/load_confirmation/) | 单处偏差留出无重判轻，双处偏低同时发生时仍有 2 或 42 次误判。禁止实际降档。 |
 | [alpha.72 独立桌面称重](experiments/table_scale/) | 固定档 240/240。正常承托压力流轻覆盖 114/120，零重判轻。少读 20 g 时误判 114 件重物。 |
 | [alpha.71 早期观测预算](experiments/observation_budget/) | 36 条历史轨迹，零延迟乐观精度下界仍为 14.81–15.42 g，转向独立观测。 |

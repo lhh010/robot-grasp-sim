@@ -1,0 +1,57 @@
+{
+  "alpha.67": {
+    "sha256": "f2664cda295feb914a7507153cec30aa91c46abd1a208298a1e516217d5fcb7f",
+    "shared_drift": {
+      "heavy_as_light": 6,
+      "light": 108,
+      "missing": 20,
+      "per_mass": 120
+    },
+    "source": "load_discriminant/holdout/summary.json"
+  },
+  "alpha.73": {
+    "both_drift": {
+      "heavy_as_light": 2,
+      "light": 112,
+      "missing": 16,
+      "per_mass": 120
+    },
+    "both_step": {
+      "heavy_as_light": 42,
+      "light": 108,
+      "missing": 24,
+      "per_mass": 120
+    },
+    "sha256": "faa4c2e8cf5aa978248af06987be59e65988639075af09f1821c0a9649c26365",
+    "source": "load_confirmation/holdout/summary.json"
+  },
+  "alpha.95": {
+    "arbitrary_156mm": {
+      "heavy_as_light": 0,
+      "light": 0,
+      "missing": 144,
+      "per_mass": 72
+    },
+    "n": 144,
+    "sha256": "d725c25586e98b3cd2daf8e6a46f91d66da3c48e0ba31af3d3ce90e8ffdc05d8",
+    "source": "region_feasibility/summary.json",
+    "usable40": 60
+  },
+  "alpha.96": {
+    "all_stress": {
+      "heavy_as_light": 0,
+      "light": 9,
+      "missing": 54,
+      "per_mass": 36
+    },
+    "isolated_common_low": {
+      "heavy_as_light": 9,
+      "light": 9,
+      "missing": 6,
+      "per_mass": 12
+    },
+    "sha256": "05c7b1b1ea8275a2e899d9aff45f16a12eb95b6d8ecc92d67c54121ff7e86349",
+    "source": "dual_plate_transfer/dev/summary.json"
+  },
+  "scope": "summary.json case recount only, no physics rerun"
+}

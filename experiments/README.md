@@ -38,6 +38,7 @@
 | R5 补充复验 | ±0.5 mm 探针扰动下的多点二分标定 | [协议、原样本回放与 240 次独立执行](probe_intervals/) |
 | R5 补充复验 | 52 mm 方盒漏载与多次采样 | [感应区标定、故障、整机开发和历史回放](box_support/) |
 | R5 独立台架 | 极限摆位与重心偏移 | [单物体静置台架、配对复验](support_limits/) |
+| R5 补充复验 | 双目标隔离与等预算侧视 | [配对留出及原始图像](isolated_selection/) · [同顶高薄垫反例](isolated_selection/THIN.md) |
 | v1.0-alpha.73 | 称重与抬升双重确认 | [协议、数据与复现](load_confirmation/) |
 | v1.0-alpha.72 | 独立桌面称重 | [协议、数据与复现](table_scale/) |
 | v1.0-alpha.71 | 早期观测预算与数学放松上界（独立归档审计） | [协议、数据与复现](observation_budget/) |
