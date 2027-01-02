@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/aba2975be4a4/robot96/robot_grasp/so101/dual_plate_transfer.py", line 283, in <module>
+    main()
+  File "/workspace/scratch/aba2975be4a4/robot96/robot_grasp/so101/dual_plate_transfer.py", line 255, in main
+    check_dev(opt.root)
+  File "/workspace/scratch/aba2975be4a4/robot96/robot_grasp/so101/dual_plate_transfer.py", line 242, in check_dev
+    raise ValueError("development gate failed")
+ValueError: development gate failed
