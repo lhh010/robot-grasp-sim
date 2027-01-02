@@ -33,6 +33,21 @@ Windows 复核中，前两条严格比较报告 `replay drift`。运行 `python 
 
 [静置台架](support_limits/) 原版严格 verify 在本机报告 stationary replay drift。用 `python -m experiments.support_limits.portable` 重算两组。除逐例 cop_mm、shift_mm 两个距离诊断值外，汇总、判别和其余字段完整等值检查。只允许这两项距离在相邻浮点数之间变化。开发 1 处、留出 23 处，最大绝对差约 4.34×10⁻¹⁹ mm，均不影响门槛。冻结清单及原校验器保留。
 
+## R5 补充复验 · 双目标隔离、等预算侧视与同顶高薄垫
+
+从仓库根目录重放[侧视实验](isolated_selection/)和[薄垫补充开发](isolated_selection/THIN.md)。校验归档时无需启动渲染。重采集请按报告使用独立输出目录。
+
+```sh
+python -m unittest -v tests.test_isolated_selection tests.test_isolated_selection_replay tests.test_thin_support
+python -m experiments.isolated_selection.run verify --split smoke
+python -m experiments.isolated_selection.run verify --split dev
+python -m experiments.isolated_selection.run verify --split holdout
+python -m experiments.isolated_selection.filter_replay
+python -m experiments.isolated_selection.thin verify
+```
+
+其中 `filter_replay` 把同帧通过检查的首个目标与余量排序作事后对照，输出可与[留档](isolated_selection/filter_replay.json)比较。
+
 ## R5 补充复验 · 探针误差与大方盒支撑范围
 
 [±0.5 mm 多点二分](probe_intervals/)、[大方盒局部称重](box_support/)和[极限摆位静置台架](support_limits/)的报告分别列出原始数据、环境和复现命令。按下列顺序可在仓库根目录只读复核归档。
