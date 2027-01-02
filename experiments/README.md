@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.99 | 支撑过滤与视角消融 | [协议、数据与复现](order_ablation/) |
 | v1.0-alpha.98 | 双目标排序与顶视 | [协议、数据与复现](target_order/) |
 | v1.0-alpha.97 | 等预算目标重观察（静态感知先导） | [协议、数据与复现](active_occlusion/) |
 | v1.0-alpha.96 | 双板与反向承重 | [协议、数据与复现](dual_plate_transfer/) |
