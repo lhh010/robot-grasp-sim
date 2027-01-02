@@ -4,6 +4,8 @@
 
 ## v1.0-alpha.101 窄板背景与底边复测
 
+两组实验共用种子编号，尺寸和成像方法不同。dots 的[同模型复测](recessed_background/)在同一模型切换背景显示，运行 `python -m robot_grasp.so101.recessed_background verify`，再加 `--split holdout`。两组 Windows 严格复验均通过。
+
 运行 `python -m robot_grasp.so101.edge_background verify`，再加 `--split holdout` 复算 240 对独立初态。
 
 ## v1.0-alpha.100 同顶高薄垫与底边观察
@@ -42,6 +44,8 @@ Windows 复核中，前两条严格比较报告 `replay drift`。运行 `python 
 [静置台架](support_limits/) 原版严格 verify 在本机报告 stationary replay drift。用 `python -m experiments.support_limits.portable` 重算两组。除逐例 cop_mm、shift_mm 两个距离诊断值外，汇总、判别和其余字段完整等值检查。只允许这两项距离在相邻浮点数之间变化。开发 1 处、留出 23 处，最大绝对差约 4.34×10⁻¹⁹ mm，均不影响门槛。冻结清单及原校验器保留。
 
 ## R5 补充复验 · 双目标隔离、等预算侧视与同顶高薄垫
+
+[PR #4](https://github.com/lhh010/robot-grasp-sim/pull/4) 的 166 个归档摘要匹配。Windows 原始严格命令会报告 selection replay mismatch。可运行 `python -m experiments.isolated_selection.portable`，只对固定和主动侧视候选的坐标、开口和板边间隙容许 2e-13 mm 绝对误差。8 桌烟测、64 桌开发和 480 桌留出最大差异约 1.14e-13 mm。选择、理由、载荷、分组及分数仍须一致。薄垫实验使用原始严格验证。
 
 从仓库根目录重放[侧视实验](isolated_selection/)和[薄垫补充开发](isolated_selection/THIN.md)。校验归档时无需启动渲染。重采集请按报告使用独立输出目录。
 
