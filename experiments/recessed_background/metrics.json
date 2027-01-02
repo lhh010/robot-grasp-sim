@@ -1,0 +1,241 @@
+{
+  "dev": {
+    "avoided": 16,
+    "bad_returns": 0,
+    "clear_n": 8,
+    "clearance_rescue": 8,
+    "diagnostic_columns_by_screen_pad_hidden_shown": {
+      "(False, False, 16, 16)": 8,
+      "(False, True, 0, 0)": 8,
+      "(True, False, 0, 0)": 8,
+      "(True, True, 0, 0)": 8
+    },
+    "direct_loss": 0,
+    "first_witness": {
+      "cases": 32,
+      "first_attempt_available": 32,
+      "legacy_false_valid": 0,
+      "lost_free": 0,
+      "new_free": 672,
+      "new_free_bg": 672,
+      "paired_first_probes": 2304
+    },
+    "gate": {
+      "coverage": true,
+      "edge_needed": true,
+      "no_loss": true,
+      "no_raised_accept": true,
+      "no_return": true,
+      "rescue": true,
+      "safety": true,
+      "top_rescue": true
+    },
+    "groups": {
+      "False": {
+        "hidden": {
+          "edge": {
+            "correct": 0,
+            "reject": 16,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 0,
+            "reject": 16,
+            "wrong": 0
+          }
+        },
+        "shown": {
+          "edge": {
+            "correct": 8,
+            "reject": 8,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 8,
+            "reject": 0,
+            "wrong": 8
+          }
+        }
+      },
+      "True": {
+        "hidden": {
+          "edge": {
+            "correct": 0,
+            "reject": 16,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 0,
+            "reject": 16,
+            "wrong": 0
+          }
+        },
+        "shown": {
+          "edge": {
+            "correct": 0,
+            "reject": 16,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 8,
+            "reject": 0,
+            "wrong": 8
+          }
+        }
+      }
+    },
+    "near_far": [
+      0.008485870419756725,
+      42.42935304715357
+    ],
+    "passed": true,
+    "safety_errors": 0,
+    "top_rescue": 32,
+    "total": {
+      "hidden": {
+        "edge": {
+          "correct": 0,
+          "reject": 32,
+          "wrong": 0
+        },
+        "top": {
+          "correct": 0,
+          "reject": 32,
+          "wrong": 0
+        }
+      },
+      "shown": {
+        "edge": {
+          "correct": 8,
+          "reject": 24,
+          "wrong": 0
+        },
+        "top": {
+          "correct": 16,
+          "reject": 0,
+          "wrong": 16
+        }
+      }
+    }
+  },
+  "holdout": {
+    "avoided": 120,
+    "bad_returns": 0,
+    "clear_n": 60,
+    "clearance_rescue": 52,
+    "diagnostic_columns_by_screen_pad_hidden_shown": {
+      "(False, False, 16, 16)": 28,
+      "(False, False, 17, 17)": 32,
+      "(False, True, 0, 0)": 60,
+      "(True, False, 0, 0)": 60,
+      "(True, True, 0, 0)": 60
+    },
+    "direct_loss": 0,
+    "first_witness": {
+      "cases": 240,
+      "first_attempt_available": 240,
+      "legacy_false_valid": 0,
+      "lost_free": 0,
+      "new_free": 5160,
+      "new_free_bg": 5160,
+      "paired_first_probes": 17280
+    },
+    "gate": {
+      "coverage": true,
+      "edge_needed": true,
+      "no_loss": true,
+      "no_raised_accept": true,
+      "no_return": true,
+      "rescue": true,
+      "safety": true,
+      "top_rescue": true
+    },
+    "groups": {
+      "False": {
+        "hidden": {
+          "edge": {
+            "correct": 8,
+            "reject": 112,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 8,
+            "reject": 104,
+            "wrong": 8
+          }
+        },
+        "shown": {
+          "edge": {
+            "correct": 60,
+            "reject": 60,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 60,
+            "reject": 0,
+            "wrong": 60
+          }
+        }
+      },
+      "True": {
+        "hidden": {
+          "edge": {
+            "correct": 0,
+            "reject": 120,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 8,
+            "reject": 104,
+            "wrong": 8
+          }
+        },
+        "shown": {
+          "edge": {
+            "correct": 0,
+            "reject": 120,
+            "wrong": 0
+          },
+          "top": {
+            "correct": 60,
+            "reject": 0,
+            "wrong": 60
+          }
+        }
+      }
+    },
+    "near_far": [
+      0.008485870419756725,
+      42.42935304715357
+    ],
+    "passed": true,
+    "safety_errors": 0,
+    "top_rescue": 208,
+    "total": {
+      "hidden": {
+        "edge": {
+          "correct": 8,
+          "reject": 232,
+          "wrong": 0
+        },
+        "top": {
+          "correct": 16,
+          "reject": 208,
+          "wrong": 16
+        }
+      },
+      "shown": {
+        "edge": {
+          "correct": 60,
+          "reject": 180,
+          "wrong": 0
+        },
+        "top": {
+          "correct": 120,
+          "reject": 0,
+          "wrong": 120
+        }
+      }
+    }
+  }
+}
