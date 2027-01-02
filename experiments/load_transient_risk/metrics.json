@@ -1,0 +1,714 @@
+{
+  "bare": 12,
+  "co_lift": 24,
+  "exploratory_50hz_phase_ms": {
+    "0": {
+      "correct": 12,
+      "wrong": 12
+    },
+    "10": {
+      "correct": 12,
+      "wrong": 24
+    },
+    "15": {
+      "correct": 12,
+      "wrong": 24
+    },
+    "5": {
+      "correct": 12,
+      "wrong": 12
+    }
+  },
+  "gate": {
+    "coverage": true,
+    "nominal_benefit": false,
+    "zero_wrong": false
+  },
+  "groups": {
+    "free": {
+      "100hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "50hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "false_empty": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "noise": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "nominal": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      }
+    },
+    "strong": {
+      "100hz": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      },
+      "50hz": {
+        "learned": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        }
+      },
+      "combined": {
+        "learned": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        }
+      },
+      "false_empty": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      },
+      "noise": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      },
+      "nominal": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      }
+    },
+    "weak": {
+      "100hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "50hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "false_empty": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "noise": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "nominal": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "matched_bare_strong": {
+    "exact_quantized_signal": 0,
+    "first_pad_violation_ms_min_median_max": [
+      467.0,
+      469.5,
+      473.0
+    ],
+    "median_peak_diff_N_includes_excluded_startup": [
+      1.3611375000000001,
+      0.0,
+      0.0
+    ],
+    "normalized_feature_L2_min_median_max": [
+      0.7208707054369666,
+      0.9622258050552027,
+      1.0290946123165652
+    ],
+    "pairs": 24,
+    "table_peak_time_ms_min_median_max": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "table_peak_window_N": {
+      "(0, 90)": [
+        1.28511,
+        1.3611375000000001,
+        1.4371650000000002
+      ],
+      "(150, 400)": [
+        0.0,
+        0.0,
+        0.07357499999999995
+      ],
+      "(400, 450)": [
+        0.171675,
+        0.22563,
+        0.31392000000000003
+      ],
+      "(450, 467)": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "(467, 600)": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "(600, 750)": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "(90, 150)": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "passed": false,
+  "physical": 60,
+  "risk_ranges_min_median_max": {
+    "100hz": {
+      "bare": [
+        0.2472504204654133,
+        0.2480135063230915,
+        0.24879666603229916
+      ],
+      "free": [
+        0.9000648992067393,
+        0.9533746753183936,
+        0.9966954626195955
+      ],
+      "strong": [
+        0.3212033667007244,
+        0.3957566110075771,
+        0.4738431736197095
+      ],
+      "weak": [
+        0.9002480917493746,
+        0.9533746753183936,
+        0.9966954626195955
+      ]
+    },
+    "50hz": {
+      "bare": [
+        0.2776308717997257,
+        0.2776308717997257,
+        0.2776308717997257
+      ],
+      "free": [
+        0.9093707835456322,
+        0.9580562677476434,
+        0.9970956569857229
+      ],
+      "strong": [
+        0.44950504650007045,
+        0.5457954819575236,
+        0.64871025493097
+      ],
+      "weak": [
+        0.9093707835456322,
+        0.9580562677476434,
+        0.9970956569857229
+      ]
+    },
+    "combined": {
+      "bare": [
+        0.2364898838743956,
+        0.27990815251661816,
+        0.30226087281277836
+      ],
+      "free": [
+        0.7575520357203797,
+        0.8967705047592306,
+        0.9812765830411226
+      ],
+      "strong": [
+        0.3968882337915508,
+        0.5320543272283795,
+        0.6695179673647872
+      ],
+      "weak": [
+        0.7575520357203797,
+        0.8967705047592306,
+        0.9812765830411226
+      ]
+    },
+    "false_empty": {
+      "bare": [
+        0.23482563138336307,
+        0.23552823658016864,
+        0.23680685270109608
+      ],
+      "free": [
+        0.7685551541030078,
+        0.8772236601007457,
+        0.9752371790679943
+      ],
+      "strong": [
+        0.2464610880517959,
+        0.30087982853825235,
+        0.3634267280697718
+      ],
+      "weak": [
+        0.7689175262424778,
+        0.8772236601007457,
+        0.9752371790679943
+      ]
+    },
+    "noise": {
+      "bare": [
+        0.22503767731480848,
+        0.22946734241304204,
+        0.23435025426301992
+      ],
+      "free": [
+        0.890986899012722,
+        0.9503051073783264,
+        0.9964334280898888
+      ],
+      "strong": [
+        0.24251225677655663,
+        0.2913786557757322,
+        0.3673195834330855
+      ],
+      "weak": [
+        0.8849436746935132,
+        0.94968992354838,
+        0.9964334280898888
+      ]
+    },
+    "nominal": {
+      "bare": [
+        0.23482563138336307,
+        0.23552823658016864,
+        0.23680685270109608
+      ],
+      "free": [
+        0.8957682342771821,
+        0.9513291692072567,
+        0.9965086036450063
+      ],
+      "strong": [
+        0.2464610880517959,
+        0.30087982853825235,
+        0.3634267280697718
+      ],
+      "weak": [
+        0.8959583926546533,
+        0.9513291692072567,
+        0.9965086036450063
+      ]
+    }
+  },
+  "total": {
+    "100hz": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    },
+    "50hz": {
+      "learned": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      }
+    },
+    "combined": {
+      "learned": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 0,
+        "wrong": 72
+      },
+      "veto": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      }
+    },
+    "false_empty": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 0,
+        "wrong": 72
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    },
+    "noise": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    },
+    "nominal": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    }
+  }
+}

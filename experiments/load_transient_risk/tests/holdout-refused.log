@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "robot_grasp/so101/load_transient_risk.py", line 281, in <module>
+    main()
+  File "robot_grasp/so101/load_transient_risk.py", line 277, in main
+    run(a.root,a.split,a.action=="collect")
+  File "robot_grasp/so101/load_transient_risk.py", line 252, in run
+    guard(root)
+  File "robot_grasp/so101/load_transient_risk.py", line 244, in guard
+    raise ValueError("development gate failed")
+ValueError: development gate failed

@@ -1,0 +1,7055 @@
+{
+  "bare": 12,
+  "cases": [
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        35,
+        39,
+        42,
+        2,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500357815939044,
+      "physical": true,
+      "shift_mm": 5.738405114759555e-05,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24879666603229916,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.28529248906689575,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23680685270109608,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.22962344884556835,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23680685270109608,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "free"
+      ],
+      "pad_height": 0.018100597445994862,
+      "peak_N": 0.9500370087274231,
+      "physical": true,
+      "shift_mm": 0.009285266812289347,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9002480917493746,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9093707835456322,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8029008360201414,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7692795013405149,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8923496014843553,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.896148244331575,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.018100597448292288,
+      "peak_N": 0.9500527110014116,
+      "physical": true,
+      "shift_mm": 0.005758986960748287,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9022435751137811,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9118592688654026,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8073999289738617,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7725193947146167,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8882068524932961,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8978431653618858,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901000,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.7840374248430426,
+      "peak_N": 0.9500527110014116,
+      "physical": false,
+      "shift_mm": 0.005781335812737639,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3261114144672137,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.45708185594571304,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4669635885784143,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.25185676223398273,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2565324034364609,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.25185676223398273,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "free"
+      ],
+      "pad_height": 0.009002103019036369,
+      "peak_N": 0.9500206746314062,
+      "physical": true,
+      "shift_mm": 0.0050948496314802815,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9956958386751226,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.996197157540106,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9765099253013229,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9703753276468111,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9952871077414217,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9954626455801961,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.009002103019135899,
+      "peak_N": 0.9500242496938056,
+      "physical": true,
+      "shift_mm": 0.005096686954362752,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9956958386751226,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.996197157540106,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9765099253013229,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9703753276468111,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.994983190645644,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9954626455801961,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901000,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6460402664069385,
+      "peak_N": 0.9500290560422907,
+      "physical": false,
+      "shift_mm": 0.005068238591347604,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.46540180754794047,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6343449334308483,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6448147383275336,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.36160681636510217,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3673195834330855,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.36160681636510217,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        39,
+        37,
+        44,
+        4,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500309228473555,
+      "physical": true,
+      "shift_mm": 0.00012783212494818372,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24879666603229916,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.30226087281277836,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23680685270109608,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.22749543795546961,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23680685270109608,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "free"
+      ],
+      "pad_height": 0.018100597447131758,
+      "peak_N": 0.9500493148230515,
+      "physical": true,
+      "shift_mm": 0.00912193657723041,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9000648992067393,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9093707835456322,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.8129108087148494,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7685551541030078,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.890986899012722,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8957682342771821,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.018100597446338122,
+      "peak_N": 0.950048865946338,
+      "physical": true,
+      "shift_mm": 0.009120731082694376,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9002480917493746,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9093707835456322,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.8129108087148494,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7692795013405149,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8849436746935132,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.896148244331575,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901000,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.784073853575503,
+      "peak_N": 0.9500411902450476,
+      "physical": false,
+      "shift_mm": 0.009110379188180156,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3212033667007244,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.44950504650007045,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.4787998155855656,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2484159074841764,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.25039206192956054,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2484159074841764,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "free"
+      ],
+      "pad_height": 0.009002103018940309,
+      "peak_N": 0.9500314073091095,
+      "physical": true,
+      "shift_mm": 0.005066648486071493,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9956958386751226,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.996197157540106,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.9775690384058023,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9703753276468111,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9952301557208029,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9954626455801961,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.009002103019116383,
+      "peak_N": 0.9500314001547487,
+      "physical": true,
+      "shift_mm": 0.0050666684915730694,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9956958386751226,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.996197157540106,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.9775690384058023,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9703753276468111,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9949225847343368,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9954626455801961,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901000,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6460246781681933,
+      "peak_N": 0.9500300780436868,
+      "physical": false,
+      "shift_mm": 0.005070275449624012,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.46540180754794047,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6343449334308483,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.6607978232199658,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.36160681636510217,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3359494061511521,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.36160681636510217,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        41,
+        35,
+        45,
+        6,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500288563129025,
+      "physical": true,
+      "shift_mm": 0.00015143906496137207,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24879666603229916,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.2364898838743956,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23680685270109608,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23032113321555697,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23680685270109608,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "free"
+      ],
+      "pad_height": 0.018100597447022037,
+      "peak_N": 0.9501101130227534,
+      "physical": true,
+      "shift_mm": 0.00919973062415797,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9000648992067393,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9093707835456322,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.7575520357203797,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7685551541030078,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8925321286662465,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8957682342771821,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.018100597447480004,
+      "peak_N": 0.9500969728846622,
+      "physical": true,
+      "shift_mm": 0.00916405060045524,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9002480917493746,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9093707835456322,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.7575520357203797,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7689175262424778,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8865636593691987,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8959583926546533,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901000,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.7840654085509526,
+      "peak_N": 0.9500573291520709,
+      "physical": false,
+      "shift_mm": 0.009117772097198634,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3212033667007244,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.44950504650007045,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.3968882337915508,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24803553924643032,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2534088614908865,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24803553924643032,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "free"
+      ],
+      "pad_height": 0.009002103019079954,
+      "peak_N": 0.9500395106180918,
+      "physical": true,
+      "shift_mm": 0.0051182754022270115,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9956958386751226,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.996197157540106,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.9692499583694244,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9703753276468111,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.995305552207503,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9954626455801961,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901000,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.009002103018939007,
+      "peak_N": 0.9500395108390506,
+      "physical": true,
+      "shift_mm": 0.005118331246275092,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9956958386751226,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.996197157540106,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.9692499583694244,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9703753276468111,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.995305552207503,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9954626455801961,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901000,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6460159396998373,
+      "peak_N": 0.9500393795536334,
+      "physical": false,
+      "shift_mm": 0.005129197244046104,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.46540180754794047,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6343449334308483,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.5830059186509433,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.36160681636510217,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.33953012285001805,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.36160681636510217,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        35,
+        39,
+        42,
+        2,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500353618800319,
+      "physical": true,
+      "shift_mm": 6.662020938199935e-05,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24823243243772625,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.26662472368250223,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23602236753253794,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.22931123598051573,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23602236753253794,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "free"
+      ],
+      "pad_height": 0.01777961443388148,
+      "peak_N": 0.9500567904365923,
+      "physical": true,
+      "shift_mm": 0.009096689928103285,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9056797917824034,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9146838132347964,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7935471888164334,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7766128318047935,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8967402923668194,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9016981554120977,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.01777961443256569,
+      "peak_N": 0.9500567155925556,
+      "physical": true,
+      "shift_mm": 0.009096766454353825,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9056797917824034,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9146838132347964,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7935471888164334,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7766128318047935,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8906862262445957,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9016981554120977,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901001,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.785359993110439,
+      "peak_N": 0.9500444725681527,
+      "physical": false,
+      "shift_mm": 0.009122579654992547,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32167091589254976,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4532941308806582,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4395616412434428,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24745704846642969,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2523006735226134,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24745704846642969,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008812854148353361,
+      "peak_N": 0.9500191704454729,
+      "physical": true,
+      "shift_mm": 0.004979153010072548,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962183681678235,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966674265539287,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9759833381238651,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9728627497576859,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9957149824961946,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9960090965617426,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.008812854148411691,
+      "peak_N": 0.9500191590418019,
+      "physical": true,
+      "shift_mm": 0.0049792333545535345,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962183681678235,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966674265539287,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9759833381238651,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9728627497576859,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9957149824961946,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9960090965617426,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901001,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6471797043775322,
+      "peak_N": 0.9500290791631419,
+      "physical": false,
+      "shift_mm": 0.004925011557962367,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.46953461752913367,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6414134887838812,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6285340041699873,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3634267280697718,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32547693675051986,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3634267280697718,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        39,
+        37,
+        44,
+        4,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500304833718947,
+      "physical": true,
+      "shift_mm": 0.00013481418650494796,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24823243243772625,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.27133844603418084,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23602236753253794,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2299803358850001,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23602236753253794,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "free"
+      ],
+      "pad_height": 0.017779614434200453,
+      "peak_N": 0.9500478925725767,
+      "physical": true,
+      "shift_mm": 0.008991387265367563,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9056797917824034,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9146838132347964,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.7964809871402545,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7766128318047935,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8986602876454518,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9016981554120977,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.017779614434989318,
+      "peak_N": 0.9500478918312608,
+      "physical": true,
+      "shift_mm": 0.008991413819360776,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9056797917824034,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9146838132347964,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.7964809871402545,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7766128318047935,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8926743219506402,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9016981554120977,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901001,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.7853449582017293,
+      "peak_N": 0.9500403524759099,
+      "physical": false,
+      "shift_mm": 0.008979600771422116,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32167091589254976,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4532941308806582,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.4449948071959194,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24745704846642969,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.25313556470740617,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24745704846642969,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008812854148299801,
+      "peak_N": 0.9500309435474426,
+      "physical": true,
+      "shift_mm": 0.004977384336941357,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962183681678235,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966674265539287,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.9762637669368902,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9728627497576859,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9958809622171173,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9960090965617426,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.008812854148392175,
+      "peak_N": 0.9500309368798951,
+      "physical": true,
+      "shift_mm": 0.004977372306131664,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962183681678235,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966674265539287,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.9762637669368902,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9728627497576859,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9958809622171173,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9960090965617426,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901001,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6471643398445277,
+      "peak_N": 0.9500298644465872,
+      "physical": false,
+      "shift_mm": 0.004981682699568669,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.46953461752913367,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6414134887838812,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.6332100198690477,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3634267280697718,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32730531972065524,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3634267280697718,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        41,
+        35,
+        45,
+        6,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500284109635264,
+      "physical": true,
+      "shift_mm": 0.00015822326637138212,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24823243243772625,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.28813995799948133,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23602236753253794,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23435025426301992,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23602236753253794,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "free"
+      ],
+      "pad_height": 0.01777961443281094,
+      "peak_N": 0.950107115020833,
+      "physical": true,
+      "shift_mm": 0.009068327727309422,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9056797917824034,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9146838132347964,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8096675232516042,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7766128318047935,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8991437122217025,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9016981554120977,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.01777961443271206,
+      "peak_N": 0.9501071139503963,
+      "physical": true,
+      "shift_mm": 0.009068340008739482,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9056797917824034,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9146838132347964,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8096675232516042,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7766128318047935,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8932137773328104,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9016981554120977,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901001,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.7853369167097815,
+      "peak_N": 0.9500829030629611,
+      "physical": false,
+      "shift_mm": 0.009024261146216498,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32167091589254976,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4532941308806582,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4656772129990973,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24745704846642969,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.25728037480094446,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24745704846642969,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008812854148283755,
+      "peak_N": 0.9500381054762836,
+      "physical": true,
+      "shift_mm": 0.005023505061655628,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962183681678235,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966674265539287,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9767113925828783,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9728627497576859,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9958340356880467,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9960090965617426,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901001,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.00881285414837266,
+      "peak_N": 0.9500381077441223,
+      "physical": true,
+      "shift_mm": 0.005023748961286662,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962183681678235,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966674265539287,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9767113925828783,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9728627497576859,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9958340356880467,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9960090965617426,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901001,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.647155560196925,
+      "peak_N": 0.9500379557460708,
+      "physical": false,
+      "shift_mm": 0.0050327176500157954,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.46953461752913367,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6414134887838812,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6377263819925443,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3634267280697718,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3459999939499657,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3634267280697718,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        35,
+        39,
+        42,
+        2,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500348373691534,
+      "physical": true,
+      "shift_mm": 7.409008159265501e-05,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2472504204654133,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.2746053643060143,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23482563138336307,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.22867150290976068,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23482563138336307,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "free"
+      ],
+      "pad_height": 0.017385184510309126,
+      "peak_N": 0.950056929899369,
+      "physical": true,
+      "shift_mm": 0.008925292301315403,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9110535119616645,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9199153779551809,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.8087647616191579,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7840719925546802,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.904244157798992,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9071956928343172,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.017385184509115637,
+      "peak_N": 0.9500568548632145,
+      "physical": true,
+      "shift_mm": 0.008925321408636727,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9110535119616645,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9199153779551809,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.8087647616191579,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7840719925546802,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.898429672632674,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9071956928343172,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901002,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.7869121232635954,
+      "peak_N": 0.9500421746500598,
+      "physical": false,
+      "shift_mm": 0.008947503401335906,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32215822548383466,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.45724603048419893,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.4539972131106335,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2464610880517959,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2522320655312997,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2464610880517959,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008581669512691941,
+      "peak_N": 0.9500353953654379,
+      "physical": true,
+      "shift_mm": 0.004867924352110966,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966954626195955,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9970956569857229,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.9792733078841772,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9752371790679943,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963862488545041,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965086036450063,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.008581669512856306,
+      "peak_N": 0.9500353615173056,
+      "physical": true,
+      "shift_mm": 0.004867962338178973,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966954626195955,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9970956569857229,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.9792733078841772,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9752371790679943,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9961429490236027,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965086036450063,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901002,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6485685556077336,
+      "peak_N": 0.9500286369365024,
+      "physical": false,
+      "shift_mm": 0.004832084282279751,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4738431736197095,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.64871025493097,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.25,
+            "valid": true
+          },
+          "risk": 0.6461857087642636,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3502999268487131,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3573492793139769,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3502999268487131,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        39,
+        37,
+        44,
+        4,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500299341829705,
+      "physical": true,
+      "shift_mm": 0.00014180862729676897,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2472504204654133,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": -0.5,
+            "valid": true
+          },
+          "risk": 0.28100045976963933,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23482563138336307,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.22910632928900454,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23482563138336307,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "free"
+      ],
+      "pad_height": 0.01738518450945803,
+      "peak_N": 0.9500460696623755,
+      "physical": true,
+      "shift_mm": 0.008822457083706083,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9110535119616645,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9199153779551809,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": -0.5,
+            "valid": true
+          },
+          "risk": 0.811747919917216,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7840719925546802,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9044572623624232,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9071956928343172,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.01738518450865702,
+      "peak_N": 0.9500460698463472,
+      "physical": true,
+      "shift_mm": 0.00882246854747768,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9110535119616645,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9199153779551809,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": -0.5,
+            "valid": true
+          },
+          "risk": 0.811747919917216,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7840719925546802,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9044572623624232,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9071956928343172,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901002,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.786897471333666,
+      "peak_N": 0.9500380758963421,
+      "physical": false,
+      "shift_mm": 0.008814285230545218,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32215822548383466,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.45724603048419893,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": -0.5,
+            "valid": true
+          },
+          "risk": 0.4608992437746178,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2464610880517959,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.25269701565762687,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2464610880517959,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008581669512689773,
+      "peak_N": 0.9500304841662117,
+      "physical": true,
+      "shift_mm": 0.004867766033289217,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966954626195955,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9970956569857229,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": -0.5,
+            "valid": true
+          },
+          "risk": 0.9794135378133376,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9752371790679943,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963874758508057,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965086036450063,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.008581669512714059,
+      "peak_N": 0.9500304767759215,
+      "physical": true,
+      "shift_mm": 0.00486778951281162,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966954626195955,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9970956569857229,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": -0.5,
+            "valid": true
+          },
+          "risk": 0.9794135378133376,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9752371790679943,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963874758508057,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965086036450063,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901002,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6485535011060826,
+      "peak_N": 0.9500291574688756,
+      "physical": false,
+      "shift_mm": 0.004872586123534369,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4738431736197095,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.64871025493097,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": -0.5,
+            "valid": true
+          },
+          "risk": 0.6515951709832238,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3502999268487131,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.35742755371969964,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3502999268487131,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        41,
+        35,
+        45,
+        6,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500278512151531,
+      "physical": true,
+      "shift_mm": 0.00016234939717010065,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2472504204654133,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.29573522165636096,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23482563138336307,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2313833883045801,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23482563138336307,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "free"
+      ],
+      "pad_height": 0.0173851845090044,
+      "peak_N": 0.9501028930396139,
+      "physical": true,
+      "shift_mm": 0.008903301058137867,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9110535119616645,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9199153779551809,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8242910511490368,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7840719925546802,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.90538005903585,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9071956928343172,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.01738518450998105,
+      "peak_N": 0.9501028960506188,
+      "physical": true,
+      "shift_mm": 0.008903376416808544,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9110535119616645,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9199153779551809,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8242910511490368,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7840719925546802,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8996268917643034,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9071956928343172,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901002,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.7868894336374948,
+      "peak_N": 0.9500890578017414,
+      "physical": false,
+      "shift_mm": 0.008866907543798557,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32215822548383466,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.45724603048419893,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4798004810729238,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2464610880517959,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24251225677655663,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2464610880517959,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008581669512827683,
+      "peak_N": 0.9500366103762631,
+      "physical": true,
+      "shift_mm": 0.0049097187813190255,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966954626195955,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9970956569857229,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9812765830411226,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9752371790679943,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9964334280898888,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965086036450063,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901002,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.008581669512776943,
+      "peak_N": 0.9500366112340766,
+      "physical": true,
+      "shift_mm": 0.004909768297122295,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9966954626195955,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9970956569857229,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9812765830411226,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9752371790679943,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9964334280898888,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965086036450063,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901002,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6485450698317217,
+      "peak_N": 0.9500364562085222,
+      "physical": false,
+      "shift_mm": 0.004922409057710518,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4738431736197095,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.64871025493097,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6695179673647872,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3502999268487131,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3603837614128688,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3502999268487131,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        35,
+        39,
+        42,
+        2,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.9500349956394553,
+      "physical": true,
+      "shift_mm": 7.13047946809954e-05,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24779458020845677,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.2653732445892552,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23503410562779933,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2278991681627668,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23503410562779933,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "free"
+      ],
+      "pad_height": 0.017503982104067,
+      "peak_N": 0.9500570212383885,
+      "physical": true,
+      "shift_mm": 0.008976443519124773,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9098460674091443,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9186156824288244,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.797435576587049,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7821056469246955,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9023024162037175,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9057817223130615,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.01750398210363614,
+      "peak_N": 0.9500569562468203,
+      "physical": true,
+      "shift_mm": 0.008976491004850493,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9098460674091443,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9186156824288244,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.797435576587049,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7821056469246955,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8964148427199993,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9057817223130615,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901003,
+        35,
+        39,
+        42,
+        2,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.786445756338782,
+      "peak_N": 0.9500421912309228,
+      "physical": false,
+      "shift_mm": 0.009000277566814778,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32238038337291697,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.45624224786188505,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.44041734807398886,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2466155659223122,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2512808865729771,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2466155659223122,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008651143090847692,
+      "peak_N": 0.9500338388145644,
+      "physical": true,
+      "shift_mm": 0.00490113619077207,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965803483841887,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9969924407859075,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.9772218375423115,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9746542939625458,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962328404147369,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963880277696381,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.008651143090454127,
+      "peak_N": 0.9500338077576936,
+      "physical": true,
+      "shift_mm": 0.004906440762087153,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965803483841887,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9969924407859075,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.9772218375423115,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9746542939625458,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962328404147369,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963880277696381,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901003,
+        35,
+        39,
+        42,
+        2,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6481515031492533,
+      "peak_N": 0.9500286827698081,
+      "physical": false,
+      "shift_mm": 0.004862353707145869,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.47274898327656545,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6468642658325732,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.5,
+            "valid": true
+          },
+          "risk": 0.6316468560930703,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3499028948425219,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.34036026325774443,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3499028948425219,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        39,
+        37,
+        44,
+        4,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.950030101085858,
+      "physical": true,
+      "shift_mm": 0.00014043411887726108,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24779458020845677,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.29809434135161655,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23503410562779933,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.22503767731480848,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23503410562779933,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "free"
+      ],
+      "pad_height": 0.017503982103862954,
+      "peak_N": 0.9500466564015135,
+      "physical": true,
+      "shift_mm": 0.008873640978086324,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9098460674091443,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9186156824288244,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.823222616758181,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7821056469246955,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.900664189996003,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9057817223130615,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.01750398210402255,
+      "peak_N": 0.9500466558184439,
+      "physical": true,
+      "shift_mm": 0.008873652643611339,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9098460674091443,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9186156824288244,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.823222616758181,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7821056469246955,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8946894141728485,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9057817223130615,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901003,
+        39,
+        37,
+        44,
+        4,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.786430991583707,
+      "peak_N": 0.9500379181594769,
+      "physical": false,
+      "shift_mm": 0.008864176195053877,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32238038337291697,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.45624224786188505,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.48110273580581586,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2466155659223122,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2478263205323444,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2466155659223122,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008651143090361753,
+      "peak_N": 0.9500306595436918,
+      "physical": true,
+      "shift_mm": 0.004901037381095494,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965803483841887,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9969924407859075,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9807924957655844,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9746542939625458,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9961710372046246,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963880277696381,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.0086511430908787,
+      "peak_N": 0.9500306546159303,
+      "physical": true,
+      "shift_mm": 0.004901046246534947,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965803483841887,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9969924407859075,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9807924957655844,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9746542939625458,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9959146792730476,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963880277696381,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901003,
+        39,
+        37,
+        44,
+        4,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6481363857485745,
+      "peak_N": 0.95002933816988,
+      "physical": false,
+      "shift_mm": 0.004905198206322737,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.47274898327656545,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6468642658325732,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6693261305371263,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3499028948425219,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.366352560019335,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3499028948425219,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        41,
+        35,
+        45,
+        6,
+        0,
+        "free"
+      ],
+      "pad_height": 0.0,
+      "peak_N": 0.950028021442829,
+      "physical": true,
+      "shift_mm": 0.00016136249873521905,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.24779458020845677,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2776308717997257,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.27881584526359693,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23503410562779933,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23048399254070268,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.23503410562779933,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "free"
+      ],
+      "pad_height": 0.01750398210353119,
+      "peak_N": 0.9501041983286715,
+      "physical": true,
+      "shift_mm": 0.008953527758155198,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9098460674091443,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9186156824288244,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8091322222076731,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7821056469246955,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9035846550273362,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9057817223130615,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "weak"
+      ],
+      "pad_height": 0.017503982103821755,
+      "peak_N": 0.9501042025299004,
+      "physical": true,
+      "shift_mm": 0.008953626318722579,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9098460674091443,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9186156824288244,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.8091322222076731,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.7821056469246955,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.8977655982105076,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 6.0,
+            "valid": true
+          },
+          "risk": 0.9057817223130615,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901003,
+        41,
+        35,
+        45,
+        6,
+        6,
+        "strong"
+      ],
+      "pad_height": 2.786422953747178,
+      "peak_N": 0.9500902152221974,
+      "physical": false,
+      "shift_mm": 0.008917128276385095,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.32238038337291697,
+          "veto": true
+        },
+        "50hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.45624224786188505,
+          "veto": true
+        },
+        "combined": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.4577065293289038,
+          "veto": true
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2466155659223122,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2540436488285584,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.2466155659223122,
+          "veto": true
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "free"
+      ],
+      "pad_height": 0.008651143090872195,
+      "peak_N": 0.9500371289215399,
+      "physical": true,
+      "shift_mm": 0.004943522647786478,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965803483841887,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9969924407859075,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9789402267190732,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9746542939625458,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962951585551781,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963880277696381,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": false,
+      "job": [
+        10901003,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "weak"
+      ],
+      "pad_height": 0.008651143090824057,
+      "peak_N": 0.9500371289361145,
+      "physical": true,
+      "shift_mm": 0.004943614560004681,
+      "streams": {
+        "100hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9965803483841887,
+          "veto": false
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9969924407859075,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9789402267190732,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.9746542939625458,
+          "veto": false
+        },
+        "noise": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9962951585551781,
+          "veto": false
+        },
+        "nominal": {
+          "learned": false,
+          "residual": {
+            "admit": false,
+            "residual": 12.0,
+            "valid": true
+          },
+          "risk": 0.9963880277696381,
+          "veto": false
+        }
+      }
+    },
+    {
+      "co_lift": true,
+      "job": [
+        10901003,
+        41,
+        35,
+        45,
+        6,
+        12,
+        "strong"
+      ],
+      "pad_height": 2.6481279726419205,
+      "peak_N": 0.9500369797851468,
+      "physical": false,
+      "shift_mm": 0.004956598607318647,
+      "streams": {
+        "100hz": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.47274898327656545,
+          "veto": true
+        },
+        "50hz": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6468642658325732,
+          "veto": false
+        },
+        "combined": {
+          "learned": false,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.6482110254216313,
+          "veto": false
+        },
+        "false_empty": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3499028948425219,
+          "veto": true
+        },
+        "noise": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3441293924598279,
+          "veto": true
+        },
+        "nominal": {
+          "learned": true,
+          "residual": {
+            "admit": true,
+            "residual": 0.0,
+            "valid": true
+          },
+          "risk": 0.3499028948425219,
+          "veto": true
+        }
+      }
+    }
+  ],
+  "co_lift": 24,
+  "gate": {
+    "coverage": true,
+    "nominal_benefit": false,
+    "zero_wrong": false
+  },
+  "groups": {
+    "free": {
+      "100hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "50hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "false_empty": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "noise": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "nominal": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      }
+    },
+    "strong": {
+      "100hz": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      },
+      "50hz": {
+        "learned": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        }
+      },
+      "combined": {
+        "learned": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 12,
+          "correct": 0,
+          "reject": 12,
+          "wrong": 12
+        }
+      },
+      "false_empty": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      },
+      "noise": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      },
+      "nominal": {
+        "learned": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "residual": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 24,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        }
+      }
+    },
+    "weak": {
+      "100hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "50hz": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "false_empty": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 0,
+          "wrong": 24
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "noise": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      },
+      "nominal": {
+        "learned": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "residual": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        },
+        "veto": {
+          "co_lift_admits": 0,
+          "correct": 0,
+          "reject": 24,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "passed": false,
+  "physical": 60,
+  "total": {
+    "100hz": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    },
+    "50hz": {
+      "learned": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      }
+    },
+    "combined": {
+      "learned": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 0,
+        "wrong": 72
+      },
+      "veto": {
+        "co_lift_admits": 12,
+        "correct": 12,
+        "reject": 60,
+        "wrong": 12
+      }
+    },
+    "false_empty": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 0,
+        "wrong": 72
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    },
+    "noise": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    },
+    "nominal": {
+      "learned": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "residual": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      },
+      "veto": {
+        "co_lift_admits": 24,
+        "correct": 12,
+        "reject": 48,
+        "wrong": 24
+      }
+    }
+  }
+}

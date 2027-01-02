@@ -1,0 +1,15 @@
+test_archive_exact_roundtrip (tests.test_load_transient_risk.LoadTransientRiskTests.test_archive_exact_roundtrip) ... ok
+test_causal_hold (tests.test_load_transient_risk.LoadTransientRiskTests.test_causal_hold) ... ok
+test_cohorts_disjoint (tests.test_load_transient_risk.LoadTransientRiskTests.test_cohorts_disjoint) ... ok
+test_false_empty_only_phase_and_table (tests.test_load_transient_risk.LoadTransientRiskTests.test_false_empty_only_phase_and_table) ... ok
+test_independent_archive_replay_and_refused_holdout (tests.test_load_transient_risk.LoadTransientRiskTests.test_independent_archive_replay_and_refused_holdout) ... ok
+test_manifest_refuses_modified_inputs (tests.test_load_transient_risk.LoadTransientRiskTests.test_manifest_refuses_modified_inputs) ... ok
+test_prefix_ignores_future_and_hidden (tests.test_load_transient_risk.LoadTransientRiskTests.test_prefix_ignores_future_and_hidden) ... ok
+test_strict_sensor_whitelist_and_missing (tests.test_load_transient_risk.LoadTransientRiskTests.test_strict_sensor_whitelist_and_missing) ... ok
+test_training_reproduces_weights (tests.test_load_transient_risk.LoadTransientRiskTests.test_training_reproduces_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.499s
+
+OK
+dev {'total': {'nominal': {'residual': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'learned': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'veto': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}}, 'noise': {'residual': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'learned': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'veto': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}}, '100hz': {'residual': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'learned': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'veto': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}}, '50hz': {'residual': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'learned': {'correct': 12, 'wrong': 12, 'reject': 60, 'co_lift_admits': 12}, 'veto': {'correct': 12, 'wrong': 12, 'reject': 60, 'co_lift_admits': 12}}, 'false_empty': {'residual': {'correct': 12, 'wrong': 72, 'reject': 0, 'co_lift_admits': 24}, 'learned': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}, 'veto': {'correct': 12, 'wrong': 24, 'reject': 48, 'co_lift_admits': 24}}, 'combined': {'residual': {'correct': 12, 'wrong': 72, 'reject': 0, 'co_lift_admits': 24}, 'learned': {'correct': 12, 'wrong': 12, 'reject': 60, 'co_lift_admits': 12}, 'veto': {'correct': 12, 'wrong': 12, 'reject': 60, 'co_lift_admits': 12}}}, 'bare': 12, 'physical': 60, 'co_lift': 24, 'gate': {'zero_wrong': False, 'coverage': True, 'nominal_benefit': False}, 'passed': False}

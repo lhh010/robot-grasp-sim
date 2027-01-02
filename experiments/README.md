@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.109 | 微抬载荷时序离线风险分类 | [协议、模型、逐例及复现](load_transient_risk/) |
 | v1.0-alpha.108 | 共同抬升与错误空载 | [协议、数据与复现](pad_attachment/) |
 | v1.0-alpha.107 | 固定力微抬与残余载荷 | [协议、数据与复现](residual_lift/) |
 | v1.0-alpha.106 | 微推求解敏感性 | [协议、数据与复现](shear_sensitivity/) |
