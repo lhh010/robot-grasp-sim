@@ -1,6 +1,18 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.96。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.99。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.99 支撑过滤与视角消融
+
+运行 `python -m robot_grasp.so101.order_ablation verify`。按[消融协议](order_ablation/PROTOCOL.md)重放 alpha.98 的完整归档。
+
+## v1.0-alpha.98 双目标排序与顶视
+
+依次运行 `python -m robot_grasp.so101.target_order verify` 和 `python -m robot_grasp.so101.target_order verify --split holdout`。原始帧和开发冻结清单见[双目标实验](target_order/)。
+
+## v1.0-alpha.97 等预算遮挡重观察
+
+运行 `python -m robot_grasp.so101.active_occlusion verify`。Windows 严格复验通过。协议规定绿色顶面取点半径 32 mm，冻结实现使用 39 mm。复核时仅替换该半径，5 个烟测和 30 个开发场景的逐项结果均完全相同。原始协议及源码保留，结论仅适用于本批数据。
 
 ## v1.0-alpha.93 至 .96 台架开发归档
 
