@@ -1,0 +1,2098 @@
+{
+  "cases": [
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971000,
+        "clear"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.38758663818520256,
+              -0.11983187645865212
+            ],
+            "top": 0.03600860947853314,
+            "half": [
+              0.01858984507047995,
+              0.022166616854833676
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005330536708952514
+        },
+        "fixed": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.38758663818520256,
+              -0.11983187645865212
+            ],
+            "top": 0.03600860947853314,
+            "half": [
+              0.01858984507047995,
+              0.022166616854833676
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005330536708952514
+        },
+        "selected": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.38758663818520256,
+              -0.11983187645865212
+            ],
+            "top": 0.03600860947853314,
+            "half": [
+              0.01858984507047995,
+              0.022166616854833676
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005330536708952514
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971000,
+        "left"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3880304443038843,
+              -0.11984646424406133
+            ],
+            "top": 0.03599887271588223,
+            "half": [
+              0.01824967887543749,
+              0.02298905790452574
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005891063133637532
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3880304443038843,
+              -0.11984646424406133
+            ],
+            "top": 0.03599887271588223,
+            "half": [
+              0.01824967887543749,
+              0.02298905790452574
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005891063133637532
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971000,
+        "right"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3880304443038843,
+              -0.11984646424406133
+            ],
+            "top": 0.03599887271588223,
+            "half": [
+              0.018742535800361393,
+              0.02298905790452574
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005891063133637532
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.38735371057909174,
+              -0.11984646424406133
+            ],
+            "top": 0.035997121005236166,
+            "half": [
+              0.018865064355901906,
+              0.02298905790452574
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0006569592852165404
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971000,
+        "blocked"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971000,
+        "lookalike"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971000,
+        "clear"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3884342259742697,
+              -0.1209759490125687
+            ],
+            "top": 0.043017520789342484,
+            "half": [
+              0.021275879885572502,
+              0.0208180309772191
+            ],
+            "axis": 1,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0012924562021506328
+        },
+        "fixed": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3884342259742697,
+              -0.1209759490125687
+            ],
+            "top": 0.043017520789342484,
+            "half": [
+              0.021275879885572502,
+              0.0208180309772191
+            ],
+            "axis": 1,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0012924562021506328
+        },
+        "selected": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3884342259742697,
+              -0.1209759490125687
+            ],
+            "top": 0.043017520789342484,
+            "half": [
+              0.021275879885572502,
+              0.0208180309772191
+            ],
+            "axis": 1,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0012924562021506328
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971000,
+        "left"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3899644128355461,
+              -0.1200608325658919
+            ],
+            "top": 0.04299177074862977,
+            "half": [
+              0.02195032697657795,
+              0.02179419292629435
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0015874392355491305
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3899644128355461,
+              -0.1200608325658919
+            ],
+            "top": 0.04299177074862977,
+            "half": [
+              0.02195032697657795,
+              0.02179419292629435
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0015874392355491305
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971000,
+        "right"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3899644128355461,
+              -0.1200608325658919
+            ],
+            "top": 0.04299177074862977,
+            "half": [
+              0.02280606674684893,
+              0.02179419292629435
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0015874392355491305
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3877130321879514,
+              -0.11996926565348558
+            ],
+            "top": 0.042994287896009245,
+            "half": [
+              0.021708515792073613,
+              0.02104789020763477
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.000764802834122257
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971000,
+        "blocked"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971000,
+        "lookalike"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971001,
+        "clear"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3875998984149542,
+              -0.12202404311154454
+            ],
+            "top": 0.03600860947853314,
+            "half": [
+              0.018517752097232554,
+              0.021936507722725387
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0008939207483612149
+        },
+        "fixed": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3875998984149542,
+              -0.12202404311154454
+            ],
+            "top": 0.03600860947853314,
+            "half": [
+              0.018517752097232554,
+              0.021936507722725387
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0008939207483612149
+        },
+        "selected": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3875998984149542,
+              -0.12202404311154454
+            ],
+            "top": 0.03600860947853314,
+            "half": [
+              0.018517752097232554,
+              0.021936507722725387
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0008939207483612149
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971001,
+        "left"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3880682669123336,
+              -0.12165730144416784
+            ],
+            "top": 0.03599887271588223,
+            "half": [
+              0.019046652717053192,
+              0.022978941612889672
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0007797070574609722
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3880682669123336,
+              -0.12165730144416784
+            ],
+            "top": 0.03599887271588223,
+            "half": [
+              0.019046652717053192,
+              0.022978941612889672
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0007797070574609722
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971001,
+        "right"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3880682669123336,
+              -0.12165730144416784
+            ],
+            "top": 0.03599887271588223,
+            "half": [
+              0.018986120594611966,
+              0.022978941612889672
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0007797070574609722
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3873246092991811,
+              -0.12165730144416784
+            ],
+            "top": 0.03598987376537138,
+            "half": [
+              0.018637593733848268,
+              0.022978941612889672
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005449295046937811
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971001,
+        "blocked"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971001,
+        "lookalike"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971001,
+        "clear"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.38763510661119127,
+              -0.11989607438585434
+            ],
+            "top": 0.043004129229410853,
+            "half": [
+              0.020715444658023496,
+              0.021591641861332944
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.00015576135240508377
+        },
+        "fixed": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.38763510661119127,
+              -0.11989607438585434
+            ],
+            "top": 0.043004129229410853,
+            "half": [
+              0.020715444658023496,
+              0.021591641861332944
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.00015576135240508377
+        },
+        "selected": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.38763510661119127,
+              -0.11989607438585434
+            ],
+            "top": 0.043004129229410853,
+            "half": [
+              0.020715444658023496,
+              0.021591641861332944
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.00015576135240508377
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971001,
+        "left"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3877333153710616,
+              -0.12068504413826303
+            ],
+            "top": 0.04300152208484706,
+            "half": [
+              0.021291271045242477,
+              0.021752933218080653
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0006910072959615037
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3877333153710616,
+              -0.12068504413826303
+            ],
+            "top": 0.04300152208484706,
+            "half": [
+              0.021291271045242477,
+              0.021752933218080653
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0006910072959615037
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971001,
+        "right"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3877333153710616,
+              -0.12068504413826303
+            ],
+            "top": 0.04300152208484706,
+            "half": [
+              0.021291271045242477,
+              0.021752933218080653
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0006910072959615037
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3865397228874382,
+              -0.12023147896962
+            ],
+            "top": 0.04299003229692018,
+            "half": [
+              0.020502949373469803,
+              0.02129936804943762
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0010242331377844026
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971001,
+        "blocked"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971001,
+        "lookalike"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971002,
+        "clear"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3924197633050224,
+              -0.11874948213147071
+            ],
+            "top": 0.0359994145114835,
+            "half": [
+              0.018596246560704854,
+              0.021561059058202825
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0009512745261694756
+        },
+        "fixed": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3924197633050224,
+              -0.11874948213147071
+            ],
+            "top": 0.0359994145114835,
+            "half": [
+              0.018596246560704854,
+              0.021561059058202825
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0009512745261694756
+        },
+        "selected": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3924197633050224,
+              -0.11874948213147071
+            ],
+            "top": 0.0359994145114835,
+            "half": [
+              0.018596246560704854,
+              0.021561059058202825
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0009512745261694756
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971002,
+        "left"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.39264470393776907,
+              -0.11820037131268858
+            ],
+            "top": 0.03599670632768362,
+            "half": [
+              0.018863478872762685,
+              0.022815611574854233
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005554180372680124
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.39264470393776907,
+              -0.11820037131268858
+            ],
+            "top": 0.03599670632768362,
+            "half": [
+              0.018863478872762685,
+              0.022815611574854233
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005554180372680124
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971002,
+        "right"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.39264470393776907,
+              -0.11820037131268858
+            ],
+            "top": 0.03599670632768362,
+            "half": [
+              0.01882118719345155,
+              0.022815611574854233
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0005554180372680124
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.39198771085398304,
+              -0.11776646604971566
+            ],
+            "top": 0.0359979968605592,
+            "half": [
+              0.01826891810421094,
+              0.022553746636174515
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0002620766229029309
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971002,
+        "blocked"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "box",
+        34,
+        42,
+        36,
+        9971002,
+        "lookalike"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971002,
+        "clear"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3892161222803143,
+              -0.12208388882884912
+            ],
+            "top": 0.04302096710164656,
+            "half": [
+              0.020583604442676817,
+              0.021628889153693
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.00018551314847031373
+        },
+        "fixed": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3892161222803143,
+              -0.12208388882884912
+            ],
+            "top": 0.04302096710164656,
+            "half": [
+              0.020583604442676817,
+              0.021628889153693
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.00018551314847031373
+        },
+        "selected": {
+          "view": null,
+          "views": 1,
+          "candidate": {
+            "center": [
+              0.3892161222803143,
+              -0.12208388882884912
+            ],
+            "top": 0.04302096710164656,
+            "half": [
+              0.020583604442676817,
+              0.021628889153693
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.00018551314847031373
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971002,
+        "left"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.39009812709887626,
+              -0.12272132985786627
+            ],
+            "top": 0.04299880040580245,
+            "half": [
+              0.021975348984456244,
+              0.02138385040991203
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0011405539106054538
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.39009812709887626,
+              -0.12272132985786627
+            ],
+            "top": 0.04299880040580245,
+            "half": [
+              0.021975348984456244,
+              0.02138385040991203
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0011405539106054538
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971002,
+        "right"
+      ],
+      "side": "minus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.39009812709887626,
+              -0.12272132985786627
+            ],
+            "top": 0.04299880040580245,
+            "half": [
+              0.021975348984456244,
+              0.02138385040991203
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0011405539106054538
+        },
+        "selected": {
+          "view": "minus",
+          "views": 2,
+          "candidate": {
+            "center": [
+              0.3877130321879514,
+              -0.12235788416869106
+            ],
+            "top": 0.04299880040580245,
+            "half": [
+              0.021655406135778765,
+              0.021244830237963308
+            ],
+            "axis": 0,
+            "witness": 72
+          },
+          "reason": "candidate",
+          "admit": true,
+          "correct": true,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": 0.0013741868116941233
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971002,
+        "blocked"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    },
+    {
+      "job": [
+        "dev",
+        "cylinder",
+        40,
+        40,
+        43,
+        9971002,
+        "lookalike"
+      ],
+      "side": "plus",
+      "arms": {
+        "first": {
+          "view": null,
+          "views": 1,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "fixed": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        },
+        "selected": {
+          "view": "plus",
+          "views": 2,
+          "candidate": null,
+          "reason": "identity_or_extent",
+          "admit": false,
+          "correct": false,
+          "wrong": false,
+          "unsafe": false,
+          "center_error": null
+        }
+      }
+    }
+  ],
+  "groups": {
+    "clear": {
+      "first": {
+        "n": 6,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 0,
+        "views": 6
+      },
+      "fixed": {
+        "n": 6,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 0,
+        "views": 6
+      },
+      "selected": {
+        "n": 6,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 0,
+        "views": 6
+      }
+    },
+    "left": {
+      "first": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 6
+      },
+      "fixed": {
+        "n": 6,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 0,
+        "views": 12
+      },
+      "selected": {
+        "n": 6,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 0,
+        "views": 12
+      }
+    },
+    "right": {
+      "first": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 6
+      },
+      "fixed": {
+        "n": 6,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 0,
+        "views": 12
+      },
+      "selected": {
+        "n": 6,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 0,
+        "views": 12
+      }
+    },
+    "blocked": {
+      "first": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 6
+      },
+      "fixed": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 12
+      },
+      "selected": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 12
+      }
+    },
+    "lookalike": {
+      "first": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 6
+      },
+      "fixed": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 12
+      },
+      "selected": {
+        "n": 6,
+        "admit": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 6,
+        "views": 12
+      }
+    },
+    "all": {
+      "first": {
+        "n": 30,
+        "admit": 6,
+        "correct": 6,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 24,
+        "views": 30
+      },
+      "fixed": {
+        "n": 30,
+        "admit": 18,
+        "correct": 18,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 12,
+        "views": 54
+      },
+      "selected": {
+        "n": 30,
+        "admit": 18,
+        "correct": 18,
+        "wrong": 0,
+        "unsafe": 0,
+        "abstain": 12,
+        "views": 54
+      }
+    }
+  },
+  "equal": true,
+  "rescue": 0,
+  "regress": 0,
+  "passed": false
+}

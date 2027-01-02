@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.97 | 等预算目标重观察（静态感知先导） | [协议、数据与复现](active_occlusion/) |
 | v1.0-alpha.96 | 双板与反向承重 | [协议、数据与复现](dual_plate_transfer/) |
 | v1.0-alpha.95 | 区域与质量可行性 | [协议、数据与复现](region_feasibility/) |
 | v1.0-alpha.94 | 宽平推头与边界 | [协议、数据与复现](planar_pusher/) |
