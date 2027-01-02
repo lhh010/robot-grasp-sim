@@ -1,6 +1,19 @@
 # SO-101 跨平台复现与回归测试
 
-适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.92。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+适用于 v0.24 至 v0.28 和 v0.41 至 v1.0-alpha.96。仓库保留每次实验发布时的原始数据和统计。复现时请把新结果写入独立目录，保留同一环境下的基线与候选结果。
+
+## v1.0-alpha.93 至 .96 台架开发归档
+
+从仓库根目录运行。alpha.95 的输入已经随 alpha.94 合入，可直接使用本地目录，无需提取远程分支。
+
+```sh
+python -m robot_grasp.so101.physical_displacement verify
+python -m robot_grasp.so101.planar_pusher verify
+python -m robot_grasp.so101.region_feasibility verify --source experiments/planar_pusher/dev
+python -m robot_grasp.so101.dual_plate_transfer verify
+```
+
+Windows 复核中，前两条严格比较报告 `replay drift`。运行 `python -m robot_grasp.so101.portable_pusher_replay` 可从原始轨迹复算两轮。只允许逐例 `neighbor_rotation_deg` 的绝对误差不超过 1e-14 度，其他指标、分组和准入判定仍须完全一致。本次分别有 10 和 3 个角度存在末位差异，最大约 7.11e-15 度。后两条严格复验通过。复验一致表示重现了开发集的否决结论，未进行新留出或机械臂抓放。
 
 ## PR #3 的 Windows 补充复核
 
