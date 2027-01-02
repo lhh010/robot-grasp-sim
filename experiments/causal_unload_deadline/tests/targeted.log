@@ -1,0 +1,16 @@
+test_all_native_phases (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_all_native_phases) ... ok
+test_archive_roundtrip (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_archive_roundtrip) ... ok
+test_archived_replay_and_no_holdout (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_archived_replay_and_no_holdout) ... ok
+test_arrived_only_no_future (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_arrived_only_no_future) ... ok
+test_disjoint_cohorts_and_paired_shift (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_disjoint_cohorts_and_paired_shift) ... ok
+test_drop_can_leave_unknown (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_drop_can_leave_unknown) ... ok
+test_manifest_guard (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_manifest_guard) ... ok
+test_no_hidden_fields (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_no_hidden_fields) ... ok
+test_packet_delay_and_last_age (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_packet_delay_and_last_age) ... ok
+test_smoke_and_training_reproduce (tests.test_causal_unload_deadline.CausalUnloadDeadlineTests.test_smoke_and_training_reproduce) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.676s
+
+OK
+dev {'hand': {'crossings': 2232, 'timely': 1766, 'missed': 466, 'late': 0, 'unknown_cross': 290, 'bare': 1116, 'bare_quiet': 901, 'bare_alarm': 70, 'bare_unknown': 145, 'other': 4464, 'other_alarm': 3870, 'other_unknown': 580, 'all_phase_cross': 24, 'all_phase_timely': 0, 'min_lead': 28, 'max_age': 28}, 'learned': {'crossings': 2232, 'timely': 1482, 'missed': 750, 'late': 0, 'unknown_cross': 290, 'bare': 1116, 'bare_quiet': 832, 'bare_alarm': 139, 'bare_unknown': 145, 'other': 4464, 'other_alarm': 3481, 'other_unknown': 580, 'all_phase_cross': 24, 'all_phase_timely': 0, 'min_lead': 28, 'max_age': 28}} 60 {'all_timely': False, 'bare_coverage': False, 'improvement': False, 'direct_physical': True}

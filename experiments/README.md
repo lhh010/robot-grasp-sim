@@ -4,6 +4,8 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.110 | 早期卸载报警时限 | [协议、模型、相位及复现](causal_unload_deadline/) |
+| v1.0-alpha.109 | 微抬载荷时序学习（独立分支） | [协议、模型、逐例及复现](https://github.com/lhh010/robot-grasp-sim/tree/30230dc7aa2a9e72b7beb0a03fbea3d3a378918e/experiments/load_transient_risk) |
 | v1.0-alpha.108 | 共同抬升与错误空载 | [协议、数据与复现](pad_attachment/) |
 | v1.0-alpha.107 | 固定力微抬与残余载荷 | [协议、数据与复现](residual_lift/) |
 | v1.0-alpha.106 | 微推求解敏感性 | [协议、数据与复现](shear_sensitivity/) |
