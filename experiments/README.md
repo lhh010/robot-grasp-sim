@@ -4,6 +4,7 @@
 
 | 版本 | 主题 | 记录与报告 |
 |---|---|---|
+| v1.0-alpha.106 | 微推求解敏感性 | [协议、数据与复现](shear_sensitivity/) |
 | v1.0-alpha.105 | 双高度柔顺微推 | [协议、数据与复现](shear_probe/) |
 | v1.0-alpha.104 | 裸物参考高度与错配 | [协议、数据与复现](reference_height/) |
 | v1.0-alpha.103 | 同色齐边薄垫反例 | [协议、数据与复现](flush_support/) |
