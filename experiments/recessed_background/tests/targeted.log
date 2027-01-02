@@ -1,0 +1,15 @@
+test_development_archive_replay (tests.test_recessed_background.RecessedBackgroundTests.test_development_archive_replay) ... ok
+test_frozen_cohorts_disjoint (tests.test_recessed_background.RecessedBackgroundTests.test_frozen_cohorts_disjoint) ... ok
+test_guard_rejects_digest_change (tests.test_recessed_background.RecessedBackgroundTests.test_guard_rejects_digest_change) ... ok
+test_guard_rejects_negative_development (tests.test_recessed_background.RecessedBackgroundTests.test_guard_rejects_negative_development) ... ok
+test_holdout_archive_replay (tests.test_recessed_background.RecessedBackgroundTests.test_holdout_archive_replay) ... ok
+test_pack_rejects_invalid_and_far (tests.test_recessed_background.RecessedBackgroundTests.test_pack_rejects_invalid_and_far) ... ok
+test_smoke_archive (tests.test_recessed_background.RecessedBackgroundTests.test_smoke_archive) ... ok
+test_truth_not_needed_for_decision (tests.test_recessed_background.RecessedBackgroundTests.test_truth_not_needed_for_decision) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 7.634s
+
+OK
+dev {'total': {'hidden': {'top': {'correct': 0, 'wrong': 0, 'reject': 32}, 'edge': {'correct': 0, 'wrong': 0, 'reject': 32}}, 'shown': {'top': {'correct': 16, 'wrong': 16, 'reject': 0}, 'edge': {'correct': 8, 'wrong': 0, 'reject': 24}}}, 'groups': {'False': {'hidden': {'top': {'correct': 0, 'wrong': 0, 'reject': 16}, 'edge': {'correct': 0, 'wrong': 0, 'reject': 16}}, 'shown': {'top': {'correct': 8, 'wrong': 8, 'reject': 0}, 'edge': {'correct': 8, 'wrong': 0, 'reject': 8}}}, 'True': {'hidden': {'top': {'correct': 0, 'wrong': 0, 'reject': 16}, 'edge': {'correct': 0, 'wrong': 0, 'reject': 16}}, 'shown': {'top': {'correct': 8, 'wrong': 8, 'reject': 0}, 'edge': {'correct': 0, 'wrong': 0, 'reject': 16}}}}, 'clear_n': 8, 'clearance_rescue': 8, 'direct_loss': 0, 'top_rescue': 32, 'avoided': 16, 'safety_errors': 0, 'bad_returns': 0, 'gate': {'no_raised_accept': True, 'coverage': True, 'rescue': True, 'no_loss': True, 'top_rescue': True, 'edge_needed': True, 'safety': True, 'no_return': True}, 'passed': True}
+holdout {'total': {'hidden': {'top': {'correct': 16, 'wrong': 16, 'reject': 208}, 'edge': {'correct': 8, 'wrong': 0, 'reject': 232}}, 'shown': {'top': {'correct': 120, 'wrong': 120, 'reject': 0}, 'edge': {'correct': 60, 'wrong': 0, 'reject': 180}}}, 'groups': {'False': {'hidden': {'top': {'correct': 8, 'wrong': 8, 'reject': 104}, 'edge': {'correct': 8, 'wrong': 0, 'reject': 112}}, 'shown': {'top': {'correct': 60, 'wrong': 60, 'reject': 0}, 'edge': {'correct': 60, 'wrong': 0, 'reject': 60}}}, 'True': {'hidden': {'top': {'correct': 8, 'wrong': 8, 'reject': 104}, 'edge': {'correct': 0, 'wrong': 0, 'reject': 120}}, 'shown': {'top': {'correct': 60, 'wrong': 60, 'reject': 0}, 'edge': {'correct': 0, 'wrong': 0, 'reject': 120}}}}, 'clear_n': 60, 'clearance_rescue': 52, 'direct_loss': 0, 'top_rescue': 208, 'avoided': 120, 'safety_errors': 0, 'bad_returns': 0, 'gate': {'no_raised_accept': True, 'coverage': True, 'rescue': True, 'no_loss': True, 'top_rescue': True, 'edge_needed': True, 'safety': True, 'no_return': True}, 'passed': True}
