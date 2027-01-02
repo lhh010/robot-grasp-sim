@@ -1,6 +1,6 @@
 # R5 · 双目标隔离排序与等预算侧视复核
 
-[预注册协议](PROTOCOL.md) · [反例核查](preflight.json) · [冻结清单](frozen.json) · [开发](dev/summary.json) · [留出](holdout/summary.json) · [选择器](../../robot_grasp/so101/isolated_selection.py)
+[预注册协议](PROTOCOL.md) · [反例核查](preflight.json) · [冻结清单](frozen.json) · [开发](dev/summary.json) · [留出](holdout/summary.json) · [选择器](../../robot_grasp/so101/isolated_selection.py) · [回归与校验](REGRESSION.md)
 
 **留出 480 桌，主动补拍选对 300 桌、误选 0 桌、拒绝 180 桌。** 与固定补拍逐桌使用的帧数相同，多选对 60 桌，全部来自右侧遮挡。两件都通过支撑过滤后，按余量排序未增加正确数。
 
